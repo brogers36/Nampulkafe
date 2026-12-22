@@ -131,6 +131,7 @@ function renderMap(){
   cx=mw<=LW?-Math.floor((LW-mw)/2):Math.max(0,Math.min(mw-LW,cx));cy=mh<=VH?-Math.floor((VH-mh)/2):Math.max(0,Math.min(mh-VH,cy));
   CAM.x=cx;CAM.y=cy;
   const wf=Math.floor(frame/18)%3,f4=Math.floor(frame/8)%4;
+  if(M.world&&typeof nwGround==='function')nwGround(c,cx,cy,wf);else   // the open world paints its ground in squares (src/namworld.js)
   {const g2=typeof hdGround==='function'?hdGround(wf):null;if(g2)c.drawImage(g2,-cx,VY-cy,LAYERS[wf].width,LAYERS[wf].height);else c.drawImage(LAYERS[wf],-cx,VY-cy)}   // the ground at 2x where it is on (src/kuyhd.js)
   const x0=Math.max(0,Math.floor(cx/T)-1),y0=Math.max(0,Math.floor(cy/T)-1),x1=Math.min(M.w-1,Math.ceil((cx+LW)/T)),y1=Math.min(M.h-1,Math.ceil((cy+VH)/T)+1);
   const glows=[];

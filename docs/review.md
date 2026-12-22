@@ -85,3 +85,51 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 | Fütra kampana | Kürüf mew tranakey | In the wind it usually falls | |
 | Ül weñefe | Pun mew tripakey | At night it usually goes out | |
 | Ülkantulayay | ngoymakey | It usually makes people forget | ⚑ carried over from Ngoymatulfe; ngoyma- may need a causative |
+
+# The open world and the wheat field (Dec 22)
+
+## Places, times, map
+
+| Form | Gloss | Note |
+|---|---|---|
+| Kuyfi / Fantepu / Petu akulay | long ago / nowadays / what has not come yet | ⚑ names of the three times; petu akulay for "the future" is a paraphrase of mine |
+| Pewen mapu, Lafken mapu, Willi mapu, Puel mapu | | |
+| Kachilla lelfün | the wheat fields | |
+| Chillkatuwe ruka | the school | |
+| Mapu | the button that opens the map | |
+| Ellkan | hidden places (küdaw title) | ⚑ ellkan 'hide, be hidden' as a title |
+| Tripantu rüpü | the road of the years | as before |
+| Fill püle amuaymi. | you will go everywhere | |
+
+## New wekufü
+
+| Name | What it is | Habit line | Note |
+|---|---|---|---|
+| kachu che | a scarecrow, "grass person" | Kürüf mew tranakey | ⚑ my coinage |
+| trukur challwa | a fish made of fog | Trukur mew küpakey | |
+| papel wekufü | a rubber stamp | Papel mew wirintukukey | ⚑ wirintuku- 'write down' |
+| trafon komütuwe | a broken screen | Pun mew dungukey | ⚑ komütuwe 'thing for watching' is my coinage |
+
+## Kachilla lelfün (quotative pi; no battle)
+
+| Form | Gloss | Note |
+|---|---|---|
+| Küpape. | let him come | the mother |
+| «Küpape» pi tami ñuke. | "Let him come," says your mother | to the older son, a man |
+| ✗ «Küpape» pi tami püñeñ. | | distractor: püñeñ is a woman's child |
+| ✗ «Küpan» pi tami ñuke. | | distractor: not what she said |
+| Amuan. | I will go | |
+| «Amuan» pi tami peñi. | "I will go," says your brother | ⚑ direct quotation kept in first person: the lesson says pi repeats the words as spoken. Please check it is not stated too strongly |
+| ✗ «Amuay» pi tami peñi. / ✗ «Amuan» pin tami peñi. | | distractors: shifted person; pin = I say |
+| Feley. Iñche ka amuan. | All right. I will go too | |
+| Chumleymün? | how are you (three or more)? | ⚑ the mother speaks to two sons: chumleymu? would be the dual. Plural left on purpose because you are there too |
+| Kümelen. Eymi kay? | I am well. And you? | |
+| Chem pimi? / Chem pin? | what did you say? / what did I say? | |
+| Dungukilnge! | do not speak! | distractor |
+| Ka chem? / Fey müten. / Feley. | what else? / that is all / so it is | |
+| Nütramkape tañi pu püñeñ. | let my children talk together | answer to the oath |
+| ✗ Nütramkakilpe | let them not talk | distractor |
+| Dungu müten. | only words | kuku |
+| Nütramkakeiñ, rumel. | we always talk | ⚑ |
+| Feymew nütramkakey pu che. | that is why people talk | kuku |
+| Antümañ, Payllalef | the two brothers | names, my choice |

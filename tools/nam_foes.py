@@ -6,7 +6,8 @@ import os,subprocess,numpy as np,cv2,base64,json,tempfile
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));T=tempfile.mkdtemp();X=os.path.join(T,'foes')
 subprocess.check_call(['gcc','-O3','-march=native','-ffast-math','-fopenmp',R+'/tools/namfoes/foes.c','-o',X,'-lm'])
 # key: model, first frame, centre x, y, height of the view in model units, battle height in game pixels
-A={'n1nuk':(1,0,0,.05,3.4,52),'n1ul':(2,0,0,-.05,2.6,48),'n1chi':(3,0,-.05,.45,3.2,46),'n1wem':(4,0,-.15,.25,3.2,70),'n1kam':(5,0,0,.15,3.0,84),'n1thi':(6,0,-.2,.05,2.9,86),'n1oat':(7,0,0,.3,4.2,124),'n1oat2':(7,10,0,.3,4.2,124)}
+A={'n1nuk':(1,0,0,.05,3.4,52),'n1ul':(2,0,0,-.05,2.6,48),'n1chi':(3,0,-.05,.45,3.2,46),'n1wem':(4,0,-.15,.25,3.2,70),'n1kam':(5,0,0,.15,3.0,84),'n1thi':(6,0,-.2,.05,2.9,86),'n1oat':(7,0,0,.3,4.2,124),'n1oat2':(7,10,0,.3,4.2,124),
+   'n2esp':(8,0,0,-.1,3.4,72),'n2nie':(9,0,0,.15,3.6,58),'n2tim':(10,0,0,-.05,3.0,60),'n2pan':(11,0,0,-.05,3.0,64)}
 OUT=(46,26,24)  # BGR of the outline
 def render(m,f,cx,cy,h,N):
     p=os.path.join(T,'o');subprocess.check_call([X,str(m),str(f),str(N),str(N),p,str(cx),str(cy),str(h/N)]);return np.fromfile(p,np.uint8).reshape(N,N,4)
@@ -43,5 +44,5 @@ for r in sheet:
     H=max(x.shape[0] for x in r);c=np.full((H+8,W,3),84,np.uint8);x0=0
     for x in r:a=x[...,3:]>0;c[4:4+x.shape[0],x0:x0+x.shape[1]]=np.where(a,x[...,:3],84);x0+=x.shape[1]+8
     rows.append(c)
-L=np.vstack(rows[:4]);Q=np.vstack(rows[4:]);H=max(len(L),len(Q));pad=lambda z:np.vstack([z,np.full((H-len(z),z.shape[1],3),84,np.uint8)])
+L=np.vstack(rows[:4]+rows[8:10]);Q=np.vstack(rows[4:8]+rows[10:]);H=max(len(L),len(Q));pad=lambda z:np.vstack([z,np.full((H-len(z),z.shape[1],3),84,np.uint8)])
 cv2.imwrite('/home/claude/work/foesheet.png',np.hstack([pad(L),pad(Q)]))

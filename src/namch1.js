@@ -146,7 +146,7 @@ function nmC1Arrive(){const F=S.flags;if(F.nm_c1_arr)return;F.nm_c1_arr=1;persis
       [{m:'Mülekayan faw',g:S.gloss==='en'?'I will stay here':'me quedo aquí',v:0},{m:'Wiñotuan',g:S.gloss==='en'?'I will go back':'voy a volver',v:1}],v=>{
         if(!v)return;const go=()=>loadMap('nm_rupu',8,5);if(typeof kyTimeTravel==='function')kyTimeTravel(go);else go()},true)}
   return _ed.apply(this,arguments)}}
-{const _dm=drawMainMarks;drawMainMarks=function(c,cx,cy){try{if(CUR==='n1_winkul'){const X=0*T-cx+8,Y=8*T-cy+VY+6,p=.5+.5*Math.sin(frame/18);
+{const _dm=drawMainMarks;drawMainMarks=function(c,cx,cy){try{if(0){const X=0*T-cx+8,Y=8*T-cy+VY+6,p=.5+.5*Math.sin(frame/18);
     c.save();c.globalCompositeOperation='lighter';const g=c.createRadialGradient(X,Y,2,X,Y,16);g.addColorStop(0,'rgba(200,170,255,'+(.25+.15*p).toFixed(2)+')');g.addColorStop(1,'rgba(200,170,255,0)');c.fillStyle=g;c.fillRect(X-16,Y-16,32,32);c.restore();
     c.save();c.strokeStyle='rgba(220,200,255,.8)';c.lineWidth=1.5;c.beginPath();c.ellipse(X,Y,6,9,0,0,Math.PI*2);c.stroke();c.restore()}}catch(e){}return _dm.apply(this,arguments)}}
 /* the lof is silent until the songs come back */
@@ -265,8 +265,8 @@ function n1Final(){const F=S.flags;
           DOGN('Kallfütrewa salta y atrapa algo en el aire con la boca, con mucho cuidado, como quien agarra un pájaro. Te lo trae.','Kallfütrewa leaps and catches something in the air with his mouth, very carefully, as one catches a bird. He brings it to you.')],
         ()=>nmGainHalf(NMO1,1,()=>{F.nm_c1_done=1;persist();
           say([N('«La otra mitad», canta tu kuku, «"ka ñi pu püñeñ ñi pu püñeñ", los hijos de los hijos... está en otro año, más adelante. Ngoymatulfe se fue detrás de ella. Ya la voy a oír.»','"The other half," your kuku sings, "\'ka ñi pu püñeñ ñi pu püñeñ\', the children\'s children... is in another year, further on. Ngoymatulfe went after it. I will hear it soon."'),
-            N('Cuando quieras, el anillo de la loma te lleva de vuelta al camino de los años.','Whenever you like, the ring on the slope takes you back to the road of the years.'),
-            L('','Ñampulkafe · Kiñe','Capítulo 1 · Fin. (El capítulo 2 todavía no está hecho.)','Chapter 1 · The end. (Chapter 2 is not built yet.)')])}))))})}
+            N('Afuera, al oeste de la loma, el mapu sigue abierto. Las otras mitades esperan, en el orden que tú quieras.','Outside, west of the slope, the land is still open. The other halves are waiting, in whatever order you like.'),
+            L('','Ülkantupe tañi pu püñeñ.','Una mitad respondida.','One half answered.')])}))))})}
 
 /* ---------- the task list and the guide ---------- */
 NM_TASKS.push(F=>{if(!F.nm_c1_in)return [];const T=[];

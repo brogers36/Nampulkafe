@@ -26,3 +26,11 @@ Same two links every time; republish to them with `python3 tools/artifact.py <bu
 
 - Player: https://claude.ai/artifact/EsgQWWtZae3rydAkDCc7iu (slug 705a4685-80c3-4ca5-bdb6-c2d47788623e)
 - Master: https://claude.ai/artifact/Ub3anBaxMfE8KheCJDb16V (slug df679f9a-f528-4139-afdd-52098eaf902e)
+
+## The open world (Dec 22)
+
+One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fantepu), `nw_z` (petu akulay).
+- `tools/nam_world.py` makes the three maps (`src/namworldrows.js`) and checks that every place, crack and hidden chest can be reached. Rerun it after moving anything.
+- `src/namworld.js`: maps, ground painted in 8 x 8 squares as you come near, cracks in time, rings as fast travel, the map screen (V or the Mapu button), the dog's arrow, eight places hidden in time.
+- `src/namkach.js`: the wheat field (first half of Nütramkalayay), the four world wekufü (`n2esp n2nie n2tim n2pan`) and the three world songs.
+- `NW_HALF` lists the ten halves of the oaths with place and time. `built:1` marks the ones with a story: Pire lof and the wheat field.

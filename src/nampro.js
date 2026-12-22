@@ -83,7 +83,7 @@ function nmDogMeet(){const F=S.flags;if(F.nm_dog)return;
     N('El perro da una vuelta alrededor de ti y se sienta a tu lado, mirando los anillos. Ya no se va a ir.','The dog circles you once and sits at your side, looking at the rings. He is not going to leave now.')],
     ()=>{F.nm_dog=1;const i=ents.findIndex(e=>e.id==='nm_dog0');if(i>=0)ents.splice(i,1);persist();sfx('lvl');
       say([L('','Kallfütrewa','Kallfütrewa camina contigo. Cuando haya una mitad de juramento cerca, la va a oler. Puedes hablarle (A) para que te muestre por dónde.','Kallfütrewa walks with you. When a half of an oath is near, he will smell it. You can talk to him (A) to have him show you the way.'),
-        N('Kallfütrewa se para frente al primer anillo y gruñe bajito: de ahí sale olor a nieve y a humo de leña.','Kallfütrewa stands before the first ring and growls softly: it smells of snow and wood smoke.')])})}
+        N('Kallfütrewa pasea frente a los cinco anillos y vuelve: todos huelen a algo. Cruza el que quieras; el orden lo pones tú.','Kallfütrewa walks past the five rings and comes back: they all smell of something. Go through whichever you like; the order is yours.')])})}
 /* the rings: walking into one asks whether to go through */
 function nmRingState(i){const O=NM_OATHS[i];return {h1:nmHas(O.k,1),h2:nmHas(O.k,2),open:i===0&&S.flags.nm_dog}}
 function nmRing(i){const O=NM_OATHS[i],st=nmRingState(i),F=S.flags;
@@ -180,7 +180,6 @@ const NM_TASKS=[];   // each chapter pushes a function F=>[ [title, done, es, en
 {const _ql=questLines;questLines=function(){if(!nmOn())return _ql.apply(this,arguments);
   const F=S.flags,ls=[];QL=[];const Q=(t,done,es,en)=>{QL.push({t,done:!!done,es,en});ls.push(L('',(done?'■ ':'▶ ')+t,(done?'(hecho) ':'')+es,(done?'(done) ':'')+en))};
   if(!F.nm_dog)Q('Tripantu rüpü',0,'Algo respira junto a las piedras del camino de los años.','Something is breathing by the stones of the road of the years.');
-  else if(!F.nm_c1_in)Q('Kiñe lof, pire mew',0,'Cruza el primer anillo, con Kallfütrewa.','Go through the first ring, with Kallfütrewa.');
   for(const f of NM_TASKS)for(const t of f(F))Q.apply(null,t);
   if(F.nm_dog)Q('Juramentos · '+nmHalves()+'/10',nmHalves()>=10,'Cinco juramentos, cada uno partido en dos y repartido por el tiempo: '+NM_OATHS.map(O=>O.o+' '+(nmHas(O.k,1)?'■':'□')+(nmHas(O.k,2)?'■':'□')).join(' · ')+'.','Five oaths, each split in two and scattered through time: '+NM_OATHS.map(O=>O.o+' '+(nmHas(O.k,1)?'■':'□')+(nmHas(O.k,2)?'■':'□')).join(' · ')+'.');
   if(!ls.length)ls.push(N('No tienes tareas pendientes.','You have no pending tasks.'));return ls}}
@@ -188,5 +187,4 @@ const NM_GUIDE=[];   // each chapter pushes a function F=>target or null
 {const _gt=guideTarget;guideTarget=function(){if(!nmOn())return _gt.apply(this,arguments);const F=S.flags;
   if(!F.nm_dog)return{map:'nm_rupu',q:'Tripantu rüpü',es:'Algo respira junto a las piedras.',en:'Something is breathing by the stones.'};
   for(const f of NM_GUIDE){const g=f(F);if(g!==undefined)return g}
-  if(!F.nm_c1_in)return{map:'nm_rupu',q:'Kiñe lof, pire mew',es:'El primer anillo.',en:'The first ring.'};
   return null}}

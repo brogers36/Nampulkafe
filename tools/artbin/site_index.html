@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuyfi Mapu art bin</title>
+<meta name="claude:search" content="A browsable bin of every picture in the game Kuyfi Mapu: sprites, animation frames, battle backgrounds, illustrations, the Gemini source sheets and a screen of every map. Filter by part and group, search by name, open any picture large and play its animation frames. A dark, pixel-art gallery like a game's art book or asset browser.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#16132a;--panel:#211c3a;--cell:#2c2048;--ink:#ece8f6;--dim:#a99fc4;--acc:#c79bff;--gold:#d6a656;--line:#3a3160}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.px{font-family:"Pixelify Sans",Inter,sans-serif;font-weight:700}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{position:relative;min-height:300px;display:flex;align-items:flex-end;background:#0d0b1a url(hero.webp) center 35%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,19,42,0) 25%,rgba(22,19,42,.92) 88%)}
+.hero .in{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:28px 18px 18px}
+.hero h1{margin:0;font-size:clamp(32px,6vw,52px);line-height:1.05}
+.hero p{margin:6px 0 0;color:var(--dim);max-width:70ch}
+#count b{color:var(--gold)}
+</style>
+<header class="hero"><div class="in">
+<h1>Kuyfi Mapu · all the art</h1>
+<p id="count">Every picture in the game, its Gemini source sheets, and a screen of every map.</p>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1240px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 14px;min-height:44px;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--acc);color:#1a1230;border-color:var(--acc);font-weight:600}
+#q{flex:1 1 200px;min-height:44px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel);font-size:16px}
+.ctl{display:flex;align-items:center;gap:8px;color:var(--dim);font-size:14px}
+.ctl input[type=range]{width:110px;accent-color:var(--acc)}
+.ctl label{display:flex;gap:6px;align-items:center;min-height:44px;cursor:pointer}
+.chips{max-width:1240px;margin:0 auto;padding:8px 18px 0;display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:transparent;border-radius:99px;padding:5px 12px;font-size:14px;cursor:pointer;min-height:36px}
+.chip[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.chip span{color:var(--dim);margin-left:4px}
+</style>
+<nav class="bar"><div class="in">
+<div class="tabs" id="tabs"></div>
+<input id="q" type="search" placeholder="Search by name (ifunche, fall_, kv_…)" aria-label="Search by name">
+<div class="ctl"><span>Size</span><input id="zoom" type="range" min="90" max="260" value="150" aria-label="Card size">
+<label id="waitL"><input type="checkbox" id="wait"> waiting only</label></div>
+</div></nav>
+<div class="chips" id="chips"></div>
+
+<style>
+main{max-width:1240px;margin:0 auto;padding:12px 18px 60px}
+.sec h2{font-size:22px;margin:22px 0 4px;color:var(--ink)}
+.sec .meta{color:var(--dim);font-size:14px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--z,150px),1fr));gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px;cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:6px}
+.card:hover{border-color:var(--acc)}
+.thumb{aspect-ratio:1;background:var(--cell);border-radius:6px;display:grid;place-items:center;overflow:hidden}
+.thumb.wide{aspect-ratio:16/10}
+.thumb img{width:100%;height:100%;object-fit:contain}
+.thumb.sm img{width:70%;height:70%}
+.px img,img.px{image-rendering:pixelated}
+.card .nm{font-size:13px;line-height:1.3;overflow-wrap:anywhere}
+.tag{font-size:12px;border-radius:5px;padding:1px 6px;align-self:flex-start}
+.tag.ok{background:#264a32;color:#9be3ad}.tag.wt{background:#4a3a1c;color:#f0c97a}
+.empty{color:var(--dim);padding:40px 0;text-align:center}
+</style>
+<main id="main"><p class="empty">Loading the art…</p></main>
+
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(1100px,96vw);max-height:94vh;border-radius:14px;box-shadow:0 20px 80px #000a}
+dialog::backdrop{background:#07051099}
+.lb{display:grid;grid-template-rows:auto 1fr auto;max-height:94vh}
+.lb header{display:flex;gap:8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.lb header h2{margin:0;font-size:20px;flex:1;overflow-wrap:anywhere}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:44px;min-width:44px;padding:6px 12px;cursor:pointer}
+.btn:hover{border-color:var(--acc)}
+.stage{background:var(--cell);display:grid;place-items:center;overflow:auto;min-height:240px;padding:16px}
+.stage img{max-width:100%;max-height:68vh}
+.lb footer{display:flex;flex-wrap:wrap;gap:6px 18px;padding:10px 14px;font-size:14px;color:var(--dim);align-items:center}
+.lb footer b{color:var(--ink);font-weight:600}
+.lb footer .sp{flex:1}
+</style>
+<dialog id="dlg" aria-label="Picture"><div class="lb">
+<header><button class="btn" id="prev" aria-label="Previous">‹</button><h2 id="ln"></h2><button class="btn" id="play" hidden>Play</button><button class="btn" id="copy">Copy name</button><button class="btn" id="next" aria-label="Next">›</button><button class="btn" id="close" aria-label="Close">✕</button></header>
+<div class="stage" id="stage"><img id="big" alt=""></div>
+<footer id="info"></footer>
+</div></dialog>
+
+<script>
+{
+const PARTS=[['all','All'],['game','In the game'],['sources','Gemini sources'],['maps','Maps']];
+const PN={1:'game',2:'sources',3:'maps'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let ITEMS=[],part='all',group=null,q='',shown=[],cur=-1,timer=null;
+const $=id=>document.getElementById(id);
+try{const z=localStorage.getItem('kmab_zoom');if(z)$('zoom').value=z}catch(e){}
+document.documentElement.style.setProperty('--z',$('zoom').value+'px');
+fetch('items.json').then(r=>r.json()).then(d=>{ITEMS=d;
+  const c=p=>d.filter(x=>x.p===p).length;
+  $('count').innerHTML=`Every picture in the game, its Gemini source sheets, and a screen of every map: <b>${c(1)}</b> in the game, <b>${c(2)}</b> source sheets and frames, <b>${c(3)}</b> maps. Art that is the same as Kewün Newen's lives in Kewün's bin.`;
+  route()}).catch(()=>{$('main').innerHTML='<p class="empty">The art list could not be loaded.</p>'});
+function route(){const h=location.hash.slice(1);part=PARTS.some(p=>p[0]===h)?h:'all';group=null;render()}
+addEventListener('hashchange',route);
+function pool(){return ITEMS.filter(x=>part==='all'||PN[x.p]===part)}
+function render(){
+  $('tabs').innerHTML=PARTS.map(([k,l])=>`<button class="tab" data-p="${k}" aria-pressed="${k===part}">${l}</button>`).join('');
+  const P=pool(),gs=[...new Map(P.map(x=>[x.g,0])).keys()];
+  $('chips').innerHTML=gs.map(g=>`<button class="chip" data-g="${esc(g)}" aria-pressed="${g===group}">${esc(g)}<span>${P.filter(x=>x.g===g).length}</span></button>`).join('');
+  $('waitL').hidden=!(part==='sources'||part==='all');
+  const w=$('wait').checked&&!$('waitL').hidden;
+  shown=P.filter(x=>(!group||x.g===group)&&(!q||x.n.toLowerCase().includes(q)||x.g.toLowerCase().includes(q))&&(!w||x.st==='waiting'));
+  if(!shown.length){$('main').innerHTML='<p class="empty">Nothing matches.</p>';return}
+  const byG=new Map();shown.forEach((x,i)=>{if(!byG.has(x.g))byG.set(x.g,[]);byG.get(x.g).push([x,i])});
+  $('main').innerHTML=[...byG].map(([g,xs])=>`<section class="sec"><h2>${esc(g)}</h2><p class="meta">${xs.length} picture${xs.length>1?'s':''} · ${['','in the game','Gemini source art','maps'][xs[0][0].p]}</p><div class="grid">${xs.map(([x,i])=>card(x,i)).join('')}</div></section>`).join('');
+}
+function card(x,i){const wide=x.w>x.h*1.3;
+  const st=x.st?`<span class="tag ${x.st==='waiting'?'wt':'ok'}">${esc(x.st)}</span>`:'';
+  return `<button class="card${x.px?' px':''}" data-i="${i}"><div class="thumb${wide?' wide':''}${x.px&&Math.max(x.w,x.h)<40?' sm':''}"><img loading="lazy" src="${x.f.startsWith('data:')?x.f:'i/'+esc(x.f)}" alt="${esc(x.n)}"></div><span class="nm">${esc(x.n)}</span>${st}</button>`}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.tab');if(t){location.hash=t.dataset.p==='all'?'':t.dataset.p;if(t.dataset.p==='all')route();return}
+  const c=e.target.closest('.chip');if(c){group=group===c.dataset.g?null:c.dataset.g;render();return}
+  const k=e.target.closest('.card');if(k){open(+k.dataset.i)}});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render()});
+$('wait').addEventListener('change',render);
+$('zoom').addEventListener('input',e=>{document.documentElement.style.setProperty('--z',e.target.value+'px');try{localStorage.setItem('kmab_zoom',e.target.value)}catch(x){}});
+function frames(x){return x.a?ITEMS.filter(y=>y.a===x.a&&y.g===x.g):[]}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+function show(x){const b=$('big');b.src=x.f.startsWith('data:')?x.f:'i/'+x.f;b.alt=x.n;b.className=x.px?'px':'';
+  const sc=x.px?Math.max(1,Math.min(6,Math.floor(520/Math.max(x.w,x.h)))):1;b.style.width=x.px?x.w*sc+'px':'';b.style.height='auto'}
+function open(i){stop();cur=i;const x=shown[i];$('ln').textContent=x.n;show(x);
+  const fr=frames(x);$('play').hidden=fr.length<2;
+  $('info').innerHTML=`<span><b>${esc(x.g)}</b></span><span>${x.w} × ${x.h} px</span><span>${esc(x.s)}</span>${x.st?`<span>${esc(x.st)}</span>`:''}${fr.length>1?`<span>${fr.length} frames</span>`:''}<span class="sp"></span><span>${i+1} / ${shown.length}</span>`;
+  if(!$('dlg').open)$('dlg').showModal()}
+$('play').addEventListener('click',()=>{if(timer)return stop();const fr=frames(shown[cur]);let k=0;$('play').textContent='Stop';
+  timer=setInterval(()=>{show(fr[k++%fr.length])},fr.length>4?120:420)});
+$('prev').addEventListener('click',()=>open((cur-1+shown.length)%shown.length));
+$('next').addEventListener('click',()=>open((cur+1)%shown.length));
+$('close').addEventListener('click',()=>$('dlg').close());
+$('dlg').addEventListener('close',stop);
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('copy').addEventListener('click',()=>{const n=shown[cur].n;navigator.clipboard.writeText(n).then(()=>{$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy name',1200)}).catch(()=>{})});
+addEventListener('keydown',e=>{if(!$('dlg').open)return;if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+}
+</script>
+</body>
+</html>

@@ -19,3 +19,10 @@ New source files for this game: `src/namart.js` (Kallfütrewa sprites, from `too
 - Rings 2 to 5 show their year and say the chapter is not built.
 - Mapudungun to check: `docs/review.md`.
 - Save data is separate from Kuyfi and Kewün (`nampulkafe_v1`).
+
+## Artifacts (private, claude.ai)
+
+Same two links every time; republish to them with `python3 tools/artifact.py <build> <out folder>` and `publish_files`.
+
+- Player: https://claude.ai/artifact/EsgQWWtZae3rydAkDCc7iu (slug 705a4685-80c3-4ca5-bdb6-c2d47788623e)
+- Master: https://claude.ai/artifact/Ub3anBaxMfE8KheCJDb16V (slug df679f9a-f528-4139-afdd-52098eaf902e)

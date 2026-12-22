@@ -102,7 +102,7 @@ function practice(back){
   if(qs.length<6){const lp=typeof lanPool==='function'?lanPool():[];while(qs.length<8&&lp.length){const p=lp.splice(rnd(lp.length),1)[0];if(!qs.some(x=>kq(x.q)===kq(p.q)))qs.push(p)}}
   const bl=BUILDERS.filter(b=>/^(küdawimi|amulayan|amukeymi|ilaiñ)$/.test(b.target));if(!bl.length)bl.push(...BUILDERS);qs.splice(rnd(qs.length+1),0,{b:bl.splice(rnd(bl.length),1)[0]});
   let ok=0;
-  say([L('','Wiñochillkatun',ms.length?'Repaso: primero lo que te ha costado ('+ms.length+' pendientes), después lo que has aprendido en Kuyfi Mapu.':'Repaso de lo que has aprendido en tu viaje.',ms.length?'Review: first what has been hard for you ('+ms.length+' pending), then what you have learned in Kuyfi Mapu.':'A review of what you have learned on your journey.')],()=>ask(0));
+  say([L('','Wiñochillkatun',ms.length?'Repaso: primero lo que te ha costado ('+ms.length+' pendientes), después lo que has aprendido en Ñampulkafe.':'Repaso de lo que has aprendido en tu viaje.',ms.length?'Review: first what has been hard for you ('+ms.length+' pending), then what you have learned in Ñampulkafe.':'A review of what you have learned on your journey.')],()=>ask(0));
   function ask(i){
     if(i>=qs.length){const n=qs.length;S.xp+=ok;S.lastRev=Date.now();if(typeof KCH!=='undefined'){if(KCH&&KCH.map===CUR){KCH_BYE=true;KCH.bye=1}else KCH=null;KCH_REV=false}persist();
       return say([N(ok+'/'+n+' · +'+ok+' kimün.',ok+'/'+n+' · +'+ok+' kimün.'),L('',ok>=n-1?'Kümey!':'Kimnierpuken!',ok>=n-1?'¡Muy bien!':'¡Voy aprendiendo!',ok>=n-1?'Very good!':'I am learning!')],()=>{if(S.xp>=xpNeed())levelUpCheck();else back&&back()})}

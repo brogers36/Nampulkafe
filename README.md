@@ -29,8 +29,12 @@ Same two links every time; republish to them with `python3 tools/artifact.py <bu
 
 ## The open world (Dec 22)
 
-One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fantepu), `nw_z` (petu akulay).
+One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fantepu), `nw_z` (küpakalechi antü).
 - `tools/nam_world.py` makes the three maps (`src/namworldrows.js`) and checks that every place, crack and hidden chest can be reached. Rerun it after moving anything.
 - `src/namworld.js`: maps, ground painted in 8 x 8 squares as you come near, cracks in time, rings as fast travel, the map screen (V or the Mapu button), the dog's arrow, eight places hidden in time.
 - `src/namkach.js`: the wheat field (first half of Nütramkalayay), the four world wekufü (`n2esp n2nie n2tim n2pan`) and the three world songs.
 - `NW_HALF` lists the ten halves of the oaths with place and time. `built:1` marks the ones with a story: Pire lof and the wheat field.
+
+## Painted art of chapter 1 (Dec 22)
+
+`art/nam/sheets/*.png` are Brandon's Gemini sheets; `python3 tools/nam_sheets.py` cuts them into `src/namfoe.js` (idle and attack) and `src/namdef.js` (defeats, Kallfütrewa in the tunnel).

@@ -148,7 +148,7 @@ static R mOat(V p){R r={9,0};p=ry(p,.38f);float b=S1*.018f,op=PH?.2f:0;
  return r;}
 
 /* ---- the open world (Dec 22) ---- */
-/* 8. Kachu che: a scarecrow with its mouth sewn shut, from the fields where nobody speaks */
+/* 8. Kachuche: a scarecrow with its mouth sewn shut, from the fields where nobody speaks */
 static R mEsp(V p){R r={9,0};p=ry(p,.38f);float g=S1*.05f;V q=rz(sub(p,v(0,-1.3f,0)),g);q=add(q,v(0,-1.3f,0));
  r=u(r,cap(p,v(0,-1.45f,0),v(0,-.2f,0),.055f,.05f),WOOD);
  r=u(r,cap(q,v(-1.02f,.2f,0),v(1.02f,.3f,0),.045f,.045f),WOOD);
@@ -187,7 +187,7 @@ static R mTim(V p){R r={9,0};p=ry(p,.45f);float g=S1*.05f;V q=p;q.y-=mx(0,S1)*.1
   V hp=v(s*.34f,-.55f,0),kn=v(s*.52f,-.82f,.2f),ft=v(s*.4f,-1.18f,.1f);r=u(r,cap(p,hp,kn,.045f,.04f),STEEL);r=u(r,cap(p,kn,ft,.04f,.04f),STEEL);r=u(r,ell(p,add(ft,v(s*.03f,-.03f,.1f)),v(.12f,.07f,.22f)),RUBBER);}
  r=u(r,cap(q,v(-.13f,.36f,.36f),v(.13f,.39f,.36f),.024f,.024f),DARK);
  return r;}
-/* 11. Trafon komütuwe: a broken screen that still talks, and never says anything */
+/* 11. Trafon komutuwe: a broken screen that still talks, and never says anything */
 static R mPan(V p){R r={9,0};p=ry(p,.42f);float g=S1*.05f;V q=rz(sub(p,v(0,.2f,0)),.07f+g*.6f);
  float bx=box(q,v(.92f,.62f,.2f),.07f);V sc=sub(q,v(0,.02f,.27f));bx=-sm(-bx,box(sc,v(.78f,.48f,.05f),.03f),.02f);r=u(r,bx,RUBBER);
  r=u(r,box(sub(q,v(0,.02f,.21f)),v(.79f,.49f,.02f),.01f),GLASS);

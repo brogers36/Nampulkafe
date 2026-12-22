@@ -9,7 +9,7 @@
      the ground is painted in squares of 8 x 8 tiles as you come near them, so the map can be this big
    Map: V, the Mapu button or the menu. Every new Mapudungun word here is in docs/review.md.
    ============================================================ */
-const NWE={k:{id:'nw_k',m:'Kuyfi',es:'hace mucho tiempo',en:'long ago'},f:{id:'nw_f',m:'Fantepu',es:'en estos tiempos',en:'nowadays'},z:{id:'nw_z',m:'Petu akulay',es:'lo que todavía no llega',en:'what has not come yet'}};
+const NWE={k:{id:'nw_k',m:'Kuyfi',es:'hace mucho tiempo',en:'long ago'},f:{id:'nw_f',m:'Fantepu',es:'en estos tiempos',en:'nowadays'},z:{id:'nw_z',m:'Küpakalechi antü',es:'los días que vienen',en:'the days to come'}};
 const NWID={nw_k:'k',nw_f:'f',nw_z:'z'},nwEra=()=>NWID[CUR]||null,NWP=NWPTS.P,NWR=NWPTS.RIFT;
 const NWNAME={vin:['Viña del Mar','Viña del Mar','Viña del Mar'],con:['Concepción','Concepción','Concepción'],pew:['Pewen mapu','la tierra del pewen','the land of the pewen'],wheat:['Kachilla lelfün','los trigales','the wheat fields'],
   kim:['Chillkatuwe ruka','la escuela','the school'],tem:['Temuko','Temuco','Temuco'],laf:['Lafken mapu','la costa','the coast'],wil:['Willi mapu','la tierra del sur','the land of the south'],pue:['Puel mapu','al otro lado de la cordillera','across the mountains']};

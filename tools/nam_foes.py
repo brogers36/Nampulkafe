@@ -46,3 +46,6 @@ for r in sheet:
     rows.append(c)
 L=np.vstack(rows[:4]+rows[8:10]);Q=np.vstack(rows[4:8]+rows[10:]);H=max(len(L),len(Q));pad=lambda z:np.vstack([z,np.full((H-len(z),z.shape[1],3),84,np.uint8)])
 cv2.imwrite('/home/claude/work/foesheet.png',np.hstack([pad(L),pad(Q)]))
+
+# the painted sheets of chapter 1 take the place of the renders
+import nam_sheets;nam_sheets.main()

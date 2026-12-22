@@ -1,22 +1,22 @@
 /* ============================================================
    ÑAMPULKAFE · KACHILLA LELFÜN: the first half of Nütramkalayay ("they will not talk together"), in the past. (Dec 22)
    No cave and no boss, on purpose: every half is a different kind of story. Here a mother and her two sons have not spoken since
-   the sowing. You carry their words from one to another across the land, and say them as they are said in Mapudungun: the words
-   just as they came out of the mouth, and then pi and who said them. At the end the four of you sit down and the talk has to be
+   the sowing. You carry their words from one to another across the land, and report them with
+   reportative pi: the other person's words, then pi, and who said them. At the end the four of you sit down and the talk has to be
    kept alive against the oath, which here has no body: it is the silence itself, and it comes in every time someone closes a sentence.
    Also here: the four wekufü of the open world and its three songs (one tune, three times). New Mapudungun: docs/review.md.
    ============================================================ */
 
 /* ---------- the four wekufü out in the world (art: tools/namfoes/foes.c, models 8 to 11) ----------
-     n2esp  Kachu che         a scarecrow with its mouth sewn shut: answers a word only with a blow twice as hard, every third turn
+     n2esp  Kachuche         a scarecrow with its mouth sewn shut: answers a word only with a blow twice as hard, every third turn
      n2nie  Trukur challwa    a deep-sea fish of fog; its lamp looks like a lit house. It hides in the fog and bites harder from it
      n2tim  Papel wekufü      a rubber stamp that decides who may pass: stamps "no" on you, and that word costs you
-     n2pan  Trafon komütuwe   a broken screen that never says anything: steals a turn's attention, and falls apart fast */
+     n2pan  Trafon komutuwe   a broken screen that never says anything: steals a turn's attention, and falls apart fast */
 Object.assign(ET,{
-  n2esp:{name:'kachu che',hp:18,atk:4,xp:15,gold:[8,11],bs:72},
+  n2esp:{name:'kachuche',hp:18,atk:4,xp:15,gold:[8,11],bs:72},
   n2nie:{name:'trukur challwa',hp:20,atk:4,xp:16,gold:[8,12],bs:58,fly:true},
   n2tim:{name:'papel wekufü',hp:19,atk:4,xp:16,gold:[10,14],bs:60},
-  n2pan:{name:'trafon komütuwe',hp:17,atk:5,xp:17,gold:[11,15],bs:64}});
+  n2pan:{name:'trafon komutuwe',hp:17,atk:5,xp:17,gold:[11,15],bs:64}});
 if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n2esp:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},
   n2nie:{r:'küpa',pre:'Trukur mew ',es:'Con la niebla suele venir.',en:'With the fog it usually comes.'},n2tim:{r:'wirintuku',pre:'Papel mew ',es:'Suele anotar en papeles.',en:'It usually writes on papers.'},
   n2pan:{r:'dungu',pre:'Pun mew ',es:'De noche suele hablar.',en:'At night it usually talks.'}});
@@ -62,8 +62,12 @@ function nkSmell(){sfx('lvl');say([DOGN('Kallfütrewa baja la cola. Hay trigo ma
   L('',nmHalfLine(NKO(),1),'No tiene boca ni cuerpo. Es el silencio entre las espigas: «no conversarán mis hijos».','It has no mouth and no body. It is the silence between the ears of wheat: "my children will not talk together".'),
   KUKU('Dungu müten.','Solo palabras, esta vez.','Only words, this time.'),
   N('«Aquí no hay a quién pegarle», canta tu kuku. «Busca a la madre, junto al camino.»','"There is nobody here to fight," your kuku sings. "Look for the mother, by the road."')])}
-/* pi: the words just as they were said, then pi, then who said them, seen from the one who is listening */
-const NKPI={es:'En mapudungun las palabras se repiten tal como salieron de la boca, y después va pi, «dice», y quién lo dijo.',en:'In Mapudungun the words are repeated just as they came out of the mouth, and then comes pi, "says", and who said it.'};
+/* the reportative use of pi (Brandon, Dec 22): it marks that you are passing on what somebody else said. Told apart from the plain verb
+   pi- 'say' (pin, pimi: the speaker or the listener does the saying) */
+const NKPI={es:'Este pi es reportativo: avisa que las palabras no son tuyas, que estás contando lo que dijo otra persona. Van primero sus palabras; después, pi y quién las dijo.',
+  en:'This pi is reportative: it lets the listener know that the words are not yours, that you are reporting what someone else said. Their words go first; then pi, and who said them.'};
+const nkPiCard=then=>say([L('','«...» pi','Reportativo: «...», dice / dijo (otra persona).','Reportative: "...", he or she says / said (someone else).'),N(NKPI.es,NKPI.en),
+  N('Pi- también es el verbo «decir», con cualquier persona: pin, «yo digo»; pimi, «tú dices». Aquí lo usas para llevar palabras ajenas.','Pi- is also the plain verb "say", with any person: pin, "I say"; pimi, "you say". Here you are using it to carry someone else\'s words.')],then);
 function nkNuke(){const F=S.flags;
   if(nmHas('nut',1))return say([L('Ñuke','Nütramkakeiñ, rumel.','Conversamos, siempre.','We talk, always.'),N('Los tres cosechan, y no se callan ni para respirar.','The three of them are harvesting, and they do not stop talking even to breathe.')]);
   if(F.nk_3)return nkGather();
@@ -72,8 +76,8 @@ function nkNuke(){const F=S.flags;
     N('«Mis dos hijos no se hablan desde la siembra. Ni entre ellos, ni conmigo. Nadie se acuerda de qué fue. Y este trigo no lo cosecha una sola.»','"My two sons have not spoken since the sowing. Not to each other, not to me. Nobody remembers what it was about. And one woman cannot harvest this wheat."'),
     N('«Yo les hablaría, pero abro la boca y no me sale nada. Lleva tú mis palabras.»','"I would talk to them, but I open my mouth and nothing comes. You carry my words."'),
     L('Ñuke','Küpape.','Que venga.','Let him come.'),
-    N('«Eso nomás. Díselo a Antümañ, el mayor. Está en la costa, al suroeste. Pero díselo bien: que sepa que lo digo yo.» '+NKPI.es,'"Just that. Tell it to Antümañ, the older one. He is on the coast, to the southwest. But say it properly: let him know that it is me who says it." '+NKPI.en)],
-    ()=>{F.nk_1=1;S.nwT=NW_HALF.findIndex(H=>H.k==='nut'&&H.h===1);persist();sfx('ok')})}
+    N('«Eso nomás. Díselo a Antümañ, el mayor. Está en la costa, al suroeste. Pero díselo bien: que sepa que viene de mí, no de ti.»','"Just that. Tell it to Antümañ, the older one. He is on the coast, to the southwest. But say it properly: let him know that it comes from me, not from you."')],
+    ()=>nkPiCard(()=>{F.nk_1=1;S.nwT=NW_HALF.findIndex(H=>H.k==='nut'&&H.h===1);persist();sfx('ok')}))}
 function nkAnt(){const F=S.flags;
   if(nmHas('nut',1))return say([L('Antümañ','Ka chem?','¿Y qué más?','And what else?'),N('Antümañ corta trigo y le cuenta a su hermano una historia de pesca que ya va por la tercera ballena.','Antümañ cuts wheat and tells his brother a fishing story that is already on its third whale.')]);
   if(F.nk_3)return say([N('Antümañ mira el trigo. No mira a su hermano. Habla con la madre: ella tiene que empezar.','Antümañ looks at the wheat. He does not look at his brother. Talk to the mother: she has to begin.')]);
@@ -82,7 +86,7 @@ function nkAnt(){const F=S.flags;
   say([N('Un hombre remienda una red. Le dices que vienes del trigal, y las manos se le quedan quietas. Ahora, las palabras de su madre.','A man is mending a net. You tell him you come from the wheat field, and his hands go still. Now, his mother\'s words.')],
     ()=>kyAsk3({m:'Tami ñuke: «Küpape.»',es:'Dile a Antümañ lo que dijo su madre.',en:'Tell Antümañ what his mother said.'},
       [['«Küpape» pi tami ñuke.','«Que venga», dice tu mamá.','"Let him come," says your mother.'],['«Küpape» pi tami püñeñ.','«Que venga», dice tu hijo (de una madre).','"Let him come," says your child (a mother\'s).'],['«Küpan» pi tami ñuke.','«Vine», dice tu mamá.','"I came," says your mother.']],'«Küpape» pi tami ñuke.',
-      {'«Küpape» pi tami püñeñ.':['Püñeñ es el hijo o la hija de una mujer. Para él, ella es ñuke.','Püñeñ is a woman\'s child. To him, she is ñuke.'],'«Küpan» pi tami ñuke.':['Küpan es «vine» o «vengo». Ella no vino: pidió que él venga, küpape. Repite sus palabras tal cual.','Küpan is "I came". She did not come: she asked that he come, küpape. Repeat her words just as they are.'],_:NKPI},
+      {'«Küpape» pi tami püñeñ.':['Püñeñ es el hijo o la hija de una mujer. Para él, ella es ñuke.','Püñeñ is a woman\'s child. To him, she is ñuke.'],'«Küpan» pi tami ñuke.':['Küpan es «vine» o «vengo». Ella no vino: pidió que él venga, küpape. Reporta lo que ella dijo.','Küpan is "I came". She did not come: she asked that he come, küpape. Report what she said.'],_:NKPI},
       ()=>say([L(S.name,'«Küpape» pi tami ñuke.','«Que venga», dice tu mamá.','"Let him come," says your mother.'),
         N('Antümañ se demora. La red se le resbala de las rodillas.','Antümañ takes a while. The net slides off his knees.'),
         L('Antümañ','Amuan.','Iré.','I will go.'),
@@ -95,8 +99,8 @@ function nkPay(){const F=S.flags;
   say([N('Un joven parte leña con más fuerza de la que hace falta. Le nombras a su hermano y el hacha se queda en el aire.','A young man splits wood harder than he needs to. You name his brother and the axe stops in the air.')],
     ()=>kyAsk3({m:'Antümañ: «Amuan.»',es:'Dile a Payllalef lo que dijo su hermano.',en:'Tell Payllalef what his brother said.'},
       [['«Amuan» pi tami peñi.','«Iré», dice tu hermano.','"I will go," says your brother.'],['«Amuay» pi tami peñi.','«Irá», dice tu hermano.','"He will go," says your brother.'],['«Amuan» pin tami peñi.','«Iré», digo tu hermano.','"I will go," I say your brother.']],'«Amuan» pi tami peñi.',
-      {'«Amuay» pi tami peñi.':['En español a veces cambiamos la persona («dice que irá»). Con pi se repite lo que él dijo: amuan, «iré». Con amuay, Payllalef pensaría que va otro.','In English we often change the person ("he says he will go"). With pi you repeat what he said: amuan, "I will go". With amuay, Payllalef would think someone else is going.'],
-       '«Amuan» pin tami peñi.':['Pin es «yo digo». Lo dice él: pi.','Pin is "I say". He says it: pi.'],_:NKPI},
+      {'«Amuay» pi tami peñi.':['En español a veces cambiamos la persona («dice que irá»). Con el pi reportativo van las palabras de él, dichas desde él: amuan, «iré». Con amuay, Payllalef pensaría que va otro.','In English we often change the person ("he says he will go"). With reportative pi you give his words, said from his side: amuan, "I will go". With amuay, Payllalef would think someone else is going.'],
+       '«Amuan» pin tami peñi.':['Pin es «yo digo», y entonces las palabras serían tuyas. Estás reportando las de él: pi.','Pin is "I say", and then the words would be yours. You are reporting his: pi.'],_:NKPI},
       ()=>say([L(S.name,'«Amuan» pi tami peñi.','«Iré», dice tu hermano.','"I will go," says your brother.'),
         N('«¿Así lo dijo? ¿Amuan? ¿Él?» Payllalef deja el hacha. Trata de reírse y no le sale.','"He said it like that? Amuan? Him?" Payllalef puts the axe down. He tries to laugh and it does not come out.'),
         L('Payllalef','Feley. Iñche ka amuan.','Está bien. Yo también iré.','All right. I will go too.'),

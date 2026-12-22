@@ -92,7 +92,7 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 
 | Form | Gloss | Note |
 |---|---|---|
-| Kuyfi / Fantepu / Petu akulay | long ago / nowadays / what has not come yet | ⚑ names of the three times; petu akulay for "the future" is a paraphrase of mine |
+| Kuyfi / Fantepu / Küpakalechi antü | long ago / nowadays / the future (the days to come) | küpakalechi antü: Brandon's ruling, Dec 22 |
 | Pewen mapu, Lafken mapu, Willi mapu, Puel mapu | | |
 | Kachilla lelfün | the wheat fields | |
 | Chillkatuwe ruka | the school | |
@@ -105,12 +105,15 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 
 | Name | What it is | Habit line | Note |
 |---|---|---|---|
-| kachu che | a scarecrow, "grass person" | Kürüf mew tranakey | ⚑ my coinage |
+| kachuche | a scarecrow, "grass person" | Kürüf mew tranakey | approved by Brandon, Dec 22 |
 | trukur challwa | a fish made of fog | Trukur mew küpakey | |
 | papel wekufü | a rubber stamp | Papel mew wirintukukey | ⚑ wirintuku- 'write down' |
-| trafon komütuwe | a broken screen | Pun mew dungukey | ⚑ komütuwe 'thing for watching' is my coinage |
+| trafon komutuwe | a broken screen | Pun mew dungukey | ⚑⚑ FOR REVIEW: fine for now (Brandon, Dec 22), name to be decided; a coinage, 'broken' + 'thing for watching'; also check u / ü (komutuwe / komütuwe) |
 
-## Kachilla lelfün (quotative pi; no battle)
+## Kachilla lelfün (reportative pi; no battle)
+
+Brandon, Dec 22: the pi taught here is reportative, and the game must say so. A short card now explains it before the first message
+("«...» pi · reportativo"), and tells it apart from the plain verb pi- (pin, pimi).
 
 | Form | Gloss | Note |
 |---|---|---|
@@ -119,7 +122,7 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 | ✗ «Küpape» pi tami püñeñ. | | distractor: püñeñ is a woman's child |
 | ✗ «Küpan» pi tami ñuke. | | distractor: not what she said |
 | Amuan. | I will go | |
-| «Amuan» pi tami peñi. | "I will go," says your brother | ⚑ direct quotation kept in first person: the lesson says pi repeats the words as spoken. Please check it is not stated too strongly |
+| «Amuan» pi tami peñi. | "I will go," says your brother | the words stay in the speaker's own person (amuan); the game no longer says they are repeated word for word |
 | ✗ «Amuay» pi tami peñi. / ✗ «Amuan» pin tami peñi. | | distractors: shifted person; pin = I say |
 | Feley. Iñche ka amuan. | All right. I will go too | |
 | Chumleymün? | how are you (three or more)? | ⚑ the mother speaks to two sons: chumleymu? would be the dual. Plural left on purpose because you are there too |

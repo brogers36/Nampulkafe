@@ -13,7 +13,7 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
       {m:'Ñampulkafe · Prólogo',es:'El camino de los años: Kallfütrewa y los cinco anillos',en:'The road of the years: Kallfütrewa and the five rings',lvl:2,at:['nm_rupu',4,7],set:[]},
       {m:'Ñampulkafe · Wallmapu · Kuyfi',es:'El mundo abierto, en el pasado, cerca de Pire lof',en:'The open world, in the past, near Pire lof',lvl:3,at:['nw_k',NWR.pew[0],NWR.pew[1]+1],set:['nw']},
       {m:'Ñampulkafe · Wallmapu · Fantepu',es:'El mundo abierto, ahora, en Concepción',en:'The open world, now, in Concepción',lvl:4,at:['nw_f',NWR.con[0],NWR.con[1]+1],set:['nw']},
-      {m:'Ñampulkafe · Wallmapu · Petu akulay',es:'El mundo abierto, en el futuro, en Temuko',en:'The open world, in the future, in Temuco',lvl:5,at:['nw_z',NWR.tem[0],NWR.tem[1]+1],set:['nw']},
+      {m:'Ñampulkafe · Wallmapu · Küpakalechi antü',es:'El mundo abierto, en el futuro, en Temuko',en:'The open world, in the future, in Temuco',lvl:5,at:['nw_z',NWR.tem[0],NWR.tem[1]+1],set:['nw']},
       {m:'Ñampulkafe · Kachilla lelfün',es:'El trigal: la madre y los dos hermanos que no se hablan',en:'The wheat field: the mother and the two brothers who do not speak',lvl:3,at:['nw_k',42,41],set:['nw']},
       {m:'Ñampulkafe · Kachilla lelfün · la conversación',es:'Los dos hermanos ya están en el trigal: contra el silencio',en:'Both brothers are at the wheat field: against the silence',lvl:4,at:['nw_k',41,39],set:['nw','nk3']},
       {m:'Ñampulkafe · Cap. 1 · la loma',es:'Recién llegado: la loma nevada, el lof abajo',en:'Just arrived: the snowy slope, the lof below',lvl:2,at:['n1_winkul',3,8],set:b},

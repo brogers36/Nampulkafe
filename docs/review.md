@@ -17,8 +17,13 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 | Kura lelfün | the stony field before the cave | ⚑ "lelfün" for a rocky slope |
 | Pire lolo | the ice cave (2 floors) | |
 | Ül ñi ruka | the boss room, "where the forgetting keeps the songs" | ⚑ "house of the song" for a cave chamber |
-| Fütra pire piru | miniboss 1 | |
-| Pire kürüf wekufü | miniboss 2 | |
+| ñüküf wekufü | the frost mask that asks for silence | ñüküf 'silent' + wekufü |
+| trangliñ ül | a stolen song caught in ice | ⚑ noun + noun, meant as 'ice(d) song' |
+| chillka üñüm | a school copybook folded into a bird | |
+| trangliñ wemul | a huemul of ice | ⚑ wemul for the huemul |
+| Fütra kampana | miniboss 1, the school bell | ⚑ kampana, Spanish loan, on purpose: it came with the school |
+| Ül weñefe | miniboss 2, the song thief | ⚑ order: Ül weñefe or weñe ülfe? |
+| Ülkantulayay | the boss: the oath with a body of its own | each oath would name its own boss |
 | Kallfütrewa | the blue dog | from the bible |
 
 ## The oath (chapter 1)
@@ -51,7 +56,7 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 | Papay | Ülkantukeiñ. | We usually sing. | |
 | Kona | Wütreley! | It's cold! | |
 | Domo (cook) | Iyael! | Food! | |
-| Ngoymatulfe | Ülkantulayay. | They will not sing. | |
+| Ülkantulayay (Ngoymatulfe) | Ülkantulayay. | They will not sing. | |
 | stone door | Ülkantulayaymi. → Ülkantuan. | You will not sing. → I will sing. | also its Wewpin set: Ülkantulayan (I will not sing), Ülkantuy (he/she sang) as distractors |
 
 ## Choices and word-building lessons
@@ -68,3 +73,15 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 ## Chapter card
 
 | Ñampulkafe · Kiñe | Chapter 1 |
+
+## Habit lines for the new enemies (Kimün, -ke-)
+
+| Enemy | Line (prefix + root + -key) | Gloss | Note |
+|---|---|---|---|
+| ñüküf wekufü | Pun mew küpakey | It usually comes at night | |
+| trangliñ ül | Antü mew trafokey | In the sun it usually breaks | ⚑ trafo- intransitive here |
+| chillka üñüm | Kürüf mew nagtukey | With the wind it usually comes down | |
+| trangliñ wemul | Pire mew lefkey | In the snow it usually runs | |
+| Fütra kampana | Kürüf mew tranakey | In the wind it usually falls | |
+| Ül weñefe | Pun mew tripakey | At night it usually goes out | |
+| Ülkantulayay | ngoymakey | It usually makes people forget | ⚑ carried over from Ngoymatulfe; ngoyma- may need a causative |

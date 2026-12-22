@@ -14,14 +14,14 @@
    ============================================================ */
 const NMO1=NM_OATHS[0];
 const NM1OUT=Object.assign({},KYOUT,{region:'nm1',era:'past'});
-const NM1D=Object.assign({},KYD,{region:'nm1',pal:'pewcave',song:'pewCave'});
+const NM1D=Object.assign({},KYD,{region:'nm1',pal:'pewcave',song:'nmLolo'});
 const NM1_NOTYET=[N('Al norte, entre las rocas, está la boca de una cueva. Kallfütrewa se planta delante y no te deja pasar: primero, la gente del lof.','To the north, among the rocks, is the mouth of a cave. Kallfütrewa plants himself in front of you and will not let you pass: first, the people of the lof.')];
 
 /* ---------- the maps ---------- */
-kyMap('n1_winkul',Object.assign({},NM1OUT,{name:'Pire winkul',g:{es:'La loma nevada donde te dejó el anillo',en:'The snowy slope where the ring set you down'},song:'pew',
+kyMap('n1_winkul',Object.assign({},NM1OUT,{name:'Pire winkul',g:{es:'La loma nevada donde te dejó el anillo',en:'The snowy slope where the ring set you down'},song:'nmPire',
   edges:{right:{to:'n1_lof',x:1,y:8}},chests:{'29,1':'piwke','27,12':'lawen1'},
-  ents:[{kind:'enemy',x:12,y:7,party:['piretrewa','piretrewa']},{kind:'enemy',x:20,y:3,party:['kilkil','pirepiru','pirepiru']},{kind:'enemy',x:24,y:10,party:['trangli','kuruf']}]}));
-kyMap('n1_lof',Object.assign({},NM1OUT,{name:'Pire lof',g:{es:'Un lof en la nieve, en los años de las escuelas',en:'A lof in the snow, in the years of the schools'},song:'pewLofG',
+  ents:[{kind:'enemy',x:12,y:7,party:['n1ul','n1ul']},{kind:'enemy',x:20,y:3,party:['n1chi','n1chi']},{kind:'enemy',x:24,y:10,party:['n1nuk','n1ul']}]}));
+kyMap('n1_lof',Object.assign({},NM1OUT,{name:'Pire lof',g:{es:'Un lof en la nieve, en los años de las escuelas',en:'A lof in the snow, in the years of the schools'},song:'nmLofG',
   doors:{'3,3':{to:'n1_ruka1',x:6,y:7},'9,3':{to:'n1_ruka2',x:6,y:7},'27,3':{to:'n1_ruka3',x:6,y:7}},
   edges:{left:{to:'n1_winkul',x:30,y:8},up:{to:'n1_kura',x:16,y:11,req:'nm_c1_papay',reqMsg:NM1_NOTYET}},
   ents:[
@@ -40,25 +40,25 @@ kyMap('n1_ruka2',Object.assign({},MAPS.l_ruka1,{region:'nm1',era:'past',rows:KYR
   ents:[{id:'n1_papay',kind:'npc',look:'kuku',fem:1,x:8,y:3,dir:'down',fixed:1,seated:1,talk:()=>n1Papay(),bub:['...']}]}));
 kyMap('n1_ruka3',Object.assign({},MAPS.l_ruka1,{region:'nm1',era:'past',rows:KYROWS.n1_ruka3,w:KYROWS.n1_ruka3[0].length,h:KYROWS.n1_ruka3.length,name:'Ngürekafe ñi ruka',g:{es:'La ruka de la tejedora',en:'The weaver\'s ruka'},chests:{},edges:{down:{to:'n1_lof',x:27,y:4}},
   ents:[{id:'n1_weav_g',kind:'npc',look:'kuku',fem:1,x:9,y:4,dir:'left',fixed:1,seated:1,talk:()=>say([N('La madre de la tejedora, muy vieja, hila junto al fuego. Mueve los labios sin sonido: se sabe un canto de hilar, pero no lo canta.','The weaver\'s mother, very old, spins by the fire. Her lips move without sound: she knows a spinning song, but she does not sing it.')]),bub:['...']}]}));
-kyMap('n1_kura',Object.assign({},NM1OUT,{name:'Kura lelfün',g:{es:'El campo de piedras al norte del lof',en:'The field of stones north of the lof'},song:'pew',
+kyMap('n1_kura',Object.assign({},NM1OUT,{name:'Kura lelfün',g:{es:'El campo de piedras al norte del lof',en:'The field of stones north of the lof'},song:'nmPire',
   edges:{down:{to:'n1_lof',x:16,y:1}},stairs:{to:'n1_lolo1',x:1,y:5},chests:{'29,2':'piwke'},
-  ents:[{kind:'enemy',x:9,y:6,party:['aliwen','piretrewa']},{kind:'enemy',x:22,y:5,party:['tromu','kilkil','kilkil']},{kind:'enemy',x:12,y:10,party:['kuruf','kuruf']}]}));
+  ents:[{kind:'enemy',x:9,y:6,party:['n1wem']},{kind:'enemy',x:22,y:5,party:['n1chi','n1nuk','n1chi']},{kind:'enemy',x:12,y:10,party:['n1nuk','n1nuk']}]}));
 kyMap('n1_lolo1',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de nieve: arriba',en:'The snow cave: upper floor'},
   edges:{left:{to:'n1_kura',x:15,y:3}},stairs:{to:'n1_lolo2',x:19,y:2},chests:{'16,3':'lawen1'},
-  ents:[{kind:'enemy',x:14,y:5,party:['tromu','pirepiru','pirepiru']},{kind:'enemy',x:15,y:8,party:['trangli','trangli']},
-    {id:'n1_m1',kind:'enemy',x:19,y:2,party:['n1m1'],fixed:1,mini:1,flag:'nm_c1_m1',
-      pre:[N('Delante de la bajada, la nieve se levanta: un gusano blanco, grueso como un tronco, con la boca llena de escarcha.','In front of the way down, the snow rises up: a white worm, thick as a trunk, its mouth full of frost.')]}]}));
+  ents:[{kind:'enemy',x:14,y:5,party:['n1ul','n1nuk','n1ul']},{kind:'enemy',x:15,y:8,party:['n1chi','n1ul']},
+    {id:'n1_m1',kind:'enemy',x:19,y:2,party:['n1kam'],fixed:1,mini:1,song:'nmMini',flag:'nm_c1_m1',
+      pre:[N('Delante de la bajada cuelga una campana sin campanario. Es la de la escuela, la que tocaba para que los niños se callaran. Nadie la tira de la cuerda, y suena.','In front of the way down hangs a bell with no belfry. It is the one from the school, the one that rang for the children to be quiet. No one is pulling the rope, and it rings.')]}]}));
 kyMap('n1_lolo2',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de nieve: abajo',en:'The snow cave: lower floor'},
   stairs:{to:'n1_den',x:8,y:10},chests:{'2,2':'piwke','18,8':'lawen1'},
-  ents:[{kind:'enemy',x:15,y:3,party:['aliwen','kuruf']},{kind:'enemy',x:5,y:7,party:['tromu','tromu','kilkil']},
-    {id:'n1_m2',kind:'enemy',x:2,y:8,party:['n1m2'],fixed:1,mini:1,flag:'nm_c1_m2',
-      pre:[N('Un remolino de nieve se para frente a la escalera y no se deshace. Adentro gira algo con alas.','A whirl of snow stops in front of the stairs and does not come apart. Inside it, something with wings is turning.')]}]}));
+  ents:[{kind:'enemy',x:15,y:3,party:['n1wem','n1nuk']},{kind:'enemy',x:5,y:7,party:['n1chi','n1chi','n1ul']},
+    {id:'n1_m2',kind:'enemy',x:2,y:8,party:['n1thi'],fixed:1,mini:1,song:'nmMini',flag:'nm_c1_m2',
+      pre:[N('Alguien encorvado, cubierto de nieve, baja la escalera con un saco al hombro. En la mano lleva una jaula de hielo, y adentro de la jaula hay un canto encendido.','Someone hunched, caked in snow, is going down the stairs with a sack on one shoulder. In its hand it carries a cage of ice, and inside the cage a song is burning.')]}]}));
 kyMap('n1_den',Object.assign({},NM1D,{name:'Ül ñi ruka',g:{es:'Donde el olvido guarda los cantos',en:'Where the forgetting keeps the songs'},
   stairs:{to:'n1_lolo2',x:2,y:8},
-  ents:[{id:'n1_boss',kind:'enemy',x:8,y:4,party:['ngthin1'],fixed:1,boss:1,flag:'nm_c1_boss',
-    pre:[N('Al fondo, colgados del hielo como carámbanos, hay cantos: se oyen bajito, cada uno atrapado en su pedazo de hielo. Debajo flota algo flaco y blanco, con cuernos, hecho de niebla.','At the back, hanging from the ice like icicles, are songs: you can hear them faintly, each caught in its piece of ice. Beneath them floats something thin and white, horned, made of fog.'),
-      N('Lo conoces. Es Ngoymatulfe: tan delgado que casi se ve a través, como si lo hubieran estirado a lo largo de muchos años.','You know it. It is Ngoymatulfe: so thin you can almost see through it, as if it had been stretched along many years.'),
-      L('Ngoymatulfe','Ülkantulayay.','No cantarán.','They will not sing.'),
+  ents:[{id:'n1_boss',kind:'enemy',x:8,y:4,party:['n1oat'],fixed:1,boss:1,flag:'nm_c1_boss',
+    pre:[N('Al fondo, colgados del hielo como carámbanos, hay cantos: se oyen bajito, cada uno atrapado en su pedazo de hielo. Debajo se levanta algo alto y flaco, con cuernos de hielo y las costillas cerradas como una jaula.','At the back, hanging from the ice like icicles, are songs: you can hear them faintly, each caught in its piece of ice. Beneath them something tall and thin is standing up, with horns of ice and its ribs shut like a cage.'),
+      N('Lo conoces, aunque no con este cuerpo. Es Ngoymatulfe, que se ha vestido con el juramento: aquí se llama como lo que dijo Pewenray. Se lleva un dedo a donde tendría la boca.','You know it, though not in this body. It is Ngoymatulfe, dressed in the oath: here its name is what Pewenray said. It lifts a finger to where its mouth would be.'),
+      L('Ülkantulayay','Ülkantulayay.','No cantarán.','They will not sing.'),
       N('Habla con la voz de Pewenray.','It speaks with Pewenray\'s voice.')],
     post:()=>n1BossWon()}]}));
 /* lolo2: the stone door answers only to the right word; and the stairs at the top go back up */
@@ -73,42 +73,66 @@ function n1Door(){say([N('Una puerta de piedra con una boca tallada. Cuando te a
     {ülkantulayan:['-la- es «no»: así le das la razón a la puerta.','-la- is "not": that agrees with the door.'],ülkantuaymi:['-aymi es «tú». La puerta habla de ti: contéstale de ti mismo, con -an.','-aymi is "you". The door speaks about you: answer about yourself, with -an.'],_:['Piénsalo otra vez.','Think again.']},
     ()=>{setTileFlag(10,5);sfx('door');persist();say([L(S.name,'Ülkantuan.','Cantaré.','I will sing.'),N('La boca de piedra se cierra, y la puerta se hunde en el suelo.','The stone mouth closes, and the door sinks into the ground.')])}))}
 
-/* ---------- the wekufü of the chapter: two minibosses and the thin form ---------- */
+/* ---------- the wekufü of the chapter, all new (Dec 22, Brandon: "we need new enemies... and new bosses"). Art: src/namfoe.js.
+   Four ordinary ones, two minibosses, and the oath itself as the boss: in Ñampulkafe each oath has a body of its own.
+     n1nuk  Ñüküf wekufü      a mask of frost asking for silence: takes newen
+     n1ul   Trangliñ ül       a stolen song caught in ice: it cries out and hurts; broken, it gives the song back
+     n1chi  Chillka üñüm      a school copybook folded into a bird: pecks harder if you repeat your last word
+     n1wem  Trangliñ wemul    a huemul of ice: lowers its horns one turn, charges the next
+     n1kam  Fütra kampana     the school bell: tolls every third turn
+     n1thi  Ül weñefe         the song thief: steals newen into its cage, and drops it all when it falls
+     n1oat  Ülkantulayay      the first oath; under half, its ribs open (n1oat2) and the songs begin to get out ---------- */
 Object.assign(ET,{
-  n1m1:{name:'Fütra pire piru',hp:54,atk:5,xp:70,gold:[36,40],bs:58,mini:1,snow:1},
-  n1m2:{name:'Pire kürüf wekufü',hp:58,atk:5,xp:80,gold:[40,44],bs:64,mini:1,fly:true,gust:1},
-  ngthin1:{name:'Ngoymatulfe',hp:70,atk:5,xp:180,gold:[100,100],boss:true,bs:110,spres:1,forget:1}});
-if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n1m1:{r:'tripa',pre:'Pire mew ',es:'De la nieve suele salir.',en:'It usually comes out of the snow.'},
-  n1m2:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},ngthin1:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'}});
-if(typeof KY_WP!=='undefined')KY_WP.ngthin1=WP('Ülkantulayaymi.','No cantarás.','You will not sing.','Ülkantuan.','Cantaré.','I will sing.','Ülkantulayan.','No cantaré.','I will not sing.','Ülkantuy.','Cantó.','He/she sang.');
-if(typeof KY_BLV!=='undefined')KY_BLV.ngthin1=5;
-/* the thin form: every third turn it says the oath and something slips from you; every fourth it pulls the songs around it */
-{const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){if(!e||e.t!=='ngthin1')return _ea.apply(this,arguments);e.nk=(e.nk||0)+1;
-  if(e.nk%3===0){if((S.sp||0)>0)S.sp--;hitP(e,1.15,{es:' dice «Ülkantulayay» con la voz de Pewenray, y por un momento se te olvida qué ibas a decir',en:' says "Ülkantulayay" in Pewenray\'s voice, and for a moment you forget what you were going to say'});return true}
-  if(e.nk%5===0&&e.hp<e.max){const h=Math.min(10,e.max-e.hp);e.hp+=h;fx.push('Ngoymatulfe se envuelve en los cantos robados y se repone (+'+h+').');fxe.push('Ngoymatulfe wraps itself in the stolen songs and recovers (+'+h+').');hitsFx.push(()=>{const p=epos(e);pop(p.x,p.y-10,'+'+h,'#bfe6ff')});return true}
-  return _ea.apply(this,arguments)}}
-/* art: until Gemini draws them, the minibosses are Kuyfi's snow creatures grown and re-tinted, and the thin form is Kewün's
-   wounded Ngoymatulfe stretched thin, pale and half see-through */
-function nmArt(src,o){const k=o.k||1,sx=o.sx||1,w=Math.max(1,Math.round(src.width*k*sx)),h=Math.max(1,Math.round(src.height*k)),[cv,c]=mk(w,h);
-  c.imageSmoothingEnabled=false;if(o.f)c.filter=o.f;c.globalAlpha=o.a||1;c.drawImage(src,0,0,w,h);return cv}
-const NM_ART={n1m1:{src:'pirepiru',k:2.2,f:'hue-rotate(185deg) saturate(.7) brightness(1.15)'},n1m2:{src:'kuruf',k:1.25,f:'hue-rotate(170deg) saturate(.5) brightness(1.3)'},
-  ngthin1:{src:'ng_wound',k:.8,sx:.72,f:'hue-rotate(185deg) saturate(.35) brightness(1.55)',a:.82}};
-function nmArtTick(){if(typeof GEMI==='undefined'||!GEMI.en)return;let left=0;
-  for(const t in NM_ART){const A=NM_ART[t],s=GEMI.en[A.src];if(GEMI.en[t]&&GEMI.en[t]._nm)continue;if(!s||!(s.naturalWidth||s.width)){left++;continue}
-    const im=nmArt(s,A);im._nm=1;GEMI.en[t]=im;
-    if(GEMI.idl&&GEMI.idl[A.src])GEMI.idl[t]=GEMI.idl[A.src].map(x=>x&&(x.naturalWidth||x.width)?nmArt(x,A):im);
-    const mp=GEMI.mp&&GEMI.mp[A.src];if(mp&&(mp.naturalWidth||mp.width)){GEMI.mp[t]=nmArt(mp,A);if(GEMI.mm)GEMI.mm[t]=GEMI.mp[t]}
-    if(typeof ECACHE!=='undefined')for(const key in ECACHE)if(key.indexOf(t)>=0)delete ECACHE[key]}
-  return left}
-{const iv=setInterval(()=>{try{if(nmArtTick()===0)clearInterval(iv)}catch(e){}},1200)}
+  n1nuk:{name:'ñüküf wekufü',hp:15,atk:4,xp:12,gold:[6,9],bs:52,fly:true},
+  n1ul:{name:'trangliñ ül',hp:13,atk:4,xp:11,gold:[5,8],bs:48},
+  n1chi:{name:'chillka üñüm',hp:12,atk:4,xp:11,gold:[6,9],bs:46,fly:true},
+  n1wem:{name:'trangliñ wemul',hp:28,atk:5,xp:22,gold:[12,16],bs:70,snow:1},
+  n1kam:{name:'Fütra kampana',hp:54,atk:5,xp:70,gold:[36,40],bs:84,mini:1},
+  n1thi:{name:'Ül weñefe',hp:58,atk:5,xp:80,gold:[40,44],bs:86,mini:1},
+  n1oat:{name:'Ülkantulayay',hp:70,atk:5,xp:180,gold:[100,100],boss:true,bs:124,spres:1},
+  n1oat2:{name:'Ülkantulayay',hp:70,atk:5,xp:180,gold:[100,100],boss:true,bs:124,spres:1}});
+const NM_OATHT=t=>t==='n1oat'||t==='n1oat2';
+if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n1nuk:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'},
+  n1ul:{r:'trafo',pre:'Antü mew ',es:'Con el sol suele quebrarse.',en:'In the sun it usually breaks.'},n1chi:{r:'nagtu',pre:'Kürüf mew ',es:'Con el viento suele bajar.',en:'With the wind it usually comes down.'},
+  n1wem:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},n1kam:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},
+  n1thi:{r:'tripa',pre:'Pun mew ',es:'De noche suele salir.',en:'At night it usually goes out.'},n1oat:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'},n1oat2:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'}});
+if(typeof KY_WP!=='undefined')KY_WP.n1oat=KY_WP.n1oat2=WP('Ülkantulayaymi.','No cantarás.','You will not sing.','Ülkantuan.','Cantaré.','I will sing.','Ülkantulayan.','No cantaré.','I will not sing.','Ülkantuy.','Cantó.','He/she sang.');
+if(typeof KY_BLV!=='undefined')KY_BLV.n1oat=KY_BLV.n1oat2=5;
+/* what each one does in its turn */
+{const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const t=e&&e.t;if(!t||!/^n1(nuk|ul|chi|wem|kam|thi|oat2?)$/.test(t))return _ea.apply(this,arguments);
+  const say2=(es,en)=>{fx.push(e.label+' '+es);fxe.push(e.label+' '+en)},lose=()=>{hitsFx.push(()=>{pop(60,30,'−✦','#c0b8ff');sfx('bad')})};e.nk=(e.nk||0)+1;
+  if(t==='n1nuk'){if(e.nk%3===2&&(S.sp||0)>0){S.sp--;say2('se lleva el dedo de hielo a la cara, y el aire se queda sin sonido: una palabra se te apaga (−✦).','lifts its finger of ice to its face, and the air goes soundless: one of your words goes out (−✦).');lose();return true}return false}
+  if(t==='n1ul'){if(e.nk%2===0){hitP(e,1.25,{es:' grita la misma nota, atrapada en el hielo, y te retumba adentro',en:' cries the same note, caught in the ice, and it booms inside you'});hitsFx.push(()=>B.shake=5);return true}return false}
+  if(t==='n1chi'){const r=B.last&&B.last.r;if(r&&e.lr===r){hitP(e,1.5,{es:' te corrige a picotazos: «¡otra vez lo mismo!»',en:' corrects you with its beak: "the same thing again!"'});e.lr=r;return true}e.lr=r;return false}
+  if(t==='n1wem'){if(e.wind){e.wind=0;hitP(e,1.9,{es:' embiste con los cuernos',en:' charges with its horns'});hitsFx.push(()=>B.shake=10);return true}
+    if(e.nk%3===1){e.wind=1;say2('baja la cabeza y rasca la nieve: va a embestir. Detenlo, o cúbrete.','lowers its head and paws the snow: it is going to charge. Stop it, or cover yourself.');return true}return false}
+  if(t==='n1kam'){if(e.nk%3===0){const had=(S.sp||0)>0;if(had)S.sp--;hitP(e,1.3,{es:' toca, y la orden de callar te atraviesa'+(had?' (−✦)':''),en:' tolls, and the order to be quiet goes right through you'+(had?' (−✦)':'')});hitsFx.push(()=>{B.shake=14;B.flash=6;nmToll()});return true}return false}
+  if(t==='n1thi'){if(e.nk%3===2&&(S.sp||0)>0){S.sp--;e.cage=(e.cage||0)+1;say2('mete tu palabra en la jaula: brilla ahí adentro, con las otras (−✦). Si cae, la recuperas.','puts your word in its cage: it glows in there with the others (−✦). If it falls, you get it back.');lose();return true}
+    if(e.nk%4===0&&e.hp<e.max){const h=Math.min(7,e.max-e.hp);e.hp+=h;say2('se arrima la jaula al pecho y se calienta con los cantos (+'+h+').','holds the cage to its chest and warms itself with the songs (+'+h+').');return true}return false}
+  /* the oath */
+  if(t==='n1oat'&&e.hp>0&&e.hp<=e.max*.5){e.t='n1oat2';e.nk=0;fx.push('Las costillas de Ülkantulayay se quiebran y se abren. Los cantos del lof empiezan a salirse: se oyen, bajito, todos a la vez.');fxe.push('The ribs of Ülkantulayay crack and open. The songs of the lof begin to get out: you can hear them, softly, all at once.');
+    if((S.sp||0)<SPMAX)S.sp=(S.sp||0)+1;hitsFx.push(()=>{B.flash=16;B.shake=14;sfx('cast');const p=epos(e);for(let i=0;i<3;i++)spark(p.x,p.y+i*10,'#ffd870',16);playSong('nmOath2')});return true}
+  if(t==='n1oat2'){if(e.nk%4===0){hitP(e,1.2,{es:' estira la mano para agarrar los cantos que se le escapan, y te araña',en:' stretches out its hand to catch the songs that are getting away, and claws you'});hitsFx.push(()=>B.shake=9);return true}
+    if(e.nk%3===1&&(S.sp||0)<SPMAX){S.sp=(S.sp||0)+1;fx.push('Un canto pasa a tu lado, tibio: te devuelve una palabra (+✦).');fxe.push('A song goes by you, warm: it gives you back a word (+✦).');hitsFx.push(()=>{pop(60,30,'+✦','#ffe080');sfx('heal')});return false}
+    return false}
+  if(e.nk%3===0){if((S.sp||0)>0)S.sp--;hitP(e,1.15,{es:' dice su nombre con la voz de Pewenray, y por un momento se te olvida qué ibas a decir',en:' says its name in Pewenray\'s voice, and for a moment you forget what you were going to say'});return true}
+  if(e.nk%5===0&&e.hp<e.max){const h=Math.min(10,e.max-e.hp);e.hp+=h;say2('cierra las costillas sobre los cantos robados y se repone (+'+h+').','closes its ribs over the stolen songs and recovers (+'+h+').');hitsFx.push(()=>{const p=epos(e);pop(p.x,p.y-10,'+'+h,'#bfe6ff')});return true}
+  return false}}
+/* the toll of the school bell: a cracked bronze note */
+function nmToll(){try{const c=AU.c;if(!c)return;const t=c.currentTime;for(const [k,v,d] of [[1,.5,1.8],[2.02,.3,1.3],[2.41,.22,1],[3.03,.16,.8],[4.17,.12,.5],[5.43,.08,.35]]){const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=196*k;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(AU.sfx);o.start(t);o.stop(t+d+.05)}}catch(e){}}
+/* what they give back when they fall: the song in the ice, the words in the cage */
+{const _v=victory;victory=function(){const a=arguments;if(!(nmOn()&&B)||B.nmBack)return _v.apply(this,a);const n=B.en.filter(e=>e.t==='n1ul').length,cg=B.en.reduce((q,e)=>q+(e.cage||0),0);if(!n&&!cg)return _v.apply(this,a);
+  B.nmBack=1;const ls=[];if(n){const h=3*n;S.hp=Math.min(maxHP(),S.hp+h);ls.push(N('El hielo se quiebra y el canto sale volando. Al pasar te deja su calor (+'+h+').','The ice cracks and the song flies out. As it goes by it leaves you its warmth (+'+h+').'))}
+  if(cg){S.sp=Math.min(SPMAX,(S.sp||0)+cg);ls.push(N('La jaula se abre al caer: tus palabras vuelven a ti (+✦).','The cage springs open as it falls: your words come back to you (+✦).'))}
+  sfx('heal');say(ls,()=>_v.apply(this,a))}}
 /* its boss question is the oath itself */
-{const _bq=kyBossQ;kyBossQ=function(){if(nmOn()&&B&&B.en.some(e=>e.t==='ngthin1')){
+{const _bq=kyBossQ;kyBossQ=function(){if(nmOn()&&B&&B.en.some(e=>NM_OATHT(e.t))){
     const qs=[{q:{m:'___',es:'Pewenray juró: «mis hijos no cantarán». ¿Cómo lo dijo?',en:'Pewenray swore: "my children will not sing". How did she say it?'},o:['Ülkantulayay tañi pu püñeñ.','Ülkantupe tañi pu püñeñ.','Ülkantulayan.'],a:'Ülkantulayay tañi pu püñeñ.',w:1},
       {q:{m:'___',es:'Para deshacerlo, con el mismo amor: «que canten mis hijos».',en:'To undo it, with the same love: "let my children sing".'},o:['Ülkantupe tañi pu püñeñ.','Ülkantulayay tañi pu püñeñ.','Ülkantuan tañi pu püñeñ.'],a:'Ülkantupe tañi pu püñeñ.',w:1}];
     const last=B.kyQlast,use=qs.filter(q=>q.q.es!==last);return use[Math.floor(Math.random()*use.length)]||qs[0]}
   return _bq.apply(this,arguments)}}
 /* nothing from Kuyfi asks its question about these */
-{const _v=victory;victory=function(){if(nmOn()&&B&&B.en.some(e=>e.t==='n1m1'||e.t==='n1m2'))B.kyQok=1;return _v.apply(this,arguments)}}
+{const _v=victory;victory=function(){if(nmOn()&&B&&B.en.some(e=>e.t==='n1kam'||e.t==='n1thi'))B.kyQok=1;return _v.apply(this,arguments)}}
 
 /* ---------- arriving ---------- */
 function nmC1Arrive(){const F=S.flags;if(F.nm_c1_arr)return;F.nm_c1_arr=1;persist();
@@ -126,7 +150,7 @@ function nmC1Arrive(){const F=S.flags;if(F.nm_c1_arr)return;F.nm_c1_arr=1;persis
     c.save();c.globalCompositeOperation='lighter';const g=c.createRadialGradient(X,Y,2,X,Y,16);g.addColorStop(0,'rgba(200,170,255,'+(.25+.15*p).toFixed(2)+')');g.addColorStop(1,'rgba(200,170,255,0)');c.fillStyle=g;c.fillRect(X-16,Y-16,32,32);c.restore();
     c.save();c.strokeStyle='rgba(220,200,255,.8)';c.lineWidth=1.5;c.beginPath();c.ellipse(X,Y,6,9,0,0,Math.PI*2);c.stroke();c.restore()}}catch(e){}return _dm.apply(this,arguments)}}
 /* the lof is silent until the songs come back */
-{const _lm=loadMap;loadMap=function(id){if(id==='n1_lof'&&MAPS.n1_lof&&S&&S.flags)MAPS.n1_lof.song=S.flags.nm_c1_boss?'pewLof':'pewLofG';
+{const _lm=loadMap;loadMap=function(id){if(id==='n1_lof'&&MAPS.n1_lof&&S&&S.flags)MAPS.n1_lof.song=S.flags.nm_c1_boss?'nmLof':'nmLofG';if(/^n1_ruka/.test(id)&&MAPS[id]&&S&&S.flags)MAPS[id].song=S.flags.nm_c1_boss?'nmLof':'nmLofG';
   const r=_lm.apply(this,arguments);if(id==='n1_lolo2'&&S.flags['t:n1_lolo2:10,5']&&grid[5][10]==='E'){grid[5][10]=M.floor;if(typeof buildLayers==='function')buildLayers()}return r}}   // the stone door stays open
 
 /* ---------- the people ---------- */
@@ -221,7 +245,7 @@ function n1Cook(){say([L('Domo','Iyael!','¡Comida!','Food!'),N('Una mujer cuida
 
 /* ---------- the songs come back ---------- */
 function n1BossWon(){const F=S.flags;F.nm_c1_boss=1;persist();
-  say([N('Ngoymatulfe se estira hacia arriba, cada vez más delgado, hasta que es solo un hilo de niebla que se mete en una grieta del hielo... y se va, a lo largo de los años. No se muere: se va a otra parte.','Ngoymatulfe stretches upward, thinner and thinner, until it is only a thread of fog slipping into a crack in the ice... and it goes, along the years. It does not die: it goes somewhere else.'),
+  say([N('El cuerpo de hielo se viene abajo. Lo que había adentro, Ngoymatulfe, se estira hacia arriba, cada vez más delgado, hasta que es solo un hilo de niebla que se mete en una grieta del hielo... y se va, a lo largo de los años. No se muere: se va a otra parte.','The body of ice comes down. What was inside it, Ngoymatulfe, stretches upward, thinner and thinner, until it is only a thread of fog slipping into a crack in the ice... and it goes, along the years. It does not die: it goes somewhere else.'),
     KUKU('Ka kiñe tripantu mew...','A otro año...','To another year...'),
     N('«Se fue a buscar la otra mitad», canta tu kuku. «Ya sabe que estás aquí.»','"It went to look for the other half," your kuku sings. "It knows you are here now."'),
     N('Los carámbanos del techo se rajan uno por uno. De cada uno sale un canto, como un pájaro que se suelta, y todos vuelan hacia la boca de la cueva, hacia el lof.','The icicles on the ceiling crack one by one. Out of each comes a song, like a bird set loose, and they all fly toward the cave mouth, toward the lof.'),
@@ -230,7 +254,7 @@ function n1BossWon(){const F=S.flags;F.nm_c1_boss=1;persist();
 function n1Final(){const F=S.flags;
   say([N('En la ruka están todos: Pewenray, Rayen, Kallfükura en la puerta, la papay que vino apoyada en la tejedora. Afuera, en el lof, alguien canta.','Everyone is in the ruka: Pewenray, Rayen, Kallfükura in the doorway, the papay who came leaning on the weaver. Outside, in the lof, someone is singing.'),
     N('Rayen se pone de pie frente a su madre.','Rayen stands up in front of her mother.'),
-    L('Rayen','Ñuke... ülkantuan.','Mamá... voy a cantar.','Mother... I will sing.'),
+    L('Rayen','Ñuke... ülkantuan.','Mamá... voy a cantar.','Mother... I will sing.')],()=>{playSong('nmUl');say([
     N('Y canta, el canto de la papay, con la voz que tiene, desafinando un poco. Pewenray no la hace callar. Se tapa la cara con las manos.','And she sings, the papay\'s song, with the voice she has, a little off-key. Pewenray does not hush her. She covers her face with her hands.'),
     N('El frío que colgaba en el aire de la ruka tiembla. Pewenray te mira, como pidiendo las palabras.','The cold that hung in the air of the ruka trembles. Pewenray looks at you, as if asking for the words.')],
     ()=>kyAsk3({m:'___ tañi pu püñeñ.',es:'Con el mismo amor con que lo juró: ¿qué les dice ahora a sus hijos?',en:'With the same love she swore it with: what does she say to her children now?'},
@@ -242,7 +266,7 @@ function n1Final(){const F=S.flags;
         ()=>nmGainHalf(NMO1,1,()=>{F.nm_c1_done=1;persist();
           say([N('«La otra mitad», canta tu kuku, «"ka ñi pu püñeñ ñi pu püñeñ", los hijos de los hijos... está en otro año, más adelante. Ngoymatulfe se fue detrás de ella. Ya la voy a oír.»','"The other half," your kuku sings, "\'ka ñi pu püñeñ ñi pu püñeñ\', the children\'s children... is in another year, further on. Ngoymatulfe went after it. I will hear it soon."'),
             N('Cuando quieras, el anillo de la loma te lleva de vuelta al camino de los años.','Whenever you like, the ring on the slope takes you back to the road of the years.'),
-            L('','Ñampulkafe · Kiñe','Capítulo 1 · Fin. (El capítulo 2 todavía no está hecho.)','Chapter 1 · The end. (Chapter 2 is not built yet.)')])}))))}
+            L('','Ñampulkafe · Kiñe','Capítulo 1 · Fin. (El capítulo 2 todavía no está hecho.)','Chapter 1 · The end. (Chapter 2 is not built yet.)')])}))))})}
 
 /* ---------- the task list and the guide ---------- */
 NM_TASKS.push(F=>{if(!F.nm_c1_in)return [];const T=[];

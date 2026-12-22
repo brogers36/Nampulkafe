@@ -15,7 +15,7 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
       {m:'Ñampulkafe · Cap. 1 · el lof',es:'Pire lof, antes de hablar con nadie',en:'Pire lof, before talking to anyone',lvl:3,at:['n1_lof',3,8],set:b},
       {m:'Ñampulkafe · Cap. 1 · la cueva',es:'Pire lolo, piso 1: los bloques y el primer jefecito',en:'Pire lolo, floor 1: the blocks and the first miniboss',lvl:4,at:['n1_lolo1',1,5],set:b.concat(['nmc1lof'])},
       {m:'Ñampulkafe · Cap. 1 · piso 2',es:'Pire lolo, piso 2: la puerta que habla y el segundo jefecito',en:'Pire lolo, floor 2: the talking door and the second miniboss',lvl:4,at:['n1_lolo2',19,2],set:b.concat(['nmc1lof','nmc1m1'])},
-      {m:'Ñampulkafe · Cap. 1 · Ngoymatulfe',es:'La pelea con Ngoymatulfe, delgado',en:'The fight with Ngoymatulfe, thin',lvl:5,at:['n1_den',8,10],set:b.concat(['nmc1lof','nmc1m1','nmc1m2'])},
+      {m:'Ñampulkafe · Cap. 1 · Ülkantulayay',es:'La pelea con Ülkantulayay, el primer juramento',en:'The fight with Ülkantulayay, the first oath',lvl:5,at:['n1_den',8,10],set:b.concat(['nmc1lof','nmc1m1','nmc1m2'])},
       {m:'Ñampulkafe · Cap. 1 · el final',es:'Los cantos volvieron: la ruka de Pewenray',en:'The songs are back: Pewenray\'s ruka',lvl:5,at:['n1_ruka1',6,7],set:b.concat(['nmc1lof','nmc1m1','nmc1m2','nmc1boss'])},
       {m:'Ñampulkafe · después del cap. 1',es:'De vuelta en el camino de los años, con la primera mitad',en:'Back on the road of the years, with the first half',lvl:5,at:['nm_rupu',8,5],set:b.concat(['nmc1lof','nmc1m1','nmc1m2','nmc1boss','nmc1done'])})}
   for(let i=MCHK.length-1;i>=0;i--)if(!/^Ñampulkafe/.test(MCHK[i].m))MCHK.splice(i,1);

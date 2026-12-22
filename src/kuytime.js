@@ -98,12 +98,13 @@ function kyTimeTravel(done){
   let t=0,fin=false,loaded=false;const FPS=60;
   const P0=3.2*FPS,P1=P0+2.0*FPS,P2=P1+7.0*FPS,P3=P2+2.2*FPS,P4=P3+3.0*FPS;
   window.KY_TT=1;
-  const end=()=>{if(fin)return;fin=true;window.KY_TT=0;KY_HIDEHERO=false;ov.remove();sk.remove();if(SND)SND.stop(t>=P4-2?.8:.25);if(!loaded){loaded=true;done()}try{if(typeof AU!=='undefined'&&!AU.name&&prevSong&&typeof playSong==='function')playSong(prevSong)}catch(e){}};
+  const end=()=>{if(fin)return;fin=true;window.KY_TT=0;KY_HIDEHERO=false;if(DOG)DOG.end();ov.remove();sk.remove();if(SND)SND.stop(t>=P4-2?.8:.25);if(!loaded){loaded=true;done()}try{if(typeof AU!=='undefined'&&!AU.name&&prevSong&&typeof playSong==='function')playSong(prevSong)}catch(e){}};
   sk.onclick=e=>{e.stopPropagation();end()};
   const lerp=(a,b,k)=>a+(b-a)*k,mix=(a,b,k)=>'rgb('+a.map((v,i)=>Math.round(lerp(v,b[i],k))).join(',')+')',ease=k=>k*k*(3-2*k);
   const grab=()=>{const [g,gc]=mk(LW,LH);gc.imageSmoothingEnabled=false;try{gc.drawImage(cvG,0,0,LW,LH)}catch(e){}return g};
   /* the present, frozen: where the hero and the whirl are on screen */
-  const now=grab();
+  const DOG=typeof nmJump==='function'?nmJump():null;   // Ñampulkafe: Kallfütrewa travels too (src/namjump.js)
+  const now=DOG?DOG.clean(grab):grab();
   const hx0=Math.round(P.fx*T-CAM.x),hy0=Math.round(P.fy*T-CAM.y+VY);
   let wx=LW/2,wy=LH/2;{let px=-1,py=-1;for(let y=0;y<M.h;y++)for(let x=0;x<M.w;x++)if(grid[y][x]==='@'){px=x;py=y}if(px>=0){wx=px*T-CAM.x+8;wy=py*T-CAM.y+VY+9}}
   const heroCv=(()=>{try{return ctCharSprite(heroLook(),'down',0)}catch(e){return null}})();
@@ -117,6 +118,7 @@ function kyTimeTravel(done){
   const SNOWB=GA&&GA.idl&&okL(GA.idl.tt_snow)&&GA.idl.tt_snow.length>=4?GA.idl.tt_snow:null;
   const fallFr=i=>FALL?FALL[Math.max(0,Math.min(FALL.length-1,i))]:null;
   const heroHurt=(()=>{try{return ctCharSprite(heroLook(),'down',0)}catch(e){return heroCv}})();
+  if(DOG&&DOG.ring){wx=DOG.ring[0];wy=DOG.ring[1]}
   /* the hero's place on the present picture is painted over with the floor beside it, so only the dragged figure is seen */
   const floor=mk(16,20);{const fc=floor[1];const sx=Math.max(0,Math.min(LW-16,hx0-16));fc.drawImage(now,sx,Math.max(0,hy0-2),16,20,0,0,16,20)}
   const ENDS=['-mu','-chi','-ayu','-nge','-mün','-aiñ','-ke-','-pe'];
@@ -145,7 +147,7 @@ function kyTimeTravel(done){
     if(t<P0){ /* 0. the pull */
       const k=t/P0,shake=k*k*5,ox=Math.round((Math.sin(t*1.7)*.7+Math.sin(t*4.3)*.3)*shake),oy=Math.round((Math.cos(t*2.1)*.7+Math.sin(t*5.1+1)*.3)*shake);
       c.drawImage(now,ox,oy);
-      c.drawImage(floor[0],hx0+ox,hy0-2+oy);
+      if(!DOG||!DOG.cleaned)c.drawImage(floor[0],hx0+ox,hy0-2+oy);
       /* the hall darkens from the edges in */
       {const g=c.createRadialGradient(wx,wy,40,wx,wy,230);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(5,3,15,'+(.7*k)+')');c.fillStyle=g;c.fillRect(0,0,LW,LH)}
       /* the whirl grows and darkens the hall */
@@ -162,6 +164,7 @@ function kyTimeTravel(done){
       c.textAlign='start';
       /* the hero, dragged: first leaning back, then lifted off the floor and stretched toward the whirl */
       const pk=ease(Math.max(0,(k-.3)/.7)),x=lerp(hx0+8,wx,pk),y=lerp(hy0+8,wy,pk),dx=wx-x,dy=wy-y,ang=Math.atan2(dy,dx);
+      if(DOG)DOG.pull(c,t,k,wx,wy,x,y,ox,oy);
       if(FALL&&pk>0){kyTumble(c,x,y,t,{phase:0,s:1-.6*pk*pk,rot:ang-Math.PI/2,flut:1+pk})}   // dragged: the arms and the face in a panic (src/kuyvortex.js)
       else if(FALL&&heroCv){c.save();c.translate(x+ox,y+oy);c.rotate(-k*.5+Math.sin(t*.4)*.03);c.drawImage(heroCv,-heroCv.width/2,-heroCv.height/2);c.restore()}
       else if(heroCv){c.save();c.translate(x,y);c.rotate(k<.3?-k*.4:ang-Math.PI/2+Math.sin(t*.3)*.15*pk);const sx=1-.35*pk,sy=1+.6*pk;c.scale(sx*(1-.6*pk*pk),sy*(1-.6*pk*pk));c.drawImage(heroCv,-heroCv.width/2,-heroCv.height/2);c.restore()}
@@ -204,13 +207,15 @@ function kyTimeTravel(done){
       c.save();c.translate(LW/2,LH-14);c.scale(1+yrPop*.35,1+yrPop*.35);c.font='bold 16px monospace';c.fillStyle='rgba(20,10,30,.6)';c.fillText(String(yrs),1,1);c.fillStyle=k<.5?'rgba(220,240,255,.9)':'rgba(255,240,200,.9)';c.fillText(String(yrs),0,0);c.restore();
       c.font='7px monospace';c.fillStyle='rgba(255,236,190,.7)';c.fillText('tripantu',LW/2+22,LH-13);
       c.textAlign='start';
+      if(DOG)DOG.tunnel(c,t,k,cx,cy,rot,0);
       if(FALL){const hx=cx+Math.sin(t*.021+1)*9,hy=cy+Math.cos(t*.016)*7,ph=k<.35?0:k<.7?1:2;kyTumble(c,hx,hy,tw,{phase:ph,s:1.2*(1+.04*Math.sin(t*.13)),rot:(ph===1?t*.03:t*.0085)+Math.sin(t*.027)*.25+wob*.2})}   // panic, then spinning, then steadying as the years run out
       else if(heroCv){c.save();c.translate(cx,cy);c.rotate(Math.sin(t*.05)*.5+t*.012);const s=2*(1+.15*Math.sin(t*.08));c.scale(s,s);c.drawImage(heroCv,-heroCv.width/2,-heroCv.height/2);c.restore()}
+      if(DOG)DOG.tunnel(c,t,k,cx,cy,rot,1);
       {const g=c.createRadialGradient(LW/2,LH/2,90,LW/2,LH/2,200);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,'rgba(0,0,0,.45)');c.fillStyle=g;c.fillRect(0,0,LW,LH)}
       if(!SND&&t%50===0&&typeof sfx==='function')sfx('move');
       if(k>.9){c.fillStyle='rgba(255,250,240,'+((k-.9)/.1)+')';c.fillRect(0,0,LW,LH)}
     }else if(t<P3){ /* 3. the past assembles itself */
-      if(!loaded){loaded=true;KY_HIDEHERO=true;done()}
+      if(!loaded){loaded=true;KY_HIDEHERO=true;done();if(DOG)DOG.arrive()}
       const k=(t-P2)/(P3-P2);past=grab();landX=Math.round(P.fx*T-CAM.x)+8;landY=Math.round(P.fy*T-CAM.y+VY)+8;
       c.fillStyle='#fff8ee';c.fillRect(0,0,LW,LH);
       for(const s of shards){const kk=Math.max(0,Math.min(1,(k-s.del*.6)/(1-s.del*.6))),e=1-(1-kk)*(1-kk);const x=lerp(landX,s.x+8,e),y=lerp(landY,s.y+8,e),sc=.05+e*.95;
@@ -223,12 +228,14 @@ function kyTimeTravel(done){
       const fallT=.25,lieT=.78;
       if(k<fallT){const kk=k/fallT,e=kk*kk;const y=lerp(-30,landY,e),x=landX+Math.sin(kk*9)*4;
         c.save();c.globalAlpha=.35*kk;c.fillStyle='#000';c.beginPath();c.ellipse(landX,landY+9,4+kk*8,2+kk*3,0,0,Math.PI*2);c.fill();c.restore();
-        if(FALL){const im=fallFr(4+Math.floor(kk*4));c.drawImage(im,Math.round(x-im.width/2),Math.round(y-im.height/2))}else drawHeroAt(x,y,kk*7,2-e,heroCv);
+        if(FALL){const im=fallFr(4+Math.floor(kk*4)),q=.72-.24*kk;c.drawImage(im,Math.round(x-im.width*q/2),Math.round(y-im.height*q/2),im.width*q,im.height*q)}else drawHeroAt(x,y,kk*7,2-e,heroCv);
         if(!SND&&t===P3+1&&typeof sfx==='function')sfx('swirl')}
       else{if(k<fallT+.04){c.fillStyle='rgba(255,255,255,'+(1-(k-fallT)/.04)*.6+')';c.fillRect(0,0,LW,LH)}
         if(k<fallT+.02&&!puff.length){for(let i=0;i<36;i++)puff.push({x:landX,y:landY+6,vx:(Math.random()-.5)*3,vy:-Math.random()*2.5,t:0,life:20+Math.random()*20});if(!SND&&typeof sfx==='function')sfx('hurt')}
         const up=k>lieT?ease((k-lieT)/(1-lieT)):0;
-        if(FALL){const im=fallFr(up<=0?8:up<.4?9:up<.8?10:11);c.drawImage(im,Math.round(landX-im.width/2),Math.round(landY+8-im.height))}else drawHeroAt(landX,landY+(1-up)*4,(Math.PI/2)*(1-up),1,heroHurt);
+        /* every frame of the fall sheet was cut to the same height, so the hero lying down came out as a giant: each is drawn at the hero's size on the map */
+        if(FALL){const j=up<=0?8:up<.4?9:up<.8?10:11,im=fallFr(j),q=j===8?36/im.width:j===9?25/im.height:j===10?30/im.height:33/im.height,w=Math.round(im.width*q),h=Math.round(im.height*q);c.drawImage(im,Math.round(landX-w/2),Math.round(landY+8-h),w,h)}else drawHeroAt(landX,landY+(1-up)*4,(Math.PI/2)*(1-up),1,heroHurt);
+        if(DOG)DOG.land(c,t,k,landX,landY,up);
         if(SNOWB&&k<fallT+.3){const im=SNOWB[Math.min(SNOWB.length-1,Math.floor((k-fallT)/.3*SNOWB.length))];c.drawImage(im,Math.round(landX-im.width/2),Math.round(landY+10-im.height))}
         for(const p of puff){p.t++;p.x+=p.vx;p.y+=p.vy;p.vy+=.12;const a=Math.max(0,1-p.t/p.life);if(a>0){c.fillStyle='rgba(255,255,255,'+(a*.9)+')';c.fillRect(Math.round(p.x),Math.round(p.y),2,2)}}
         if(!SND&&k<lieT&&t%40===0&&typeof sfx==='function')sfx('move')}

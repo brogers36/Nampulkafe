@@ -131,7 +131,7 @@ function nmDogFrame(dir,fr,mv){const d=dir==='down'?'D':dir==='up'?'U':'L',flip=
   c.drawImage(s,Math.round(x+8-s.width/2),y+16-s.height)}}
 const NMF={id:'nm_fol',kind:'npc',look:'kallfutrewa',fol:1,fixed:1,x:0,y:0,fx:0,fy:0,ox:0,oy:0,dir:'down',mv:false,map:null};
 NMF.talk=()=>nmDogTalk();
-function nmFolOn(){return !!(nmOn()&&S.flags.nm_dog&&M&&mode==='map'&&!M.noDog&&!ents.some(e=>e!==NMF&&e.look==='kallfutrewa'))}
+function nmFolOn(){return !!(!window.NM_HIDEDOG&&nmOn()&&S.flags.nm_dog&&M&&mode==='map'&&!M.noDog&&!ents.some(e=>e!==NMF&&e.look==='kallfutrewa'))}
 function nmFolPlace(){const back={up:[0,1],down:[0,-1],left:[1,0],right:[-1,0]}[P.dir||'down']||[0,1];
   let x=P.x,y=P.y;for(const [dx,dy] of [back,[0,1],[0,-1],[1,0],[-1,0]]){const nx=P.x+dx,ny=P.y+dy;if(nx>=0&&ny>=0&&nx<M.w&&ny<M.h&&walk(nx,ny)&&!entAt(nx,ny)&&!(CUR==='nm_rupu'&&NM_RING.some(r=>r[0]===nx&&r[1]===ny))){x=nx;y=ny;break}}   /* never on a ring: it would hide it */
   Object.assign(NMF,{x,y,ox:x,oy:y,fx:x,fy:y,mv:false,map:CUR,dir:P.dir||'down'})}

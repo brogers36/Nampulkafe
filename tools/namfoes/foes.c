@@ -1,0 +1,182 @@
+/* Ñampulkafe: the new wekufü of chapter 1, modelled as signed-distance shapes and rendered to sprites (own designs).
+   gcc -O3 -march=native -ffast-math foes.c -o foes -lm ; ./foes <model> <frame> <W> <H> out.rgba  (RGBA8, W x H, one sample a pixel) */
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <string.h>
+typedef struct{float x,y,z;}V;
+static inline V v(float x,float y,float z){V a={x,y,z};return a;}
+static inline V add(V a,V b){return v(a.x+b.x,a.y+b.y,a.z+b.z);} static inline V sub(V a,V b){return v(a.x-b.x,a.y-b.y,a.z-b.z);}
+static inline V mul(V a,float k){return v(a.x*k,a.y*k,a.z*k);} static inline V had(V a,V b){return v(a.x*b.x,a.y*b.y,a.z*b.z);}
+static inline float dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;} static inline float len(V a){return sqrtf(dot(a,a));} static inline V nrm(V a){return mul(a,1/(len(a)+1e-9f));}
+static inline float mx(float a,float b){return a>b?a:b;} static inline float mn(float a,float b){return a<b?a:b;} static inline float cl(float a,float l,float h){return a<l?l:a>h?h:a;}
+static inline V mixv(V a,V b,float k){return add(mul(a,1-k),mul(b,k));} static inline float ss(float a,float b,float x){x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x);}
+static inline V rx(V p,float a){float c=cosf(a),s=sinf(a);return v(p.x,c*p.y-s*p.z,s*p.y+c*p.z);} static inline V ry(V p,float a){float c=cosf(a),s=sinf(a);return v(c*p.x+s*p.z,p.y,-s*p.x+c*p.z);} static inline V rz(V p,float a){float c=cosf(a),s=sinf(a);return v(c*p.x-s*p.y,s*p.x+c*p.y,p.z);}
+static float h3(int x,int y,int z){unsigned n=x*374761393u+y*668265263u+z*2147483647u*3u+z*1274126177u;n=(n^(n>>13))*1274126177u;return ((n^(n>>16))&0xffff)/65535.f;}
+static float ns(V p){int X=floorf(p.x),Y=floorf(p.y),Z=floorf(p.z);float a=p.x-X,b=p.y-Y,c=p.z-Z;a=a*a*(3-2*a);b=b*b*(3-2*b);c=c*c*(3-2*c);
+ #define H(i,j,k) h3(X+i,Y+j,Z+k)
+ float q=(H(0,0,0)*(1-a)+H(1,0,0)*a)*(1-b)+(H(0,1,0)*(1-a)+H(1,1,0)*a)*b,r=(H(0,0,1)*(1-a)+H(1,0,1)*a)*(1-b)+(H(0,1,1)*(1-a)+H(1,1,1)*a)*b;return q*(1-c)+r*c;}
+static float fb(V p){return .55f*ns(p)+.3f*ns(mul(p,2.1f))+.15f*ns(mul(p,4.3f));}
+static inline float sm(float a,float b,float k){float h=cl(.5f+.5f*(b-a)/k,0,1);return b*(1-h)+a*h-k*h*(1-h);}
+static inline float sph(V p,V c,float r){return len(sub(p,c))-r;}
+static inline float ell(V p,V c,V r){p=sub(p,c);V a=v(p.x/r.x,p.y/r.y,p.z/r.z);V b=v(a.x/r.x,a.y/r.y,a.z/r.z);float k0=len(a),k1=len(b);return k0<1e-4f?-mn(r.x,mn(r.y,r.z)):k0*(k0-1)/k1;}
+static inline float cap(V p,V a,V b,float r0,float r1){V pa=sub(p,a),ba=sub(b,a);float h=cl(dot(pa,ba)/dot(ba,ba),0,1);return len(sub(pa,mul(ba,h)))-(r0+(r1-r0)*h);}
+static inline float box(V p,V b,float r){V q=v(fabsf(p.x)-b.x,fabsf(p.y)-b.y,fabsf(p.z)-b.z);return len(v(mx(q.x,0),mx(q.y,0),mx(q.z,0)))+mn(mx(q.x,mx(q.y,q.z)),0)-r;}
+static inline float hexc(V p,float r,float h,float tip){/* a pointed six-sided crystal standing on y=0 */float a=fabsf(p.x),b=fabsf(p.z);float d=mx(b*.866f+a*.5f,a)-r*(p.y>h?mx(0,1-(p.y-h)/tip):.82f+.18f*p.y/h);return mx(d*.75f,mx(-p.y,p.y-h-tip));}
+static inline float torx(V p,float R,float r){float q=sqrtf(p.x*p.x+p.z*p.z)-R;return sqrtf(q*q+p.y*p.y)-r;}
+enum{ICE=1,FROST,GOLD,CYAN,BRONZE,WOOD,PAPER,INK,DARK,FUR,BONE,RED,SNOW};
+typedef struct{float d;int m;}R;
+static inline R u(R a,float d,int m){if(d<a.d){a.d=d;a.m=m;}return a;}
+static int MODEL,FR,PH;static float S1,S2; /* gentle idle offsets */
+static V INNER;static float INNERK; /* a light inside the ice */
+
+/* 1. Ñüküf wekufü: a mask of frost with no mouth; one icicle stands where a finger would, asking for silence */
+static R mNuk(V p){R r={9,0};p.y-=S1*.03f;p=ry(p,.45f);V q=p;
+ float f=ell(q,v(0,.25f,0),v(.62f,.8f,.34f));f=sm(f,ell(q,v(0,.62f,.12f),v(.56f,.22f,.26f)),.12f); /* brow */
+ f=sm(f,ell(q,v(0,.18f,.33f),v(.09f,.27f,.12f)),.09f);          /* nose */
+ f=sm(f,ell(v(fabsf(q.x),q.y,q.z),v(.33f,.08f,.2f),v(.2f,.16f,.16f)),.1f);
+ V e=v(fabsf(q.x)-.25f,q.y-.36f,q.z-.34f);e=rz(e,-.32f);f=-sm(-f,ell(e,v(0,0,0),v(.19f,.115f,.24f)),.04f);
+ f+= (fb(mul(q,7))-.5f)*.05f; r=u(r,f*.8f,FROST);
+ r=u(r,ell(v(fabsf(q.x)-.25f,q.y-.36f,q.z-.1f),v(0,0,0),v(.2f,.14f,.05f)),DARK);r=u(r,ell(v(fabsf(q.x)-.245f,q.y-.35f,q.z-.2f),v(0,0,0),v(.05f,.045f,.05f)),CYAN);r=u(r,cap(v(fabsf(q.x),q.y,q.z),v(.1f,-.06f,.36f),v(.36f,-.2f,.26f),.012f,.012f),DARK);
+ for(int i=0;i<9;i++){float a=-1.35f+i*.3375f;V c=v(sinf(a)*.55f,.35f+cosf(a)*.62f,-.08f);V d=v(sinf(a)*(.95f+.12f*(i%2)),.42f+cosf(a)*(1.12f+.2f*((i*5)%3)),-.2f);r=u(r,cap(q,c,d,.1f,.008f)*.9f,ICE);}
+ for(int i=0;i<7;i++){float x=-.42f+i*.14f;float l=.3f+.28f*h3(i,3,1)+(3-abs(i-3))*.09f;r=u(r,cap(q,v(x,-.38f+fabsf(x)*.45f,.08f),v(x*1.05f+S2*.02f,-.45f-l+fabsf(x)*.4f,.1f),.075f,.006f)*.9f,ICE);}
+ r=u(r,cap(q,v(.06f,-.62f,.5f),v(.0f,.0f,.52f),.075f,.05f)*.9f,ICE); r=u(r,sph(q,v(0,.02f,.52f),.055f),ICE);
+ return r;}
+
+/* 2. Trangliñ ül: a song caught in ice */
+static R mUl(V p){R r={9,0};p=ry(p,.4f);float g=S1*.015f;
+ V q=sub(p,v(0,-1,0));float a=hexc(ry(q,.2f),.38f,1.2f+g,.6f)+(fb(mul(p,5))-.5f)*.05f;r=u(r,a,ICE);
+ const float C[6][6]={{-.44f,.04f,.5f,.21f,.8f,.42f},{.44f,-.02f,-.5f,.23f,.95f,.44f},{-.3f,.36f,.35f,.13f,.26f,.2f},{.3f,.36f,-.35f,.14f,.24f,.2f},{-.62f,-.1f,.7f,.13f,.36f,.26f},{.66f,.15f,-.75f,.13f,.3f,.24f}};
+ for(int i=0;i<6;i++){V k=sub(q,v(C[i][0],0,C[i][1]));k=rz(k,-C[i][2]*.95f);r=u(r,hexc(ry(k,i),C[i][3],C[i][4],C[i][5]),ICE);}
+ r=u(r,ell(p,v(0,-1.0f,0),v(.92f,.16f,.62f))+(fb(mul(p,6))-.5f)*.08f,SNOW);
+ V fc=ry(p,.2f);V e=v(fabsf(fc.x)-.14f,fc.y-.12f,fc.z-.33f);e=rz(e,-.6f);r=u(r,ell(e,v(0,0,.01f),v(.125f,.034f,.06f)),GOLD);
+ r=u(r,ell(fc,v(0,-.17f,.35f),v(.08f,.1f+.03f*S2,.055f)),GOLD);r=u(r,cap(fc,v(.02f,.3f,.33f),v(.1f,.62f,.24f),.012f,.004f),GOLD);
+ return r;}
+
+/* 3. Chillka üñüm: a school copybook that folded itself into a bird; the beak is a steel nib */
+static float tri(V p,V a,V b,V c,float t){V ba=sub(b,a),pa=sub(p,a),cb=sub(c,b),pb=sub(p,b),ac=sub(a,c),pc=sub(p,c);
+ #define CR(a,b) v(a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x)
+ #define D2(a) dot(a,a)
+ V n=CR(ba,ac);float s=copysignf(1,dot(CR(ba,n),pa))+copysignf(1,dot(CR(cb,n),pb))+copysignf(1,dot(CR(ac,n),pc));float d;
+ if(s<2){V x=sub(mul(ba,cl(dot(ba,pa)/D2(ba),0,1)),pa),y=sub(mul(cb,cl(dot(cb,pb)/D2(cb),0,1)),pb),z=sub(mul(ac,cl(dot(ac,pc)/D2(ac),0,1)),pc);d=mn(D2(x),mn(D2(y),D2(z)));}else d=dot(n,pa)*dot(n,pa)/D2(n);
+ return sqrtf(d)-t;}
+static R mChi(V p){R r={9,0};p=ry(p,-.62f);p=rz(p,-.1f);float w=.34f*S1; /* wings beat */
+ V hd=v(-.72f,.34f,0),tl=v(.85f,.1f,0),bl=v(-.05f,-.28f,0),bk=v(.1f,.2f,0);
+ for(int s=-1;s<=1;s+=2){V z=v(0,0,.13f*s);r=u(r,tri(p,add(hd,mul(z,.4f)),add(bl,mul(z,.3f)),add(bk,z),.018f),PAPER);r=u(r,tri(p,add(bl,mul(z,.3f)),add(tl,mul(z,.2f)),add(bk,z),.018f),PAPER);
+  V sh=v(-.2f,.16f,.1f*s),el=v(-.05f,.55f+w,.62f*s),ti=v(.42f,.62f+w*2,1.3f*s),bb=v(.5f,.06f+w*.2f,.12f*s),mid=v(.55f,.3f+w,.72f*s);
+  r=u(r,tri(p,sh,el,bb,.018f),PAPER);r=u(r,tri(p,el,mid,bb,.018f),PAPER);r=u(r,tri(p,el,ti,mid,.018f),PAPER);
+  r=u(r,tri(p,v(.62f,.12f,0),v(1.2f,.32f+.06f*S2,.26f*s),v(1.05f,.04f,.03f*s),.018f),PAPER);}
+ V nk=v(-1.0f,.62f,0);for(int s=-1;s<=1;s+=2){r=u(r,tri(p,v(-.42f,.22f,.09f*s),v(-.8f,.74f,.1f*s),v(-.62f,.12f,.02f*s),.018f),PAPER);r=u(r,tri(p,v(-.66f,.6f,.12f*s),v(-.86f,.86f,.02f*s),v(-1.08f,.62f,.02f*s),.02f),PAPER);r=u(r,sph(p,v(-.86f,.7f,.085f*s),.045f),RED);}
+ r=u(r,cap(p,nk,v(-1.42f,.46f,0),.085f,.008f),INK);r=u(r,cap(p,v(-1.42f,.46f,0),v(-1.47f,.33f-.05f*S1,0),.02f,.028f),INK);
+ r=u(r,cap(p,v(.0f,-.25f,.06f),v(-.1f,-.52f,.08f),.022f,.016f),INK);r=u(r,cap(p,v(.12f,-.25f,-.06f),v(.06f,-.52f,-.08f),.022f,.016f),INK);
+ return r;}
+
+/* 4. Trangliñ wemul: a huemul of ice, with a light where the voice was */
+static R mWem(V p){R r={9,0};p=ry(p,.42f);float b=S1*.02f;
+ float bd=ell(p,v(.12f,.02f+b,0),v(.6f,.25f,.2f));bd=sm(bd,ell(p,v(-.34f,.08f+b,0),v(.28f,.34f,.23f)),.15f);bd=sm(bd,cap(p,v(-.45f,.2f+b,0),v(-.82f,.72f+b,0),.2f,.12f),.12f);
+ bd=sm(bd,ell(rz(sub(p,v(-.98f,.8f+b,0)),.38f),v(0,0,0),v(.25f,.13f,.12f)),.07f);bd=sm(bd,cap(p,v(-1.05f,.77f+b,0),v(-1.24f,.68f+b,0),.09f,.06f),.05f);bd=sm(bd,cap(p,v(.7f,.1f+b,0),v(.86f,.02f,0),.09f,.03f),.06f);
+ const float L[4][3]={{-.42f,.15f,-.06f},{-.3f,-.15f,.12f},{.5f,.16f,.08f},{.62f,-.15f,-.06f}};
+ for(int i=0;i<4;i++){float x=L[i][0],z=L[i][1],o=L[i][2]+(i==0?S2*.05f:0);V k=v(x+o+(i>1?.08f:-.03f),-.5f+(i==0?.06f*fabsf(S2):0),z),ft=v(x+o*1.2f,-.98f+(i==0?.08f*fabsf(S2):0),z);
+  bd=sm(bd,cap(p,v(x,-.05f,z*.9f),k,i>1?.17f:.13f,.07f),.07f);bd=sm(bd,cap(p,k,ft,.065f,.05f),.04f);r=u(r,cap(p,ft,add(ft,v(-.04f,-.04f,0)),.066f,.075f),DARK);}
+ bd+=(fb(mul(p,6))-.5f)*.055f;for(int i=0;i<5;i++){float x=-.12f+i*.12f;float gx=fabsf(p.x-x+.25f*(p.y))-.02f;bd=mx(bd,-mx(gx,mx(fabsf(p.y-.0f)-.17f,.17f-fabsf(p.z))));}r=u(r,bd*.7f,FROST);r=u(r,ell(p,v(.1f,.0f+b,0),v(.4f,.17f,.13f)),CYAN);r=u(r,cap(p,v(-1.1f,.7f+b,0),v(-1.24f,.63f+b,0),.05f,.03f),DARK);
+ for(int s=-1;s<=1;s+=2){V a=v(-.9f,.92f+b,.06f*s),c=v(-.78f,1.22f+b,.24f*s),d=v(-.92f,1.62f+b,.36f*s);r=u(r,cap(p,a,c,.055f,.045f),ICE);r=u(r,cap(p,c,d,.045f,.01f),ICE);r=u(r,cap(p,c,v(-1.12f,1.36f+b,.3f*s),.042f,.01f),ICE);r=u(r,cap(p,c,v(-.5f,1.46f+b,.38f*s),.042f,.01f),ICE);
+  r=u(r,cap(p,v(-.86f,.88f+b,.1f*s),v(-.7f,1.0f+b,.24f*s),.05f,.02f),FROST);r=u(r,ell(p,v(-1.03f,.85f+b,.105f*s),v(.06f,.045f,.05f)),CYAN);}
+ for(int i=0;i<8;i++){float x=-.5f+i*.15f;r=u(r,cap(p,v(x,-.2f,.1f*((i%2)*2-1)),v(x,-.34f-.2f*h3(i,7,2),.1f*((i%2)*2-1)),.045f,.005f),ICE);}
+ for(int i=0;i<6;i++){float x=-.62f+i*.2f;float y=i<1?.62f:i<2?.42f:.33f;r=u(r,cap(p,v(x,y+b-.04f,0),v(x+.12f,y+.24f+.08f*h3(i,2,9)+b,0),.065f,.006f),ICE);}
+ return r;}
+
+/* 5. Fütra kampana: the school bell, come down from its post */
+static R mKam(V p){R r={9,0};p=ry(p,.5f);V q=p;q.y-=.1f;q=rz(sub(q,v(0,.75f,0)),S1*.07f);q.y+=.75f;
+ float R0=sqrtf(q.x*q.x+q.z*q.z),y=q.y;float t=cl((y+.55f)/1.35f,0,1);float pr=.78f-.42f*powf(t,.55f)+.16f*expf(-t*9);if(t>.86f)pr*=sqrtf(mx(0,1-(t-.86f)*(t-.86f)*51.f*.62f));
+ float o=mx((R0-pr)*.7f,mx(-.55f-y,y-.82f)),in=mx((R0-pr+.09f)*.7f,y-.5f);float bl=mx(o,-in);
+ float ang=atan2f(q.z,q.x);float ck=fabsf(ang-1.45f+.12f*sinf(y*9)+.05f*sinf(y*23))*R0-.028f*(1.1f-t);if(y<.45f)bl=mx(bl,-mx(ck,-(q.z)));
+ for(int i=0;i<3;i++){float yy=i==0?-.36f:i==1?.42f:.5f;float ry_=.78f-.42f*powf((yy+.55f)/1.35f,.55f)+.16f*expf(-(yy+.55f)/1.35f*9);float qx=R0-ry_,qy=y-yy;bl=mn(bl,sqrtf(qx*qx+qy*qy)-.03f);}
+ r=u(r,bl,BRONZE);
+ for(int s=-1;s<=1;s+=2){V e=sub(q,v(.27f*s,.12f,.5f));e=rz(e,-.42f*s);r=u(r,ell(e,v(0,0,-.05f),v(.17f,.085f,.1f)),DARK);r=u(r,ell(e,v(0,-.005f,.0f),v(.12f,.035f,.09f)),CYAN);}
+ r=u(r,cap(q,v(0,.3f,.0f),v(.02f+S1*.16f,-.66f,.12f),.045f,.05f),INK);r=u(r,sph(q,v(.02f+S1*.18f,-.76f,.14f),.16f),INK);
+ r=u(r,box(sub(p,v(0,1.12f,0)),v(.82f,.12f,.13f),.03f)+(fb(v(p.x*2,p.y*14,p.z*14))-.5f)*.04f,WOOD);
+ r=u(r,box(sub(p,v(0,.95f,0)),v(.16f,.1f,.1f),.02f),INK);
+ r=u(r,ell(p,v(0,1.28f,0),v(.84f,.11f,.2f))+(fb(mul(p,6))-.5f)*.08f,SNOW);
+ for(int s=-1;s<=1;s+=2){V a=v(.74f*s,1.06f,.05f);for(int i=0;i<9;i++){float k=i/8.f;V c=v((.78f+.34f*sinf(k*2.4f))*s,1.0f-1.15f*k+(s<0?S2*.08f*k:0),.1f+.35f*k);V d=sub(p,c);if(i%2)d=ry(d,1.57f);V z=v(d.x,mx(fabsf(d.y)-.05f,0),d.z);float w=sqrtf(z.x*z.x+z.y*z.y)-.062f;r=u(r,sqrtf(w*w+z.z*z.z)-.026f,INK);}
+  V h=v((.78f+.34f*sinf(2.4f))*s,-.24f+(s<0?S2*.08f:0),.48f);r=u(r,sph(p,h,.12f),INK);for(int j=-1;j<=1;j++)r=u(r,cap(p,h,add(h,v(.1f*j,-.27f,.09f)),.055f,.012f),INK);
+  /* the posts it still drags about as legs */
+  r=u(r,cap(p,v(.4f*s,-.35f,-.05f),v(.46f*s,-.98f,.02f),.1f,.12f)+(fb(v(p.x*12,p.y*3,p.z*12))-.5f)*.03f,WOOD);}
+ return r;}
+
+/* 6. Ül weñefe: the song thief, all snow-caked cloak, with a cage of ice */
+static R mThi(V p){R r={9,0};p=ry(p,.5f);float b=S1*.02f;
+ float y=p.y;float lean=-.28f*ss(-.3f,1.0f,y);V q=v(p.x-lean+.06f,p.y,p.z);float R0=sqrtf(q.x*q.x+q.z*q.z*1.25f),a=atan2f(q.z,q.x);
+ float pr=.66f-.36f*ss(-1,.75f,y);pr+=.035f*sinf(a*11+y*2)+.03f*sinf(a*23+y*5);float ck=mx((R0-pr)*.6f,mx(-1.0f-y-.06f*sinf(a*9),y-.74f));
+ ck=sm(ck,ell(p,v(.24f,.5f+b,-.12f),v(.44f,.4f,.4f)),.16f);ck+=(fb(v(p.x*9,p.y*3,p.z*9))-.5f)*.09f;r=u(r,ck*.75f,FUR);
+ V h=sub(p,v(-.4f,.86f+b,.08f));h=rz(h,.3f);float hd=ell(h,v(0,0,0),v(.32f,.33f,.3f));hd=sm(hd,cap(h,v(-.12f,.12f,0),v(.38f,.42f,-.05f),.2f,.03f),.14f);hd=-sm(-hd,ell(h,v(-.2f,-.05f,.14f),v(.24f,.25f,.26f)),.04f);hd+=(fb(mul(p,8))-.5f)*.05f;r=u(r,hd*.8f,FUR);
+ r=u(r,ell(h,v(-.12f,-.04f,.04f),v(.22f,.22f,.22f)),DARK);r=u(r,cap(h,v(-.2f,-.09f,.2f),v(-.56f,-.3f,.42f),.075f,.012f),BONE);
+ for(int s=-1;s<=1;s+=2)r=u(r,sph(h,v(-.2f+.07f*s,.03f,.24f+.0f*s),.036f),CYAN);
+ V sh=v(-.3f,.42f+b,.28f),el=v(-.72f,.12f,.5f),ha=v(-1.02f,.5f+S2*.04f,.42f);r=u(r,cap(p,sh,el,.09f,.055f),DARK);r=u(r,cap(p,el,ha,.055f,.04f),DARK);for(int j=0;j<4;j++)r=u(r,cap(p,ha,add(ha,v(-.12f+.07f*j,.1f-.02f*j,.03f)),.03f,.012f),DARK);
+ V c=sub(p,v(-1.04f,-.02f+S2*.04f,.42f));c=rz(c,S1*.05f);r=u(r,cap(c,v(0,.3f,0),v(0,.52f,0),.018f,.018f),INK);
+ for(int i=0;i<8;i++){float t=i*.7854f;V k=v(cosf(t)*.21f,0,sinf(t)*.21f);r=u(r,cap(c,v(k.x,-.2f,k.z),v(k.x,.12f,k.z),.02f,.02f),ICE);r=u(r,cap(c,v(k.x,.12f,k.z),v(0,.32f,0),.02f,.02f),ICE);}
+ r=u(r,torx(sub(c,v(0,-.2f,0)),.21f,.03f),ICE);r=u(r,torx(sub(c,v(0,.12f,0)),.21f,.022f),ICE);r=u(r,sph(c,v(0,-.04f+.03f*S1,0),.1f),GOLD);
+ V sk=v(.52f,.42f+b,-.05f);r=u(r,sph(p,add(sk,v(.12f,.05f,.2f)),.05f),GOLD);r=u(r,sph(p,add(sk,v(.05f,.22f,.28f)),.04f),GOLD);r=u(r,sph(p,v(.12f,.36f,.4f),.04f),GOLD);
+ for(int i=0;i<7;i++){float t=.2f+i*.45f;V k=v(cosf(t)*.6f,-.62f-.1f*h3(i,1,1),sinf(t)*.5f);r=u(r,cap(p,k,add(k,v(0,-.28f,0)),.045f,.005f),ICE);}
+ return r;}
+
+/* 7. Ülkantulayay: the oath itself, standing up. Horned, faceless, thin; its ribs are a cage and the songs of the lof glow inside */
+static R mOat(V p){R r={9,0};p=ry(p,.38f);float b=S1*.018f,op=PH?.2f:0;
+ /* the lower body: a long tapering robe of ice that never reaches the ground */
+ float y=p.y,sw=.09f*sinf(y*3+1.2f*S2);V q=v(p.x-sw*ss(-.1f,-1,y),y,p.z);float R0=sqrtf(q.x*q.x+q.z*q.z*1.7f),a=atan2f(q.z,q.x);
+ float pr=.5f-.33f*ss(-1.0f,.02f,y)-.22f*ss(-1.0f,-1.35f,y);pr+=.028f*sinf(a*8+y*4);float rb=mx((R0-pr)*.6f,mx(-1.3f-y-.09f*sinf(a*5+1),y-.03f));rb+=(fb(v(p.x*7,p.y*2.2f,p.z*7))-.5f)*.05f;r=u(r,rb*.8f,ICE);
+ for(int i=0;i<13;i++){float t=i*.483f;float yy=-.35f-.1f*(i%3);V k=v(cosf(t)*.44f+sw*.5f,yy-.35f,sinf(t)*.36f);r=u(r,cap(p,k,add(k,v(sw*.4f,-.5f-.25f*h3(i,5,3),0)),.065f,.005f),ICE);}
+ /* spine and the cage of ribs */
+ r=u(r,cap(p,v(.02f,-.05f,-.12f),v(-.04f,.86f+b,-.1f),.075f,.06f),FROST);
+ for(int i=0;i<6;i++){float yy=.02f+i*.115f+b*(i/6.f),rr=.2f+.1f*sinf((i+1)*.5f)+op*.4f;V k=sub(p,v(-.02f,yy,.02f));k=rx(k,.28f);float g=atan2f(k.z,k.x);float gap=PH?mx(0,(.62f-fabsf(g-1.57f)))*rr:mx(0,(.09f-fabsf(g-1.57f)))*rr;float qx=sqrtf(k.x*k.x+k.z*k.z*1.35f)-rr;r=u(r,mx(sqrtf(qx*qx+k.y*k.y)-.034f,gap),FROST);}
+ /* the stolen songs */
+ for(int i=0;i<5;i++){V c=v(-.02f+.1f*sinf(i*2.1f+S1*.5f),.12f+i*.115f+.02f*S2*((i%2)*2-1),.02f+.07f*cosf(i*1.7f));r=u(r,sph(p,c,PH?.078f:.062f),GOLD);}
+ if(PH)for(int i=0;i<4;i++){V c=v(-.3f-.17f*i,.35f+.2f*i+.04f*S1,.45f+.06f*i);r=u(r,sph(p,c,.045f-.005f*i),GOLD);}
+ /* shoulders and arms */
+ r=u(r,(cap(p,v(-.38f,.8f+b,.02f),v(.38f,.84f+b,-.06f),.085f,.085f)+(fb(mul(p,8))-.5f)*.04f),FROST);
+ V s1=v(-.4f,.8f+b,.04f),e1=v(-.74f,.42f+b,.34f),h1=PH?v(-1.05f,.86f+b,.42f):v(-.34f,1.02f+b,.5f);
+ r=u(r,cap(p,s1,e1,.075f,.045f),FROST);r=u(r,cap(p,e1,h1,.05f,.035f),FROST);
+ if(PH)for(int j=0;j<4;j++)r=u(r,cap(p,h1,add(h1,v(-.2f+.05f*j,.14f-.11f*j,.05f)),.032f,.006f),ICE);
+ else{r=u(r,cap(p,h1,add(h1,v(.14f,.27f,-.04f)),.034f,.016f),FROST);for(int j=0;j<3;j++)r=u(r,cap(p,h1,add(h1,v(.12f+.02f*j,.02f-.05f*j,.02f)),.034f,.022f),FROST);}
+ V s2=v(.4f,.84f+b,-.08f),e2=v(.74f,.34f+b,.0f),h2=v(.8f,-.24f+S2*.04f,.22f);r=u(r,cap(p,s2,e2,.075f,.045f),FROST);r=u(r,cap(p,e2,h2,.05f,.035f),FROST);for(int j=0;j<4;j++)r=u(r,cap(p,h2,add(h2,v(-.12f+.08f*j,-.3f+.03f*abs(j-1),.06f)),.032f,.005f),ICE);
+ for(int s=-1;s<=1;s+=2)for(int i=0;i<4;i++)r=u(r,cap(p,v((.24f+.08f*i)*s,.86f+b,-.06f),v((.32f+.14f*i)*s,1.12f+.05f*(i%2)+b-.05f*i,-.18f),.05f,.005f),ICE);
+ /* the head: smooth, eyeless on the brow, a slit of cold light; horns like bent icicles */
+ r=u(r,cap(p,v(-.03f,.84f+b,-.04f),v(-.07f,1.05f+b,.02f),.07f,.06f),FROST);
+ V h=mul(sub(p,v(-.09f,1.26f+b,.05f)),.88f);h=rx(h,-.12f);float hd=ell(h,v(0,0,0),v(.165f,.25f,.18f));hd=sm(hd,ell(h,v(0,-.17f,.07f),v(.09f,.13f,.09f)),.07f);V e=v(fabsf(h.x)-.075f,h.y-.03f,h.z-.17f);e=rz(e,-.45f);hd=-sm(-hd,ell(e,v(0,0,0),v(.06f,.024f,.08f)),.015f);r=u(r,hd,SNOW);
+ e.z+=.05f;r=u(r,ell(e,v(0,0,0),v(.05f,.02f,.03f)),PH?GOLD:CYAN);
+ if(PH){float cr=fabsf(h.x-.03f*sinf(h.y*30))-.01f;r.m=(r.m==SNOW&&cr<0&&h.z>0)?GOLD:r.m;}
+ for(int s=-1;s<=1;s+=2){V A=v(.12f*s,.16f,0),B_=v(.33f*s,.33f,-.05f),C=v(.42f*s,.6f,.0f),D=v(.3f*s,.86f,.07f);r=u(r,cap(h,A,B_,.065f,.055f),ICE);r=u(r,cap(h,B_,C,.055f,.038f),ICE);r=u(r,cap(h,C,D,.038f,.006f),ICE);r=u(r,cap(h,B_,add(B_,v(.17f*s,.12f,0)),.035f,.005f),ICE);}
+ return r;}
+
+static R map(V p){switch(MODEL){case 1:return mNuk(p);case 2:return mUl(p);case 3:return mChi(p);case 4:return mWem(p);case 5:return mKam(p);case 6:return mThi(p);default:return mOat(p);}}
+static V nor(V p){const float e=.004f;float d=map(p).d;return nrm(v(map(v(p.x+e,p.y,p.z)).d-d,map(v(p.x,p.y+e,p.z)).d-d,map(v(p.x,p.y,p.z+e)).d-d));}
+#define HX(h) v(powf(((h>>16)&255)/255.f,2.2f),powf(((h>>8)&255)/255.f,2.2f),powf((h&255)/255.f,2.2f))
+int main(int c,char**a){MODEL=atoi(a[1]);FR=atoi(a[2]);PH=FR>=10;if(PH)FR-=10;int W=atoi(a[3]),H=atoi(a[4]);float cx=atof(a[6]),cy=atof(a[7]),sc=atof(a[8]); /* centre and units per pixel */
+ S1=FR==0?0:FR==1?1:-1;S2=FR==0?.4f:FR==1?-1:1;
+ unsigned char*o=calloc(W*H,4);V L=nrm(v(-.55f,.75f,.62f)),L2=nrm(v(.8f,.25f,-.5f)),L3=nrm(v(.2f,-.8f,.4f));
+ INNERK=0;if(MODEL==2){INNER=v(0,-.15f,.1f);INNERK=.8f;}if(MODEL==4){INNER=v(-.25f,.05f,.1f);INNERK=.0f;}if(MODEL==6){INNER=v(-1.13f,-.06f,-.1f);INNERK=.55f;}if(MODEL==7){INNER=v(0,.35f,.1f);INNERK=PH?1.2f:.6f;}
+ #pragma omp parallel for schedule(dynamic,4)
+ for(int j=0;j<H;j++)for(int i=0;i<W;i++){V ro=v(cx+(i+.5f-W*.5f)*sc,cy-(j+.5f-H*.5f)*sc,4),rd=v(0,-.1f,-1);rd=nrm(rd);ro.y+=.4f;float t=0;R r;int hit=0;
+  for(int k=0;k<170;k++){r=map(add(ro,mul(rd,t)));if(r.d<.0016f){hit=1;break;}t+=r.d*.72f;if(t>8)break;}
+  if(!hit)continue;V p=add(ro,mul(rd,t)),n=nor(p);float df=mx(0,dot(n,L)),bk=mx(0,dot(n,L2)),fr=powf(1-mx(0,-dot(n,rd)),2.6f);
+  float sh=1;{float q=.03f;for(int k=0;k<26;k++){float d=map(add(p,mul(L,q))).d;sh=mn(sh,9*d/q);if(sh<.02f)break;q+=cl(d,.02f,.14f);if(q>1.8f)break;}sh=cl(sh,0,1);}
+  float ao=1;for(int k=1;k<=4;k++){float hh=.05f*k;ao-=(hh-map(add(p,mul(n,hh))).d)*(1.5f/k);}ao=cl(ao,.15f,1);
+  V hv=nrm(sub(L,rd));float sp=powf(mx(0,dot(n,hv)),50),sp2=powf(mx(0,dot(n,nrm(sub(L2,rd)))),30);
+  float in=INNERK?INNERK*expf(-2.6f*len(sub(p,INNER))):0;V q=p;V col;float N=fb(mul(q,9)),N2=fb(v(q.x*4,q.y*16,q.z*4));V sky=v(.055f,.075f,.19f);
+  V key=mul(v(1.1f,1.08f,1.04f),df*sh*1.12f);V rim=mul(v(.32f,.5f,.9f),bk*.55f*ao);V amb=mul(add(sky,mul(v(.085f,.12f,.2f),n.y*.5f+.5f)),ao*ao*1.1f);V lit=add(add(key,rim),amb);
+  switch(r.m){
+   case ICE:{V b=MODEL==7&&p.y<.05f?mixv(HX(0x0c1c50),HX(0x5fa8e0),cl(-.3f+1.1f*N2+.35f*n.y,0,1)):mixv(HX(0x123a86),HX(0x7ccdf0),cl(-.05f+.85f*N2+.3f*n.y,0,1));col=had(b,lit);col=add(col,mul(HX(0xd8f8ff),fr*.75f+sp*1.3f+sp2*.4f));col=add(col,mul(HX(0x2a60c0),.1f));col=add(col,mul(HX(0xffb84a),in*1.7f));break;}
+   case FROST:{V b=mixv(HX(0x3f74ac),HX(0xe6f5ff),cl(-.12f+1.25f*N+.3f*n.y,0,1));col=had(b,lit);col=add(col,mul(HX(0xbfe8ff),fr*.3f+sp*.35f));col=add(col,mul(HX(0xffa838),in*.9f));break;}
+   case SNOW:{col=had(mixv(HX(0xc4dcf0),HX(0xffffff),N),lit);col=add(col,mul(HX(0xffb040),in*.3f));break;}
+   case GOLD:col=mixv(HX(0xffc23c),HX(0xfffbe0),cl(-dot(n,rd)*1.15f-.15f,0,1));col=mul(col,1.25f);break;
+   case CYAN:col=mixv(HX(0x3fd8ff),HX(0xf4ffff),cl(-dot(n,rd)*1.1f-.1f,0,1));col=mul(col,1.2f);break;
+   case BRONZE:{float pt=ss(.45f,.7f,fb(v(q.x*5,q.y*3,q.z*5)));V b=mixv(HX(0x8a5a24),HX(0x3f7f72),pt*.85f);b=mul(b,.65f+.6f*N2);col=had(b,mul(lit,1.15f));col=add(col,mul(HX(0xffe0a0),sp*1.1f*(1-pt*.7f)+fr*.12f));float fz=ss(.1f,.7f,n.y)*ss(.45f,.6f,N);col=mixv(col,had(HX(0xe8f6ff),lit),fz*.8f);break;}
+   case WOOD:{V b=mixv(HX(0x3c2414),HX(0x7a5230),fb(v(q.x*3,q.y*18,q.z*18)));if(MODEL==5&&p.y<0)b=mixv(HX(0x3c2414),HX(0x74492a),fb(v(q.x*20,q.y*3,q.z*20)));col=had(b,lit);float fz=ss(.5f,.9f,n.y);col=mixv(col,had(HX(0xf0faff),lit),fz);break;}
+   case PAPER:{V b=HX(0xf0e6c8);V k=rz(ry(p,-.62f),-.1f);float ln=fabsf(fmodf(k.x*.55f+k.y*1.0f+k.z*(k.z>0?.35f:-.35f)+20,.105f)-.052f);if(ln<.0105f)b=HX(0x7aa6d8);float mg=fabsf(k.x-.18f-.25f*fabsf(k.z));if(mg<.014f)b=HX(0xd05048);if(fb(mul(q,3))>.62f)b=mul(b,.86f);V l2=add(lit,mul(v(1,.95f,.85f),mx(0,-dot(n,L))*.28f));col=had(b,l2);break;}
+   case INK:{V b=mixv(HX(0x2a3040),HX(0x5a6274),N);col=add(had(b,lit),mul(v(.9f,.95f,1),sp*.9f+fr*.15f));break;}
+   case DARK:col=add(had(mixv(HX(0x12162a),HX(0x2c3654),N),lit),mul(HX(0x5078c0),fr*.25f));break;
+   case FUR:{V b=mixv(HX(0x2c456e),HX(0xe8f2ff),cl(1.6f*fb(v(q.x*13,q.y*2.4f,q.z*13))-.42f+.4f*n.y,0,1));col=had(b,lit);col=add(col,mul(HX(0xffa838),in*.55f));break;}
+   case BONE:col=had(mixv(HX(0xb8a880),HX(0xf4ecd0),N),lit);break;
+   case RED:col=mul(HX(0xe03028),1.2f);break; default:col=lit;}
+  unsigned char*d=o+4*(j*W+i);float x[3]={col.x,col.y,col.z};for(int k=0;k<3;k++){float g=x[k];g=g*(1+g*.12f)/(1+g*.42f);d[k]=cl(powf(mx(g,0),1/2.2f)*255*1.04f,0,255);}d[3]=255;
+ }
+ FILE*f=fopen(a[5],"wb");fwrite(o,4,W*H,f);fclose(f);return 0;}

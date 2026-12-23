@@ -13,6 +13,7 @@ A={'n1nuk':(1,0,0,.05,3.4,52),'n1ul':(2,0,0,-.05,2.6,48),'n1chi':(3,0,-.05,.45,3
 for k in ('n1nuk','n1ul','n1chi','n1wem','n1kam','n1thi','n1oat','n1oat2','n2esp','n2nie','n2tim','n2pan'):A.pop(k)
 A.update({'n5ink':(19,0,0,-.05,2.7,52),'n5dew':(20,0,0,-.2,2.7,46),'n5lam':(24,0,0,0,3.6,74),'n5reg':(21,0,0,.1,3.4,90),'n5gom':(22,0,0,-.1,3.2,84),'n5sab':(23,0,0,.15,4.6,126),'n5sab2':(23,10,0,.15,4.6,126)})   # Kimlayay: the school
 A.update({'n6pol':(25,0,0,.05,2.9,50),'n6she':(26,0,0,-.1,2.8,58),'n6war':(27,0,0,.1,3.2,88),'n6rel':(29,0,0,.1,3.4,90),'n6tuk':(28,0,0,.2,4.6,126),'n6tuk2':(28,10,0,.2,4.6,126)})   # Tukulpalayay: the quiet house
+A.update({'n7kac':(130,0,0,0,2.7,50),'n7tra':(131,0,0,-.1,2.7,60),'n7mil':(132,0,0,.0,3.4,96),'n7hor':(133,0,0,-.05,3.1,88),'n7ulk':(134,0,0,-.2,4.4,126),'n7ulk2':(134,10,0,-.2,4.4,126)})   # Ülkantulayay, second half: Puel mapu
 import sys
 if len(sys.argv)>1:A={k:v for k,v in A.items() if k.startswith(sys.argv[1])}   # only these; the others keep what they have
 # walking or flying on the map: phases 20 to 23 of each model

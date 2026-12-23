@@ -35,7 +35,7 @@ function kcaGround(){const k=M.kc,T3=KCAI.t[k.skin];if(!T3||!T3[0]||!T3[1]||!T3[
 {const wrap=(ch,f)=>{const t=TILEX[ch]=TILEX[ch]||{},_d=t.draw;t.draw=function(c,X,Y,x,y){if(M&&M.kc){let ok=false;try{ok=f(c,X,Y,x,y)}catch(e){}if(ok)return}if(_d)return _d.apply(this,arguments)}};
   const sh=(c,X,Y,r)=>ell(c,X+8,Y+15,r||7,2,'rgba(0,0,0,.3)');
   wrap('✱',(c,X,Y,x,y)=>{const L=KCA_ROCK[M.kc.skin];if(!L)return false;const k=L[(x*7+y*13)%L.length];if(!KCAI.o[k])return false;
-    if(M.rows[y][x-1]==='i'||M.rows[y][x+1]==='i'||M.rows[y-1][x]==='i'||M.rows[y+1][x]==='i')kcaSp(c,'ice',X,Y,x,y);sh(c,X,Y);return kcaPut(c,k,X,Y)});
+    if((M.kc&&M.kc.skin)!=='bar'&&(M.rows[y][x-1]==='i'||M.rows[y][x+1]==='i'||M.rows[y-1][x]==='i'||M.rows[y+1][x]==='i'))kcaSp(c,'ice',X,Y,x,y);sh(c,X,Y);return kcaPut(c,k,X,Y)});
   wrap('α',(c,X,Y,x,y)=>{if(!kcaSp(c,'ash',X,Y,x,y))return false;if((frame>>5)%4===(x+y)%4)R(c,X+3+(x*5)%9,Y+4+(y*3)%8,1,1,'#ff9a50');return true});
   wrap('β',(c,X,Y,x,y)=>{if(!kcaSp(c,'ember',X,Y,x,y))return false;const g=.5+.5*Math.sin(frame/12+x+y*2);ell(c,X+8,Y+8,9,7,'rgba(255,120,40,'+(.08+.12*g)+')');return true});
   wrap('ω',(c,X,Y,x,y)=>{if(!kcaSp(c,'water',X,Y,x,y))return false;const t=Math.floor(frame/14);R(c,X+(x*5+y*3+t)%13,Y+4+(x+t)%9,3,1,'rgba(190,235,240,.35)');return true});

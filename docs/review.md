@@ -309,3 +309,31 @@ Nineteen people from Brandon's sheets. Lines are Claude's drafts.
 | Bread man | Are kofke! | hot bread | **B**: good |
 | Nurse | Kümelekaymi? | are you well? | |
 | Mail carrier | Kiñe chillka küpalün. | I have brought a letter | |
+
+## Ülkantulayay, second half: Puel mapu (Dec 23)
+
+Names (Fermina, Aukan, Ailén, Nahuel, Tito) and all lines are Claude's drafts; Rayen is Pewenray's daughter from chapter 1. ⚑ least sure.
+Grammar taught: the noun inside the verb, against -fi- with something particular.
+
+| Form | Gloss | Note |
+|---|---|---|
+| ngillakofken, kintuwakan, katrükachun, kintumamüllün, nentupoñün, dewmamakuñün | the six tasks | **B**: approved |
+| Ngillakofken, ülkantun. (and the other five) | I buy bread, I sing. | the song: the task plus ülkantun |
+| ngillafiñ tüfachi kofke; kintufiñ tüfachi waka / mamüll; katrüfiñ tüfachi kachu; nentufiñ tüfachi poñü; dewmafiñ tüfachi makuñ | with something particular | your -fi- rule |
+| ngillakofkeken, kintuwakaken, katrükachuken, kintumamüllken, nentupoñüken, dewmamakuñken | I usually ... | ⚑ endings after ll and ñ |
+| ngillakofkelan and so on | not | wrong choices only |
+| Chem küdaw nieymi? | what work do you have? | ⚑ |
+| Ngillakofkeaymi? | are you going to buy bread? | |
+| Matetuaymi? · Matetuiñ! | are you going to drink mate? · we drank mate! | ⚑ matetu- |
+| Ülkantupe, ka ñi pu püñeñ ñi pu püñeñ. | let them sing, and my children's children too | second half of the oath, from the bible |
+| Küdawküleyngün, welu ülkantulayngün. | they are working, but they are not singing | |
+| Rayen ñi ül wüñotuy. | Rayen's song has come back | |
+| Konpange. | come in | ⚑ |
+| Tüfachi ül: ellkafiñ. | this song, I hide it | |
+| Kürüf lolo | the cave of the wind | |
+| Kürüf kachu | wind grass (a tumbleweed) | ⚑ |
+| Trarifilu | the snake that ties (a scarf) | ⚑ |
+| Katrükürüfe: Iñche katrükürüfken. | the one who cuts the wind | ⚑ verb + noun + -fe |
+| Ellkaülfe: Iñche ellkaülken. | the one who hides songs | ⚑ verb + noun + -fe |
+| imülkey, trarikey, katrükürüfkey, ellkaülkey, katrüülkey | what each one usually does | ⚑ |
+| kelü, kurü, lig | red, black, white (the wools) | |

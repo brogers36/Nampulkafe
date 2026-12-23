@@ -160,6 +160,19 @@ F['tk_d2']=dict(skin='arm',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
  rows=carve(32,20,[(1,1,7,9),(12,1,20,9),(8,5,11,5),(24,1,30,7),(21,5,23,5),(25,8,25,9),(27,8,27,9),(24,10,30,12),(25,13,25,13),(27,13,27,13),(24,14,30,17),(13,12,20,17),(1,12,8,17),(21,15,23,15),(9,15,12,15)],
   {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,7),(26,16)],'t':[(25,8),(27,13)],'x':[(27,8),(25,13)],'b':[(27,3),(29,11)],'e':[(9,5),(14,7),(27,15),(16,14)],
    's':[(16,2)],'p':[(13,4)],'q':[(19,3)],'r':[(18,8)],'u':[(13,8)],'D':[(21,5)],'K':[(22,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'P':[(29,16)],'C':[(29,2),(19,16)]}))
+# ---- Ülkantulayay, second half: the cave where the wind keeps the songs. 'i' is floor polished by the wind: it carries you until something stops you
+def block(x0,y0,x1,y1):return [(x,y) for y in range(y0,y1+1) for x in range(x0,x1+1)]
+F['pu_d1']=dict(skin='bar',entry=[1,5],chests=['lawen1','murke2'],konew=['k1'],
+ signs=[["Aquí el viento pulió el suelo y todavía empuja. Te lleva hasta que algo te para. Una piedra sirve; una pared también.","Here the wind has polished the floor, and it still pushes. It carries you until something stops you. A rock will do; so will a wall."]],
+ rows=carve(32,19,[(1,1,6,9),(7,5,9,5),(10,1,19,9),(20,2,22,2),(23,1,30,8),(26,9,26,10),(22,11,30,17),(18,14,21,14),(9,12,17,17),(7,15,8,15),(1,12,6,17)],
+  {'i':block(10,1,19,9),'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(27,15),(13,13)],'e':[(8,5),(25,6),(24,13),(14,15)],'K':[(21,2)],'B':[(27,4)],'O':[(29,6)],'G':[(26,9)],
+   'k':[(29,16)],'L':[(20,14)],'M':[(8,15)],'^':[(3,14)],'>':[(2,14)],'C':[(29,2),(10,13)],'P':[(29,12)]}))
+F['pu_d2']=dict(skin='bar',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['kofke','pan','bread'],['kachu','pasto','grass'],['waka','vaca','cow'],['mamüll','leña','firewood']]],
+ signs=[["Un remolino se lo lleva todo a otra parte, también a ti. Lo que deja en un rincón se puede volver a tomar.","A whirlwind carries everything off somewhere else, and you too. What it drops in a corner can be picked up again."]],
+ rows=carve(32,20,[(1,1,7,9),(8,5,11,5),(12,1,20,9),(21,5,23,5),(24,1,30,8),(12,12,20,18),(9,15,11,15),(1,12,8,18),(21,15,23,15),(24,11,30,18)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,7),(26,13),(15,17)],'e':[(10,5),(14,7),(26,5),(17,13)],'s':[(16,2)],'p':[(13,4)],'q':[(19,3)],'r':[(18,8)],'u':[(13,8)],'D':[(22,5)],
+   'k':[(29,7)],'1':[(28,3),(14,14)],'L':[(10,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'K':[(22,15)],'C':[(28,16),(19,17)],'P':[(29,12)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]
@@ -186,7 +199,7 @@ def slides(rows,ent,to):   # the longest of the shortest ways, counted in slides
             if (a,b) not in d:d[a,b]=d[x,y]+(1 if sl else 0);m=max(m,d[a,b]);q.append((a,b))
     return d.get(tuple(to),-1)
 def main():
-    ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
+    ice('pu_d1',10,1,19,9,8,16,11,4,(20,2));ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
     bad=0
     for k,sp in F.items():
         try:e=KC.check(k,sp)

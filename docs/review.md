@@ -442,6 +442,49 @@ Grammar taught: who taught whom, -enew / -eymew / -eyew against -fiñ, with kime
 
 Fact used: a moai stands outside the Museo Fonck in Viña del Mar, and Rapa Nui has asked for its return (CNN Chile, 16 Aug 2018; La Tercera). The empty plinth is the game's invention, and the game says so.
 
+## Wiñolayay, second half: Concepción in the air (Dec 23)
+
+Names (Ayinray, Millapan, Kolüpan, Wenuleo, Rupayan, Ankalaf, Küpalaf) and all lines are Claude's drafts. ⚑ least sure.
+Grammar taught: one syllable says whether the person came back. -me- went and came back, -pa- came here, -pu- there, and stays; then -rke- again. This is your own field, so please correct the explanation itself, and not only the forms.
+
+| Form | Gloss | Note |
+|---|---|---|
+| pemen · pepan · pepun | I went to see it and came back · I came here to see it · I saw it there, once I had arrived | the lesson card; ⚑ pepun |
+| Maki yemen. | I went to fetch maki, and came back | |
+| Tañi lamngen mülepuy. | my sister is there (and there she stayed) | a woman speaking |
+| Faw küdawpan. | I came here to work | |
+| Rüngo ngillamean. · Rüngo ngillamen. | I will go and buy flour, and come back · I went and bought it | ⚑ rüngo for wheat flour |
+| Mawida mew mülepuan. · Mülepan! | I will live there, in the forest · I have come to be here | ⚑ |
+| mülemey, mülepay, mülemean, küdawmen, küdawpun, yepan, yepun, ngillapuan | wrong choices, each explained | ⚑ mülemey |
+| Tañi lamngen pemen. | I went to see my sister, and came back | ⚑ without -fi- |
+| Anümpan. | I came here to plant | ⚑ carved on the tree |
+| Zoila wiñoturkey! | it turns out that Zoila came back! | -rke- as in the school |
+| wiñotulay · wiñotuay | she did not come back · she will come back | wrong choices |
+| Wiñope, ka ñi pu püñeñ ñi pu püñeñ. | let them come back, and my children's children too | second half of the oath, from the bible |
+| Iñche wiñolayan. | I will not come back | Kolüpan's own choice, not an oath |
+| Wüne willi püle, fey wüla ngulu püle, fey wüla pikun püle, fey wüla puel püle. | first south, then west, then north, then east | ngulu for west: your ruling |
+| Fey wüla nagtuaiñ. · Nagtuaiñ! · nagtuay · nagtulayay | and then we will go down | nagtu- as in the game |
+| Newentuken, welu nengümkelay. · Kisu nengümi! | I push hard, but it does not move · it moved by itself! | ⚑ nengüm- |
+| Mapu nengümkelay! | the ground does not move! | ⚑ |
+| Chem rüpü kimlan. | I do not know which way it is | |
+| Karü wülngiñ peken. | I always see a green door | |
+| Rüngo ngelay. | there is no flour | |
+| Epe akun! | I am nearly there! | ⚑ |
+| Eymi ka witrañpüramaeyu. | I will lift you up too | ⚑ |
+| Iney ngen? | whose is it? | |
+| Wallotuiñ. · Akutuiñ. | we went round once · we have got home | ⚑ wallotu- |
+| Faw mülen. | I am here | |
+| Tañi ruka mew amutuan. | I will go home | |
+| Ka antü ka anümpayan. | another day I will come and plant again | ⚑ |
+| Konpange. | come in | singular of your konpamün |
+| Püraan · Nagan · Mülekayan faw | I will go up · I will go down · I will stay here | the last is your ruling |
+| Fey tüfa Zoila ñi mapu. | this is Zoila's land | |
+| Eymi ka wiñotuaymi. | you will go back too | the kuku, at the end |
+| Welurüpü · Wallotufe · Lefchi choyke · Witrañpüramfe | wrong road · the one that goes round · running rhea · the lifter | ⚑ names of the creatures |
+| amulkey · wallotukey · lefkey · witrañpüramkey | it usually sends away, goes round, runs, lifts | ⚑ |
+| Concepción wenu mew · Timun ruka · Waria ñi piwke · Mawida | Concepción in the air · the wheelhouse · the heart of the city · the forest | ⚑ the first three |
+| foye, koyam, pewen, triwe, külon | canelo, roble, araucaria, laurel, maqui | Pamela's list; külon for the bush, maki for the fruit |
+
 ### Ülkantulayay 2, the task names with -ke- (Dec 23, Brandon)
 
 Ruling: the answer to «Chem küdaw nieymi?» is **kintuwakaken** (not kintuwakan), because an unmarked action verb is past. This replaces the six bare forms above.

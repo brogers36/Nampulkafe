@@ -212,6 +212,19 @@ F['vi_d2']=dict(skin='anc',entry=[1,14],chests=['lawen1','murke2'],konew=['k2'],
  rows=carve(32,20,[(1,11,7,18),(8,14,10,14),(11,11,20,18),(21,15,23,15),(24,13,30,18),(25,11,25,12),(27,11,27,12),(24,8,30,10),(25,6,25,7),(27,6,27,7),(24,1,30,5),(21,3,23,3),(11,1,20,8),(8,4,10,4),(1,1,7,8)],
   {'.':[(0,14)],'<':[(1,14)],'I':[(4,12)],'F':[(1,17)],',':[(3,16),(17,17),(26,2),(14,6)],'*':[(13,2),(18,6),(28,16)],'e':[(9,14),(14,16),(28,2),(16,4)],'s':[(16,12)],'p':[(12,13)],'q':[(19,13)],'r':[(18,17)],'u':[(13,17)],'D':[(22,15)],
    't':[(25,7),(27,12)],'x':[(27,7),(25,12)],'b':[(29,9),(29,14)],'1':[(29,1),(19,1)],'K':[(10,4)],'M':[(9,4)],'^':[(3,4)],'>':[(2,4)],'C':[(29,4),(12,7)],'P':[(30,18)]}))
+# ---- Concepción, very far ahead: the engines of the city that cannot land. 'i' is a moving belt
+F['co_d1']=dict(skin='maq',entry=[1,14],chests=['lawen1','murke2'],konew=['k1'],
+ signs=[["CORREAS EN MARCHA. No se detienen por nadie. Usa los engranajes para frenar.","BELTS RUNNING. They stop for nobody. Use the cogs to brake."]],
+ rows=carve(32,19,[(1,11,6,17),(7,14,9,14),(10,10,19,17),(20,12,22,12),(23,10,30,17),(26,8,26,9),(22,1,30,7),(18,4,21,4),(9,1,17,7),(7,3,8,3),(1,1,6,7)],
+  {'i':block(10,10,19,17),'.':[(0,14)],'<':[(1,14)],'I':[(4,12)],'F':[(1,17)],',':[(3,16),(27,16),(24,2),(12,6)],'e':[(8,14),(25,13),(24,5),(14,2)],'K':[(21,12)],'B':[(25,11)],'O':[(28,13)],'G':[(26,9)],
+   'k':[(29,2)],'L':[(20,4)],'M':[(8,3)],'^':[(3,4)],'>':[(2,4)],'C':[(29,16),(10,6)],'P':[(29,6)]}))
+F['co_d2']=dict(skin='maq',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['yemen','fui a buscar y volví','I went to fetch and came back'],['küdawpan','vine a trabajar','I came here to work'],['mülepuy','está allá','she is there'],['nagtuy','bajó','it came down']]],
+ arch=[[['pemen','lo fui a ver y volví','I went to see it and came back'],['pemen','vine a verlo','I came here to see it']],[['pepan','lo fui a ver y volví','I went to see it and came back'],['pepan','vine a verlo','I came here to see it']]],
+ signs=[["Ir y volver es -me-. Venir es -pa-. Allá es -pu-. El motor solo conoce el primero a medias: va, y no vuelve.","To go and come back is -me-. To come here is -pa-. There is -pu-. The engine only knows half of the first: it goes, and does not come back."]],
+ rows=carve(32,20,[(1,1,7,8),(8,5,10,5),(11,1,20,9),(15,10,15,11),(11,12,20,18),(21,15,23,15),(24,13,30,18),(25,11,25,12),(27,11,27,12),(24,8,30,10),(25,6,25,7),(27,6,27,7),(24,1,30,5),(8,15,10,15),(1,12,7,18)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,7)],',':[(3,7),(17,8),(13,17),(26,17)],'*':[(12,8),(27,3)],'e':[(9,5),(14,7),(17,16),(28,16)],'s':[(16,2)],'p':[(12,4)],'q':[(19,3)],'r':[(18,8)],'u':[(13,8)],'D':[(15,10)],
+   't':[(25,12),(27,7)],'x':[(27,12),(25,7)],'b':[(27,17),(29,9)],'1':[(29,1),(12,13)],'K':[(10,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'C':[(24,4),(19,17)],'P':[(29,14)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]
@@ -238,7 +251,7 @@ def slides(rows,ent,to):   # the longest of the shortest ways, counted in slides
             if (a,b) not in d:d[a,b]=d[x,y]+(1 if sl else 0);m=max(m,d[a,b]);q.append((a,b))
     return d.get(tuple(to),-1)
 def main():
-    ice('pu_d1',10,1,19,9,8,16,11,4,(20,2));ice('fu_d1',10,1,19,9,8,16,23,4,(20,7));ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
+    ice('co_d1',10,10,19,17,8,16,31,4,(20,12));ice('pu_d1',10,1,19,9,8,16,11,4,(20,2));ice('fu_d1',10,1,19,9,8,16,23,4,(20,7));ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
     bad=0
     for k,sp in F.items():
         try:e=KC.check(k,sp)

@@ -17,6 +17,7 @@ A.update({'n7kac':(130,0,0,0,2.7,50),'n7tra':(131,0,0,-.1,2.7,60),'n7mil':(132,0
 A.update({'n8bub':(135,0,0,.05,2.6,50),'n8spi':(136,0,0,-.1,3.3,48),'n8dgl':(137,0,0,.05,3.6,96),'n8all':(138,0,0,.15,3.6,94),'n8nut':(139,0,0,.25,4.8,128),'n8nut2':(139,10,0,.25,4.8,128)})   # Nütramkalayay, second half: Temuco
 A.update({'n9ask':(180,0,0,0,2.7,52),'n9pst':(181,0,0,-.05,2.6,58),'n9cnt':(182,0,0,.2,3.5,96),'n9mrk':(183,0,0,-.05,3.3,92),'n9kno':(184,0,0,.1,4.7,128),'n9kno2':(184,10,0,.2,4.9,128)})   # Kimlayay, second half: the school of the machines
 A.update({'nvjel':(177,0,0,-.1,2.7,58),'nvcra':(179,0,0,.05,2.8,54),'nvpul':(207,0,0,.15,3.4,94),'nvfar':(208,0,0,.3,3.8,98),'nvtuk':(209,0,0,.0,4.7,130),'nvtuk2':(209,10,0,.1,4.8,130)})   # Tukulpalayay, second half: Viña del Mar
+A.update({'nxwel':(239,0,0,0,2.9,62),'nxchi':(240,0,0,.1,2.6,52),'nxcho':(241,0,0,.05,3.6,98),'nxwit':(242,0,0,.15,3.7,98),'nxrue':(243,0,0,.0,4.5,130),'nxrue2':(243,10,0,.0,4.5,130)})   # Wiñolayay, second half: Concepción in the air
 import sys
 if len(sys.argv)>1:A={k:v for k,v in A.items() if k.startswith(sys.argv[1])}   # only these; the others keep what they have
 # walking or flying on the map: phases 20 to 23 of each model

@@ -100,6 +100,12 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 - `tools/nam_vi.py`: skins, things, walking frames and the people (painted neighbours in other clothes) -> `src/namvidata.js`. Battle art: `python3 tools/nam_foes.py nv`, then `nam_tem_sheets.py` and `nam_fu_sheets.py` again. Models 177, 179 and 207 to 238 of `tools/namfoes/foes.c`.
 - `docs/Nampulkafe_Vina_Gemini.docx`: 30 prompts, reference pictures in the zip.
 
+## Wiñolayay, second half: Concepción in the air (Dec 23)
+
+- `src/namco.js`: the centre of Concepción, very far ahead, going round above the forest (region `nm10`, flags and maps `co_`): the deck, the wheelhouse, two floors of engines, the fight and the clearing. `COP` is the chart (who knows which stretch), `coT0` to `coT4` the five conversations, `coHelm` the steering, `coEnd` the ending. The forest below the deck is drawn by the block after "the deck and what goes by below": it scrolls while the city flies and stops once it lands.
+- `tools/nam_co.py`: skins `cub`, `maq`, `tim`, things, walking frames and the people (painted neighbours in other clothes) -> `src/namcodata.js`. Battle art: `python3 tools/nam_foes.py nx`, then `nam_tem_sheets.py` and `nam_fu_sheets.py` again. Models 239 to 262 of `tools/namfoes/foes.c`.
+- With this, all ten halves of the oaths can be found. Next: the kimün chillka, the last battle and the ending.
+
 ## The artifacts
 
 `python3 tools/artifact.py www/index.html out/player` splits a build into many small files, at most 190 pictures each, named after their contents: claude.ai cannot review a file with several hundred, and then nobody outside the organization can open the page. When updating, send `index.html` and only the `a-*.js` files that are new, and remove the ones that are gone. Do not go back to a few big files.

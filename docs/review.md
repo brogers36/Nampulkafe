@@ -290,22 +290,22 @@ Nineteen people from Brandon's sheets. Lines are Claude's drafts.
 
 | Who | Line | Gloss | Note |
 |---|---|---|---|
-| Organ grinder | Ayekawken. | I usually play music | ⚑ ayekaw- for playing an instrument |
+| Organ grinder | Ayekantuken. | I usually play music | **B** |
 | Chinchinero | Purunge! | dance! | |
 | Newspaper seller | We dungu! | fresh news | |
-| Street sweeper | Lepüken. | I usually sweep | ⚑ lepü- |
+| Street sweeper | Lepüken. | I usually sweep | **B**: good |
 | Market man | Chem ngillayaymi? | what are you going to buy? | |
-| Peanut seller | Are mani! | hot peanuts | ⚑ are before the noun |
+| Peanut seller | Are mani! | hot peanuts | **B**: good |
 | Baker | Kofkeken. | I usually make bread | |
 | Municipal guard | Chew amuaymi? | where are you going to go? | |
-| Man with vegetables | Tukukan küpalken. | I usually bring vegetables | ⚑ tukukan |
+| Man with vegetables | Tukukan küpalken. | I usually bring vegetables | **B**: good |
 | Sopaipilla lady | Iaymi? | are you going to eat? | |
-| Groundskeeper | Ayükefiñ tüfachi pu aliwen. | I am fond of these trees | ⚑ -ke-fi-ñ |
+| Groundskeeper | Ayükefiñ tüfachi pu aliwen. | I am fond of these trees | **B**: good |
 | Dog walker | Fentren trewa nien. | I have many dogs | |
-| Basket weaver | Külko dewmaken. | I usually make baskets | |
+| Basket weaver | Külko dewmaken. | I usually make baskets | ⚑ or dewmakülkoken, like dewmametaweken? |
 | Firefighter | Kütral ngelay. | there is no fire | |
-| Potter | Rag mew dewmaken metawe. | I make metawe out of clay | ⚑ mew for material |
+| Potter | Rag mew dewmametaweken. | I make metawe out of clay | **B**: the object goes inside the verb |
 | Student | Chillkatuan. | I am going to study | |
-| Bread man | Are kofke! | hot bread | ⚑ as above |
+| Bread man | Are kofke! | hot bread | **B**: good |
 | Nurse | Kümelekaymi? | are you well? | |
 | Mail carrier | Kiñe chillka küpalün. | I have brought a letter | |

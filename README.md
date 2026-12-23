@@ -65,3 +65,7 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 - `src/namtuk.js`: the quiet house (region `nm5`): the yard, the room, `tk_mem` (the same room as it was; `S.flags.tk_mi` says whose memory), the six chairs (`TKP[i].c` is each person's chair, `tkSolved`), two floors inside the wardrobe and the fight. `TKSUB` / `TKTINT` name the painted people who stand in until their sheets arrive.
 - `tools/nam_tuk.py`: rooms, things and walking frames -> `src/namtukdata.js`. Battle art: `python3 tools/nam_foes.py n6`. Models 25 to 29 and 111 to 124 of `tools/namfoes/foes.c`.
 - `docs/Nampulkafe_casa_callada_Gemini.docx`: 29 prompts for the quiet house, with its reference pictures in the zip.
+
+## The neighbours (Dec 23)
+
+- `src/namvec.js`: nineteen painted people of Concepción and San Pedro (`VEC`: map, place, line, gift). Sheets `art/nam/sheets/p_v_*.png`, cut by `tools/nam_people.py`.

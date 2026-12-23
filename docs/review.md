@@ -260,7 +260,7 @@ Brandon answered on Dec 23; his rulings are marked **B**.
 | Tukulpalayay / Tukulpape tañi pu püñeñ. | my children will not / let my children remember | the oath, already in the bible |
 | tukulpa-n used without an object | remember | **B**: works alone, better with -ke-: Petu tukulpaken. If a specific thing is mentioned: tukulpafiñ |
 | allkütukefuy, ketrakefuy, ülkantukefuy, awkantukefuy, challwakefuy | used to listen, plough, sing, play, fish | taught forms |
-| allkütuwekelay, ketrawekelay, ülkantuwekelay, awkantuwekelay, challwawekelay | no longer ... | ⚑ taught forms, changed from -welay by extension of amuwekelan |
+| allkütuwekelay, ketrawekelay, ülkantuwekelay, awkantuwekelay, challwawekelay | no longer ... | **B**: good (Dec 23) |
 | Kuyfi amukefun. Fantepu amuwekelan. | I used to go. Nowadays I no longer go. | **B**: amuwekelan |
 | petu tukulpakey / tukulpawekelay / tukulpalayay | still remembers / no longer / will not | the contrast at the end of the memories |
 | Tüfachi ruka iney nu rume ngillalayafi. | nobody is going to buy this house | **B** (was ngillangelayay) |
@@ -283,3 +283,29 @@ Brandon answered on Dec 23; his rulings are marked **B**.
 | Katrütufe: Rupalayay antü. | the one who stops: the days will not go by | ⚑ |
 | Ropero mew | in the wardrobe | Spanish loan on purpose |
 | Challwa quest, chuchu 'maternal grandmother' | | used as elsewhere in the trilogy |
+
+## The neighbours of San Pedro and Concepción (Dec 23)
+
+Nineteen people from Brandon's sheets. Lines are Claude's drafts.
+
+| Who | Line | Gloss | Note |
+|---|---|---|---|
+| Organ grinder | Ayekawken. | I usually play music | ⚑ ayekaw- for playing an instrument |
+| Chinchinero | Purunge! | dance! | |
+| Newspaper seller | We dungu! | fresh news | |
+| Street sweeper | Lepüken. | I usually sweep | ⚑ lepü- |
+| Market man | Chem ngillayaymi? | what are you going to buy? | |
+| Peanut seller | Are mani! | hot peanuts | ⚑ are before the noun |
+| Baker | Kofkeken. | I usually make bread | |
+| Municipal guard | Chew amuaymi? | where are you going to go? | |
+| Man with vegetables | Tukukan küpalken. | I usually bring vegetables | ⚑ tukukan |
+| Sopaipilla lady | Iaymi? | are you going to eat? | |
+| Groundskeeper | Ayükefiñ tüfachi pu aliwen. | I am fond of these trees | ⚑ -ke-fi-ñ |
+| Dog walker | Fentren trewa nien. | I have many dogs | |
+| Basket weaver | Külko dewmaken. | I usually make baskets | |
+| Firefighter | Kütral ngelay. | there is no fire | |
+| Potter | Rag mew dewmaken metawe. | I make metawe out of clay | ⚑ mew for material |
+| Student | Chillkatuan. | I am going to study | |
+| Bread man | Are kofke! | hot bread | ⚑ as above |
+| Nurse | Kümelekaymi? | are you well? | |
+| Mail carrier | Kiñe chillka küpalün. | I have brought a letter | |

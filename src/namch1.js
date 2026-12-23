@@ -44,12 +44,14 @@ kyMap('n1_kura',Object.assign({},NM1OUT,{name:'Kura lelfün',g:{es:'El campo de 
   edges:{down:{to:'n1_lof',x:16,y:1}},stairs:{to:'n1_lolo1',x:1,y:5},chests:{'29,2':'piwke'},
   ents:[{kind:'enemy',x:9,y:6,party:['n1wem']},{kind:'enemy',x:22,y:5,party:['n1chi','n1nuk','n1chi']},{kind:'enemy',x:12,y:10,party:['n1nuk','n1nuk']}]}));
 kyMap('n1_lolo1',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de nieve: arriba',en:'The snow cave: upper floor'},
-  edges:{left:{to:'n1_kura',x:15,y:3}},stairs:{to:'n1_lolo2',x:19,y:2},chests:{'16,3':'lawen1'},
+  edges:{left:{to:'n1_kura',x:15,y:3}},stairs:{to:'n1_lolo2',x:1,y:5},
   ents:[{kind:'enemy',x:14,y:5,party:['n1ul','n1nuk','n1ul']},{kind:'enemy',x:15,y:8,party:['n1chi','n1ul']},
     {id:'n1_m1',kind:'enemy',x:19,y:2,party:['n1kam'],fixed:1,mini:1,song:'nmMini',flag:'nm_c1_m1',
       pre:[N('Delante de la bajada cuelga una campana sin campanario. Es la de la escuela, la que tocaba para que los niños se callaran. Nadie la tira de la cuerda, y suena.','In front of the way down hangs a bell with no belfry. It is the one from the school, the one that rang for the children to be quiet. No one is pulling the rope, and it rings.')]}]}));
 kyMap('n1_lolo2',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de nieve: abajo',en:'The snow cave: lower floor'},
-  stairs:{to:'n1_den',x:8,y:10},chests:{'2,2':'piwke','18,8':'lawen1'},
+  edges:{left:{to:'n1_lolo1',x:13,y:15}},stairs:{to:'n1_den',x:8,y:10},
+  konew:{door:{q:L('Kura','Ülkantulayaymi.','Una puerta de piedra con una boca tallada habla con la voz de Pewenray: «No cantarás.» Contéstale lo contrario, de ti.','A stone door with a carved mouth speaks in Pewenray\'s voice: "You will not sing." Answer it with the opposite, about yourself.'),
+    opts:[{m:'Ülkantuan.',es:'Cantaré (yo).',en:'I will sing.',ok:1},{m:'Ülkantulayan.',es:'No cantaré (yo).',en:'I will not sing.'},{m:'Ülkantuaymi.',es:'Cantarás (tú).',en:'You will sing.'}]}},
   ents:[{kind:'enemy',x:15,y:3,party:['n1wem','n1nuk']},{kind:'enemy',x:5,y:7,party:['n1chi','n1chi','n1ul']},
     {id:'n1_m2',kind:'enemy',x:2,y:8,party:['n1thi'],fixed:1,mini:1,song:'nmMini',flag:'nm_c1_m2',
       pre:[N('Alguien encorvado, cubierto de nieve, baja la escalera con un saco al hombro. En la mano lleva una jaula de hielo, y adentro de la jaula hay un canto encendido.','Someone hunched, caked in snow, is going down the stairs with a sack on one shoulder. In its hand it carries a cage of ice, and inside the cage a song is burning.')]}]}));
@@ -61,11 +63,14 @@ kyMap('n1_den',Object.assign({},NM1D,{name:'Ül ñi ruka',g:{es:'Donde el olvido
       L('Ülkantulayay','Ülkantulayay.','No cantarán.','They will not sing.'),
       N('Habla con la voz de Pewenray.','It speaks with Pewenray\'s voice.')],
     post:()=>n1BossWon()}]}));
+for(const id of ['n1_lolo1','n1_lolo2'])kcBuild(id,NMC_SPEC[id]);   // the floors: tools/nam_floors.py
+MAPS.n1_den.kc={skin:'pire',smoke:0,warps:{},wcol:{},arch:{},boards:[],bOf:{},echo:[],vents:[],jars:0,alias:{},entry:[8,10],up:[8,10],den:1};
+MAPS.n1_den.rows=MAPS.n1_den.rows.map((r,y)=>({2:'%%%%%✱____✱%%%%%%%',3:'%%%%__________%%%%',4:'%%%✱__________✱%%%',5:'%%%____________%%%',6:'%%%%✱________✱%%%%'})[y]||r);
 /* lolo2: the stone door answers only to the right word; and the stairs at the top go back up */
 {const _it=interact;interact=function(){if(mode==='map'&&!active&&CUR==='n1_lolo2'){const [dx,dy]=DV[P.dir],tx=P.x+dx,ty=P.y+dy;if(tx===10&&ty===5&&grid[5][10]==='E')return n1Door()}return _it.apply(this,arguments)}}
 {const _tm=tryMove;tryMove=function(d){if(mode==='map'&&!active&&CUR==='n1_lolo2'&&DV[d]){const [dx,dy]=DV[d],tx=P.x+dx,ty=P.y+dy;
     if(tx===10&&ty===5&&grid[5][10]==='E'){P.dir=d;if(!P.bump){P.bump=1;n1Door()}return}
-    if(tx===19&&ty===1){sfx('door');return loadMap('n1_lolo1',19,3)}}
+    }
   return _tm.apply(this,arguments)}}
 function n1Door(){say([N('Una puerta de piedra con una boca tallada. Cuando te acercas, habla con la voz de Pewenray:','A stone door with a carved mouth. As you come near, it speaks with Pewenray\'s voice:'),L('Kura','Ülkantulayaymi.','No cantarás.','You will not sing.')],
   ()=>kyAsk3({m:'Ülkantulayaymi.',es:'Contéstale lo contrario, de ti: «yo cantaré».',en:'Answer it with the opposite, about yourself: "I will sing".'},

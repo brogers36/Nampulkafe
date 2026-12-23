@@ -38,3 +38,10 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 ## Painted art of chapter 1 (Dec 22)
 
 `art/nam/sheets/*.png` are Brandon's Gemini sheets; `python3 tools/nam_sheets.py` cuts them into `src/namfoe.js` (idle and attack) and `src/namdef.js` (defeats, Kallfütrewa in the tunnel).
+
+## Concepción, the dog, the dungeons (Dec 22)
+
+- `src/namconce.js`: the city, its people, the terminal, the first half of Wiñolayay. `src/namdog.js`: Kallfütrewa's battle turn.
+- `tools/nam_floors.py`: the floors of the dungeons (checked by playing them) -> `src/namcavedata.js`, built by Kuyfi's cave engine.
+- `tools/nam_dgart.py`: dungeon stone and objects, the painted town, walking frames -> `src/namdgart.js`; `src/nammove.js` uses them.
+- `docs/Nampulkafe_personajes_Gemini.docx`: 34 prompts for the character art still missing.

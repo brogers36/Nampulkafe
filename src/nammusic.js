@@ -68,7 +68,8 @@
 /* the snow years are cold, not sepia: Kuyfi's warm wash of the past turned the ice grey and the snow cave brown (Dec 22) */
 const NMCOLD=(c,w,h,d)=>{c.save();c.globalCompositeOperation='color';c.fillStyle=d?'rgba(70,122,205,.62)':'rgba(96,140,205,.16)';c.fillRect(0,0,w,h);
   if(d){c.globalCompositeOperation='screen';c.fillStyle='rgba(16,34,74,.34)';c.fillRect(0,0,w,h)}c.restore()};
-{const _et=kyEraTint;kyEraTint=function(c){if(!(M&&M.region==='nm1')||M.interior)return _et.apply(this,arguments);
+{const _et=kyEraTint;kyEraTint=function(c){if(M&&M.kc)return;   // the painted caves have their own colours
+  if(!(M&&M.region==='nm1')||M.interior)return _et.apply(this,arguments);
   if(mode==='battle')return;   // in a fight only the backdrop is cooled (below): the hero and the wekufü keep their own colours
   NMCOLD(c,LW,LH,M.dungeon)}}
 {const C={},_b=buildBG;buildBG=function(area){const cv=_b.apply(this,arguments);if(!(cv&&M&&M.region==='nm1'&&M.dungeon))return cv;

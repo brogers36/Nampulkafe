@@ -6,8 +6,8 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
   if(!MCHK.some(c=>/^Ñampulkafe/.test(c.m))){
     Object.assign(MSET,{nmdog:s=>{s.flags.nm_dog=1},nmc1in:s=>{s.flags.nm_c1_in=1;s.flags.nm_c1_arr=1},
       nmc1lof:s=>{for(const f of ['nm_c1_lonko','nm_c1_pew','nm_c1_papay'])s.flags[f]=1},
-      nmc1m1:s=>{s.flags.nm_c1_m1=1},nmc1m2:s=>{s.flags.nm_c1_m2=1;s.flags['t:n1_lolo2:10,5']=1},
-      nmc1boss:s=>{s.flags.nm_c1_boss=1;s.flags.nm_c1_rayen=1},nmc1done:s=>{s.flags.nm_c1_done=1;s.flags.nm_h_ulk_1=1;s.flags.nm_c1_kids=1;s.flags.nm_c1_weave=1},nw:s=>{s.flags.nm_dog=1;s.flags.nw_in=1;s.flags.nw_rift1=1},nk3:s=>{s.flags.nk_1=1;s.flags.nk_2=1;s.flags.nk_3=1;s.flags.nw_h1=1}});
+      nmc1m1:s=>{s.flags.nm_c1_m1=1},nmc1m2:s=>{s.flags.nm_c1_m2=1;0},
+      nmc1boss:s=>{s.flags.nm_c1_boss=1;s.flags.nm_c1_rayen=1},nmc1done:s=>{s.flags.nm_c1_done=1;s.flags.nm_h_ulk_1=1;s.flags.nm_c1_kids=1;s.flags.nm_c1_weave=1},nw:s=>{s.flags.nm_dog=1;s.flags.nw_in=1;s.flags.nw_rift1=1},ncp:s=>{s.flags.nc_in=1;s.flags.nc_ans=1;s.flags.nc_zoi=1;s.flags.nc_pam=1;s.flags.nm_h_ulk_1=1},ncb:s=>{s.flags.nc_m1=1;s.flags.nc_m2=1},nce:s=>{s.flags.nc_boss=1},nk3:s=>{s.flags.nk_1=1;s.flags.nk_2=1;s.flags.nk_3=1;s.flags.nw_h1=1}});
     const b=['nmdog','nw','nmc1in'];
     MCHK.unshift(
       {m:'Ñampulkafe · Prólogo',es:'El camino de los años: Kallfütrewa y los cinco anillos',en:'The road of the years: Kallfütrewa and the five rings',lvl:2,at:['nm_rupu',4,7],set:[]},
@@ -16,6 +16,11 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
       {m:'Ñampulkafe · Wallmapu · Küpakalechi antü',es:'El mundo abierto, en el futuro, en Temuko',en:'The open world, in the future, in Temuco',lvl:5,at:['nw_z',NWR.tem[0],NWR.tem[1]+1],set:['nw']},
       {m:'Ñampulkafe · Kachilla lelfün',es:'El trigal: la madre y los dos hermanos que no se hablan',en:'The wheat field: the mother and the two brothers who do not speak',lvl:3,at:['nw_k',42,41],set:['nw']},
       {m:'Ñampulkafe · Kachilla lelfün · la conversación',es:'Los dos hermanos ya están en el trigal: contra el silencio',en:'Both brothers are at the wheat field: against the silence',lvl:4,at:['nw_k',41,39],set:['nw','nk3']},
+      {m:'Ñampulkafe · Concepción',es:'La ciudad, recién llegado',en:'The city, just arrived',lvl:4,at:['nc_waria',2,6],set:['nw']},
+      {m:'Ñampulkafe · Concepción · el terminal',es:'Los andenes: las paradas de colores',en:'The platforms: the coloured stops',lvl:4,at:['nc_t1',1,6],set:['nw','ncp']},
+      {m:'Ñampulkafe · Concepción · las puertas',es:'Las puertas de embarque que mienten',en:'The boarding gates that lie',lvl:5,at:['nc_t2',1,5],set:['nw','ncp','ncb']},
+      {m:'Ñampulkafe · Concepción · Wiñolayay',es:'La pelea con Wiñolayay',en:'The fight with Wiñolayay',lvl:5,at:['nc_den',8,9],set:['nw','ncp','ncb']},
+      {m:'Ñampulkafe · Concepción · el final',es:'La puerta volvió: la casa verde',en:'The door is back: the green house',lvl:5,at:['nc_ruka',6,5],set:['nw','ncp','ncb','nce']},
       {m:'Ñampulkafe · Cap. 1 · la loma',es:'Recién llegado: la loma nevada, el lof abajo',en:'Just arrived: the snowy slope, the lof below',lvl:2,at:['n1_winkul',3,8],set:b},
       {m:'Ñampulkafe · Cap. 1 · el lof',es:'Pire lof, antes de hablar con nadie',en:'Pire lof, before talking to anyone',lvl:3,at:['n1_lof',3,8],set:b},
       {m:'Ñampulkafe · Cap. 1 · la cueva',es:'Pire lolo, piso 1: los bloques y el primer jefecito',en:'Pire lolo, floor 1: the blocks and the first miniboss',lvl:4,at:['n1_lolo1',1,5],set:b.concat(['nmc1lof'])},

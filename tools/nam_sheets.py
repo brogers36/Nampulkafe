@@ -15,7 +15,7 @@ def key(p):
     warm=(r>b+45);al=np.where(warm&(m<120),1,al)                  # gold light over magenta stays, cleaned below
     haze=(m>38)&(al>0);sp=np.maximum(m,0);k=np.where(haze|(cv2.dilate((al<.5).astype(np.uint8),np.ones((9,9)))>0),1.,.6)
     o=a.copy();o[...,0]-=sp*k;o[...,2]-=sp*k
-    if not p.endswith('n1chi.png'):   # gold light mixed with the magenta came out pink: gold again
+    if not p.endswith('n1chi.png') and 'town_' not in p:   # gold light mixed with the magenta came out pink: gold again
         q=(o[...,0]>o[...,1]+25)&(o[...,2]>o[...,1]-18)&(o[...,0]>90)&(o[...,0]>o[...,2]+20);o[...,1]=np.where(q,np.maximum(o[...,1],o[...,0]*.76),o[...,1]);o[...,2]=np.where(q,o[...,0]*.42,o[...,2])
     al=np.where((m>50)&~warm,0,al);return np.clip(o,0,255),(al>.5)
 def cells(p,cols,rows):

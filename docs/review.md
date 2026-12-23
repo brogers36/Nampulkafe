@@ -136,3 +136,51 @@ Brandon, Dec 22: the pi taught here is reportative, and the game must say so. A 
 | Nütramkakeiñ, rumel. | we always talk | ⚑ |
 | Feymew nütramkakey pu che. | that is why people talk | kuku |
 | Antümañ, Payllalef | the two brothers | names, my choice |
+
+# Concepción, and Kallfütrewa in battle (Dec 22)
+
+## What you say to Kallfütrewa
+
+| Form | Gloss | Note |
+|---|---|---|
+| Ünatunge! | bite! | |
+| Wangkünge! | bark! | |
+| Nümütunge! | sniff! | ⚑ nümütu- 'smell something' |
+| Ingkaen! | defend me! | 2 to 1, -en |
+| Lüpümnge! | burn! | after the first half |
+| Wirarnge! | howl! | ⚑ wirar- 'shout, cry out' used for a dog's howl |
+
+## Concepción (-tu- 'back, again, home')
+
+The game teaches only this use of -tu- and says that -tu- does other things in other verbs.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Wiñolayay tañi pu püñeñ. / Wiñope tañi pu püñeñ. | the oath and its answer | |
+| Wiñolayaymi. / Wiñotuan. / Wiñolayan. / Wiñotuy. | battle: You will not come back / I will / I will not / he, she came back | ⚑ wiño- beside wiñotu-: is -tu- needed or redundant with wiño-? |
+| amu-tu-an | I will go back (home) | lesson 1 (Pamela) |
+| Tañi ñawe akutuay. / akuay / akutulayay | my daughter will arrive back / will arrive / will not arrive back | lesson 2; ⚑ the speaker is her father: ñawe |
+| küpa-tu-mün! | come back! (many) | lesson 3 (radio) |
+| Akutuy! | she is back! | |
+| Amun / Amutun; akuy / akutuy | shutters in the terminal | |
+| küpatun 'venir de vuelta', amutun 'irse a su casa', amun ≠ 'volver', tripan ≠ 'entrar', konün ≠ 'salir' | the gates that lie | |
+| Pepi amuaymi. Pepi wiñolayaymi. | you can leave; you cannot come back | ⚑ pepi + future |
+| Waria mew mongeley pu mapuche ka. | Mapuche people live in the city too | ⚑ word order of ka |
+| Waria mew ka müley taiñ mapu. | our land is in the city too | ⚑ |
+| Pewün mew amutuaiñ. / Kuku, amutuaiñ! | in spring we go back / grandma, let's go back! | ⚑ kuku = father's mother: Pamela is Anselmo's daughter |
+| Chem trewa am tüfa? | what dog is this? | ⚑ |
+| Kofketuwe | the bakery | ⚑ kofketu- 'eat bread' + -we; maybe another word for where it is made |
+| Zoila ñi ruka; Andén wechuñ | places | |
+
+## The wekufü of the terminal
+
+| Name | What it is | Habit line | Note |
+|---|---|---|---|
+| kutama wekufü | a suitcase that bites | ütrüftukey | ⚑ kutama 'saddlebag, bag' |
+| llampüdken papel | a moth of bus tickets | Pun mew nagtukey | |
+| Küla lipang | a turnstile, "three arms" | katrütukey | lipang as you ruled for the tower |
+| Wiñonolu | the bus, "the one that does not come back" | Pun mew lefkey | ⚑ -no-lu |
+
+## Stones that repeat, in Pire lolo
+
+ülkantu- 'sing', ngüma- 'cry', ayekan 'merriment'

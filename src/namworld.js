@@ -85,7 +85,7 @@ function nwHouse(bw,bh,x,y,e){const o=buildingCanvas(bw,bh,x*17+y*5+7,{});if(e!=
     else if(ch==='#'){const v=Math.floor(h2(x,y,2)*2),o=rockCanvas(v),snow=e==='k'&&nwZone(x,y,e)==='c';PROPS.push({y:y+.8,cvs:snow?nwCopy(o,'rock'+v+'s',()=>kyLandIm('rock_'+v+'@pukem')||kyLandIm('rock_'+v)):o,dx:x*T,dy:y*T+2,sh:[x*T+8,y*T+14,7,2]})}
     else if(ch==='l')PROPS.push({y:y+.9,cvs:lampCanvas(),dx:x*T+3,dy:y*T-18,sh:[x*T+8,y*T+15,4,2],lamp:1});
     else if((ch==='R'||ch==='h')&&(x===0||grid[y][x-1]!==ch)&&(y===0||grid[y-1][x]!==ch)){let bw=0,bh=0;while(x+bw<M.w&&grid[y][x+bw]===ch)bw++;while(y+bh<M.h&&grid[y+bh][x]===ch)bh++;
-      if(ch==='h'){const bc=nwHouse(bw,bh,x,y,e);PROPS.push({y:y+bh-.1,cvs:bc,dx:x*T-1,dy:y*T+bh*16-bc.height+2,sh:[x*T+bw*8,y*T+bh*16-1,bw*8,2]})}
+      if(ch==='h'){const bc=nwHouse(bw,bh,x,y,e);PROPS.push({y:y+bh-.1,cvs:bc,dx:x*T+bw*8-Math.round(bc.width/2),dy:y*T+bh*16-bc.height+2,sh:[x*T+bw*8,y*T+bh*16-1,bw*8,2]})}
       else{const rk=rukaCanvas(bw,bh),snow=e==='k'&&nwZone(x,y,e)==='c',cv1=snow?nwCopy(rk.cvs,'ruka'+bw+bh+'s',()=>kyLandIm('ruka_'+bw+'x'+bh+'@pukem')||kyLandIm('ruka_'+bw+'x'+bh)||kyLandIm('ruka_3x2@pukem')):rk.cvs;
         PROPS.push({y:y+bh-.1,cvs:cv1,dx:x*T-rk.ox,dy:y*T-rk.oy,sh:[x*T+bw*8+3,y*T+bh*16-1,bw*8+2,3]});RUKAS.push([x*T+rk.smoke[0],y*T+rk.smoke[1]])}}}
   if(NWC.cur!==CUR){NWC.ch.clear();NWC.cur=CUR}NWC.q=[];NWC.job=null}}

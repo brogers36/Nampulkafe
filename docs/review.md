@@ -251,25 +251,27 @@ Brandon's own lines, kept letter by letter and shown without a translation: her 
 
 The story, the names (Küyenray, Manke, Suyai, Kolüñir, Elisa, Segundo, Nekul) and every line are Claude's drafts. Manke, Kolüñir and Nekul are
 meant as attested names or surnames; Küyenray and Suyai as present-day names: check. ⚑ marks what I am least sure of.
-Grammar taught: -ke-fu- "used to" and -we-la- "no longer", against -la- "not", with petu "still". The game says that -fu- does not tell
-you whether the habit goes on (your ruling), and leaves "no longer" to -we-la-.
+Grammar taught: -ke-fu- "used to" and -we-ke-la- "no longer does", against -ke-la- "does not", with petu "still". The game says that -fu- does not tell
+you whether the habit goes on (your ruling), and leaves "no longer" to -we-(ke-)la-.
+Brandon answered on Dec 23; his rulings are marked **B**.
 
 | Form | Gloss | Note |
 |---|---|---|
 | Tukulpalayay / Tukulpape tañi pu püñeñ. | my children will not / let my children remember | the oath, already in the bible |
-| tukulpa-n used without an object | remember | ⚑ is "Petu tukulpan" fine alone, or does it want an object (tukulpafiñ, tukulpaken)? |
+| tukulpa-n used without an object | remember | **B**: works alone, better with -ke-: Petu tukulpaken. If a specific thing is mentioned: tukulpafiñ |
 | allkütukefuy, ketrakefuy, ülkantukefuy, awkantukefuy, challwakefuy | used to listen, plough, sing, play, fish | taught forms |
-| allkütuwelay, ketrawelay, ülkantuwelay, awkantuwelay, challwawelay | no longer ... | taught forms, -we-la-y |
-| Kuyfi amukefun. Fantepu amuwelan. | I used to go. Nowadays I no longer go. | ⚑ would you say amuwekelan here? |
-| petu tukulpay / tukulpawelay / tukulpalayay | still remembers / no longer / will not | the contrast at the end of the memories |
-| Tüfachi ruka ngillangelayay. | this house will not be bought | ⚑ passive -nge- with -la-ya-y |
-| Iney faw anülekefuy? | who used to sit here? | ⚑ or anükefuy; spelling anü- |
-| Kayu che ngefuyiñ. | there were six of us | ⚑ |
+| allkütuwekelay, ketrawekelay, ülkantuwekelay, awkantuwekelay, challwawekelay | no longer ... | ⚑ taught forms, changed from -welay by extension of amuwekelan |
+| Kuyfi amukefun. Fantepu amuwekelan. | I used to go. Nowadays I no longer go. | **B**: amuwekelan |
+| petu tukulpakey / tukulpawekelay / tukulpalayay | still remembers / no longer / will not | the contrast at the end of the memories |
+| Tüfachi ruka iney nu rume ngillalayafi. | nobody is going to buy this house | **B** (was ngillangelayay) |
+| Iney faw anülekefuy? | who used to sit here? | **B**: depends on the meaning. Meant: whose seat it was, who used to be sitting there. anükefuy would be the act of sitting down |
+| Kayngefuiñ. | there were six of us | **B** |
 | Kayu wangku. | six chairs | wangku for a dining chair |
 | Tüfachi ruka ñüküfküley. | this house is silent | |
 | Allkütuken. / Ketraken. / Challwaan. / Ülkantuaiñ! / Awkantuaiñ! | what each one says in the memory | |
 | Anünge. / Anümün! | sit down (one / many) | |
 | Witrankontuken. | I usually go visiting | ⚑ |
+| Creature names | | **B**: fine for now |
 | Petu mongeley! | he is still alive! | |
 | Küpatun. | I came back | Elisa; ⚑ or wiñotun |
 | Lamngen. | sister | Manke to Elisa |

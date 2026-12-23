@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='7edaec4-202612231315';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='c737931-202612231318';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -669,7 +669,7 @@ const SONGS={
   {w:'square',v:.032,t:'E4 G#4 B4 E5 B4 G#4 E4 G#4 | F4 A4 C5 F5 C5 A4 F4 A4 | C4 E4 G4 C5 G4 E4 C4 E4 | B3 D#4 F#4 B4 F#4 D#4 B3 D#4'},
   {w:'sine',v:.12,t:'E6 - - - - - - - | F6 - - - - - - - | E6 - - - - - - - | D#6 - - - - - - -'},
   {d:1,v:.6,t:'k k s k k k s k | k k s k k s s s | k k s k k k s k | k k s k k k s k | k k s k k k s k | k k s k k s s s | k k s k k k s k | k s k s s s s s'}]}),
- // the heart of the fog, in front of Ti Fütra Ngoymatulfe: a tritone riff that grinds, an organ of fifths a half step apart,
+ // the heart of the fog, in front of Fütra Ngoymatulfe: a tritone riff that grinds, an organ of fifths a half step apart,
  // a slow lead that falls by half steps, and drums that hammer in double time
  ngoyHeart:mkSong({bpm:150,loop:1,ch:[
   {w:'sawtooth',v:.10,dist:1,t:'E2 E2 E2 E2 Bb2 Bb2 E2 E2 | E2 E2 E2 E2 A2 A2 Bb2 A2 | F2 F2 F2 F2 B2 B2 F2 F2 | E2 E2 Eb2 E2 Bb1 Bb1 B1 B1 | E2 E2 E2 E2 Bb2 Bb2 E2 E2 | G2 G2 G2 G2 Db3 Db3 G2 G2 | F2 F2 E2 E2 Eb2 Eb2 D2 D2 | Db2 Db2 C2 C2 B1 B1 Bb1 B1 | E2 E2 Bb2 E2 E2 Bb2 E2 E2 | E2 Bb2 E2 Bb2 F2 B2 F2 B2 | C3 C3 C3 C3 F#2 F#2 C3 C3 | B2 B2 Bb2 Bb2 A2 A2 G#2 G#2 | E2 E2 E2 E2 Bb2 Bb2 E2 E2 | Eb2 Eb2 Eb2 Eb2 A2 A2 Eb2 Eb2 | D2 D2 Eb2 Eb2 E2 E2 F2 F2 | Bb1 Bb1 B1 B1 E2 E2 E2 E2'},
@@ -1103,7 +1103,7 @@ function newState(hero){if(!HEROES[hero])hero='llanka';const fem=!!HEROES[hero].
   pw:{speed:0,pewen:0,gold:0},save:{map:'rupu',x:1,y:6}}}
 function persist(){try{if(M){S.map=CUR;S.x=P.x;S.y=P.y}localStorage.setItem(slotKey(SLOT),JSON.stringify(S))}catch(e){}}
 function loadSave(n){try{const t=localStorage.getItem(slotKey(n||SLOT));return t?JSON.parse(t):null}catch(e){return null}}
-/* hero mode (new game after beating Ti Fütra Ngoymatulfe): kimün and things carry over, enemies and trials scale up */
+/* hero mode (new game after beating Fütra Ngoymatulfe): kimün and things carry over, enemies and trials scale up */
 const heroMul=()=>Math.min(2.75,1.6+.25*((S.hm||1)-1));
 function heroExp(){const k=progK(),L=[2,7,12,17,21,25,29][Math.min(6,k)];
   return{atk:L+4+(k>=2?3:0),def:1+Math.floor(L/2)+(k>=1?2:0),hp:24+HPQ*(L-1)+4*k+(k>=1?4:0)+4*Math.floor(k*.8)}}
@@ -1212,13 +1212,13 @@ const ET={
   epunamun:{name:'Epunamun',hp:240,atk:14,xp:220,gold:[300,300],boss:true,bs:100,spres:1,seals:['umawtu','nepe','tranakil']},
   ngoyam:{name:'ngoyman ñi püllü',hp:34,atk:12,xp:22,gold:[12,16],bs:46},
   kalku:{name:'Fütra Kalku',hp:250,atk:18,xp:260,gold:[350,350],boss:true,bs:92,spres:1,seals:['llüka','wüñotreka','ñamkil']},
-  // shades (am) of the five ngen bosses that Ti Fütra Ngoymatulfe keeps in the cave of forgetting: smaller than the real ones, tougher than any miniboss
+  // shades (am) of the five ngen bosses that Fütra Ngoymatulfe keeps in the cave of forgetting: smaller than the real ones, tougher than any miniboss
   strelke:{name:'Trelke-wekufü ñi püllü',hp:110,atk:15,xp:50,gold:[26,32],bs:80,mini:1,art:'trelke'},
   switra:{name:'Witranalwe ñi püllü',hp:100,atk:15,xp:50,gold:[26,32],bs:84,mini:1,art:'witranalwe'},
   scherufe:{name:'Cherufe ñi püllü',hp:105,atk:16,xp:52,gold:[26,32],bs:84,mini:1,armor:1,fire:1,art:'cherrufe'},
   skaleuche:{name:'Kaleuche ñi püllü',hp:110,atk:16,xp:54,gold:[28,34],bs:86,mini:1,hide:1,art:'kaleuche'},
   swalichu:{name:'Walichu ñi püllü',hp:115,atk:17,xp:56,gold:[28,34],bs:86,mini:1,dream:1,art:'walichu'},
-  ngoyman1:{name:'Ti Fütra Ngoymatulfe',hp:175,atk:13,xp:0,gold:[0,0],boss:true,bs:104},
+  ngoyman1:{name:'Fütra Ngoymatulfe',hp:175,atk:13,xp:0,gold:[0,0],boss:true,bs:104},
   ngoyman2:{name:'Fütra Ngoymatulfe',hp:185,atk:14,xp:0,gold:[0,0],boss:true,bs:122,spres:1,thick:1},
   ngoyman3:{name:'Ngoymatulfe ñi piwke',hp:205,atk:16,xp:0,gold:[0,0],boss:true,bs:112,armor:1,spres:1},
   ngoyman4:{name:'Füta Dumiñ',hp:235,atk:18,xp:0,gold:[0,0],boss:true,bs:134,armor:1,spres:1},
@@ -2527,7 +2527,7 @@ ngen5:{region:'puelmapu',ngenmap:1,name:'Ngen-lelfün',g:{es:'El círculo de pie
    say(ls)}}]},
 ngoyman:{region:'ngoyman',name:'Ngoyman mapu',g:{es:'La tierra del olvido: el umbral de la niebla',en:'The land of forgetting: the threshold of the fog'},floor:',',bg:'fjord',song:'ngoy',pal:'niebla',trees:'mawida',fog:1,
  edges:{right:{to:'rupu',x:1,y:10},left:{to:'g_lafken',x:30,y:7}},
- signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Ti Fütra Ngoymatulfe ñi wülngiñ».','Una piedra tallada dice: «Aquí está el umbral del gran olvido».','A carved stone says: «Here is the threshold of the great forgetting».')]},
+ signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Fütra Ngoymatulfe ñi wülngiñ».','Una piedra tallada dice: «Aquí está el umbral del gran olvido».','A carved stone says: «Here is the threshold of the great forgetting».')]},
  ents:[{id:'ngoyku',kind:'npc',look:'elder2',fem:1,x:8,y:4,dir:'down',fixed:1,talk:()=>ngoymanTalk(),bub:['...']},
    {id:'epuwar',kind:'npc',look:'kona',x:4,y:8,dir:'right',fixed:1,req:'sbAll',talk:()=>epunamunTalk(),bub:['Newen...','Epu ange...']}]},
 g_lafken:{region:'ngoyman',name:'Ngoyman lafken',g:{es:'La costa robada',en:'The stolen coast'},floor:'.',bg:'coast',song:'ngoy',pal:'ngoylaf',fog:1,
@@ -2559,13 +2559,13 @@ g_puel:{region:'ngoyman',name:'Ngoyman chadi',g:{es:'La pampa robada',en:'The st
 g_wulngin:{region:'ngoyman',name:'Ngoyman ñi wülngiñ',g:{es:'La puerta del gran olvido',en:'The gate of the great forgetting'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoycave',fog:1,
  edges:{right:{to:'g_puel',x:1,y:7}},stairs:{to:'g_ngoyman',x:8,y:10,req:'gm_all',reqMsg:[N('Una puerta de niebla sólida, fría como la piedra. Dentro de ella giran cinco sombras: un niño de la costa, un pescador, una recolectora, una pescadora del sur y un werken.','A door of solid fog, cold as stone. Inside it five shadows turn: a child of the coast, a fisherman, a gatherer, a fisherwoman of the south and a werken.'),
    N('La puerta solo se abrirá cuando los cinco cautivos hayan vuelto a sus tierras.','The door will only open when all five captives have returned to their lands.')]},
- signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw umawtuley Ti Fütra Ngoymatulfe».','Una piedra tallada dice: «Aquí duerme el gran olvido». Detrás de la puerta, la niebla es tan espesa que parece piedra.','A carved stone says: «Here sleeps the great forgetting». Beyond the door, the fog is so thick it looks like stone.')]},
+ signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw umawtuley Fütra Ngoymatulfe».','Una piedra tallada dice: «Aquí duerme el gran olvido». Detrás de la puerta, la niebla es tan espesa que parece piedra.','A carved stone says: «Here sleeps the great forgetting». Beyond the door, the fog is so thick it looks like stone.')]},
  ents:[]},
-g_ngoyman:{region:'ngoyman',name:'Ti Fütra Ngoymatulfe',g:{es:'El corazón de la niebla',en:'The heart of the fog'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoyheart',wall:'ngoyblood',fog:1,
+g_ngoyman:{region:'ngoyman',name:'Fütra Ngoymatulfe',g:{es:'El corazón de la niebla',en:'The heart of the fog'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoyheart',wall:'ngoyblood',fog:1,
  stairs:{to:'g_wulngin',x:8,y:3},
  ents:[{id:'boss',kind:'enemy',x:8,y:8,party:['ngoyman1'],fixed:1,boss:1,final:1,flag:'bossF',
    pre:[N('Aquí la niebla no flota: se acumula, como siglos. En el centro de la sala respira algo enorme que no tiene forma... o que las tiene todas.','Here the fog does not drift: it piles up, like centuries. In the middle of the hall something enormous breathes, something with no shape... or with all of them.'),
-     L('','Wefi Ti Fütra Ngoymatulfe!','¡Apareció el gran olvido!','The great forgetting appeared!'),
+     L('','Wefi Fütra Ngoymatulfe!','¡Apareció el gran olvido!','The great forgetting appeared!'),
      N('Un velo de niebla lo envuelve por completo. Lo que se esconde... sale cuando se le dice.','A veil of fog wraps it completely. What hides... comes out when it is told to.')]}]},
 u_grotto:{region:'chumpall',name:'Münche lafken wülngiñ',g:{es:'La gruta bajo el lago',en:'The grotto beneath the lake'},floor:'_',bg:'deep',song:'deep',dungeon:1,pal:'munchedeep',under:1,
  edges:{right:{to:'u_garden',x:1,y:7}},stairs:{to:'w_wapi',x:16,y:9},
@@ -2668,11 +2668,11 @@ MAPS.w_wapi.pz.hint=N('Pista: de lo chico a lo hondo. El ko es lo primero que te
 
 /* ---- Ngoyman ñi lolo: the cave of forgetting, three floors under the gate of the great forgetting (g_wulngin) and above
    the heart of the fog (g_ngoyman). Each floor has its puzzle and its miniboss: shades (ñi püllü) of the five wekufü the hero
-   has already beaten, which Ti Fütra Ngoymatulfe keeps in its fog. ---- */
+   has already beaten, which Fütra Ngoymatulfe keeps in its fog. ---- */
 const KF={reward:'piwke',q:L('Konew','Pun mew küpakey, antü mew amukey; kiñeke mew fücha, kiñeke mew pichi. Chem am ta tatey?','Llega de noche y se va de día; a veces es grande, a veces pequeña. ¿Qué será?','It comes at night and leaves by day; sometimes it is big, sometimes small. What could it be?'),
   opts:[{m:'küyen',es:'luna',en:'moon',ok:1},{m:'antü',es:'sol',en:'sun'},{m:'pun',es:'noche',en:'night'},{m:'wangülen',es:'estrella',en:'star'}]};
 const FD_PRE={
-  strelke:[N('La niebla se junta frente a la escalera y toma una forma que ya conoces: el Trelke-wekufü... pero gris, hecho de olvido. Ti Fütra Ngoymatulfe guarda aquí la sombra de todo lo que venciste.','The fog gathers in front of the stairs and takes a shape you already know: the Trelke-wekufü... but grey, made of forgetting. Ti Fütra Ngoymatulfe keeps here the shade of everything you defeated.')],
+  strelke:[N('La niebla se junta frente a la escalera y toma una forma que ya conoces: el Trelke-wekufü... pero gris, hecho de olvido. Fütra Ngoymatulfe guarda aquí la sombra de todo lo que venciste.','The fog gathers in front of the stairs and takes a shape you already know: the Trelke-wekufü... but grey, made of forgetting. Fütra Ngoymatulfe keeps here the shade of everything you defeated.')],
   switra:[N('Una sombra alta y flaca se endereza frente a la escalera: el Witranalwe, hecho de niebla. No te reconoce. Ya no recuerda haber perdido.','A tall, thin shade straightens up in front of the stairs: the Witranalwe, made of fog. It does not know you. It no longer remembers losing.')],
   scherufe:[N('La niebla se calienta y se agrieta como roca: la sombra del Cherufe te espera, con brasas grises en vez de lava.','The fog grows hot and cracks like rock: the shade of the Cherufe waits for you, with grey embers instead of lava.')],
   skaleuche:[N('Entre la niebla se oyen velas que crujen. La sombra del Kaleuche flota frente a la escalera, sin mar debajo.','Through the fog you hear sails creaking. The shade of the Kaleuche floats in front of the stairs, with no sea beneath it.')],
@@ -3177,7 +3177,7 @@ function edge(d){
   const E=M.edges&&M.edges[d];if(!E)return;
   if(E.need){const n=(S.pieces||[]).length;
     if(n<E.need){if(P.bump)return;P.bump=1;
-      return say([N('Una niebla gris y espesa cubre el camino hacia el oeste. Ahí las palabras se borran: es la niebla de Ti Fütra Ngoymatulfe, el gran olvido.','A thick grey fog covers the road west. Words fade inside it: it is the fog of Ti Fütra Ngoymatulfe, the great forgetting.'),
+      return say([N('Una niebla gris y espesa cubre el camino hacia el oeste. Ahí las palabras se borran: es la niebla de Fütra Ngoymatulfe, el gran olvido.','A thick grey fog covers the road west. Words fade inside it: it is the fog of Fütra Ngoymatulfe, the great forgetting.'),
         L('','Trariwe trokiñ: '+n+'/'+E.need,'Solo un trariwe completo puede atravesarla. Tienes '+n+' de '+E.need+' trokiñ: uno por cada tierra (Lafkenche, Nagche, Pewenche, Williche, Puelmapu).','Only a complete trariwe can pass through it. You have '+n+' of '+E.need+' trokiñ: one for each land (Lafkenche, Nagche, Pewenche, Williche, Puelmapu).')])}
     if(!S.flags.ngoy_open){S.flags.ngoy_open=1;persist();
       return say([N('Te pones el trariwe completo. Los cinco trokiñ brillan a la vez... y la niebla gris se abre ante ti como una cortina.','You put on the completed trariwe. The five trokiñ glow all at once... and the grey fog parts before you like a curtain.')],()=>loadMap(E.to,E.x,E.y))}}
@@ -3447,7 +3447,7 @@ function cutLines(){const n=S.name;return[
   [N('Hace mucho tiempo, en todo Wallmapu se escuchaba mapudungun: junto al lafken (el mar), en la mawida (el monte), arriba en la cordillera.','Long ago, Mapudungun was heard all over Wallmapu: beside the lafken (the sea), in the mawida (the forest), high up in the mountains.'),
    N('La gente le hablaba a los ngen, los dueños espirituales de cada lugar: del agua, del bosque, del viento, del mar. Y los ngen respondían.','People spoke to the ngen, the spirit owners of each place: of the water, the forest, the wind, the sea. And the ngen answered.')],
   [N('Pero el silencio fue entrando, despacio. Muchas familias tuvieron que irse a la waria, la ciudad. En las escuelas castigaban a los niños por hablar mapudungun, y muchos padres dejaron de enseñarlo.','But silence crept in, slowly. Many families had to move to the waria, the city. In schools children were punished for speaking Mapudungun, and many parents stopped teaching it.'),
-   N('Con el silencio llegó una niebla de olvido: Ti Fütra Ngoymatulfe, el gran olvido. Donde pasa, las palabras se borran, los nütram (las conversaciones) se apagan y los nombres de las cosas se pierden.','With the silence came a fog of forgetting: Ti Fütra Ngoymatulfe, the great forgetting. Wherever it passes, words fade, the nütram (conversations) die out, and the names of things are lost.')],
+   N('Con el silencio llegó una niebla de olvido: Fütra Ngoymatulfe, el gran olvido. Donde pasa, las palabras se borran, los nütram (las conversaciones) se apagan y los nombres de las cosas se pierden.','With the silence came a fog of forgetting: Fütra Ngoymatulfe, the great forgetting. Wherever it passes, words fade, the nütram (conversations) die out, and the names of things are lost.')],
   [N('Tú eres '+n+'. Naciste en Santiago: eres wariache, mapuche de la ciudad. Entiendes algunas palabras de tu kuku, pero casi no hablas la lengua.','You are '+n+'. You were born in Santiago: you are wariache, a Mapuche person of the city. You understand a few of your kuku\'s words, but you hardly speak the language.')],
   [N('Sin nadie que les hable, los ngen se quedaron dormidos y callados. Y en su silencio despertaron los wekufü: el chonchon, el laftrache, el anchümalleñ... y otros peores.','With no one to speak to them, the ngen fell asleep and went silent. And in their silence the wekufü awoke: the chonchon, the laftrache, the anchümalleñ... and worse.'),
    N('Los wekufü no le temen a la fuerza. Le temen a la lengua: solo se van cuando se les habla bien, en mapudungun.','The wekufü do not fear strength. They fear the language: they only leave when they are spoken to properly, in Mapudungun.')],
@@ -3872,7 +3872,7 @@ function lonkoTalk(){
     if(S.flags.ngen)ls.push(L('Lonko','Ngen-lafken nepey. Chaltu may!','Ngen-lafken despertó. ¡Gracias!','Ngen-lafken has woken up. Thank you!'),
       N('La niebla se levantó del camino que sale al este de la laguna: lleva a las tierras nagche, los llanos. Allá vive tu chuchu.','The fog has lifted from the road leading east from the lagoon: it goes to the Nagche lands, the lowlands. Your chuchu lives there.'),
       N('El camino: sal del lof hacia el este, cruza las dunas de Kuyüm y el camino del monte, bordea la laguna por Lafken inaltu y sigue al este por el Nagche rüpü hasta el lof nagche.','The way: leave the lof eastward, cross the Kuyüm dunes and the forest road, skirt the lagoon along Lafken inaltu and keep east along the Nagche rüpü to the Nagche lof.'),
-      N('Ese trokiñ de trariwe que traes es muy antiguo. Dicen que el trariwe completo, con un trokiñ de cada tierra, es lo único que puede atravesar la niebla de Ti Fütra Ngoymatulfe, el gran olvido.','That trokiñ of trariwe you carry is very old. They say the complete trariwe, with one trokiñ from each land, is the only thing that can pass through the fog of Ti Fütra Ngoymatulfe, the great forgetting.'));
+      N('Ese trokiñ de trariwe que traes es muy antiguo. Dicen que el trariwe completo, con un trokiñ de cada tierra, es lo único que puede atravesar la niebla de Fütra Ngoymatulfe, el gran olvido.','That trokiñ of trariwe you carry is very old. They say the complete trariwe, with one trokiñ from each land, is the only thing that can pass through the fog of Fütra Ngoymatulfe, the great forgetting.'));
     else ls.push(L('Lonko','Ngen-lafken umawtuley. Trelke-wekufü müley lafken mew.','Ngen-lafken está dormido. Trelke-wekufü está en la laguna.','Ngen-lafken is asleep. Trelke-wekufü is in the lagoon.'),
       N('Sigue la costa hacia el este: las dunas, el monte y la orilla de la laguna.','Follow the coast east: the dunes, the forest, and the shore of the lagoon.'));
     return say(ls);
@@ -4641,7 +4641,7 @@ function eLonkoTalk(){
   if(S.flags.puel_lonko){
     const ls=[L('Lonko','Mari mari, '+nm()+'.','Hola, '+nm()+'.','Hello, '+nm()+'.')];
     if(S.flags.ngen5)ls.push(L('Lonko','Ngen-lelfün nepey. Trariwe dewi!','Ngen-lelfün despertó. ¡El trariwe está completo!','Ngen-lelfün has woken up. The trariwe is complete!'),
-      N('Los cinco trokiñ brillan en tu cintura. Ahora vuelve al oeste, al primer camino junto al mar: la niebla de Ti Fütra Ngoymatulfe ya puede abrirse ante ti.','The five trokiñ glow at your waist. Now go back west, to the first road by the sea: the fog of Ti Fütra Ngoymatulfe can open before you now.'));
+      N('Los cinco trokiñ brillan en tu cintura. Ahora vuelve al oeste, al primer camino junto al mar: la niebla de Fütra Ngoymatulfe ya puede abrirse ante ti.','The five trokiñ glow at your waist. Now go back west, to the first road by the sea: the fog of Fütra Ngoymatulfe can open before you now.'));
     else ls.push(L('Lonko','Wingkul lelfün mew amunge.','Ve a la meseta.','Go to the meseta.'),
       N('Pasando la pampa y el pedregal está la meseta. El chenque del Walichu baja entre las piedras.','Past the grassland and the stone barrens is the meseta. The Walichu\'s chenque goes down among the rocks.'));
     return say(ls);
@@ -4664,7 +4664,7 @@ function eLonkoTalk(){
     S.flags.puel_lonko=1;learnRoot('trana');S.items.kulon++;persist();sfx('lvl');
     say([L('Lonko','Kümey! Meli ngen nepeyngün, pikeyngün.','¡Bien! Dicen que cuatro ngen despertaron.','Good! They say four ngen have woken up.'),
       L('Lonko','Welu Ngen-lelfün umawtuley. Walichu miawmiawpai.','Pero Ngen-lelfün duerme. El Walichu anda dando vueltas por aquí.','But Ngen-lelfün sleeps. The Walichu is roaming around here.'),
-      N('El Walichu es un wekufü de la pampa: seca el pasto, espanta a los luan y hace tropezar a los kawellu. Y lo peor: a la gente le va robando las palabras, una por una, para su patrón: Ti Fütra Ngoymatulfe.','The Walichu is a wekufü of the plains: it dries the grass, scares off the guanacos and makes the horses stumble. And worst of all: it steals people\'s words, one by one, for its master: Ti Fütra Ngoymatulfe.'),
+      N('El Walichu es un wekufü de la pampa: seca el pasto, espanta a los luan y hace tropezar a los kawellu. Y lo peor: a la gente le va robando las palabras, una por una, para su patrón: Fütra Ngoymatulfe.','The Walichu is a wekufü of the plains: it dries the grass, scares off the guanacos and makes the horses stumble. And worst of all: it steals people\'s words, one by one, for its master: Fütra Ngoymatulfe.'),
       L('Lonko','Trana- kimeltueyu.','Te enseño trana- ("caerse").','I teach you trana- ("fall down").'),
       N('Con tranange, tranamu o tranamün, el wekufü cae al suelo: pierde su turno y el próximo golpe le duele más. Recibiste trana- y un külon.','With tranange, tranamu or tranamün, a wekufü falls to the ground: it loses its turn and the next blow hurts it more. You received trana- and a külon.'),
       L('Lonko','Wingkul lelfün mew amunge, '+nm()+'.','Ve a la meseta, '+nm()+'.','Go to the meseta, '+nm()+'.')]);
@@ -5463,7 +5463,7 @@ function openPause(){
       const vl=vocabLines();if(vl.length){ls.push(N('— Pu dungu —','— Words —'));ls.push(...vl)}say(ls)}
     else if(v==='trariwe'){const R5=[['lafkenche','Lafkenche'],['nagche','Nagche'],['pewenche','Pewenche'],['williche','Williche'],['puelche','Puelmapu']];
       say([L('','Trariwe trokiñ · '+(S.pieces||[]).length+'/5',R5.map(([k,n])=>((S.pieces||[]).includes(k)?'■ ':'□ ')+n).join('   '),R5.map(([k,n])=>((S.pieces||[]).includes(k)?'■ ':'□ ')+n).join('   ')),
-        N('Con los cinco trokiñ, el trariwe completo podrá atravesar la niebla de Ti Fütra Ngoymatulfe, al oeste del camino del mar.','With all five trokiñ, the complete trariwe will be able to pass through the fog of Ti Fütra Ngoymatulfe, west of the sea road.')])}
+        N('Con los cinco trokiñ, el trariwe completo podrá atravesar la niebla de Fütra Ngoymatulfe, al oeste del camino del mar.','With all five trokiñ, the complete trariwe will be able to pass through the fog of Fütra Ngoymatulfe, west of the sea road.')])}
     else if(v==='kudaw')say(questLines());
     else if(v==='mapa')openAtlas(()=>openPause());
     else if(v==='kim')openKim();
@@ -5513,7 +5513,7 @@ function questLines(){
   if(F.sbAll&&!F.epu_won)Q('Epunamun',0,'El Epunamun espera a quien venció a los cinco males escondidos de las cinco tierras: un kona de dos caras, en el umbral de la niebla.','The Epunamun awaits the one who defeated the five hidden evils of the five lands: a two-faced warrior at the threshold of the fog.');
   if(F.pentukun&&!F.won){
     if(pcs<5)Q('Trariwe trokiñ '+pcs+'/5',0,'Reúne los cinco trokiñ del trariwe antiguo, uno por cada tierra.','Gather the five trokiñ of the ancient sash, one from each land.');
-    else Q('Ti Fütra Ngoymatulfe',0,'Con el trariwe completo, cruza la niebla al oeste del camino del mar.','With the complete sash, cross the fog west of the sea road.');
+    else Q('Fütra Ngoymatulfe',0,'Con el trariwe completo, cruza la niebla al oeste del camino del mar.','With the complete sash, cross the fog west of the sea road.');
   }else{
     const sbs=['sb1','sb2','sb3','sb4','sb5','sb6'].filter(k=>F[k]).length;
     if(!F.chboss)Q('Münche lafken',0,'Una voz débil suena bajo el islote de las piedras del agua, en Willi mapu.','A faint voice sounds beneath the islet of the water stones, in Willi mapu.');
@@ -5795,7 +5795,7 @@ const BEST={
   epunamun:['El Epunamun, ngen de la guerra, de dos caras. No es malo: pone a prueba a los weichafe.','The Epunamun, ngen of war, with two faces. It is not evil: it tests the weichafe.'],
   ngoyam:['Un alma perdida en la niebla, que ya no recuerda su nombre.','A soul lost in the fog, who no longer remembers its name.'],
   kalku:['El Fütra Kalku, el gran brujo que trabaja para el olvido.','The Fütra Kalku, the great sorcerer who works for the forgetting.'],
-  ngoyman1:['Ti Fütra Ngoymatulfe, el gran olvido, el que hace olvidar las palabras.','Ti Fütra Ngoymatulfe, the great forgetting, the one who makes words be forgotten.'],
+  ngoyman1:['Fütra Ngoymatulfe, el gran olvido, el que hace olvidar las palabras.','Fütra Ngoymatulfe, the great forgetting, the one who makes words be forgotten.'],
   llufu1:['El Millalobo, rey del mar en los relatos williche de Chiloé: mitad hombre, mitad lobo marino, con oro (milla) en el pelo y en la corona. No es un wekufü: el olvido le quitó el canto que lo calmaba, y necesita volver a oírlo.','The Millalobo, king of the sea in the Williche tellings of Chiloé: half man, half sea lion, with gold (milla) in his hair and his crown. He is not a wekufü: the forgetting took the song that calmed him, and he needs to hear it again.']};
 ['ngoyman2','ngoyman3','ngoyman4','ngoyman5','ngoysum'].forEach(k=>BEST[k]=BEST.ngoyman1);['llufu2','llufu3','llufu4','llufu5'].forEach(k=>BEST[k]=BEST.llufu1);
 function bestWhere(t){if(S.beatW&&S.beatW[t])return S.beatW[t];for(const id in MAPS){const m=MAPS[id];for(const e of m.ents||[])if(e.kind==='enemy'&&e.party&&e.party.includes(t))return m.name}return null}
@@ -5835,7 +5835,7 @@ function reportText(){
   const L1=en?['KIMÜN REPORT · Kewün Newen','Player','Level','Play time','min','Ngen awakened','Verb roots','Trawün lessons','Kuyfi chillka','Nütramkan','Wekufü beaten','Accuracy by topic (correct / attempts)','Still to practise (most missed first)','Nothing pending: well done!']
     :['INFORME DE KIMÜN · Kewün Newen','Jugador/a','Nivel','Tiempo de juego','min','Ngen despertados','Raíces verbales','Lecciones del trawün','Kuyfi chillka','Nütramkan','Wekufü vencidos','Precisión por tema (aciertos / intentos)','Por practicar (lo más fallado primero)','Nada pendiente: ¡bien hecho!'];
   return [L1[0],'',L1[1]+': '+S.name+(S.flags.kimche?' · kimche':'')+(S.hm?' (weichafe)':''),L1[2]+': kimün '+S.lvl,L1[3]+': '+mins+' '+L1[4],
-    L1[5]+': '+['ngen','ngen2','ngen3','ngen4','ngen5'].filter(k=>F[k]).length+'/5'+(F.won?'  · Ti Fütra Ngoymatulfe ✓':''),
+    L1[5]+': '+['ngen','ngen2','ngen3','ngen4','ngen5'].filter(k=>F[k]).length+'/5'+(F.won?'  · Fütra Ngoymatulfe ✓':''),
     L1[6]+' ('+S.roots.length+'): '+S.roots.map(r=>r+'-').join(', '),L1[7]+': '+trw,L1[8]+': '+tabs+'/6',L1[9]+': '+ntk+'/'+(Object.keys(NUTK).length+Object.keys(NUTK2).length),
     L1[10]+': '+Object.keys(S.beaten||{}).length,(en?'Translations peeked at (Mapudungun-only mode)':'Traducciones consultadas (modo re mapudungun)')+': '+(S.peek||0)+(S.nogloss?'':(en?' · mode off':' · modo apagado')),'',L1[11]+':',...(rows.length?rows:['  —']),'',L1[12]+':',...(ml.length?ml:['  '+L1[13]]),'',new Date().toLocaleString()].join('\n')}
 function openReport(back){
@@ -6098,7 +6098,7 @@ function palinGround2(){if(PALC.g2)return PALC.g2;const K=2,[cv,c]=mk(PF.w*K,PF.
   return PALC.g2=cv}
 
 /* ======================================================================
-   THE SANTIAGO ACT (Waria mew): opens right after Ti Fütra Ngoymatulfe.
+   THE SANTIAGO ACT (Waria mew): opens right after Fütra Ngoymatulfe.
    Three pressures wear the language down in the city, each with a district,
    its puzzles and a warden; then Yewen, in the población cancha.
      · ngoyngoyün (noise): the feria and the community radio
@@ -6792,7 +6792,7 @@ function enemyPhase(){
     if(typeof kyEnemyAct==='function'&&kyEnemyAct(e,fx,fxe,hitsFx,hitP))continue;
     if(e.t==='ngoyam'&&Math.random()<.3&&(S.sp||0)>0){S.sp--;fx.push(e.label+' te susurra el olvido: pierdes un punto de newen (✦).');fxe.push(e.label+' whispers forgetting to you: you lose one newen point (✦).');hitsFx.push(()=>{pop(60,30,'−✦','#c0b8ff');sfx('bad')});continue}
     if(e.t==='ngoyman1'||e.t==='llufu1'){const wat=e.t==='llufu1';
-      if(!e.hidden&&e.hideT>0){e.hideT--;if(e.hideT<=0){e.hidden=1;fx.push(wat?'El agua oscura vuelve a tragarse al Millalobo.':'La niebla vuelve a tragarse a Ti Fütra Ngoymatulfe.');fxe.push(wat?'The dark water swallows the Millalobo again.':'The fog swallows Ti Fütra Ngoymatulfe again.');continue}}
+      if(!e.hidden&&e.hideT>0){e.hideT--;if(e.hideT<=0){e.hidden=1;fx.push(wat?'El agua oscura vuelve a tragarse al Millalobo.':'La niebla vuelve a tragarse a Fütra Ngoymatulfe.');fxe.push(wat?'The dark water swallows the Millalobo again.':'The fog swallows Fütra Ngoymatulfe again.');continue}}
       if(!e.hidden&&!e.hideT&&B.turn===0){e.hidden=1;fx.push(wat?'El Millalobo se hunde en el agua oscura: no ves dónde golpear.':'El velo de niebla se cierra sobre el gran olvido: no ves dónde golpear.');fxe.push(wat?'The Millalobo sinks into the dark water: you cannot see where to strike.':'The veil of fog closes over the great forgetting: you cannot see where to strike.');continue}
       if(!wat&&B.turn>0&&B.turn%3===2){hitP(e,2.0,{es:': dos garras de niebla salen del velo y te cruzan el pecho',en:': two claws of fog lash out of the veil and rake your chest'});hitsFx.push(()=>B.shake=10);continue}
       hitP(e,e.hidden?1:1.3,wat?{es:' te golpea con una aleta desde lo oscuro',en:' strikes you with a flipper from the dark'}:{es:' te azota con un jirón de niebla',en:' lashes you with a shred of fog'});continue}
@@ -7092,7 +7092,7 @@ function victory(){
   S.xp+=xp;S.gold+=gold;
   const wn=(B.o.boss||B.o.final||B.o.chain)?'win':'winS';const after=SONGS[wn];after.after=()=>mapSong();playSong(wn);
   const NGN={lafken:'Ngen-lafken',mawida:'Ngen-mawida',pewen:'Ngen-pewen',kuruf:'Ngen-kürüf',lelfun:'Ngen-lelfün'};
-  const ls=[(B.ngenA&&B.ngenA.kind==='final')?N('¡Los cinco ngen del mapu responden a la vez! Mar, monte, pewen, viento y pampa descargan su newen, uno tras otro... y Ti Fütra Ngoymatulfe se quiebra en mil pedazos que la luz deshace.','The five ngen of the land answer as one! Sea, forest, pewen, wind and plain unleash their newen, one after another... and Ti Fütra Ngoymatulfe shatters into a thousand pieces that the light unmakes.'):B.o.chain==='llufu'?N('El ül se cierra como una marea mansa: el Millalobo se aquieta y su furia se apaga en el fondo del mar.','The ül closes like a gentle tide: the Millalobo grows calm and his fury dies away at the bottom of the sea.'):(B.defA&&B.defA.D&&B.defA.D.v)?N('Bajo el newen de '+NGN[B.defA.D.v]+', el wekufü se quiebra y se deshace, y la luz se lleva lo que queda. La tierra respira de nuevo.','Under the newen of '+NGN[B.defA.D.v]+', the wekufü cracks and comes apart, and the light carries away what is left. The land breathes again.'):(B.ngenA&&B.ngenA.v)?N('¡'+NGN[B.ngenA.v]+' despierta y descarga su newen sobre el wekufü: el maligno estalla en mil pedazos que la luz deshace! La tierra respira de nuevo.',NGN[B.ngenA.v]+' awakens and unleashes its newen upon the wekufü: the evil one shatters into a thousand pieces that the light unmakes! The land breathes again.'):(B.en.some(e=>e.t==='epunamun'))?N('El Epunamun baja sus dos lanzas y asiente con las dos caras: la prueba terminó, y la pasaste.','The Epunamun lowers his two spears and nods with both faces: the trial is over, and you have passed it.'):(B.en.some(e=>e.t==='llawfen'))?N('Tu sombra deja de pelear. No huye ni se deshace: se queda quieta, mirándote con tus propios ojos.','Your shadow stops fighting. It does not flee or break apart: it stands still, looking at you with your own eyes.'):kyWewfi(),L('','+'+numW(gold)+' ngülliw','Ganas '+numP(gold)+' ngülliw y '+numP(xp)+' de kimün.','You gain '+numP(gold)+' ngülliw and '+numP(xp)+' kimün.')];
+  const ls=[(B.ngenA&&B.ngenA.kind==='final')?N('¡Los cinco ngen del mapu responden a la vez! Mar, monte, pewen, viento y pampa descargan su newen, uno tras otro... y Fütra Ngoymatulfe se quiebra en mil pedazos que la luz deshace.','The five ngen of the land answer as one! Sea, forest, pewen, wind and plain unleash their newen, one after another... and Fütra Ngoymatulfe shatters into a thousand pieces that the light unmakes.'):B.o.chain==='llufu'?N('El ül se cierra como una marea mansa: el Millalobo se aquieta y su furia se apaga en el fondo del mar.','The ül closes like a gentle tide: the Millalobo grows calm and his fury dies away at the bottom of the sea.'):(B.defA&&B.defA.D&&B.defA.D.v)?N('Bajo el newen de '+NGN[B.defA.D.v]+', el wekufü se quiebra y se deshace, y la luz se lleva lo que queda. La tierra respira de nuevo.','Under the newen of '+NGN[B.defA.D.v]+', the wekufü cracks and comes apart, and the light carries away what is left. The land breathes again.'):(B.ngenA&&B.ngenA.v)?N('¡'+NGN[B.ngenA.v]+' despierta y descarga su newen sobre el wekufü: el maligno estalla en mil pedazos que la luz deshace! La tierra respira de nuevo.',NGN[B.ngenA.v]+' awakens and unleashes its newen upon the wekufü: the evil one shatters into a thousand pieces that the light unmakes! The land breathes again.'):(B.en.some(e=>e.t==='epunamun'))?N('El Epunamun baja sus dos lanzas y asiente con las dos caras: la prueba terminó, y la pasaste.','The Epunamun lowers his two spears and nods with both faces: the trial is over, and you have passed it.'):(B.en.some(e=>e.t==='llawfen'))?N('Tu sombra deja de pelear. No huye ni se deshace: se queda quieta, mirándote con tus propios ojos.','Your shadow stops fighting. It does not flee or break apart: it stands still, looking at you with your own eyes.'):kyWewfi(),L('','+'+numW(gold)+' ngülliw','Ganas '+numP(gold)+' ngülliw y '+numP(xp)+' de kimün.','You gain '+numP(gold)+' ngülliw and '+numP(xp)+' kimün.')];
   if(B.ngenA&&B.ngenA.kind==='final'&&S.flags.epu_won)ls.push(N('Y al final, entre los ngen, el Epunamun: sus dos caras arden en rojo y sus lanzas disparan el último fuego contra el olvido.','And last, among the ngen, the Epunamun: both his faces burn red and his spears fire the last blaze against the forgetting.'));
   while(S.xp>=xpNeed()){S.xp-=xpNeed();S.lvl++;S.baseMax+=HPQ;S.hp+=HPQ;S.baseAtk+=1;if(S.lvl%2===0||S.hm)S.baseDef+=1;
     const l=L('','Doy kimün! Akuymi kimün nivel '+S.lvl+'. Llowfimi ka piwke ka doy newentuymi.','¡Más conocimiento! Llegas a kimün '+S.lvl+': ganas un corazón y más fuerza.','More knowledge! You reach kimün '+S.lvl+': you gain a heart and more strength.');l.fx=()=>sfx('lvl');ls.push(l)}
@@ -7160,7 +7160,7 @@ function postBoss(){
       N('Ngen-lafken te da su newen: ahora puedes sumergirte en los remolinos oscuros del agua. Además ganas un corazón nuevo.','Ngen-lafken gives you its newen: now you can dive into the dark whirlpools in the water. You also gain a new heart.'),
       L('Ngen-lafken','Mapudungukeaiñ!','¡Hablemos mapudungun!',"Let's speak Mapudungun!"),
       Object.assign(L('','Kiñe trariwe trokiñ!','Entre la espuma queda algo tejido: un trokiñ (pedazo) de un trariwe antiguo, con figuras del mar. Tienes 1 de 5.','Something woven is left in the foam: a trokiñ (piece) of an ancient trariwe, with figures of the sea. You have 1 of 5.'),{fx:()=>{sfx('lvl')}}),
-      N('Dicen que un trariwe completo, con un trokiñ de cada tierra, es lo único que puede atravesar la niebla del olvido y llegar hasta su origen: Ti Fütra Ngoymatulfe, el gran olvido.','They say a complete trariwe, with one trokiñ from each land, is the only thing that can pass through the fog of forgetting and reach its source: Ti Fütra Ngoymatulfe, the great forgetting.'),
+      N('Dicen que un trariwe completo, con un trokiñ de cada tierra, es lo único que puede atravesar la niebla del olvido y llegar hasta su origen: Fütra Ngoymatulfe, el gran olvido.','They say a complete trariwe, with one trokiñ from each land, is the only thing that can pass through the fog of forgetting and reach its source: Fütra Ngoymatulfe, the great forgetting.'),
       N('Un círculo de luz aparece en el islote: pisándolo puedes volver a la entrada de la cueva o al lof.','A circle of light appears on the islet: step on it to return to the cave entrance or to the lof.'),
       N('Fin de la región lafkenche (prototipo). Puedes volver a los remolinos de las dunas y de la orilla: ahora sí puedes explorarlos. Las demás regiones esperan: Nagche, Pewenche, Williche y Puelmapu.','End of the Lafkenche region (prototype). You can go back to the whirlpools in the dunes and on the shore: now you can explore them. The other regions are waiting: Nagche, Pewenche, Williche and Puelmapu.')]);
   });
@@ -7226,7 +7226,7 @@ function postBoss5(){
       N('Ngen-lelfün es el ngen de la pampa abierta: cuida el pasto, los luan, los choyke y a la gente que vive del campo.','Ngen-lelfün is the ngen of the open plain: it looks after the grass, the guanacos, the rheas, and the people who live from the land.'),
       N('Ngen-lelfün te da su newen: ahora los cercos de espino seco se apartan cuando pasas. Además ganas un corazón nuevo.','Ngen-lelfün gives you its newen: now the fences of dry thorn move aside when you pass. You also gain a new heart.'),
       Object.assign(L('','Kechu trariwe trokiñ!','Entre el pasto dorado queda el último trokiñ, tejido en amarillo y negro. ¡Tienes los 5: el trariwe antiguo está COMPLETO!','In the golden grass lies the last trokiñ, woven in yellow and black. You have all 5: the ancient trariwe is COMPLETE!'),{fx:()=>{sfx('lvl')}}),
-      N('Los cinco trokiñ se tejen solos entre tus manos: mar, monte, pewen, viento y pampa, una sola faja. El Walichu era un sirviente de Ti Fütra Ngoymatulfe: el gran olvido te espera al oeste del primer camino, donde todo empezó.','The five trokiñ weave themselves together in your hands: sea, forest, pewen, wind and plain, one single sash. The Walichu was a servant of Ti Fütra Ngoymatulfe: the great forgetting awaits you west of the first road, where everything began.'),
+      N('Los cinco trokiñ se tejen solos entre tus manos: mar, monte, pewen, viento y pampa, una sola faja. El Walichu era un sirviente de Fütra Ngoymatulfe: el gran olvido te espera al oeste del primer camino, donde todo empezó.','The five trokiñ weave themselves together in your hands: sea, forest, pewen, wind and plain, one single sash. The Walichu was a servant of Fütra Ngoymatulfe: the great forgetting awaits you west of the first road, where everything began.'),
       N('Un círculo de luz aparece en el círculo de piedras: pisándolo puedes volver a la meseta, al lof puelche o a las otras tierras.','A circle of light appears in the stone circle: step on it to return to the meseta, the Puelche lof, or the other lands.'),
       N('Fin de la región puelche (prototipo). Con el trariwe completo, la niebla del oeste ya puede abrirse...','End of the Puelche region (prototype). With the trariwe complete, the fog in the west can now be opened...')]);
   });
@@ -7239,7 +7239,7 @@ function postFinal(){
     ()=>startEndCut());
 }
 
-/* ---------- Lan kewün: Ti Fütra Ngoymatulfe's spell of language death (once per form, twice in the last).
+/* ---------- Lan kewün: Fütra Ngoymatulfe's spell of language death (once per form, twice in the last).
    A quiz on what the player has learned; a miss makes one lof forget Mapudungun, a pass makes it send its newen. ---------- */
 const LAN_LOFS=[['lof','Lafkenche lof'],['n_lof','Nagche lof'],['p_lof','Pewenche lof'],['w_lof','Williche lof'],['e_lof','Puelche lof']];
 function lanPool(){const en=S.gloss==='en',P=[],sh=o=>{const a=o.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -7275,7 +7275,7 @@ function lanKewun(e){
     B.lanScene={lof:lofP,good:1,t:0};
     say([N('La última palabra sale de ti clara y fuerte. El hechizo se quiebra.','The last word leaves you clear and strong. The spell shatters.'),
       N('Lejos, en '+lanName({lof:lofP},false)+', la gente sale de sus ruka. Las ruka, el kütral y las personas empiezan a brillar.','Far away, in '+lanName({lof:lofP},true)+', people come out of their rukas. The rukas, the kütral and the people begin to glow.'),
-      N('«¡Sentimos que estás venciendo a Ti Fütra Ngoymatulfe!», gritan todos.','"We can feel you overcoming Ti Fütra Ngoymatulfe!" they all shout.'),
+      N('«¡Sentimos que estás venciendo a Fütra Ngoymatulfe!», gritan todos.','"We can feel you overcoming Fütra Ngoymatulfe!" they all shout.'),
       L('Pu che','Llownge taiñ newen!','¡Recibe nuestra fuerza!','Receive our strength!'),
       Object.assign(N('El newen del lof te llega en un río de luz: recuperas todos tus piwke, y tus manos sostienen dos wiño a la vez.','The lof\'s newen reaches you in a river of light: all your hearts return, and your hands hold two wiño at once.'),{fx:()=>{B.lanScene=null;S.hp=maxHP();sfx('heal');spark(60,30,'#ffe890',30)}})],
       ()=>{B.lanScene=null;S.hp=maxHP();B.lanBoon=1;battleMenu()})}
@@ -7633,7 +7633,7 @@ function kyTutStep(){const T=B.kyt||(B.kyt={});const lw=(m,es,en)=>L('Liwen',m,e
 
 /* ======================================================================
    UPEWTUWÜN MAPU, the secret level (opens once every secret is done:
-   the six hidden wekufü, Münche lafken, Ti Fütra Ngoymatulfe, the
+   the six hidden wekufü, Münche lafken, Fütra Ngoymatulfe, the
    Epunamun and the Yewen). Your shadow walks away from you on the sea
    road and into a grey crack: inside is the land where everything you
    forgot goes. Its places are grey copies of the first ones (the sea
@@ -10585,14 +10585,14 @@ function animBig(t,good,flip){if(!animNew(t))return null;return good?animFrame(t
     c.globalCompositeOperation='destination-in';c.drawImage(base,0,0);c.globalCompositeOperation='source-over';
     return ECACHE[key]=cv}})();
 
-/* the forms of Ti Fütra Ngoymatulfe are drawn a little larger in battle (by 15%) */
+/* the forms of Fütra Ngoymatulfe are drawn a little larger in battle (by 15%) */
 (function(){const _ec=enemyCanvas,K=1.15;
   enemyCanvas=function(t,size,fr){if(!/^ngoyman[1-5]$/.test(t)||size!==((ET[t]&&ET[t].bs)||0))return _ec.apply(this,arguments);
     const key='NGOYK:'+t+'_'+fr;if(ECACHE[key])return ECACHE[key];const b=_ec(t,size,fr),[cv,c]=mk(Math.round(b.width*K),Math.round(b.height*K));
     c.imageSmoothingEnabled=false;c.drawImage(b,0,0,cv.width,cv.height);return ECACHE[key]=cv}})();
 
 /* ============================================================
-   THE WALL OF WORDS (Ti Fütra Ngoymatulfe's hall, g_ngoyman)
+   THE WALL OF WORDS (Fütra Ngoymatulfe's hall, g_ngoyman)
    A wall of carved stones closes the hall in front of the boss. Touching it starts the great grammar review:
    one question from every speaking stone of the game (verb endings, -la-, -a-, tañi/tami/ñi, kinship, question words,
    numbers, plurals, commands...). Once every answer is right the wall crumbles and the way to the boss opens.
@@ -10614,7 +10614,7 @@ function ngWallBump(){say([N('Una muralla de piedras talladas cierra la sala de 
 function ngWall(){
   if(S.flags.ngwall)return;
   const qs=ngwQuestions();let miss=0;
-  const intro=[L('Kura','Kimimi tami dungun? Ti Fütra Ngoymatulfe ngoymafi kom dungun.','¿Todavía sabes tu idioma? Ti Fütra Ngoymatulfe hace olvidar todas las palabras.','Do you still know your language? Ti Fütra Ngoymatulfe makes every word forgotten.'),
+  const intro=[L('Kura','Kimimi tami dungun? Fütra Ngoymatulfe ngoymafi kom dungun.','¿Todavía sabes tu idioma? Fütra Ngoymatulfe hace olvidar todas las palabras.','Do you still know your language? Fütra Ngoymatulfe makes every word forgotten.'),
     N('La muralla te pregunta todo lo que aprendiste en el camino: '+qs.length+' preguntas. Si las respondes todas, se derrumba.','The wall asks you everything you learned on the road: '+qs.length+' questions. Answer them all and it will fall.')];
   if(S.hm)intro.push(N('Eres weichafe: cada respuesta equivocada te quitará un piwke, y desde ahora la niebla no te dejará recuperarte ni volver atrás antes de la pelea.','You are a weichafe: every wrong answer will take one piwke, and from now on the fog will not let you recover or turn back before the fight.'));
   say(intro,()=>{if(S.hm){S.flags.ngw_lock=1;ngwLockStairs();persist()}ask(0)});
@@ -11271,7 +11271,7 @@ kpTile('kp_lof',10,12,'y');   // Dec 18 (Brandon): was 8,14, under the tree line
 kpTile('kp_lof',26,6,'y');kpTile('kp_lof',32,1,',');
 MAPS.kp_ngoyman=KPR('ngoyman',{name:'Ngoyman mapu',g:{es:'La tierra del olvido, hoy: la niebla vuelve',en:'The land of forgetting, today: the fog is back'},
   edges:{right:{to:'kp_rupu',x:1,y:6},left:{to:'kp_glafken',x:30,y:7}},
-  signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Ti Fütra Ngoymatulfe ñi wülngiñ».','La piedra tallada del umbral sigue aquí, pero alguien rayó encima, con letras torcidas: «...mu ...chi ...yu...».','The carved stone of the threshold is still here, but someone has scratched over it in crooked letters: «...mu ...chi ...yu...».')]},
+  signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Fütra Ngoymatulfe ñi wülngiñ».','La piedra tallada del umbral sigue aquí, pero alguien rayó encima, con letras torcidas: «...mu ...chi ...yu...».','The carved stone of the threshold is still here, but someone has scratched over it in crooked letters: «...mu ...chi ...yu...».')]},
   ents:[{kind:'enemy',x:12,y:3,party:['kp_am']},{kind:'enemy',x:5,y:9,party:['kp_am','kp_am']}]});
 MAPS.kp_glafken=KPR('g_lafken',{name:'Ngoyman lafken',g:{es:'La costa robada, en ruinas',en:'The stolen coast, in ruins'},
   edges:{right:{to:'kp_ngoyman',x:1,y:6},left:{to:'kp_wulngin',x:16,y:7}},
@@ -11304,7 +11304,7 @@ KPD(5,{edges:{left:{to:'kp_fd4',x:20,y:9}},stairs:{to:'kp_heart',x:8,y:10},chest
   signs:{'8,5':[N('Cinco braseros fríos y una piedra en blanco. Desde abajo, el zumbido ya es una voz: repite terminaciones sueltas, sin raíz. «-mu... -chi... -ayu...»','Five cold braziers and a blank stone. From below, the hum is already a voice: it repeats loose endings, with no root. "-mu... -chi... -ayu..."')]},
   ents:[{kind:'enemy',x:5,y:3,party:['kp_am','kp_am','kp_am']},{kind:'enemy',x:13,y:3,party:['kp_toro','kp_mewlen']},{kind:'enemy',x:12,y:8,party:['kp_mewlen','kp_am','kp_am']}]});
 kpTile('kp_fd5',15,8,'w');
-MAPS.kp_heart=KPR('g_ngoyman',{name:'Ti Fütra Ngoymatulfe ñi ruka',g:{es:'Donde peleaste con el gran olvido: en ruinas',en:'Where you fought the great forgetting: in ruins'},ruin:1,song:'ngoy',
+MAPS.kp_heart=KPR('g_ngoyman',{name:'Fütra Ngoymatulfe ñi ruka',g:{es:'Donde peleaste con el gran olvido: en ruinas',en:'Where you fought the great forgetting: in ruins'},ruin:1,song:'ngoy',
   stairs:{to:'kp_fd5',x:20,y:8},ents:[]});
 {const r=MAPS.kp_heart.rows.map(x=>x.split(''));
   for(let x=3;x<15;x++)r[9][x]=(x===5||x===8||x===12)?'_':'#';   // the wall of words, fallen: rubble with gaps
@@ -11331,7 +11331,7 @@ function kyKomCheck(){const F=S.flags;if(F.ky_kom||!(F.ky_q_sheep&&F.ky_q_foye&&
 function kyOpening(){
   $('title').style.display='none';mode='map';S.wtime=Math.round(.15*43200);
   loadMap('kp_rupu',26,6,true);P.dir='left';playSong('coast');const n=nm();S.save={map:'kp_lof',x:16,y:9};persist();   // Dec 18 playtest: saved at once, so Continuar never lands on Kewün's map
-  say([N('Pasó un tiempo desde que cayó Ti Fütra Ngoymatulfe. Caminas '+kySolo()+' por el camino del mar.','Some time has passed since Ti Fütra Ngoymatulfe fell. You walk alone along the sea road.'),
+  say([N('Pasó un tiempo desde que cayó Fütra Ngoymatulfe. Caminas '+kySolo()+' por el camino del mar.','Some time has passed since Fütra Ngoymatulfe fell. You walk alone along the sea road.'),
     N('Anoche volviste a soñar con él. Y esta mañana faltan más palabras: las sabías, las usaste contra él... y ya no están.','Last night you dreamed of him again. And this morning more words are missing: you knew them, you used them against him... and they are gone.'),
     L('Kuku','Küpange, '+n+'!','¡Ven, '+n+'!','Come here, '+n+'!'),
     N('Es la voz de tu kuku, desde el lof (al este).','It is your kuku\'s voice, from the lof (to the east).')]);
@@ -11377,7 +11377,7 @@ const KY_FILM_SUBS={'intro.mp4':[
  [16.05,19.35,'Debo vencerlo...','I must defeat him...'],
  [34.0,36.0,'¡Tú!','You!'],
  [38.5,45.1,'Despiertas. Otra vez.','You wake. Again.'],
- [46.15,53.0,'El olvido avanza. Ti Fütra Ngoymatulfe cayó, pero el kimün y las palabras siguen desapareciendo.','Forgetting advances. Ti Fütra Ngoymatulfe fell, but kimün and words keep disappearing.'],
+ [46.15,53.0,'El olvido avanza. Fütra Ngoymatulfe cayó, pero el kimün y las palabras siguen desapareciendo.','Forgetting advances. Fütra Ngoymatulfe fell, but kimün and words keep disappearing.'],
  [53.15,61.2,'Nadie la ve. Pero quien conoció al Ngoymatulfe la reconoce: una fuerza maligna desconocida que roba kimün y nemül.','No one sees it. But whoever knew the Ngoymatulfe recognizes it: an unknown evil force that steals kimün and nemül.'],
  [61.35,70.4,'A este paso, el mapudungun solo existirá en el pasado. Ya hay quienes solo pueden buscarlo en lo escrito y lo contado de antes.','At this rate, Mapudungun will only exist in the past. Some can already seek it only in what was written and told long ago.'],
  [70.55,76.0,'Esta vez no puedes solo.','This time you cannot do it alone.'],
@@ -12443,7 +12443,7 @@ function screenTour(done){const touch=matchMedia('(hover:none),(pointer:coarse)'
    ============================================================ */
 const KQ_WALLS=[
  {map:'kp_heart',x:8,y:9,
-  t:L('Wirin kura','Ñamlu dungu mew wefi Ti Fütra Ngoymatulfe.','Una piedra tallada, más vieja que la sala, medio tapada por el derrumbe: «De las palabras perdidas nació el gran olvido».','A carved stone, older than the hall, half buried by the rubble: "From the lost words the great forgetting was born".'),
+  t:L('Wirin kura','Ñamlu dungu mew wefi Fütra Ngoymatulfe.','Una piedra tallada, más vieja que la sala, medio tapada por el derrumbe: «De las palabras perdidas nació el gran olvido».','A carved stone, older than the hall, half buried by the rubble: "From the lost words the great forgetting was born".'),
   l:[N('Los dibujos están gastados, pero se leen: una familia que se va a la ciudad, una escuela, una boca tapada con una mano. Debajo, una niebla que sube de todas esas bocas y se junta en una sola figura con cuernos.','The carvings are worn, but they can be read: a family leaving for the city, a school, a mouth covered by a hand. Beneath, a fog rising from all those mouths and gathering into one horned figure.'),
     N('Alguien talló esto mucho antes de que tú llegaras aquí. Ya sabían lo que era: no un animal, no un espíritu de un lugar. El olvido mismo, juntado hasta tener cuerpo. Está hecho de las palabras que se llevó; por eso, cuando se rompe, las palabras vuelven.','Someone carved this long before you came here. They already knew what it was: not an animal, not the spirit of a place. Forgetting itself, gathered until it had a body. It is made of the words it took; that is why, when it breaks, the words come back.'),
     N('Al pie de la piedra, una última línea, más honda que las otras: «Solo se lleva lo que se supo. Lo que nunca se aprendió no lo puede tocar». Y una escalera de hojas que baja hacia abajo del dibujo.','At the foot of the stone, one last line, cut deeper than the others: "It only takes what was known. What was never learned it cannot touch." And a ladder of pages going down below the picture.')]},
@@ -17249,7 +17249,7 @@ kmAdd('kf_m1',Object.assign({},kmBase,{name:'Metro · andén',g:{es:'El metro, e
       pre:[N('Al final del andén, donde empieza el túnel, algo flota un palmo sobre los rieles. Una capucha, dos cuernos, una capa hecha jirones, y en el pecho unas grietas rojas, como una herida que no se ha cerrado. Se aprieta la herida con las manos.','At the end of the platform, where the tunnel begins, something floats a hand\'s breadth above the rails. A hood, two horns, a cloak in rags, and across its chest red cracks, like a wound that has not closed. It is pressing on the wound with its hands.'),
         N('Ya lo viste una vez: por una grieta en el aire, sobre la isla, al final de todo. Flotaba sobre estas mismas torres.','You have seen it once before: through a tear in the air over the island, at the end of everything. It was floating over these same towers.'),
         L('Kuku','Fey ta Ngoymatulfe ürke, fey ta chi tati.','Así que ese es Ngoymatulfe. Es ese mismo.','So that is Ngoymatulfe. That is the one.'),
-        N('Es el mismo que derrotaste en Ngoyman mapu, el que allá llamaban Ti Fütra Ngoymatulfe. No murió esa vez: retrocedió, herido, y los juramentos lo siguieron alimentando. La herida del pecho es la tuya.','It is the same one you defeated at Ngoyman mapu, the one they called Ti Fütra Ngoymatulfe there. It did not die that time: it drew back, wounded, and the oaths kept feeding it. The wound in its chest is the one you gave it.'),
+        N('Es el mismo que derrotaste en Ngoyman mapu, el que allá llamaban Fütra Ngoymatulfe. No murió esa vez: retrocedió, herido, y los juramentos lo siguieron alimentando. La herida del pecho es la tuya.','It is the same one you defeated at Ngoyman mapu, the one they called Fütra Ngoymatulfe there. It did not die that time: it drew back, wounded, and the oaths kept feeding it. The wound in its chest is the one you gave it.'),
         {...N('Se da vuelta, despacio, como esa vez. Y abre los ojos.','It turns, slowly, as it did that time. And it opens its eyes.'),fx:()=>knEyes()},
         L('Ngoymatulfe','Ngoymayaymi.','Vas a olvidar.','You will forget.'),
         L(S&&S.name||'','Ngoymalayan!','¡No voy a olvidar!','I will not forget!')],

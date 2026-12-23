@@ -91,3 +91,5 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 - `tools/nam_tem_sheets.py`: Brandon's 25 painted sheets (Gemini, Dec 23, `art/nam/sheets/tem/`) take the place of all of that. Run it after `nam_tem.py`, and again after `nam_foes.py n8`. Only Rayenka and Doña Wangülen are still recoloured neighbours. `NMTEMB` holds the two battle places and the dinner (`TMDIN`).
 - `docs/Nampulkafe_Puel_mapu_Gemini.docx`: 22 prompts for this chapter, reference pictures in the zip.
 - Seven walking sheets without faces (`H3` in `tools/nam_people.py`, `p_h_*.png`): Manke, Aukan, Ailén, a student, two neighbours, the Biotrén driver. Portraits for everyone with a sheet: end of `src/namvec.js`.
+
+The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `python3 tools/nam_fu.py && python3 tools/nam_fu_sheets.py`. Run the second script again after `tools/nam_foes.py n9`. Still missing: `fu_things1`, `fu_things2`, `fu_things3` (the furniture is rendered until then).

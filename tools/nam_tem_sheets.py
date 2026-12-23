@@ -4,16 +4,19 @@
   -> src/namtemdata.js  floors, walls, things, doors, the tower, the walkers, the people (with and without the device), three breakings, two battle
                         places and the picture of the ending
 Usage: python3 tools/nam_tem.py && python3 tools/nam_tem_sheets.py"""
-import os,json,base64,numpy as np,cv2
+import os,re,json,base64,numpy as np,cv2
 import nam_sheets as NS
 import nam_people as NP
 import nam_tem as NT
 R=NS.R;S=NS.S+'tem/';uri=NS.uri;old=NS.key
+PAINTED=re.compile('/(tem|fut)/');GLOW=re.compile('/(n8nut2|def_n8nut|n9kno2?|def_n9kno|def_n9mrk|n9ask)[.]')   # golden light painted over the magenta
 def key(p):
-    if '/tem/' not in p or 'n8nut2' in p or 'def_n8nut' in p:
-        c,k=old(p.replace('/tem/','/tem/'));
-        if '/tem/' in p:   # golden light over the magenta came out pink
-            o=c;q=(o[...,0]>o[...,1]+25)&(o[...,2]>o[...,1]-18)&(o[...,0]>110)&(o[...,0]>o[...,2]+20);o[...,1]=np.where(q,np.maximum(o[...,1],o[...,0]*.76),o[...,1]);o[...,2]=np.where(q,o[...,0]*.42,o[...,2])
+    if not PAINTED.search(p) or GLOW.search(p):
+        c,k=old(p)
+        if PAINTED.search(p):   # it came out pink: gold again
+            o=c;q=(o[...,0]>o[...,1]+25)&(o[...,2]>o[...,1]-18)&(o[...,0]>110)&(o[...,0]>o[...,2]+20);
+            if 'def_n9mrk' in p:q[:o.shape[0]//2]=0;q[:,:o.shape[1]//2]=0   # only the lamp: its beak is red
+            o[...,1]=np.where(q,np.maximum(o[...,1],o[...,0]*.76),o[...,1]);o[...,2]=np.where(q,o[...,0]*.42,o[...,2])
         return c,k
     a=cv2.imread(p)[...,::-1].astype(np.float32);r,g,b=a[...,0],a[...,1],a[...,2];m=np.minimum(r,b)-g;mxx=np.maximum(r,b)
     bg=((m/np.maximum(mxx,1)>.66)&(mxx>84))|(m>150);bg=cv2.morphologyEx(bg.astype(np.uint8),cv2.MORPH_OPEN,np.ones((2,2)))>0   # plum and burgundy cloth stay: they are never this pure
@@ -40,20 +43,19 @@ def jpg(p,w,h,q):
 def tex(a,x0,y0,x1,y1):q=cv2.resize(a[y0:y1,x0:x1],(96,96),interpolation=cv2.INTER_AREA)[...,::-1].astype(np.float32);b=cv2.GaussianBlur(q,(0,0),1.1);return NT.quant(np.clip(q+(q-b)*.5,0,255),40)
 def lights(f):   # the messages going by, far below the grating
     f=f.copy();c=f[...,:3].astype(np.float32);d=np.clip((62-c.mean(2))/40,0,1)[...,None];n=NT.noise(96,16)[...,None];c=c+d*(np.float32((10,120,170))*np.clip(n-.45,0,1)*1.9+np.float32((230,80,50))*np.clip(.4-n,0,1)*1.5+np.float32((10,12,30)));f[...,:3]=np.clip(c*np.float32((.96,1,1.08)),0,255);return f
-def main():
-    p=R+'/src/namfoe.js';s=open(p,encoding='utf-8').read();i=s.index('NMFOE=')+6;dec=json.JSONDecoder();J,_=dec.raw_decode(s[i:]);j=s.index('NMFOE2=')+7;K,e2=dec.raw_decode(s[j:]);tail=s[j+e2:];DEF={};show=[]
+def battle(J,K,BS,FLY,S,DM,DEF,show):
     for t,bs in BS.items():
         cl=NS.cells(S+t+'.png',2,2);inf=[]
         if t=='n8nut':cl=[cool(c,m,.8) for c,m in cl]
         for c,m in cl:st,cen=NS.body(m);inf.append((cen[0],cen[1] if t in FLY else st[1]+st[3],st))
         b=[NS.box(m) for _,m in cl];k1=(bs-2)/inf[0][2][3];ax=[int(round(q[0])) for q in inf];ay=[int(round(q[1])) for q in inf]
-        if t[:5]=='n8nut':ax=[(q[2][0]+q[2][2]//2) if f<3 else int(q[0]) for f,q in enumerate(inf)];ax=[int(np.median([x for x in np.where(cl[f][1][ay[f]-30:ay[f]-4].any(0))[0]])) for f in range(4)]   # the hem of the coat stays put
-        if t=='n8spi':ay=[q[3] for q in b]
+        if t[:5] in('n8nut','n9kno'):ax=[(q[2][0]+q[2][2]//2) if f<3 else int(q[0]) for f,q in enumerate(inf)];ax=[int(np.median([x for x in np.where(cl[f][1][ay[f]-30:ay[f]-4].any(0))[0]])) for f in range(4)]   # the hem of the coat stays put
+        if t in('n8spi','n9pst','n9cnt','n9mrk'):ay=[q[3] for q in b]
         hw=max(max(ax[f]-b[f][0],b[f][2]-ax[f]) for f in(0,1,2));U=max(ay[f]-b[f][1] for f in(0,1,2));D=max(b[f][3]-ay[f] for f in(0,1,2))
         fr=[NS.crop(*cl[f],ax[f]-hw,ay[f]-U,ax[f]+hw,ay[f]+D) for f in(0,1,2)];h4=max(ax[3]-b[3][0],b[3][2]-ax[3]);fr.append(NS.crop(*cl[3],ax[3]-h4,ay[3]-max(U,ay[3]-b[3][1]),ax[3]+h4,ay[3]+max(D,b[3][3]-ay[3])))
         o1=[NS.small(c,m,k1) for c,m in fr];o2=[NS.small(c,m,2*k1) for c,m in fr];J['en'][t]=uri(o1[0]);J['idl'][t]=[uri(x) for x in o1];K['en'][t]=uri(o2[0]);K['idl'][t]=[uri(x) for x in o2]
         c,m=NS.crop(*cl[0],*b[0]);J['mp'][t]=uri(NS.small(c,m,82/m.shape[0]));H,W=o1[0].shape[:2];J['sz'][t]={'cw':W+6,'ch':H+4,'bw':W,'bh':H};show.append(o2);print(t,W,H,o1[3].shape[1::-1])
-        d={'n8dgl':'def_n8dgl','n8all':'def_n8all','n8nut2':'def_n8nut'}.get(t)
+        d=DM.get(t)
         if d:
             dl=NS.cells(S+d+'.png',2,2);db=[NS.box(m) for _,m in dl];s0,c0=NS.body(dl[0][1]);kd=(bs-2)/s0[3];cw=dl[0][1].shape[1]/2;ch=dl[0][1].shape[0]/2;out=[];CW=W+6;base=3+H
             for f in range(4):
@@ -61,8 +63,11 @@ def main():
                 if f==3:dx=CW/2-a1.shape[1]/2;dy=base-a1.shape[0]
                 out.append([uri(a1.copy()),round(CW-(dx+a1.shape[1])),round(dy),uri(a2.copy())])
             DEF[t]=out
-            if t=='n8nut2':DEF['n8nut']=out
+            if t in('n8nut2','n9kno2'):DEF[t[:-1]]=out
             show.append([NS.small(*NS.crop(*dl[f],*db[f]),2*kd) for f in range(4)])
+def main():
+    p=R+'/src/namfoe.js';s=open(p,encoding='utf-8').read();i=s.index('NMFOE=')+6;dec=json.JSONDecoder();J,_=dec.raw_decode(s[i:]);j=s.index('NMFOE2=')+7;K,e2=dec.raw_decode(s[j:]);tail=s[j+e2:];DEF={};show=[]
+    battle(J,K,BS,FLY,S,{'n8dgl':'def_n8dgl','n8all':'def_n8all','n8nut2':'def_n8nut'},DEF,show)
     open(p,'w',encoding='utf-8').write(s[:i]+json.dumps(J)+',NMFOE2='+json.dumps(K)+tail)
     q=R+'/src/namtemdata.js';s=open(q,encoding='utf-8').read();i=s.index('Q=')+2;Q,e=dec.raw_decode(s[i:])
     for g,f in((G1,'tm_things1'),(G2,'tm_things2')):

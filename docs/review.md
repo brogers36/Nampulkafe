@@ -497,3 +497,16 @@ Ruling: the answer to «Chem küdaw nieymi?» is **kintuwakaken** (not kintuwaka
 | ngillafiñ tüfachi kofke... | I bought this bread | glosses only: now past |
 | ellkafiñ, ellkaülün, ellkalan (cave door) | I hid it, I hid songs, I did not hide | glosses only: now past |
 
+
+## The painted things, and the errand of the cook in Pire lof (Dec 23)
+
+Things you touch say their own name. The cook asks for five of them by name only, with no translation. All drafts by Claude; ⚑ least sure.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Ngülliw küpalelen! (ko, mamüll, lawen, metawe) | bring me the pine nuts (water, firewood, medicine, jug) | ⚑ küpalelen; object before the verb |
+| Küpalaeyu! | I will bring it to you | as in Kuyfi |
+| Ngülliw · Ko · Mamüll · Lawen · Metawe · Challa · Poñü · Maki · Kura · Wangku | pine nuts, water, firewood, herbs, jug, pot, potatoes, maqui, stone, stool or bench | |
+| Külko · Pontro · Ngefün | basket, blanket, hazelnuts | ⚑ spelling |
+| Pewen | said of a cone of the pewen | ⚑ is there a word for the cone itself? |
+| Ngulu püle: lafken. Puel püle: winkul. | to the west, the sea; to the east, the hills | signpost |

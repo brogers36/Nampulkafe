@@ -1,0 +1,10 @@
+const {chromium}=require('playwright'),fs=require('fs');
+const G={k:'/home/claude/brogers36/kewun-ni-newen/master/index.html',y:'/home/claude/brogers36/kuyfi-mapu/master/index.html',n:'/home/claude/Nampulkafe/master/index.html'};
+exports.open=async g=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+ const p=await b.newPage({viewport:{width:1600,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message.slice(0,200)));
+ await p.clock.install({time:new Date('2026-12-23T15:00:00')});await p.goto('file://'+G[g]);
+ const H={b,p,errs};H.run=async(s)=>{for(let i=0;i<s*5;i++){await p.clock.runFor(200);await new Promise(r=>setTimeout(r,40))}};
+ await H.run(5);
+ H.grab=()=>p.evaluate(()=>LO.toDataURL('image/jpeg',.95).slice(23)).then(s=>Buffer.from(s,'base64'));
+ H.still=async n=>fs.writeFileSync('/home/claude/film/'+n+'.jpg',await H.grab());
+ return H};

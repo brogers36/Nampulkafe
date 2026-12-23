@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='7cb489b-202612231413';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='1093be2-202612231458';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -24848,7 +24848,7 @@ function tkChair(i){const F=S.flags,en=S.gloss==='en',at=TKP.findIndex(q=>q.c===
     if(![0,1,2,4,5].every(k=>F['tk_c'+k]))return;const ok=TKP.filter((q,k)=>F['tk_c'+q.c]===k+1).length;if(ok===5)return tkSolved();F.tk_try=(F.tk_try||0)+1;persist();
     const bad=TKP.find((q,k)=>F['tk_c'+q.c]!==k+1);say([N('Las tazas tiemblan un poco. '+ok+' de las cinco sillas '+(ok===1?'está':'están')+' bien; alguien está en el lugar de otro.','The cups tremble a little. '+ok+' of the five chairs '+(ok===1?'is':'are')+' right; somebody is in somebody else\'s place.')].concat(F.tk_try>1?[N('Te vuelve la imagen de '+bad.n+'. '+bad.c1[0],'You see '+bad.en+' again. '+bad.c1[1])]:[]))},true)}
 function tkSolved(){const F=S.flags;F.tk_mesa=1;persist();sfx('lvl');say([N('Las sillas se corren solas, un poco, todas a la vez, como cuando se sienta una familia.','The chairs move by themselves, just a little, all at once, the way they do when a family sits down.'),
-  L('Küyenray','May. Kayngefuiñ.','Sí. Éramos seis.','Yes. There were six of us.'),
+  L('Küyenray','May. Kayungefuiñ.','Sí. Éramos seis.','Yes. There were six of us.'),
   N('Küyenray deja la cuchara. «Antes la tierra llegaba hasta el otro lado del lago», dice. «Un invierno pusieron un cerco, con papeles de un juzgado que no conocíamos. Allá quedó la casa de mi mamá, y el eltun con los de antes.»','Küyenray puts down the spoon. "The land used to reach the far side of the lake," she says. "One winter they put up a fence, with papers from a court we had never heard of. My mother\'s house was left over there, and the eltun with those who came before."'),
   N('«Kolüñir se sentaba en la orilla todos los domingos, a mirar. Toda la vida. Cuando él murió, vi a Segundo sentado en el mismo tronco, con dieciséis años, mirando lo mismo.»','"Kolüñir sat on the shore every Sunday, looking. All his life. When he died, I saw Segundo sitting on the same log, sixteen years old, looking at the same thing."'),
   N('«Y pensé: a ellos no. Que no se les vaya la vida en eso. Si no se acuerdan, no les va a doler. Y lo dije.»','"And I thought: not them. Let them not spend their lives on that. If they do not remember, it will not hurt them. And I said it."'),

@@ -14,7 +14,7 @@ def house(b):return pre('house%d'%b,HOUSE,b,(262,352,536,302))
 def s_open(t,u):
     f=cam(lag(),.5,.40,1.02+.012*u);f=grade(f,(.72,.78,.95));stars(f,t,150,.8,.40);person(f,'back',W*.5,H*.86,300,(.50,.56,.80),t=t,rim=(1,(60,70,90)));f=vig(f,.8)
     if u>3:
-        op=sm((u-3)/1.6)*sm((11.6-u)/1.2);s=text([('Carmen ñi kintumekefiel ñi poyen','SemiBold',112,IV,2),('Kewün Newen  ·  Kuyfi Mapu  ·  Ñampulkafe','Regular',50,(222,206,170),2)],gap=1.2);over(f,s,0,H*.30-s.shape[0]/2,op)
+        op=sm((u-3)/1.6)*sm((11.6-u)/1.2);s=text([('Carmen ñi kintumekefiel ñi ayün','SemiBold',112,IV,2),('Kewün Newen  ·  Kuyfi Mapu  ·  Ñampulkafe','Regular',50,(222,206,170),2)],gap=1.2);over(f,s,0,H*.30-s.shape[0]/2,op)
     k=sm(u/2.5);return cv2.convertScaleAbs(f,alpha=k)
 def s_c1(t,u):
     f=cam(pre('ev',KY+'bg_ed_lof_evening.png'),.5+.012*u,.45,1.10+.01*u);f=embers(f,t,40,.55,.8);f=vig(grade(f,(.78,.74,.80)),.7);return card(f,t,12.5,16.6,'I','Kewün Newen')
@@ -164,7 +164,7 @@ def s_end(t,u):
         o=f.copy();cv2.line(o,(int(x1),int(y1)),(int(x2),int(y2)),(255,236,206),2,cv2.LINE_AA);a=.7*sm((u-5.6)/1.4);f=cv2.addWeighted(o,a,f,1-a,0)
     bigstar(f,x1,y1,17+2*math.sin(t*2),sm(u/1.5),(214,236,255));bigstar(f,x2,y2,17+2*math.sin(t*2+1),sm(u/1.5),(255,232,206))
     if u>4.6:
-        s=text([('Carmen ñi kintumekefiel ñi poyen','SemiBold',104,IV,2),('Kewün Newen  ·  Kuyfi Mapu  ·  Ñampulkafe','Regular',48,(222,206,170),2)],gap=1.22);over(f,s,0,H*.50-s.shape[0]/2+10,sm((u-4.6)/1.6))
+        s=text([('Carmen ñi kintumekefiel ñi ayün','SemiBold',104,IV,2),('Kewün Newen  ·  Kuyfi Mapu  ·  Ñampulkafe','Regular',48,(222,206,170),2)],gap=1.22);over(f,s,0,H*.50-s.shape[0]/2+10,sm((u-4.6)/1.6))
     f=vig(f,.6);return cv2.convertScaleAbs(f,alpha=sm((14-u)/3.0))
 SH=[(0,s_open,0),(12,s_c1,1.2),(16.6,s_k1,1.0),(28,s_close1,1.2),(44,s_k2,.9),(52,s_wait1,1.2),(60,s_t1,1.0),(68.2,s_y1,1.0),(76,s_close2,1.0),(92,s_side2,1.0),(98.5,s_y2,.8),(103.6,s_fly,.8),(114.4,s_ice,1.2),(122,s_yes,.7),(128,s_season,1.2),(148,s_t2,1.2),(156,s_n1,1.2),(164.2,s_close3,1.0),(180,s_three,.5),(189,s_n5,1.4),(200,s_two1,1.0),(216,s_may,.25),(220,s_two2,.8),(228,s_sky,1.4),(240,s_n6,1.2),(256,s_n7,1.4),(266,s_end,2.2)]
 END=280

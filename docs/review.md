@@ -404,6 +404,7 @@ Grammar taught: -rke- as discovery ("it turns out"), against the plain form for 
 | pen, allkün, kimün, ngoyman | I saw it, heard it, know it, forgot it | |
 | Tañi ñuke kimeli. | my mum taught | from the first half |
 
+<<<<<<< HEAD
 ## Tukulpalayay, second half: Viña over the water (Dec 23)
 
 Names (Pichi Suyai, Rayimilla, Lafkenray, Nawelpan, Marilaf, Pangilef, Rayenko, Lafkenpan) and all lines are Claude's drafts. ⚑ least sure.
@@ -441,3 +442,16 @@ Grammar taught: who taught whom, -enew / -eymew / -eyew against -fiñ, with kime
 | 'Iorana | hello, goodbye (Rapa Nui) | as in the tributes |
 
 Fact used: a moai stands outside the Museo Fonck in Viña del Mar, and Rapa Nui has asked for its return (CNN Chile, 16 Aug 2018; La Tercera). The empty plinth is the game's invention, and the game says so.
+=======
+### Ülkantulayay 2, the task names with -ke- (Dec 23, Brandon)
+
+Ruling: the answer to «Chem küdaw nieymi?» is **kintuwakaken** (not kintuwakan), because an unmarked action verb is past. This replaces the six bare forms above.
+
+| Form | Gloss | Note |
+|---|---|---|
+| ngillakofkeken, kintuwakaken, katrükachuken, kintumamüllken, nentupoñüken, dewmamakuñken | I buy bread, I look for cows... | **B** (kintuwakaken); ⚑ the other five follow the same pattern |
+| Ngillakofkeken, ülkantuken. (and the other five) | I buy bread, I sing. | the song now has -ke- in both verbs (your Kuyfi ruling on ülkantuken) |
+| Wiya kintuwakan. (and the other five) | Yesterday I looked for cows. | ⚑ lesson 5 is now the contrast: once and done, no -ke- |
+| ngillafiñ tüfachi kofke... | I bought this bread | glosses only: now past |
+| ellkafiñ, ellkaülün, ellkalan (cave door) | I hid it, I hid songs, I did not hide | glosses only: now past |
+>>>>>>> origin/main

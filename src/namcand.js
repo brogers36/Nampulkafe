@@ -117,11 +117,11 @@ function clAfter(){const F=S.flags;F.cl_met=1;F.cl_note=1;persist();for(let i=0;
 {const _dm=drawMainMarks;drawMainMarks=function(c,cx,cy){const r=_dm.apply(this,arguments);if(CLS.length){for(const q of CLS){q.t++;if(q.t<0)continue;const k=q.t/70,X=q.x-cx+Math.sin(q.t/9+q.x)*4,Y=q.y-cy+VY-k*46;c.globalAlpha=Math.max(0,1-k);clStar(c,X,Y,3.4,'#fff8d8','#ffc840');c.globalAlpha=1}for(let i=CLS.length-1;i>=0;i--)if(CLS[i].t>70)CLS.splice(i,1)}return r}}
 /* he turns round, flexes and winks: the big figure over the scene */
 function clWink(cb){clHold();CLW.t=0;CLW.t0=performance.now();CLW.cb=cb;sfx('cast')}
-{const _ov=typeof OVW==='function'?OVW:null;OVW=function(c){if(_ov)_ov.apply(this,arguments);if(CLW.t<0)return;OV=[];const u=CLW.t,t=CLW.t=Math.max(u,(performance.now()-CLW.t0)/16.67),at=k=>u<k&&t>=k,IN=16,OUT=172,k=Math.min(1,t/IN),q=t>OUT?Math.max(0,1-(t-OUT)/14):1,e=1-Math.pow(1-k,3);
+{const _ov=typeof OVW==='function'?OVW:null;OVW=function(c){if(_ov)_ov.apply(this,arguments);if(CLW.t<0)return;OV=[];const u=CLW.t,t=CLW.t=Math.max(u,(performance.now()-CLW.t0)/16.67),at=k=>u<k&&t>=k,IN=16,OUT=236,k=Math.min(1,t/IN),q=t>OUT?Math.max(0,1-(t-OUT)/14):1,e=1-Math.pow(1-k,3);
   c.save();c.globalAlpha=q;const g=c.createRadialGradient(LW/2,LH*.45,10,LW/2,LH*.45,LW*.62);g.addColorStop(0,'#3a78c8');g.addColorStop(1,'#101a44');c.fillStyle=g;c.fillRect(0,0,LW,LH);
   c.translate(LW/2,LH*.45);for(let i=0;i<18;i++){c.rotate(Math.PI/9);c.fillStyle='rgba(150,205,255,'+(i%2?.16:.07)+')';c.save();c.rotate(t/160);c.beginPath();c.moveTo(0,0);c.lineTo(LW*.8,-22);c.lineTo(LW*.8,22);c.fill();c.restore()}c.setTransform(c.getTransform());c.restore();
-  c.save();c.globalAlpha=q;const pump=t>26&&t<74?Math.abs(Math.sin((t-26)/7.7)):0,wk=t>84&&t<146,im=CLI[wk?'wink':pump>.5?'big2':'big'].im,w=248*.74,h=291*.74*(1+pump*.035),X=LW/2-w*(1+pump*.05)/2,Y=LH+6-h+(1-e)*LH;const sm=c.imageSmoothingEnabled;c.imageSmoothingEnabled=false;if(im.complete)c.drawImage(im,X,Y,w*(1+pump*.05),h);c.imageSmoothingEnabled=sm;
-  if(at(30)||at(54))sfx('ok');if(at(86))sfx('lvl');if(wk){const s=(t-84)/62,z=Math.sin(Math.min(1,s*1.4)*Math.PI);clStar(c,X+w*.6,Y+h*.27-s*8,2+13*z,'#ffffff','#8fd0ff');clStar(c,X+w*.68,Y+h*.2-s*12,1+5*z,'#ffffff','#ffe080')}
+  c.save();c.globalAlpha=q;const pump=t>26&&t<74?Math.abs(Math.sin((t-26)/7.7)):0,wk=t>84&&t<212,im=CLI[wk?'wink':pump>.5?'big2':'big'].im,w=248*.74,h=291*.74*(1+pump*.035),X=LW/2-w*(1+pump*.05)/2,Y=LH+6-h+(1-e)*LH;const sm=c.imageSmoothingEnabled;c.imageSmoothingEnabled=false;if(im.complete)c.drawImage(im,X,Y,w*(1+pump*.05),h);c.imageSmoothingEnabled=sm;
+  if(at(30)||at(54))sfx('ok');if(at(86))sfx('lvl');if(wk){const s=(t-84)/128,z=Math.sin(Math.min(1,s*1.25)*Math.PI);clStar(c,X+w*.6,Y+h*.27-s*8,2+13*z,'#ffffff','#8fd0ff');clStar(c,X+w*.68,Y+h*.2-s*12,1+5*z,'#ffffff','#ffe080')}
   c.restore();if(t>OUT+14){CLW.t=-1;const f=CLW.cb;CLW.cb=null;if(f)f()}}}
 
 /* ---------- reading it to a machi or a lonko ---------- */

@@ -163,6 +163,8 @@ def s_end(t,u):
     if u>5.6:
         o=f.copy();cv2.line(o,(int(x1),int(y1)),(int(x2),int(y2)),(255,236,206),2,cv2.LINE_AA);a=.7*sm((u-5.6)/1.4);f=cv2.addWeighted(o,a,f,1-a,0)
     bigstar(f,x1,y1,17+2*math.sin(t*2),sm(u/1.5),(214,236,255));bigstar(f,x2,y2,17+2*math.sin(t*2+1),sm(u/1.5),(255,232,206))
+    if u>7:
+        c=text([('Piano: Salamander Grand, Alexander Holm (CC BY 3.0).  Violin and cello: tonejs-instruments (CC BY 3.0).','Regular',30,(168,176,196),0)]);over(f,c,0,H-BAR-c.shape[0]+4,sm((u-7)/1.2))
     if u>4.6:
         s=text([('Carmen ñi kintumekefiel ñi ayün','SemiBold',104,IV,2),('Kewün Newen  ·  Kuyfi Mapu  ·  Ñampulkafe','Regular',48,(222,206,170),2)],gap=1.22);over(f,s,0,H*.50-s.shape[0]/2+10,sm((u-4.6)/1.6))
     f=vig(f,.6);return cv2.convertScaleAbs(f,alpha=sm((14-u)/3.0))

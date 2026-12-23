@@ -19,7 +19,7 @@ Object.assign(LOOKS,{tkkuy:{t:'F',elder:1,c:'#2c2a3a',C:'#1c1a28',r:'#7a4a6a',b:
   tkeli:{t:'F',c:'#2a5a5a',C:'#1c4040',r:'#d8c8a0'}});
 /* until their painted sheets arrive (docs/, Gemini prompts), painted people of the game stand in; the two old women are the grandmother's
    figure in other colours */
-let TKSUB={tkman:'nacho',tksuy:'childf',tkkol:'lonko3',tkseg:'seba',tkmch:'child',tkeli:'fisherw'},TKTINT={tkkuy:[.72,.95,1.0,.55],tkchu:[1.05,.72,.62,.35]};
+let TKSUB={tkman:'h_man',tksuy:'childf',tkkol:'lonko3',tkseg:'seba',tkmch:'child',tkeli:'fisherw'},TKTINT={tkkuy:[.72,.95,1.0,.55],tkchu:[1.05,.72,.62,.35]};
 {const _dc=drawChar,o=document.createElement('canvas');o.width=128;o.height=144;const q=o.getContext('2d',{willReadFrequently:true});
  drawChar=function(c,look,x,y,dir,fr){if(TKSUB[look])return _dc.call(this,c,TKSUB[look],x,y,dir,fr);const t=TKTINT[look];if(!t)return _dc.apply(this,arguments);
   const m=c.getTransform?c.getTransform():{a:1},k=Math.max(1,Math.min(6,Math.round(m.a))),w=64*k,h=72*k;if(o.width!==w){o.width=w;o.height=h}

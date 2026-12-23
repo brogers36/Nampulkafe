@@ -27,7 +27,7 @@ for(const k in NMPEO){NMPI[k]={};for(const d in NMPEO[k])NMPI[k][d]=NMPEO[k][d].
 let nmMood=k=>{const F=S.flags||{},h=(o,n)=>nmHas(o,n);if(k==='zoila'||k==='pamela'||k==='anselmo')return h('win',1)?3:k==='zoila'?1:0;if(k==='fucha')return F.nc_wait?3:1;if(k==='locutora')return F.nc_radio?3:0;if(k==='pewenray')return h('ulk',1)?3:1;return h('nut',1)?3:k==='nuke'?1:0};
 {const _dc=drawChar;drawChar=function(c,look,x,y,dir,fr){const Q=NMPI[look];if(!Q)return _dc.apply(this,arguments);let d=dir||'down',flip=d==='right';const a=[...arguments];
   const px=P&&CAM?P.fx*T-CAM.x:-99,py=P?P.fy*T-CAM.y+(typeof VY!=='undefined'?VY:0):-99,talk=active&&mode==='map'&&Math.abs(px-x)+Math.abs(py-y)<22,moving=DCMV==null?!!fr:DCMV;
-  let im;if(talk&&!moving){const m=nmMood(look);im=Q.em[m!==0&&frame%150<90?m:frame%60<34?0:m]}else im=(Q[flip?'left':d]||Q.down)[moving?(fr|0)%4:0];
+  let im;if(talk&&!moving){const m=nmMood(look);im=Q.em?Q.em[m!==0&&frame%150<90?m:frame%60<34?0:m]:Q.down[0]}else im=(Q[flip?'left':d]||Q.down)[moving?(fr|0)%4:0];
   if(!nmIok(im)){a[1]=NMPFB[look];return _dc.apply(this,a)}
   const w=im.naturalWidth/2,h=im.naturalHeight/2,X=Math.round((x+8-w/2)*2)/2,Y=y+16-h;ell(c,x+9,y+15,7,2.4,'rgba(0,10,20,.3)');const sm=c.imageSmoothingEnabled;c.imageSmoothingEnabled=c!==lx||HDK<2;
   if(flip&&!talk){c.save();c.translate(X+w,Y);c.scale(-1,1);c.drawImage(im,0,0,w,h);c.restore()}else c.drawImage(im,X,Y,w,h);c.imageSmoothingEnabled=sm}}

@@ -12,7 +12,7 @@
 const PUO=()=>NM_OATHS.find(O=>O.k==='ulk'),PUF=f=>!!(S&&S.flags&&S.flags[f]),puFin=()=>nmHas('ulk',2);
 Object.defineProperty(REGLV,'nm6',{enumerable:true,configurable:true,get:NWLV.get});SONGSET.nm6={battle:'nmBattle',boss:'nmOathU'};
 Object.assign(LOOKS,{pufer:{t:'F',elder:1,c:'#2a4a4a',C:'#1c3434',r:'#c86a3a',b:'#c86a3a',h:'#d8d4d8',H:'#b0acb0'},puauk:Object.assign({},LOOKS.walker),puail:Object.assign({},LOOKS.gatherer),punah:Object.assign({},LOOKS.child),putit:Object.assign({},LOOKS.seller)});
-Object.assign(TKSUB,{puauk:'nico',puail:'gatherer',punah:'child',putit:'anselmo'});TKTINT.pufer=[.62,1.0,.86,.45];
+Object.assign(TKSUB,{puauk:'h_auk',puail:'h_ail',punah:'child',putit:'anselmo'});TKTINT.pufer=[.62,1.0,.86,.45];
 /* the six tasks. f: the line; s: with something particular; k: -ke- */
 const PUT=[
  {f:'ngillakofken',v:'ngilla',n:'kofke',e:'kofken',k:'kofkeken',vg:['comprar','buy'],ng:['pan','bread'],g:['compro pan','I buy bread'],s:'ngillafiñ tüfachi kofke',sg:['compro este pan','I buy this bread'],h:['suelo comprar pan','I usually buy bread']},

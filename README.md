@@ -74,3 +74,4 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 
 - `src/nampue.js`: the house across the mountains (region `nm6`): the yard with its six tasks (`PUT`, `puDone`, `puEx`), cows you push (`puCow`), the house, two floors of the wind cave and the fight. The music `nmPue0` to `nmPue6` gains one voice per task (`puSong`).
 - `tools/nam_pue.py`: cave, things, walking frames -> `src/nampuedata.js`. Battle art: `python3 tools/nam_foes.py n7`. Models 130 to 134 and 140 to 153 of `tools/namfoes/foes.c`.
+- `docs/Nampulkafe_Puel_mapu_Gemini.docx`: 22 prompts for this chapter, reference pictures in the zip.

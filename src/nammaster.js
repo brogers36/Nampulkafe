@@ -7,7 +7,7 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
     Object.assign(MSET,{nmdog:s=>{s.flags.nm_dog=1},nmc1in:s=>{s.flags.nm_c1_in=1;s.flags.nm_c1_arr=1},
       nmc1lof:s=>{for(const f of ['nm_c1_lonko','nm_c1_pew','nm_c1_papay'])s.flags[f]=1},
       nmc1m1:s=>{s.flags.nm_c1_m1=1},nmc1m2:s=>{s.flags.nm_c1_m2=1;0},
-      nmc1boss:s=>{s.flags.nm_c1_boss=1;s.flags.nm_c1_rayen=1},nmc1done:s=>{s.flags.nm_c1_done=1;s.flags.nm_h_ulk_1=1;s.flags.nm_c1_kids=1;s.flags.nm_c1_weave=1},nw:s=>{s.flags.nm_dog=1;s.flags.nw_in=1;s.flags.nw_rift1=1},ncp:s=>{s.flags.nc_in=1;s.flags.nc_ans=1;s.flags.nc_zoi=1;s.flags.nc_pam=1;s.flags.nm_h_ulk_1=1},ncb:s=>{s.flags.nc_m1=1;s.flags.nc_m2=1},nce:s=>{s.flags.nc_boss=1},nk3:s=>{s.flags.nk_1=1;s.flags.nk_2=1;s.flags.nk_3=1;s.flags.nw_h1=1}});
+      nmc1boss:s=>{s.flags.nm_c1_boss=1;s.flags.nm_c1_rayen=1},nmc1done:s=>{s.flags.nm_c1_done=1;s.flags.nm_h_ulk_1=1;s.flags.nm_c1_kids=1;s.flags.nm_c1_weave=1},nw:s=>{s.flags.nm_dog=1;s.flags.nw_in=1;s.flags.nw_rift1=1},ncp:s=>{s.flags.nc_in=1;s.flags.nc_ans=1;s.flags.nc_zoi=1;s.flags.nc_pam=1;s.flags.nm_h_ulk_1=1},kaone:s=>{s.flags.ka_first=1},kasix:s=>{s.flags.ka_first=1;for(const k of ['kaw','yag','sel','teh','aym','que'])s.flags['ka_'+k+'_done']=1},ncb:s=>{s.flags.nc_m1=1;s.flags.nc_m2=1},nce:s=>{s.flags.nc_boss=1},nk3:s=>{s.flags.nk_1=1;s.flags.nk_2=1;s.flags.nk_3=1;s.flags.nw_h1=1}});
     const b=['nmdog','nw','nmc1in'];
     MCHK.unshift(
       {m:'Ñampulkafe · Prólogo',es:'El camino de los años: Kallfütrewa y los cinco anillos',en:'The road of the years: Kallfütrewa and the five rings',lvl:2,at:['nm_rupu',4,7],set:[]},
@@ -21,6 +21,14 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
       {m:'Ñampulkafe · Concepción · las puertas',es:'Las puertas de embarque que mienten',en:'The boarding gates that lie',lvl:5,at:['nc_t2',1,5],set:['nw','ncp','ncb']},
       {m:'Ñampulkafe · Concepción · Wiñolayay',es:'La pelea con Wiñolayay',en:'The fight with Wiñolayay',lvl:5,at:['nc_den',8,9],set:['nw','ncp','ncb']},
       {m:'Ñampulkafe · Concepción · el final',es:'La puerta volvió: la casa verde',en:'The door is back: the green house',lvl:5,at:['nc_ruka',6,5],set:['nw','ncp','ncb','nce']},
+      {m:'Ñampulkafe · Ka ke kewün · la puerta del sur',es:'En la costa sur, junto a la salida hacia los canales',en:'On the south coast, by the way out to the channels',lvl:4,at:['nw_k',19,85],set:['nw']},
+      {m:'Ñampulkafe · Ka ke kewün · Kawésqar',es:'Los canales, en el pasado',en:'The channels, in the past',lvl:4,at:['ka_kaw',KA.kaw.at[0],KA.kaw.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Yagan',es:'Las islas del sur, en el pasado',en:'The southern islands, in the past',lvl:4,at:['ka_yag',KA.yag.at[0],KA.yag.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Selk\'nam',es:'La isla grande, en el pasado',en:'The great island, in the past',lvl:4,at:['ka_sel',KA.sel.at[0],KA.sel.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Tehuelche',es:'La meseta, en el pasado',en:'The plateau, in the past',lvl:4,at:['ka_teh',KA.teh.at[0],KA.teh.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Aymara',es:'El altiplano, ahora',en:'The high plain, now',lvl:4,at:['ka_aym',KA.aym.at[0],KA.aym.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Quechua',es:'Ollagüe, ahora',en:'Ollagüe, now',lvl:4,at:['ka_que',KA.que.at[0],KA.que.at[1]-1],set:['nw','kaone']},
+      {m:'Ñampulkafe · Ka ke kewün · Rapa Nui',es:'La isla, ahora (con las otras seis hechas)',en:'The island, now (with the other six done)',lvl:4,at:['ka_rap',KA.rap.at[0],KA.rap.at[1]-1],set:['nw','kasix']},
       {m:'Ñampulkafe · Cap. 1 · la loma',es:'Recién llegado: la loma nevada, el lof abajo',en:'Just arrived: the snowy slope, the lof below',lvl:2,at:['n1_winkul',3,8],set:b},
       {m:'Ñampulkafe · Cap. 1 · el lof',es:'Pire lof, antes de hablar con nadie',en:'Pire lof, before talking to anyone',lvl:3,at:['n1_lof',3,8],set:b},
       {m:'Ñampulkafe · Cap. 1 · la cueva',es:'Pire lolo, piso 1: los bloques y el primer jefecito',en:'Pire lolo, floor 1: the blocks and the first miniboss',lvl:4,at:['n1_lolo1',1,5],set:b.concat(['nmc1lof'])},

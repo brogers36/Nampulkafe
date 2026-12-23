@@ -45,3 +45,5 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 - `tools/nam_floors.py`: the floors of the dungeons (checked by playing them) -> `src/namcavedata.js`, built by Kuyfi's cave engine.
 - `tools/nam_dgart.py`: dungeon stone and objects, the painted town, walking frames -> `src/namdgart.js`; `src/nammove.js` uses them.
 - `docs/Nampulkafe_personajes_Gemini.docx`: 34 prompts for the character art still missing.
+
+- `src/namka.js` (Ka ke kewün): seven optional visits to other peoples. Sources of every word: `docs/otras_lenguas.md`. Art: `tools/nam_ka.py`.

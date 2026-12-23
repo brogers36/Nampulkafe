@@ -199,6 +199,19 @@ F['fu_d2']=dict(skin='arc',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
  rows=carve(32,20,[(1,1,7,9),(8,5,10,5),(11,1,20,8),(21,4,23,4),(24,1,30,7),(25,8,25,9),(27,8,27,9),(24,10,30,12),(25,13,25,13),(27,13,27,13),(24,14,30,18),(11,12,20,18),(8,15,10,15),(1,12,7,18)],
   {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,6),(26,17),(14,17)],'*':[(27,4),(16,14)],'e':[(9,5),(14,6),(25,16),(18,16)],'s':[(16,2)],'p':[(12,3)],'q':[(19,3)],'r':[(18,7)],'u':[(13,7)],'D':[(22,4)],
    't':[(25,8),(27,13)],'x':[(27,8),(25,13)],'b':[(27,2),(29,11)],'1':[(29,17),(19,13)],'K':[(10,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'C':[(29,1),(12,17)],'P':[(29,15)]}))
+# ---- Viña del Mar, very far ahead: the drowned streets, and the bottom where the chains end
+F['vi_d1']=dict(skin='mar',entry=[1,5],chests=['lawen1','murke2'],konew=['k1'],
+ signs=[["Los remolinos llevan al remolino que tiene el mismo número. El agua tiene memoria, aunque digan que no.","Each whirlpool takes you to the one with the same number. Water does have a memory, whatever they say."]],
+ rows=carve(32,19,[(1,1,7,8),(8,4,10,4),(11,1,20,8),(15,9,15,10),(11,11,20,17),(21,14,22,14),(23,9,30,17),(23,1,30,6),(8,14,10,14),(1,11,7,17)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,2)],'F':[(1,7)],',':[(3,7),(17,6),(26,15),(13,16),(27,3)],'*':[(13,2),(18,13),(28,11),(25,5)],'e':[(8,4),(18,3),(27,13),(13,13)],'K':[(9,4)],'B':[(13,5),(17,5)],'O':[(12,7),(19,7)],'G':[(15,10)],
+   '1':[(19,1),(24,2)],'k':[(29,5)],'L':[(10,14)],'M':[(8,14)],'^':[(3,14)],'>':[(2,14)],'C':[(29,2),(29,16)],'P':[(24,16)]}))
+F['vi_d2']=dict(skin='anc',entry=[1,14],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['challwakefuy','solía pescar','used to fish'],['ülkantukefuy','solía cantar','used to sing'],['ketrakefuy','solía arar','used to plough'],['allkütukefuy','solía escuchar','used to listen']]],
+ arch=[[['kimeleyew','otra persona le enseñó','somebody else taught her'],['kimeleyew','ella te enseñó','she taught you']],[['kimelenew','yo le enseñé','I taught her'],['kimelenew','ella me enseñó','she taught me']]],
+ signs=[["De aquí para abajo, las cadenas. Cada eslabón es alguien que le enseñó a alguien.","From here down, the chains. Every link is somebody who taught somebody."]],
+ rows=carve(32,20,[(1,11,7,18),(8,14,10,14),(11,11,20,18),(21,15,23,15),(24,13,30,18),(25,11,25,12),(27,11,27,12),(24,8,30,10),(25,6,25,7),(27,6,27,7),(24,1,30,5),(21,3,23,3),(11,1,20,8),(8,4,10,4),(1,1,7,8)],
+  {'.':[(0,14)],'<':[(1,14)],'I':[(4,12)],'F':[(1,17)],',':[(3,16),(17,17),(26,2),(14,6)],'*':[(13,2),(18,6),(28,16)],'e':[(9,14),(14,16),(28,2),(16,4)],'s':[(16,12)],'p':[(12,13)],'q':[(19,13)],'r':[(18,17)],'u':[(13,17)],'D':[(22,15)],
+   't':[(25,7),(27,12)],'x':[(27,7),(25,12)],'b':[(29,9),(29,14)],'1':[(29,1),(19,1)],'K':[(10,4)],'M':[(9,4)],'^':[(3,4)],'>':[(2,4)],'C':[(29,4),(12,7)],'P':[(30,18)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]

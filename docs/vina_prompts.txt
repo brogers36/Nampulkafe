@@ -1,0 +1,304 @@
+=== 1 · Little Suyai, who counts the chairs  ->  vi_suy.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche girl of eight, about half the height of an adult. Warm brown skin, black hair in one high ponytail with an orange ribbon, a gap between her front teeth. An orange-red knitted jumper too long in the sleeves over a short blue skirt and striped tights, and shiny BLUE RUBBER BOOTS. A piece of chalk in one hand. In row 4: 1 counting on her fingers. 2 one fist closed tight, looking at it, sad. 3 surprised. 4 both arms up, shouting with joy. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 2 · Rayimilla, who puts mint in the bread  ->  vi_pan.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about forty, strong arms, broad smile. Brown skin, black hair under a teal headscarf, flour on her cheek. A teal dress with rolled-up sleeves, a cream apron, leather clogs, a sprig of fresh mint tucked behind one ear. She must NOT look like the old woman in the picture. In row 4: 1 offering a round loaf with a mint leaf on it. 2 smelling the loaf, puzzled and sad. 3 surprised. 4 laughing, hands on her hips. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 3 · Lafkenray, who listens to the dead radio  ->  vi_rad.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about eighty, small and bent. Brown skin, very wrinkled, white hair in a loose bun. A brown wool dress and TWO SHAWLS one over the other, rust and cream, thick socks and slippers: she is always cold. In row 4: 1 one hand behind her ear, listening. 2 looking down, tired. 3 surprised, a finger raised. 4 smiling with her eyes closed. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 4 · Nawelpan, who ploughs a boat  ->  vi_ara.png
+Attach: people_b2.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche man of about fifty-five, thin and strong. Brown skin, grey moustache, a wide straw hat. An olive-green shirt, a brown waistcoat, trousers rolled to the knee, bare feet dark with soil, a HOE over his shoulder. He must NOT look like the baker in the picture. In row 4: 1 leaning on the hoe, talking. 2 looking over his shoulder, sad. 3 surprised. 4 smiling, his hat in his hand. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 5 · Marilaf, who plays the waltz with a hole in it  ->  vi_mus.png
+Attach: people_d.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche young man of about twenty. Brown skin, messy black hair to his ears, a shy face. A dark blue jacket with cream piping, a white shirt with one BUTTON MISSING, brown trousers, canvas shoes. In rows 1 to 3 a small old red ACCORDION hangs from its strap on his chest. No stick, no headband. In row 4: 1 playing with his eyes closed. 2 stopped in the middle of a note, looking for the next one. 3 surprised. 4 singing, laughing. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 6 · Pangilef, with the boots on the wrong feet  ->  vi_nin.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche boy of six, small and fast. Warm brown skin, short black hair, scabs on his knees, a huge smile. A cream T-shirt with an orange stripe, brown shorts, and old BLUE RUBBER BOOTS covered in patches of different blues, clearly on the WRONG FEET, the toes pointing outward. In row 4: 1 pointing at his boots. 2 one boot in his hand, looking into it, confused. 3 surprised. 4 jumping. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 7 · Rayenko, who goes out before the sun  ->  vi_pes.png
+Attach: people_a.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche young woman of about twenty-five. Brown skin, black hair tied up in a knot with a piece of cord. A mustard-yellow waterproof jacket open over a dark jumper, dark trousers, grey rubber boots, a rolled NET over one shoulder, a bread crust sticking out of her pocket. She must NOT look like the girl in the picture. In row 4: 1 pointing out to sea. 2 looking down at her empty hands. 3 surprised. 4 laughing. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 8 · Lafkenpan, who looks after the flower clock  ->  vi_rel.png
+Attach: people_b2.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche man of about seventy-five, slow and very neat. Brown skin, white beard cut short, small round glasses with thick lenses. A dark green coat to the knee with a yellow flower in the buttonhole, a flat cap, a walking stick, a small WATERING CAN in the other hand. In row 4: 1 pointing up, singing something. 2 peering at a flower very close to his glasses. 3 surprised. 4 taking off his cap, smiling. A very distant future, on a wooden boardwalk over the sea: practical clothes of good cloth, mended many times, faded by salt, with one small detail of pale cyan or gold thread. An ordinary person, drawn with dignity; no feathers, no face paint, no armour, no robot parts, no visor. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 9 · Pañu lafken, the sheet in the sea  ->  nvjel.png
+Attach: design_nvjel.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a JELLYFISH that is really an old white bed sheet: a bell of soft cloth with folds and a wavy hem, two dark oval holes for eyes, long tentacles of torn cloth, a few of them blue, with tiny points of cyan light at the tips. Inside the bell hangs a small bronze picture frame with a blank, faceless photograph.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The bell opens wide, the tentacles short.
+3 (bottom left) The bell closes, the tentacles long; it is a little higher.
+4 (bottom right) Attack: it throws itself toward the left like a sheet in the wind, open, all its tentacles behind it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height, except where stated and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 10 · Koynawe, the crab in the radio  ->  nvcra.png
+Attach: design_nvcra.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a HERMIT CRAB whose shell is an old wooden table RADIO: round straw-coloured loudspeaker cloth, a small lit dial, two bronze knobs, a bent aerial with a cyan point; coral-pink legs, two big claws, two round eyes on stalks, a row of small shells growing along the top of the radio (no letters on it).
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The left claw up, the radio leaning a little.
+3 (bottom left) Half hidden inside the radio, only eyes and claw tips showing.
+4 (bottom right) Attack: it holds the radio out toward the left, and three thick round waves of sound come out of the loudspeaker in solid gold and cyan.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 11 · Awarkudefe, the dealer  ->  nvpul.png
+Attach: design_nvpul.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: an orange-red OCTOPUS that deals cards at a sunken casino: a tall smooth head, a bright green dealer's eyeshade, two heavy-lidded cream eyes, a small red bow tie with a gold stud. Eight arms with cream suckers; four of them hold up small ivory playing cards with a plain red circle or a plain teal diamond (no numbers, no letters). A row of black and white beans lies in front of it.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) It looks at one of its cards out of the corner of its eye.
+3 (bottom left) Two arms cupped together, shaking the beans.
+4 (bottom right) Attack: it leans toward the left and throws beans and cards from four arms at once.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 12 · Dumiñtufe, the lighthouse that darkens  ->  nvfar.png
+Attach: design_nvfar.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a LIGHTHOUSE that walks: a round tower painted in red and white bands, small lit windows, a dark door, a gallery with a thin rail, a patchy bronze roof. In the lamp room, instead of a light, there is DARKNESS with one cyan eye looking out. It stands on the coral-pink body of a crab with six long legs and two claws, barnacles all round its base.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The lamp room turned a little to the left, legs bent.
+3 (bottom left) The lamp room turned a little to the right, one claw up.
+4 (bottom right) Attack: a solid, sharp-edged BEAM OF DARKNESS, dark blue with a thin cyan border, comes out of the lamp toward the left.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 13 · Tukulpalayay, who keeps everybody deep down  ->  nvtuk.png
+Attach: design_nvtuk.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a huge, slow DIVER in an old-fashioned diving suit made of white BED SHEETS and bands of brown ROPE; a big patchy bronze helmet with a round window rimmed in gold, and behind the glass, in dark water, only a small blank PHOTOGRAPH. Heavy bronze boots, kelp hanging from the belt. A chain runs across its chest with little blank photographs tied to it. Its left hand on our right holds a giant steel ANCHOR with shells on it, resting on the ground; the other hand is raised, open, calm. Sad and heavy, not cruel; no weapons other than the anchor, no blood, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) It breathes: the shoulders a little higher, bubbles leaving the helmet.
+3 (bottom left) It strokes one of the little photographs with two fingers.
+4 (bottom right) Attack: it swings the anchor low toward the left on its chain.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 14 · Tukulpalayay, the helmet opens  ->  nvtuk2.png
+Attach: design_nvtuk_open.png (DESIGN), design_nvtuk.png (THE SAME CREATURE BEFORE), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the same figure as in the picture "THE SAME CREATURE BEFORE", exactly the same size, suit, chain and anchor. What has changed: the bronze helmet has broken open like a flower, and where the head should be there is a round drop of dark water, and in the water SIX SMALL WARM GOLDEN LIGHTS in a circle, as if sitting round a table. Little photographs float around it. The lights warm the collar and the shoulders.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) The pose of the DESIGN picture.
+2 (top right) The six lights have turned a little, the water swells.
+3 (bottom left) It tries to close the petals of the helmet over the lights with one hand; the light comes out between its fingers.
+4 (bottom right) Attack: it lifts the anchor over its shoulder and drops it toward the left, the water of its head leaning the same way.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 15 · Awarkudefe shows its cards  ->  def_nvpul.png
+Attach: design_nvpul.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the octopus that deals cards, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: leaning back to the right, the green eyeshade flying off.
+2 (top right) Cracking: all its arms in a knot, cards and beans in the air.
+3 (bottom left) Breaking apart: it vanishes in one big solid cloud of dark blue ink, cards spinning out of it.
+4 (bottom right) What is left: a very small, ordinary octopus on the ground, asleep inside a cup, one white bean beside it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 16 · Dumiñtufe lights up  ->  def_nvfar.png
+Attach: design_nvfar.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the walking lighthouse, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: leaning to the right, the roof tipped.
+2 (top right) Cracking: cracks in the red and white bands, warm golden light coming out through them.
+3 (bottom left) Breaking apart: the tower opens and a great clear golden light fills the lamp room, pieces falling, the crab running out from under it.
+4 (bottom right) What is left: a small, ordinary lantern on the ground, lit, warm, and a little crab sitting in its light.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 17 · Tukulpalayay lets go  ->  def_nvtuk.png
+Attach: design_nvtuk_open.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the diver with the open helmet, six lights in the water, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: one knee on the ground, the anchor slipping out of its hand.
+2 (top right) Cracking: golden light between the ropes and the sheets, links of the chain coming open.
+3 (bottom left) Breaking apart: the suit comes undone, and the sheets fly up like big white birds, the little photographs among them, each now with a small smiling face.
+4 (bottom right) What is left: the anchor lying on the ground covered in small flowers, one folded white sheet with a sprig of mint on top, and six little lights above them.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 18 · The sheet swims  ->  walk_nvjel.png
+Attach: design_nvjel.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a JELLYFISH that is really an old white bed sheet: a bell of soft cloth with folds and a wavy hem, two dark oval holes for eyes, long tentacles of torn cloth, a few of them blue, with tiny points of cyan light at the tips. Inside the bell hangs a small bronze picture frame with a blank, faceless photograph. It swims through the air, the bell opening and closing. From the back there are no eyes and no frame. In the side view it leans to the left.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 the bell wide open. 2 closing. 3 closed, a little higher. 4 opening.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, floating at the same height above the same line and centred. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 19 · The crab in the radio walks  ->  walk_nvcra.png
+Attach: design_nvcra.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a HERMIT CRAB whose shell is an old wooden table RADIO: round straw-coloured loudspeaker cloth, a small lit dial, two bronze knobs, a bent aerial with a cyan point; coral-pink legs, two big claws, two round eyes on stalks, a row of small shells growing along the top of the radio (no letters on it). It scuttles, the radio rocking from side to side. From the back we see the plain wooden back of the radio with small holes. In the side view it goes to the left.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 the legs even. 2 the left legs forward, the radio leaning right. 3 the legs even. 4 the right legs forward, the radio leaning left.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, on the same baseline and centred. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 20 · Battle background: the drowned streets  ->  vi_fondo_calles.png
+Attach: fondo_calles.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of a battle at the bottom of the sea, in the drowned streets of a seaside city. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: clear blue-green water with long shafts of sunlight coming down. Tall apartment buildings of a beach city, standing or leaning a little, in three layers that fade with distance; most windows dark, a few still lit in warm gold; balconies with corals and kelp, a traffic light still green, palm trees turned to kelp, small shoals of fish between the towers.
+LOWER HALF: a wide, empty street of old paving stones half covered by pale sand, in perspective. It must stay empty: the fighters stand there.
+MOOD: quiet, beautiful, a little sad. The left and the right third are calm, so that figures stand out. No people, no big creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 21 · Battle background: where the chains end  ->  vi_fondo_cadenas.png
+Attach: fondo_cadenas.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of the last battle, at the deepest place under a sunken city. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: dark teal water. Dozens of huge steel CHAINS come down out of the darkness above, some near, some far, crusted with shells and kelp; from many of them small blank photographs and little labels hang and turn slowly. Far behind, the dim shapes of leaning towers. One weak shaft of light, very high up.
+LOWER HALF: a wide, empty floor of very dark stone with an old fishing net spread over it, in perspective; a few half-buried anchors only at the far edges. The middle must stay empty: the fighters stand there.
+MOOD: heavy, silent, sad, not horrible. The left and the right third are calm and rather dark, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 22 · The feast of the seven chairs (a picture for the ending)  ->  vi_fiesta.png
+Attach: pier.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one wide illustration for the end of the chapter, in the last golden light of the day. THE PLACE picture is a screen of the game, seen from above: use it to know what is there.
+A wooden boardwalk over a calm sea, with lamps made of shells already lit. Far behind, a few leaning towers stand in the water with warm windows, under a pink and gold sky.
+IN THE MIDDLE a long wooden table with round loaves with a mint leaf on each, cups and two lanterns. Round it, on teal wooden chairs, a whole neighbourhood eating, laughing and SINGING, faces turned to each other and not to the sea: a broad baker in a teal headscarf breaking a loaf; a very old woman in two shawls beside an old wooden radio; a thin man with a straw hat and a grey moustache; a young man with messy hair playing an old red accordion; a young woman in a yellow fishing jacket stealing the crust from the bread of a small boy in blue rubber boots.
+IN FRONT, a girl of eight with a high ponytail, an orange jumper and blue rubber boots is DRAGGING ONE MORE CHAIR toward the table, very proud; a dog is badly carved on its back. She is looking at a young traveller with long black hair and a wine-red cloak who has just stood up, surprised, one hand on her heart. Next to her a large, friendly dog of blue flame is eating a whole loaf.
+High above the table, very faint, six small golden lights.
+All of them are Mapuche people, drawn with dignity and joy, not as caricatures. No text, no letters.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 23 · The boardwalk: floor and wall  ->  vi_sup_muelle.png
+Attach: surfaces_mue.png (SURFACES), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: two square SURFACES side by side, as in the attached SURFACES picture (my rough version: keep what each one is, its scale and its colours, and draw it much better).
+LEFT SQUARE, a floor seen straight from above: broad horizontal PLANKS of weathered brown wood, laid in rows with staggered ends, fine grain running along them, small nails with a hint of verdigris. Exactly six rows of planks from top to bottom.
+RIGHT SQUARE, a wall seen straight from the front: vertical teal-painted boards, the paint a little worn by salt. One thin straight line of warm golden light runs across the middle of each band, a pale rail closes it at the top and a brown skirting board at the bottom. This band repeats exactly three times from top to bottom.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
+LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+=== 24 · The drowned streets: floor and wall  ->  vi_sup_calles.png
+Attach: surfaces_mar.png (SURFACES), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: two square SURFACES side by side, as in the attached SURFACES picture (my rough version: keep what each one is, its scale and its colours, and draw it much better).
+LEFT SQUARE, a floor seen straight from above: old grey-green paving stones under water, partly covered by patches of pale ribbed sand with a few tiny shells; soft wavy lines of light from the surface.
+RIGHT SQUARE, a wall seen straight from the front: the front of an old apartment building under water: blue-grey concrete with rows of small dark windows, a few of them lit in warm gold, overgrown with clumps of coral-red coral and green kelp; a line of sand closes each floor at the bottom. Three floors from top to bottom.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
+LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+=== 25 · The chains: floor and wall  ->  vi_sup_cadenas.png
+Attach: surfaces_anc.png (SURFACES), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: two square SURFACES side by side, as in the attached SURFACES picture (my rough version: keep what each one is, its scale and its colours, and draw it much better).
+LEFT SQUARE, a floor seen straight from above: very dark blue-green stone with an old rope fishing NET spread flat over it, a regular diamond mesh, small golden knots where the ropes cross.
+RIGHT SQUARE, a wall seen straight from the front: four thick steel CHAINS hanging straight down side by side in front of dark blue rock, big oval links, here and there a little rust and a few barnacles.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
+LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+=== 26 · Two towers in the sea  ->  vi_torres.png
+Attach: towers.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the two buildings in the WHAT TO DRAW picture (a rough computer model: copy what they are, NOT the smooth 3D look): apartment towers of a beach city, half sunk in the sea long ago and still inhabited on the upper floors.
+LEFT: a tall, narrow blue-grey tower leaning a little, eleven floors showing, a vertical line of cyan light on one corner, balconies, washing hung out, a small wind turbine on the roof. RIGHT: a shorter, wider tower leaning the other way, eight floors showing, a big blank screen of pale teal glass on its front, a red light on its aerial, a garden on the roof. Some windows are lit in warm gold, most are dark blue. The lowest floors are covered in kelp, mussels and barnacles, and a thin ring of white foam marks where each one goes into the water.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. Two equal halves, one tower centred in each, almost as high as the picture. No letters. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 27 · The boardwalk: nine things  ->  vi_cosas1.png
+Attach: things_pier.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the nine things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a teal lamp post with a big ivory SHELL for a lamp, a warm bulb in it. 2 a teal wooden chair with a small lit name plate on its back (no letters) and a red cushion. 3 an iron bollard with a heavy chain going off to the right. 4 a fishing net hung between two posts to dry, with floats in different colours. 5 a green glass bottle with a rolled paper inside. 6 a seagull, standing. 7 an empty stone plinth of two steps with a blank bronze plate and a wreath of fresh red and white flowers on it. 8 a small wooden BOAT full of dark soil, with neat furrows and green seedlings, a hoe stuck in it. 9 an open wooden trapdoor in a floor of planks, steps going down into the dark.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 3 x 3 grid of equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 28 · The boardwalk: six big things  ->  vi_cosas2.png
+Attach: things_pier2.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the six things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a big round FLOWER CLOCK seen from the front and above: a round bed of many small red, yellow, blue and white flowers in rings, twelve small cyan marks (no numbers), two white hands. 2 a bread stall: a round clay oven with a fire in it, a counter of planks with loaves with a mint leaf on each, a red and cream awning. 3 a long wooden table laid with loaves, cups and two small lanterns. 4 an old teal and cream TRAM that floats on a wooden raft, one window lit in warm gold, round lamps, a blank sign. 5 a round bronze porthole with fish and kelp behind the glass. 6 a big spiral conch, cream and brown, a dark pink mouth.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 29 · Four flower beds  ->  vi_canteros.png
+Attach: things_beds.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the four things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: the same white ceramic planter four times, a thin line of cyan light along its front, dark soil, full of flowers of ONE single colour: 1 bright RED. 2 strong BLUE. 3 bright YELLOW. 4 pure WHITE. The four colours must be impossible to confuse with each other.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 30 · Under the sea: eight things  ->  vi_cosas3.png
+Attach: things_sea.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the eight things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a clump of red-orange coral with a few yellow tubes. 2 a sunken SLOT MACHINE with a lever, three plain coloured shapes in its windows (no letters, no numbers), kelp and shells on it. 3 a tall clump of kelp. 4 a wooden crate with teal metal bands, meant to be pushed, shells on its lid. 5 a pink scallop shell standing open on a coral stem, one pearl in it. 6 a big steel anchor, leaning, with corals and shells on it. 7 a round ship's hatch of teal metal in a bronze frame with golden rivets and a dark glass porthole. 8 the same hatch in dark metal with a golden WHEEL in the middle instead of the porthole. The ninth place, bottom right, stays empty magenta.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 3 x 3 grid of equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+

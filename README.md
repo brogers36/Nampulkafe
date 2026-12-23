@@ -93,3 +93,13 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 - Seven walking sheets without faces (`H3` in `tools/nam_people.py`, `p_h_*.png`): Manke, Aukan, Ailén, a student, two neighbours, the Biotrén driver. Portraits for everyone with a sheet: end of `src/namvec.js`.
 
 The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `python3 tools/nam_fu.py && python3 tools/nam_fu_sheets.py`. Run the second script again after `tools/nam_foes.py n9`. Still missing: `fu_things1`, `fu_things2`, `fu_things3` (the furniture is rendered until then).
+
+## Tukulpalayay, second half: Viña over the water (Dec 23)
+
+- `src/namvi.js`: Viña del Mar very far ahead (region `nm9`, flags and maps `vi_`): the boardwalk, Lafkenray's tram, two floors under the sea and the fight. `VIP` is whose habit each one was (the order of the chairs), `viT0` to `viT5` the six conversations, `viWho` the question the player answers from memory. The boardwalk paints its own ground (`ground(k)`: the evening, the tide out, the end). `VIES` holds the screen for the ending picture, once it is painted.
+- `tools/nam_vi.py`: skins, things, walking frames and the people (painted neighbours in other clothes) -> `src/namvidata.js`. Battle art: `python3 tools/nam_foes.py nv`, then `nam_tem_sheets.py` and `nam_fu_sheets.py` again. Models 177, 179 and 207 to 238 of `tools/namfoes/foes.c`.
+- `docs/Nampulkafe_Vina_Gemini.docx`: 30 prompts, reference pictures in the zip.
+
+## The artifacts
+
+`python3 tools/artifact.py www/index.html out/player` splits a build into many small files, at most 190 pictures each, named after their contents: claude.ai cannot review a file with several hundred, and then nobody outside the organization can open the page. When updating, send `index.html` and only the `a-*.js` files that are new, and remove the ones that are gone. Do not go back to a few big files.

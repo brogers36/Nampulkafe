@@ -403,3 +403,41 @@ Grammar taught: -rke- as discovery ("it turns out"), against the plain form for 
 | Kom kimün lolo · Kimelfe ñi umagtuwe · ka antü | the archive · where the machine sleeps · another time | ⚑ |
 | pen, allkün, kimün, ngoyman | I saw it, heard it, know it, forgot it | |
 | Tañi ñuke kimeli. | my mum taught | from the first half |
+
+## Tukulpalayay, second half: Viña over the water (Dec 23)
+
+Names (Pichi Suyai, Rayimilla, Lafkenray, Nawelpan, Marilaf, Pangilef, Rayenko, Lafkenpan) and all lines are Claude's drafts. ⚑ least sure.
+Grammar taught: who taught whom, -enew / -eymew / -eyew against -fiñ, with kimel-, elu-, pi-; and -kefuy again. Unmarked action verbs are glossed as past, after the translator's list.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Iney kimeleymew? | who taught you? | ⚑ -eymew for "he or she to you" (your eluaeymew) |
+| Kimelenew tañi ñuke / tañi chaw. | my mother / father taught me | |
+| Tañi ñuke kimeleyew ñi chaw. · Tañi ñuke kimeleyew ñi chuchu. | my mother was taught by her father / grandmother | ⚑ -eyew, and the order: the one taught, verb, the teacher |
+| Tüfa eluenew tañi chuchu. · Tañi chuchu eluenew tüfachi nemül. | my grandmother gave me this / this word | ⚑ elu-enew; order in the second |
+| «Challwange» pienew tañi ñuke. | "go fishing," my mother told me | as in Temuko |
+| Tañi püñeñ kimelfiñ. · Kimelfiñ tañi pu püñeñ. | I taught my son / my children | a woman speaking |
+| La chuchu allkütukefuy · Kolüñir ketrakefuy · Segundo ülkantukefuy · Manke awkantukefuy · Elisa challwakefuy | used to listen, plough, sing, play, fish | from the first half |
+| Küyenray dewmakofkekefuy. · Dewmakofkeken. | used to make bread; I usually make bread | ⚑ noun inside the verb, like dewmakülkoken |
+| Kayngefuyngün. | there were six of them | ⚑ from your Kayngefuiñ |
+| Kayngelayayngün | wrong choice | |
+| Eymi tukulpakeymi? | do you remember? | ⚑ with -ke-, after your tukulpaken |
+| Tukulpaeyu. · Tukulpaenew. | I remembered you · he or she remembered me | ⚑ the last words of the chapter |
+| Tukulpape, ka ñi pu püñeñ ñi pu püñeñ. | let them remember, and my children's children too | second half of the oath, from the bible |
+| Chew amuy lafken? | where did the sea go? | |
+| Tunten antü müley? | what time is it? | ⚑ |
+| Wüne chod, fey wüla kelü, fey wüla kallfü, fey wüla lig. | first yellow, then red, then blue, then white | wüne... fey wüla... |
+| Chod / Kelü / Kallfü / Lig rayen. | yellow / red / blue / white flowers | |
+| Feychi wangku kimfimi. · Kayu wangku · Regle wangku · Fewla regle. | you know those chairs · six chairs · seven chairs · now there are seven | |
+| Fewla kimfiñ. | now I know (it) | |
+| Awarkudeayu? | shall we play awarkuden, the two of us? | ⚑ awarkude- as a verb |
+| Pelolayaymi. | you will not see | ⚑ |
+| Epuwe challwaan. | I am going fishing the day after tomorrow | ⚑ |
+| Tukulpafiñ kom ñi pu che. | I remembered all my people | ⚑ |
+| Petu allkütuken. | I still listen | |
+| Pañu lafken · Koynawe · Awarkudefe · Dumiñtufe | sea cloth · crab · awarkuden player · the one who darkens | ⚑ names of the creatures |
+| takukey · kisu dungukey · awarkudekey · dumiñtukey · ngoymalkey | it usually covers / talks to itself / plays / darkens / makes people forget | ⚑ |
+| Viña lafken mew · Lafken minche | Viña on the sea · under the sea | ⚑ |
+| 'Iorana | hello, goodbye (Rapa Nui) | as in the tributes |
+
+Fact used: a moai stands outside the Museo Fonck in Viña del Mar, and Rapa Nui has asked for its return (CNN Chile, 16 Aug 2018; La Tercera). The empty plinth is the game's invention, and the game says so.

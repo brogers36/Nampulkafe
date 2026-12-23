@@ -239,10 +239,10 @@ Names: Llankiray, Likan, Lemu (invented people). What was done to the children i
 
 # Candelaria and Carmen Lienkura (Dec 22)
 
-Brandon's own lines, kept letter by letter and shown without a translation: her three (Wiñoturken..., Epe traipaenew..., Pefili...), his three and her last three. Two spellings to confirm with him: **traipaenew** (tripaenew?) and **trokiñ** (trokin?). His name label: Dewmaawkantunfe.
+Brandon's own lines, kept letter by letter and shown without a translation: her three (Wiñoturken..., Epe traipaenew..., Pefili...), his three and her last three. Spellings confirmed by him: tripaenew, trokin. His name label: Dewmaawkantunfe.
 
 | Form | Gloss | Note |
 |---|---|---|
-| Chaltu may, (name)! Rume kelluen. | thank you! you helped me a lot | ⚑ mine: her thanks, shown untranslated |
+| Chaltu may, (name)! Rume kelluen. | thank you! you helped me a lot | mine: her thanks, shown untranslated; approved by Brandon |
 | Maki. Kofke. Wangelen. | what she asks for | wangelen spelled as in her line (elsewhere wangülen) |
 | Femngelay. | it is not like that | ⚑ the machi or lonko, when a line is wrong |

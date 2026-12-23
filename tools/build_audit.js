@@ -21,7 +21,7 @@ kids.push(P([I('18 de diciembre de 2026 · build cfd9fc5 (master) · nothing in 
 kids.push(H1('Summary'));
 kids.push(P('The story holds together well across the year: the four seasons, Liwen, Nawel, Ayün, Kallfüray and the kuku connect, and the family line (Kallfüray → Ayün → Ayün\'s daughter → Liwen → the hero\'s parent → the hero) is consistent wherever it is stated. The machinery is in good shape: no errors anywhere I probed, every map link resolves, every enemy has stats and art.'));
 kids.push(P('The real problems are of one kind: the finale and late scenes rely on things the player may never have seen, because those scenes are optional. Below that, the guide points the wrong way at two moments of the main story, the Spanish speaks to every hero in the masculine, and two lines of the plot need a bridge.'));
-kids.push(tbl([['Severity','Findings'],['MAJOR','1 to 6: the old pewen and the cord, the coast woman, the two births of Ngoymatulfe, the kuku in two places after the end, the guide after the time jump and after the climb'],['MINOR','7 to 11: masculine Spanish for heroines, the name "Kuyfi kuyfi" for two times, Ti Fütra Ngoyman / Ngoymatulfe, guides inside dungeons, a river exit onto water'],['POLISH','12 to 13: one line about the kuku\'s name, the post-game way back to the past']]));
+kids.push(tbl([['Severity','Findings'],['MAJOR','1 to 6: the old pewen and the cord, the coast woman, the two births of Ngoymatulfe, the kuku in two places after the end, the guide after the time jump and after the climb'],['MINOR','7 to 11: masculine Spanish for heroines, the name "Kuyfi kuyfi" for two times, Fütra Ngoyman / Ngoymatulfe, guides inside dungeons, a river exit onto water'],['POLISH','12 to 13: one line about the kuku\'s name, the post-game way back to the past']]));
 
 kids.push(H1('How I checked'));
 kids.push(UL('Read the story text of the main chapters in order (present lof, Pukem I and II, Pewün I with Kuyfi kuyfi, the trafkintu, Walüng, Rimü with the old pewen, the finale, Santiago, the metro, the tower), about 1,400 lines, and followed the threads across them (Ayün, the cord, Kallfüray, Nawel, the kuku, the instruments).'));
@@ -65,8 +65,8 @@ F_('MINOR','"Kuyfi kuyfi" names two different times',[
  ['Effect','A player can take the finale\'s plain for the lof they already visited, which deepens finding 3.'],
  ['Fix','A different word for one of them; Brandon\'s choice.']]);
 F_('MINOR','The Kewün boss has two names, and its link to Ngoymatulfe is not said',[
- ['What','The opening narration says "since Ti Fütra Ngoyman fell" (kuyworld.js, four times); everywhere else, in both games, it is Ti Fütra Ngoymatulfe. Kuyfi\'s enemy is "Ngoymatulfe" and the tower "Fütra Langümkewünfe". On the metro platform the narration says you have seen it before, over the island (kuymetro.js:87), which implies it is the same being.'],
- ['Fix','Use Ti Fütra Ngoymatulfe in the opening; decide whether Kuyfi\'s Ngoymatulfe is the one Kewün defeated (then one line at the first meeting would help).']]);
+ ['What','The opening narration says "since Fütra Ngoyman fell" (kuyworld.js, four times); everywhere else, in both games, it is Fütra Ngoymatulfe. Kuyfi\'s enemy is "Ngoymatulfe" and the tower "Fütra Langümkewünfe". On the metro platform the narration says you have seen it before, over the island (kuymetro.js:87), which implies it is the same being.'],
+ ['Fix','Use Fütra Ngoymatulfe in the opening; decide whether Kuyfi\'s Ngoymatulfe is the one Kewün defeated (then one line at the first meeting would help).']]);
 F_('MINOR','Guides inside dungeons point outside',[
  ['What','In the cave of forgetting (kp_fd1 to kp_heart) the guide keeps pointing to its entrance, kp_ngoyman; inside the eddy it points to Weda Awkiñ\'s den, outside the eddy. [played]'],
  ['Fix','Guide entries for the inside of each, or none while inside.']]);

@@ -148,7 +148,7 @@ kpTile('kp_lof',10,12,'y');   // Dec 18 (Brandon): was 8,14, under the tree line
 kpTile('kp_lof',26,6,'y');kpTile('kp_lof',32,1,',');
 MAPS.kp_ngoyman=KPR('ngoyman',{name:'Ngoyman mapu',g:{es:'La tierra del olvido, hoy: la niebla vuelve',en:'The land of forgetting, today: the fog is back'},
   edges:{right:{to:'kp_rupu',x:1,y:6},left:{to:'kp_glafken',x:30,y:7}},
-  signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Ti Fütra Ngoymatulfe ñi wülngiñ».','La piedra tallada del umbral sigue aquí, pero alguien rayó encima, con letras torcidas: «...mu ...chi ...yu...».','The carved stone of the threshold is still here, but someone has scratched over it in crooked letters: «...mu ...chi ...yu...».')]},
+  signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Fütra Ngoymatulfe ñi wülngiñ».','La piedra tallada del umbral sigue aquí, pero alguien rayó encima, con letras torcidas: «...mu ...chi ...yu...».','The carved stone of the threshold is still here, but someone has scratched over it in crooked letters: «...mu ...chi ...yu...».')]},
   ents:[{kind:'enemy',x:12,y:3,party:['kp_am']},{kind:'enemy',x:5,y:9,party:['kp_am','kp_am']}]});
 MAPS.kp_glafken=KPR('g_lafken',{name:'Ngoyman lafken',g:{es:'La costa robada, en ruinas',en:'The stolen coast, in ruins'},
   edges:{right:{to:'kp_ngoyman',x:1,y:6},left:{to:'kp_wulngin',x:16,y:7}},
@@ -181,7 +181,7 @@ KPD(5,{edges:{left:{to:'kp_fd4',x:20,y:9}},stairs:{to:'kp_heart',x:8,y:10},chest
   signs:{'8,5':[N('Cinco braseros fríos y una piedra en blanco. Desde abajo, el zumbido ya es una voz: repite terminaciones sueltas, sin raíz. «-mu... -chi... -ayu...»','Five cold braziers and a blank stone. From below, the hum is already a voice: it repeats loose endings, with no root. "-mu... -chi... -ayu..."')]},
   ents:[{kind:'enemy',x:5,y:3,party:['kp_am','kp_am','kp_am']},{kind:'enemy',x:13,y:3,party:['kp_toro','kp_mewlen']},{kind:'enemy',x:12,y:8,party:['kp_mewlen','kp_am','kp_am']}]});
 kpTile('kp_fd5',15,8,'w');
-MAPS.kp_heart=KPR('g_ngoyman',{name:'Ti Fütra Ngoymatulfe ñi ruka',g:{es:'Donde peleaste con el gran olvido: en ruinas',en:'Where you fought the great forgetting: in ruins'},ruin:1,song:'ngoy',
+MAPS.kp_heart=KPR('g_ngoyman',{name:'Fütra Ngoymatulfe ñi ruka',g:{es:'Donde peleaste con el gran olvido: en ruinas',en:'Where you fought the great forgetting: in ruins'},ruin:1,song:'ngoy',
   stairs:{to:'kp_fd5',x:20,y:8},ents:[]});
 {const r=MAPS.kp_heart.rows.map(x=>x.split(''));
   for(let x=3;x<15;x++)r[9][x]=(x===5||x===8||x===12)?'_':'#';   // the wall of words, fallen: rubble with gaps
@@ -208,7 +208,7 @@ function kyKomCheck(){const F=S.flags;if(F.ky_kom||!(F.ky_q_sheep&&F.ky_q_foye&&
 function kyOpening(){
   $('title').style.display='none';mode='map';S.wtime=Math.round(.15*43200);
   loadMap('kp_rupu',26,6,true);P.dir='left';playSong('coast');const n=nm();S.save={map:'kp_lof',x:16,y:9};persist();   // Dec 18 playtest: saved at once, so Continuar never lands on Kewün's map
-  say([N('Pasó un tiempo desde que cayó Ti Fütra Ngoymatulfe. Caminas '+kySolo()+' por el camino del mar.','Some time has passed since Ti Fütra Ngoymatulfe fell. You walk alone along the sea road.'),
+  say([N('Pasó un tiempo desde que cayó Fütra Ngoymatulfe. Caminas '+kySolo()+' por el camino del mar.','Some time has passed since Fütra Ngoymatulfe fell. You walk alone along the sea road.'),
     N('Anoche volviste a soñar con él. Y esta mañana faltan más palabras: las sabías, las usaste contra él... y ya no están.','Last night you dreamed of him again. And this morning more words are missing: you knew them, you used them against him... and they are gone.'),
     L('Kuku','Küpange, '+n+'!','¡Ven, '+n+'!','Come here, '+n+'!'),
     N('Es la voz de tu kuku, desde el lof (al este).','It is your kuku\'s voice, from the lof (to the east).')]);
@@ -254,7 +254,7 @@ const KY_FILM_SUBS={'intro.mp4':[
  [16.05,19.35,'Debo vencerlo...','I must defeat him...'],
  [34.0,36.0,'¡Tú!','You!'],
  [38.5,45.1,'Despiertas. Otra vez.','You wake. Again.'],
- [46.15,53.0,'El olvido avanza. Ti Fütra Ngoymatulfe cayó, pero el kimün y las palabras siguen desapareciendo.','Forgetting advances. Ti Fütra Ngoymatulfe fell, but kimün and words keep disappearing.'],
+ [46.15,53.0,'El olvido avanza. Fütra Ngoymatulfe cayó, pero el kimün y las palabras siguen desapareciendo.','Forgetting advances. Fütra Ngoymatulfe fell, but kimün and words keep disappearing.'],
  [53.15,61.2,'Nadie la ve. Pero quien conoció al Ngoymatulfe la reconoce: una fuerza maligna desconocida que roba kimün y nemül.','No one sees it. But whoever knew the Ngoymatulfe recognizes it: an unknown evil force that steals kimün and nemül.'],
  [61.35,70.4,'A este paso, el mapudungun solo existirá en el pasado. Ya hay quienes solo pueden buscarlo en lo escrito y lo contado de antes.','At this rate, Mapudungun will only exist in the past. Some can already seek it only in what was written and told long ago.'],
  [70.55,76.0,'Esta vez no puedes solo.','This time you cannot do it alone.'],

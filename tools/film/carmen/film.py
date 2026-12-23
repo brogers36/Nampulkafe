@@ -5,7 +5,7 @@ A1="Feypienew fentreke che 'Rume küme adngerkey feychi dewmalfilu tüfachi awka
 B1='Feymu mülepan kuyfi mew ñi kintuafiel faw püle tati.';B2='"\'Na küme lonko nierkey" pikeenew kom pu che. "Ñi nge ta lafken kechiley" pingeken tati.';B3='Müley ñi kimnieafiel. Müley ñi leliñmayafiel feychi nge...';B4='Re rakiduamfiel mew müten, pürümpürümkey ñi piwke.'
 C1='Wiñoturken Kuyfi Mapu mew.';C2='Epe tripaenew tañi püllü tañi kimnieafiel feychi dewmafilu fachi awkantun.';C3='Pefili, ñamngean feychi kallfü nge mew trokin...'
 D1="'Kiñe domo rume kümengelu pemekeymew' pingen.";D2='Eymi am ta feychi domo?';D3='Iñche dewmafiñ fachi awkantun.'
-E1='May! Iñche ürke tati!';E2='Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.';E3='Eymi iñchiw tayu poyewafiel wangelen wenu mapu mew wirintungey.'
+E1='May! Iñche ürke tati!';E2='Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.';E3='Eymi iñchiw tayu ayünüwafiel wangelen wenu mapu mew wirintungey.'
 def lag():
     return pre('lag','a/kb08_lagoon.png',1.6)
 HOUSE='/home/claude/Nampulkafe/art/nam/cand/carmen_house_brandon.png'
@@ -90,7 +90,7 @@ def s_ice(t,u):
         if u>1.5 and k>.05:bigstar(f,W*(.3+.4*q[0]),H*(.30+.30*q[1]),3+3*q[3],k*.8)
     f=snow(f,t,80,40,.8);return vig(f,.75)
 def s_yes(t,u):
-    f=cam(pre('sm8',KY+'bg_k_snow_mount.png',8),.52+.005*u,.48,1.2);f=grade(f,(.82,.86,.98),(8,5,2));f=snow(f,t,70,46,.7,3);person(f,'smile',W*.5,H*1.62,1560,(.94,.93,.98),t=t,shadow=False,blinkseed=1.6,rim=(-1,(70,66,60)));f=snow(f,t,90,60);f=vig(dim(f),.55);return capt(f,t,122.4,127.8,'Pewayu! Epu, iñchiu!','«¡Nos vamos a ver! ¡Los dos!»')
+    f=cam(pre('sm8',KY+'bg_k_snow_mount.png',8),.52+.005*u,.48,1.2);f=grade(f,(.82,.86,.98),(8,5,2));f=snow(f,t,70,46,.7,3);person(f,'smile',W*.5,H*1.62,1560,(.94,.93,.98),t=t,shadow=False,blinkseed=1.6,rim=(-1,(70,66,60)));f=snow(f,t,90,60);f=vig(dim(f),.55);return capt(f,t,122.4,127.8,'Pewayu! Eymi iñchiu!','«¡Nos vamos a ver! ¡Los dos!»')
 SEA=[('bg_k_snow_mount.png',(.80,.88,1.04),(.66,.72,.90)),('bg_k_spring_field.png',(.92,.98,.92),(.86,.90,.84)),('bg_k_wheat_summer.png',(1.0,.93,.82),(.95,.88,.76)),('bg_k_forest_autumn.png',(.96,.86,.80),(.92,.80,.70)),('bg_k_snow_mount.png',(.55,.64,.90),(.50,.56,.80))]
 def s_season(t,u):
     D=4.0;k=min(4,int(u/D));z=1.06+.011*u

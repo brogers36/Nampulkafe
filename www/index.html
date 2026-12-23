@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='1093be2-202612231458';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='30b328f-202612231529';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -11878,7 +11878,7 @@ function kqCarmenTalk(){const F=S.flags,C='Carmen Lienkura';
         {m:'-ayu: los dos, él y tú',v:'yu'},{m:'-aiñ: todos nosotros',v:'in'},{m:'-ymi: solo tú',v:'ymi'}]),v=>{if(v===null)return;
       if(v!=='yu'){sfx('bad');return say([N(v==='in'?'-aiñ es «nosotros», tres o más. Aquí la terminación es -ayu: nosotros dos.':'-ymi es «tú». Aquí la terminación es -ayu: nosotros dos.',v==='in'?'-aiñ is "we", three or more. Here the ending is -ayu: the two of us.':'-ymi is "you". Here the ending is -ayu: the two of us.')],ask)}
       sfx('lvl');F.kq_carm_done=1;S.gold+=30;S.items.lawen=(S.items.lawen||0)+1;persist();
-      say([L(C,'Pewayu! Epu, iñchiu!','¡Nos vamos a ver! ¡Los dos!','We will see each other! The two of us!'),
+      say([L(C,'Pewayu! Eymi iñchiu!','¡Nos vamos a ver! ¡Los dos!','We will see each other! The two of us!'),
         N('Carmen se tapa la cara con las manos y se ríe. «Y abajo decía algo más chico, ¿no? "En el próximo juego". Entonces lo voy a esperar.»','Carmen covers her face with her hands and laughs. "And underneath it said something smaller, didn\'t it? \'In the next game.\' Then I will wait for him."'),
         N('Te da küla mari (30) ngülliw y un lawen. «Por llevar la carta. No le cuentes a nadie.»','She gives you küla mari (30) ngülliw and a lawen. "For carrying the letter. Don\'t tell anyone."')])},true);
     ask()})}
@@ -24496,7 +24496,7 @@ function clScene(){clHold();const gx=CLX+7,gy=CLY+11;fade=16;
   const D={id:'cl_dew',kind:'npc',look:'dewma',x:40,y:18,fx:40,fy:18,dir:'left',fixed:1,wait:0,cd:0,pi:0,bt:0,talk(){}};ents.push(D);try{playSong('nmDewma')}catch(e){}
   const her=m=>clHer(m),his=m=>L(CLD,m,'',''),as=(e,ls,cb)=>{active=null;TALKER=e;say(ls,cb)};
   clWait(700,()=>clWalk(D,[[gx,18],[gx,gy+1]],()=>clWait(500,()=>as(D,[his('\'Kiñe domo rume kümengelu pemekeymew\' pingen.'),his('Eymi am ta feychi domo?'),his('Iñche dewmafiñ fachi awkantun.')],()=>{sfx('lvl');for(let i=0;i<3;i++)CLS.push({x:gx*T+8,y:(CLY+10)*T-10,t:i*7});
-    clWait(900,()=>as(C,[N('Carmen se lleva las dos manos a la boca.','Carmen puts both hands to her mouth.'),her('May! Iñche ürke tati!'),her('Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.'),her('Eymi iñchiw tayu poyewafiel wangelen wenu mapu mew wirintungey.')],
+    clWait(900,()=>as(C,[N('Carmen se lleva las dos manos a la boca.','Carmen puts both hands to her mouth.'),her('May! Iñche ürke tati!'),her('Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.'),her('Eymi iñchiw tayu ayünüwafiel wangelen wenu mapu mew wirintungey.')],
       ()=>{CLGO=1;sfx('door');clWait(600,()=>clWalk(C,[[gx,CLY+9]],()=>clWait(260,()=>{ents=ents.filter(e=>e!==C);clWalk(D,[[gx,CLY+10]],()=>clWait(420,()=>{D.dir='down';clWait(480,()=>clWink(()=>{D.dir='up';clWait(350,()=>clWalk(D,[[gx,CLY+9]],()=>clWait(260,()=>{ents=ents.filter(e=>e!==D);clWait(350,()=>{CLGO=0;sfx('door');clWait(1100,clAfter)})})))}))}))})))}))})),200))}
 const CLS=[];
 function clAfter(){const F=S.flags;F.cl_met=1;F.cl_note=1;persist();for(let i=0;i<9;i++)CLS.push({x:(CLX+3+i)*T,y:(CLY+4)*T,t:-i*6});sfx('heal');active=null;TALKER=null;
@@ -24520,7 +24520,7 @@ const CLT=[[CLD,'\'Kiñe domo rume kümengelu pemekeymew\' pingen.',['Me dicen q
   [CLD,'Iñche dewmafiñ fachi awkantun.',['Yo hice este juego.','I made this game.'],['Yo voy a jugar este juego.','I am going to play this game.'],['Ellos hicieron este juego.','They made this game.']],
   [CLC,'May! Iñche ürke tati!',['¡Sí! ¡Soy yo!','Yes! That is me!'],['¡No! ¡No soy yo!','No! That is not me!'],['¡Sí! ¡Es ella!','Yes! That is her!']],
   [CLC,'Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.',['Ven a mi casa, para que conozcas a mi familia.','Come to my house, so that you can meet my family.'],['Fui a tu casa, para conocer a tu familia.','I went to your house, to meet your family.'],['Ven a mi casa: mi familia no está.','Come to my house: my family is out.']],
-  [CLC,'Eymi iñchiw tayu poyewafiel wangelen wenu mapu mew wirintungey.',['Nuestro amor fue escrito en las estrellas del cielo.','Our love was written in the stars of the sky.'],['Las estrellas del cielo nos miran a los dos.','The stars of the sky are watching the two of us.'],['Voy a escribir tu nombre en las estrellas del cielo.','I am going to write your name in the stars of the sky.']]];
+  [CLC,'Eymi iñchiw tayu ayünüwafiel wangelen wenu mapu mew wirintungey.',['Nuestro amor fue escrito en las estrellas del cielo.','Our love was written in the stars of the sky.'],['Las estrellas del cielo nos miran a los dos.','The stars of the sky are watching the two of us.'],['Voy a escribir tu nombre en las estrellas del cielo.','I am going to write your name in the stars of the sky.']]];
 function clAsk(e,talk){const who=/^machi/.test(e.look)?'Machi':'Lonko',en=S.gloss==='en';
   choose({m:'Chillka',es:'¿Le lees lo que dijeron Carmen y el hombre del gorro?',en:'Read out what Carmen and the man in the cap said?'},[{m:'May.',g:en?'yes':'sí',v:1},{m:'Petu ngelay.',g:en?'not yet':'todavía no',v:0}],v=>{if(!v)return talk.call(e);
     const go=i=>{if(i>=CLT.length)return clWon(who);const q=CLT[i],n=en?1:0;choose({m:q[0]+': «'+q[1]+'»',es:'('+(i+1)+'/6) ¿Qué dijo?',en:'('+(i+1)+'/6) What did they say?'},kyShuf([[q[2],1],[q[3],0],[q[4],0]]).map(o=>({m:o[0][n],v:o[1]+1})),r=>{if(!r)return;

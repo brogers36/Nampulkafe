@@ -420,7 +420,7 @@ Grammar taught: who taught whom, -enew / -eymew / -eyew against -fiñ, with kime
 | La chuchu allkütukefuy · Kolüñir ketrakefuy · Segundo ülkantukefuy · Manke awkantukefuy · Elisa challwakefuy | used to listen, plough, sing, play, fish | from the first half |
 | Küyenray kofkekefuy. · Kofkeken. | used to make bread; I usually make bread | **B**: kofkekefuy, not dewmakofkekefuy; ⚑ Kofkeken follows from it |
 | Kayungefuyngün. | there were six of them | **B**: kayu- (he typed "kayungefuinün"; spelled here with -yngün, as everywhere in the game) |
-| Kayungelayayngün · Kayungefuiñ | wrong choices | ⚑ his earlier ruling for "we were six" was Kayungefuiñ: kayu- there too? |
+| Kayungelayayngün · Kayungefuiñ | wrong choices | **B** (Dec 23: Kayungefuiñ in both places) |
 | Eymi tukulpakeymi? | do you remember? | ⚑ with -ke-, after your tukulpaken |
 | Tukulpaeyu. · Tukulpaenew. | I remembered you · he or she remembered me | **B** Tukulpaeyu; ⚑ Tukulpaenew |
 | Tukulpape, ka ñi pu püñeñ ñi pu püñeñ. | let them remember, and my children's children too | second half of the oath, from the bible |

@@ -8,22 +8,29 @@
    When walking sheets arrive (docs/Nampulkafe_personajes_Gemini.docx) they replace NMWALK, with front and back views.
    ============================================================ */
 /* ---------- walking and flying ---------- */
-const NMWI={};for(const t in NMWALK){NMWI[t]=[];NMWALK[t].forEach((u,i)=>{const im=new Image();im.onload=()=>{NMWI[t][i]=im};im.src=u})}
-const NMWC={},NMFLAP={n1chi:1,n3mot:1,n2nie:1,n1nuk:1},NMRATE={n1chi:6,n3mot:4,n2nie:10,n1nuk:14,n1ul:7,n2esp:7,n2pan:4,n2tim:6,n3mal:6,n1wem:7};
+/* Dec 22, later: Brandon's walking sheets (src/nampeople.js): toward us, away and sideways, four frames each */
+const NMWI={},NMWC={},NMFLAP={n1chi:1,n3mot:1,n2nie:1,n1nuk:1},NMRATE={n1chi:6,n3mot:4,n2nie:10,n1nuk:14,n1ul:7,n2esp:7,n2pan:4,n2tim:6,n3mal:6,n1wem:7};
+for(const t in NMW3){NMWI[t]={};for(const d in NMW3[t])NMWI[t][d]=NMW3[t][d].map(u=>{const i=new Image();i.src=u;return i})}
+const nmIok=im=>im&&im.complete&&im.naturalWidth>0;
 function nmwCv(im,w2,h2,draw){const [c2,x2]=mk(w2,h2),[cv0,c]=mk(Math.ceil(w2/2),Math.ceil(h2/2));x2.imageSmoothingEnabled=false;draw(x2);c.imageSmoothingEnabled=true;c.drawImage(c2,0,0,w2/2,h2/2);cv0._hd2=()=>c2;return cv0}
-function nmwFrame(t,i,flip){const key=t+i+(flip?'f':'');if(NMWC[key])return NMWC[key];const fl=(x,w)=>{if(flip){x.translate(w,0);x.scale(-1,1)}};
-  if(NMWI[t]){const im=NMWI[t][i];if(!im)return null;return NMWC[key]=nmwCv(im,im.width,im.height,x=>{fl(x,im.width);x.drawImage(im,0,0)})}
-  const im=typeof GEMI!=='undefined'&&GEMI.mp&&GEMI.mp[t];if(!im||!im.width)return null;const k=66/im.height,w=Math.round(im.width*k),h=66;
-  if(t==='n1nuk'){const W=w+26,H=h+16;return NMWC[key]=nmwCv(im,W,H,x=>{fl(x,W);x.imageSmoothingEnabled=true;x.translate(W/2,H/2+[0,-3,0,3][i]);x.rotate([-.12,0,.12,0][i]);x.drawImage(im,-w/2,-h/2,w,h)})}
-  /* the song in the ice: gathers itself, jumps, lands */
-  const sy=[1,.84,1.1,.94][i],sx=[1,1.1,.94,1.05][i],up=[0,0,14,0][i],W=Math.round(w*1.14),H=h+20;return NMWC[key]=nmwCv(im,W,H,x=>{fl(x,W);x.imageSmoothingEnabled=true;const ww=w*sx,hh=h*sy;x.drawImage(im,(W-ww)/2,H-hh-up,ww,hh)})}
-const nmwOn=t=>!!(NMWALK[t]||t==='n1nuk'||t==='n1ul')&&typeof GEM_ON!=='undefined'&&GEM_ON;
+function nmwFrame(t,d,i){const right=d==='right',k=right?'l':d[0],key=t+d+i;if(NMWC[key])return NMWC[key];const im=NMWI[t]&&NMWI[t][k]&&NMWI[t][k][i];if(!nmIok(im))return null;const w=im.naturalWidth,h=im.naturalHeight;
+  return NMWC[key]=nmwCv(im,w,h,x=>{if(right){x.translate(w,0);x.scale(-1,1)}x.drawImage(im,0,0)})}
+const nmwOn=t=>!!NMW3[t]&&typeof GEM_ON!=='undefined'&&GEM_ON;
 {const _w=owWalks;owWalks=function(t){return nmwOn(t)||_w.apply(this,arguments)}}
 {const _o=owEnemy;owEnemy=function(e,t,sz){if(!nmwOn(t)||!(sz===16||sz===22))return _o.apply(this,arguments);
-  if(e.wd==='left')e.nmf=0;else if(e.wd==='right')e.nmf=1;const mv=e.mvT!=null&&frame-e.mvT<26||e.mv,near=Math.abs(e.x-P.x)+Math.abs(e.y-P.y)<=4;
+  const mv=e.mvT!=null&&frame-e.mvT<26||e.mv,near=Math.abs(e.x-P.x)+Math.abs(e.y-P.y)<=4;
   const r=Math.max(3,(NMRATE[t]||6)-(near?2:0)),i=NMFLAP[t]||mv?Math.floor((frame+(e.x*7+e.y*3&31))/r)%4:0;
-  if(mv&&i===3&&(t==='n1ul'||t==='n2esp')&&frame%r===0&&typeof battleDust==='undefined'){}
-  return nmwFrame(t,i,!!e.nmf)||_o.apply(this,arguments)}}
+  return nmwFrame(t,e.wd||e.dir||'down',i)||_o.apply(this,arguments)}}
+/* the people of the stories, painted: they walk, and when you talk to them their face changes (0 speaking, 1 sad, 2 startled, 3 glad) */
+const NMPI={},NMPFB={zoila:'kuku',pamela:'gatherer',anselmo:'seller',fucha:'elder',locutora:'teacher',nuke:'elder2',antuman:'fisher',payllalef:'kona',pewenray:'gatherer'};
+for(const k in NMPEO){NMPI[k]={};for(const d in NMPEO[k])NMPI[k][d]=NMPEO[k][d].map(u=>{const i=new Image();i.src=u;return i})}
+const nmMood=k=>{const F=S.flags||{},h=(o,n)=>nmHas(o,n);if(k==='zoila'||k==='pamela'||k==='anselmo')return h('win',1)?3:k==='zoila'?1:0;if(k==='fucha')return F.nc_wait?3:1;if(k==='locutora')return F.nc_radio?3:0;if(k==='pewenray')return h('ulk',1)?3:1;return h('nut',1)?3:k==='nuke'?1:0};
+{const _dc=drawChar;drawChar=function(c,look,x,y,dir,fr){const Q=NMPI[look];if(!Q)return _dc.apply(this,arguments);let d=dir||'down',flip=d==='right';const a=[...arguments];
+  const px=P&&CAM?P.fx*T-CAM.x:-99,py=P?P.fy*T-CAM.y+(typeof VY!=='undefined'?VY:0):-99,talk=active&&mode==='map'&&Math.abs(px-x)+Math.abs(py-y)<22,moving=DCMV==null?!!fr:DCMV;
+  let im;if(talk&&!moving){const m=nmMood(look);im=Q.em[m!==0&&frame%150<90?m:frame%60<34?0:m]}else im=(Q[flip?'left':d]||Q.down)[moving?(fr|0)%4:0];
+  if(!nmIok(im)){a[1]=NMPFB[look];return _dc.apply(this,a)}
+  const w=im.naturalWidth/2,h=im.naturalHeight/2,X=Math.round((x+8-w/2)*2)/2,Y=y+16-h;ell(c,x+9,y+15,7,2.4,'rgba(0,10,20,.3)');const sm=c.imageSmoothingEnabled;c.imageSmoothingEnabled=c!==lx||HDK<2;
+  if(flip&&!talk){c.save();c.translate(X+w,Y);c.scale(-1,1);c.drawImage(im,0,0,w,h);c.restore()}else c.drawImage(im,X,Y,w,h);c.imageSmoothingEnabled=sm}}
 
 /* ---------- the stone and the things of the dungeons ---------- */
 (function(){const ld=(u,f)=>{const im=new Image();im.onload=()=>f(im);im.src=u};

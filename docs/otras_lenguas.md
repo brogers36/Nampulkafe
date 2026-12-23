@@ -17,7 +17,7 @@ Nothing here was made up or put together by analogy. Each word is spelled as its
 | Aymara | Kamisaki, Waliki, Jikisiñkama, qarwa, uma, ch'uqi, uta, utasa, jiwasa, nänaka | Brandon's own app, Aymar Aru ⚑ check against the Aymara of northern Chile |
 | Quechua | Allin p'unchay, Imaynalla kashanki?, Waliqlla, qanri?, Pachi, wasi, yaku, mayt'u | Mineduc, texto escolar quechua, 294167 |
 | | Tinkunakama 'hasta que nos encontremos' ⚑ | in the same textbook, which gives no translation; the gloss is mine |
-| | qillqa > chillka; pataka, warangka ⚑ | common knowledge about loans into Mapudungun; Brandon to confirm |
+| | qillqa > chillka; pataka, warangka | chillka < qillqa confirmed by Brandon (Dec 22) |
 | Rapa Nui | 'Iorana (and that it came from Tahiti), hare | Mineduc 297660 |
 | | vai kava mar, kai comida, nua abuela, Ka oho mai ka kai | Mineduc 314621 |
 
@@ -26,6 +26,9 @@ Nothing here was made up or put together by analogy. Each word is spelled as its
 - Present-day cards: Kawésqar (pueblosoriginarios.gob.cl), Yagan (Nautilus; Ministerio de Desarrollo Social), Selk'nam (Ley 21.606; WCS Chile on the Hach Saye alphabet), Tehuelche (Living Dictionary; Rodríguez on Dora Manchado), Quechua (Museo Chileno de Arte Precolombino).
 - ⚑ Written from general knowledge, no source read this time: the Aymara and Rapa Nui cards, the rongorongo speech, the dates and wording on the Selk'nam genocide.
 - ⚑ Clothes, houses and canoes are drawn from general knowledge. Left out on purpose: the Hain and every initiation or ceremony, body paint, spirits, and any imitation of their music.
+
+- Census 2024 (INE), people who say they belong: Kawésqar 2,153; Selk'nam 1,392; Yagan 1,244. In the game's present-day cards.
+- Clothes corrected on Dec 22 after reading; sources in docs/Nampulkafe_pueblos_SanPedro_Gemini.docx. Quechua of Ollagüe and Rapa Nui everyday dress: not checked.
 
 ## New Mapudungun
 

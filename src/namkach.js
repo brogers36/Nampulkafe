@@ -50,11 +50,11 @@ if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n2esp:{r:'trana',pre:'K
 /* ---------- the family of the wheat ---------- */
 const NKO=()=>NM_OATHS.find(O=>O.k==='nut'),NKP={nuke:[41,37],ant:[19,56],pay:[43,61]};
 MAPS.nw_k.ents.push(
-  {id:'nk_nuke',kind:'npc',look:'elder2',fem:1,x:41,y:37,dir:'left',fixed:1,talk:()=>nkNuke(),bub:['...']},
-  {id:'nk_ant',kind:'npc',look:'fisher',x:19,y:56,dir:'left',fixed:1,when:()=>!nkBoth(),talk:()=>nkAnt(),bub:['...']},
-  {id:'nk_pay',kind:'npc',look:'kona',x:43,y:61,dir:'down',fixed:1,when:()=>!nkBoth(),talk:()=>nkPay(),bub:['...']},
-  {id:'nk_ant2',kind:'npc',look:'fisher',x:40,y:36,dir:'down',fixed:1,when:()=>nkBoth(),talk:()=>nkAnt(),bub:['Ka chem?']},
-  {id:'nk_pay2',kind:'npc',look:'kona',x:40,y:38,dir:'up',fixed:1,when:()=>nkBoth(),talk:()=>nkPay(),bub:['Eymi kay?']});
+  {id:'nk_nuke',kind:'npc',look:'nuke',fem:1,x:41,y:37,dir:'left',fixed:1,talk:()=>nkNuke(),bub:['...']},
+  {id:'nk_ant',kind:'npc',look:'antuman',x:19,y:56,dir:'left',fixed:1,when:()=>!nkBoth(),talk:()=>nkAnt(),bub:['...']},
+  {id:'nk_pay',kind:'npc',look:'payllalef',x:43,y:61,dir:'down',fixed:1,when:()=>!nkBoth(),talk:()=>nkPay(),bub:['...']},
+  {id:'nk_ant2',kind:'npc',look:'antuman',x:40,y:36,dir:'down',fixed:1,when:()=>nkBoth(),talk:()=>nkAnt(),bub:['Ka chem?']},
+  {id:'nk_pay2',kind:'npc',look:'payllalef',x:40,y:38,dir:'up',fixed:1,when:()=>nkBoth(),talk:()=>nkPay(),bub:['Eymi kay?']});
 const nkBoth=()=>!!S.flags.nk_3;
 function nkWhere(){const F=S.flags;if(!F.nk_1||F.nk_3)return NKP.nuke;return F.nk_2?NKP.pay:NKP.ant}
 /* the first time you come near */

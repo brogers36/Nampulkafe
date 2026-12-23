@@ -6,7 +6,7 @@ The painted light and mist were mixed with the magenta of the background; they a
 Run tools/nam_foes.py first if a rendered figure changed (it calls this one), then nothing else.   python3 tools/nam_sheets.py"""
 import os,re,json,base64,numpy as np,cv2
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));S=R+'/art/nam/sheets/'
-BS={'n1nuk':52,'n1ul':48,'n1chi':46,'n1wem':70,'n1kam':84,'n1thi':86,'n1oat':124,'n1oat2':124};FLY={'n1nuk','n1chi','n1oat','n1oat2'}
+BS={'n1nuk':52,'n1ul':48,'n1chi':46,'n1wem':70,'n1kam':84,'n1thi':86,'n1oat':124,'n1oat2':124,'n2esp':72,'n2nie':58,'n2tim':60,'n2pan':64};FLY={'n2nie','n1nuk','n1chi','n1oat','n1oat2'}
 def uri(a):
     ok,b=cv2.imencode('.webp',cv2.cvtColor(a,cv2.COLOR_RGBA2BGRA),[cv2.IMWRITE_WEBP_QUALITY,101]);return 'data:image/webp;base64,'+base64.b64encode(b).decode()
 def key(p):
@@ -15,7 +15,7 @@ def key(p):
     warm=(r>b+45);al=np.where(warm&(m<120),1,al)                  # gold light over magenta stays, cleaned below
     haze=(m>38)&(al>0);sp=np.maximum(m,0);k=np.where(haze|(cv2.dilate((al<.5).astype(np.uint8),np.ones((9,9)))>0),1.,.6)
     o=a.copy();o[...,0]-=sp*k;o[...,2]-=sp*k
-    if not p.endswith('n1chi.png') and 'town_' not in p:   # gold light mixed with the magenta came out pink: gold again
+    if re.search(r'/(def_)?n1(?!chi)|/def_n3|/tumble',p):   # gold light mixed with the magenta came out pink: gold again
         q=(o[...,0]>o[...,1]+25)&(o[...,2]>o[...,1]-18)&(o[...,0]>90)&(o[...,0]>o[...,2]+20);o[...,1]=np.where(q,np.maximum(o[...,1],o[...,0]*.76),o[...,1]);o[...,2]=np.where(q,o[...,0]*.42,o[...,2])
     al=np.where((m>50)&~warm,0,al);return np.clip(o,0,255),(al>.5)
 def cells(p,cols,rows):
@@ -66,6 +66,13 @@ def main():
             DEF[t]=out
             if t=='n1oat2':DEF['n1oat']=out
             sheet.append([small(*crop(*dl[f],*db[f]),2*kd) for f in range(4)])
+    # Wiñolayay lets go: Brandon's four painted frames; the fighting figure is still the rendered one
+    t='n3oat2';bs=124;sz=J['sz'][t];dl=cells(S+'def_n3oat.png',2,2);db=[box(m) for _,m in dl];s0,c0=body(dl[0][1]);kd=(bs-2)/s0[3];cw=dl[0][1].shape[1]/2;chh=dl[0][1].shape[0]/2;out=[];CW=sz['cw'];base=3+sz['bh']
+    for f in range(4):
+        c,m=crop(*dl[f],*db[f]);a1=small(c,m,kd)[:,::-1];a2=small(c,m,2*kd)[:,::-1];x=db[f][0]-(f%2)*cw;y=db[f][1]-(f//2)*chh;dx=CW/2+(x-c0[0])*kd;dy=base+(y-(s0[1]+s0[3]))*kd
+        if f==3:dx=CW/2-a1.shape[1]/2;dy=base-a1.shape[0]
+        out.append([uri(a1.copy()),round(CW-(dx+a1.shape[1])),round(dy),uri(a2.copy())])
+    DEF['n3oat2']=DEF['n3oat']=out;sheet.append([small(*crop(*dl[f],*db[f]),2*kd) for f in range(4)])
     dog=[];dl=cells(S+'tumble_kallfutrewa.png',4,3);k=48/body(dl[4][1])[0][3]*.62*1.5
     hh=np.median([box(m)[3]-box(m)[1] for _,m in dl[4:8]]);k=48/hh;row=[]
     for c,m in dl:

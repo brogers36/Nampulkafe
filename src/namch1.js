@@ -34,7 +34,7 @@ kyMap('n1_lof',Object.assign({},NM1OUT,{name:'Pire lof',g:{es:'Un lof en la niev
     {id:'n1_cook',kind:'npc',look:'cook',fem:1,x:14,y:6,dir:'left',fixed:1,act:'cook',talk:()=>n1Cook(),bub:['Iyael!']},
     {id:'n1_dog',kind:'npc',look:'dog',x:26,y:12,path:[[25,12],[28,12]],pause:50,talk:()=>say([N('Un perro del lof le gruñe a Kallfütrewa... y después se echa panza arriba.','A dog of the lof growls at Kallfütrewa... and then rolls over onto its back.')])}]}));
 kyMap('n1_ruka1',Object.assign({},MAPS.l_ruka1,{region:'nm1',era:'past',rows:KYROWS.n1_ruka1,w:KYROWS.n1_ruka1[0].length,h:KYROWS.n1_ruka1.length,name:'Pewenray ñi ruka',g:{es:'La ruka de Pewenray',en:'Pewenray\'s ruka'},chests:{},edges:{down:{to:'n1_lof',x:3,y:4}},
-  ents:[{id:'n1_pew',kind:'npc',look:'gatherer',fem:1,x:9,y:3,dir:'left',fixed:1,talk:()=>n1Pewenray(),bub:['...']},
+  ents:[{id:'n1_pew',kind:'npc',look:'pewenray',fem:1,x:9,y:3,dir:'left',fixed:1,talk:()=>n1Pewenray(),bub:['...']},
     {id:'n1_rayen',kind:'npc',look:'childf',fem:1,x:4,y:5,dir:'right',fixed:1,talk:()=>n1Rayen(),bub:['♪ ...']}]}));
 kyMap('n1_ruka2',Object.assign({},MAPS.l_ruka1,{region:'nm1',era:'past',rows:KYROWS.n1_ruka2,w:KYROWS.n1_ruka2[0].length,h:KYROWS.n1_ruka2.length,name:'Papay ñi ruka',g:{es:'La ruka de la papay que guarda los cantos',en:'The ruka of the papay who keeps the songs'},chests:{'11,2':'lawen1'},edges:{down:{to:'n1_lof',x:9,y:4}},
   ents:[{id:'n1_papay',kind:'npc',look:'kuku',fem:1,x:8,y:3,dir:'down',fixed:1,seated:1,talk:()=>n1Papay(),bub:['...']}]}));

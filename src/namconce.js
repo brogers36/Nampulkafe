@@ -28,7 +28,7 @@ Object.assign(KYROWS,{nc_waria:[
  'T,,hhhhh,,hhhhh,,,,,,hhhhh,,,hhhhh,,,l,,,T',
  'T,,hhhhh,,hhhhh,,,,,,hhhhh,,,hhhhh,,,,,,,T',
  'T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,T',
- 'TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT'],
+ 'TTTTTTTTTTTTTTTTT===TTTTTTTTTTTTTTTTTTTTTT'],
  nc_kofke:['%%%%%%%%%%%%%%','%____________%','%____________%','%____________%','%____________%','%____________%','%%%%%%__%%%%%%','%%%%%%__%%%%%%'],
  nc_ruka:['%%%%%%%%%%%%%%','%____________%','%____________%','%____________%','%____________%','%____________%','%%%%%%__%%%%%%','%%%%%%__%%%%%%'],
  nc_t1:NMC_SPEC.nc_t1.rows.map(r=>r.replace(/./g,'%')),nc_t2:NMC_SPEC.nc_t2.rows.map(r=>r.replace(/./g,'%')),
@@ -38,23 +38,23 @@ Object.assign(KYROWS,{nc_waria:[
 const ncThing=(o,x,y,es,en)=>({id:'nc_o'+x+'_'+y,kind:'npc',obj:'nm:'+o,x,y,fixed:1,talk:()=>say([N(es,en)])});
 const NCF=f=>!!(S&&S.flags&&S.flags[f]),NCIN={region:'nm2',floor:'_',bg:'waria',pal:'deptoin',wall:'depto',interior:1,song:'nmWaria'};
 kyMap('nc_waria',{region:'nm2',floor:',',bg:'waria',pal:'stgo',urban:1,trees:'koyam',nmtown:1,song:'nmWaria',seed:21,name:'Concepción · waria',g:{es:'La ciudad, hoy',en:'The city, now'},
-  edges:{left:{to:'nw_f',x:20,y:21},right:{to:'nw_f',x:26,y:21}},
+  edges:{left:{to:'nw_f',x:20,y:21},right:{to:'nw_f',x:26,y:21},down:{to:'sp_hist',x:35,y:1}},
   doors:{'11,3':{to:'nc_kofke',x:6,y:5},'25,3':{to:'nc_ruka',x:6,y:5,req:'nc_ans',reqMsg:[N('Una casa verde, de madera. Donde va la puerta hay un hueco oscuro, y nadie se atreve a cruzarlo. En la panadería, al oeste, deben saber de quién es.','A green wooden house. Where the door should be there is a dark hole, and nobody dares to go through it. In the bakery, to the west, they must know whose it is.')]},
     '32,3':{to:'nc_t1',x:1,y:6,req:'nc_pam',reqMsg:[N('El terminal. La gente entra con maletas y sale por la misma puerta, con la misma cara de no saber a qué venía. Kallfütrewa gruñe: todavía no. Primero, la gente de la casa verde.','The terminal. People go in with suitcases and come out by the same door, looking as if they do not know what they came for. Kallfütrewa growls: not yet. First, the people of the green house.')]}},
   bld:{'2,2':{mural:'h0'},'9,2':{mural:'s5',door:2},'16,2':{mural:'h1'},'23,2':{mural:'h4',door:2},'30,2':{mural:'s1',door:2},'3,13':{mural:'s2',door:2},'10,13':{mural:'h2'},'21,13':{mural:'s4'},'29,13':{mural:'s3'}},
-  ents:[{id:'nc_wait',kind:'npc',look:'elder',x:35,y:4,dir:'down',fixed:1,talk:()=>ncWait(),bub:['...']},
-    {id:'nc_radio',kind:'npc',look:'teacher',fem:1,x:5,y:15,dir:'down',fixed:1,talk:()=>ncRadio(),bub:['¿Aló?','...']},
+  ents:[{id:'nc_wait',kind:'npc',look:'fucha',x:35,y:4,dir:'down',fixed:1,talk:()=>ncWait(),bub:['...']},
+    {id:'nc_radio',kind:'npc',look:'locutora',fem:1,x:5,y:15,dir:'down',fixed:1,talk:()=>ncRadio(),bub:['¿Aló?','...']},
     {id:'nc_feria',kind:'npc',look:'weaver',fem:1,x:23,y:15,dir:'down',fixed:1,talk:()=>ncFeria(),bub:['Mari mari!']},
     {id:'nc_seba',kind:'npc',look:'walker',x:14,y:8,path:[[12,8],[30,8]],pause:80,talk:()=>say([N(NCF('nc_boss')?'«¡Compré pasaje, me subí, y llegué! ¡Llegué! Estoy de vuelta porque se me quedó el regalo de mi mamá.»':'«Compré pasaje para ir a ver a mi mamá. Me subí al bus. Me bajé... aquí mismo. Es la tercera vez este mes.»',NCF('nc_boss')?'"I bought a ticket, I got on, and I got there! I got there! I am back because I left my mum\'s present behind."':'"I bought a ticket to go and see my mum. I got on the bus. I got off... right here. It is the third time this month."')]),bub:['¿Dónde estoy?']},
     {id:'nc_nino',kind:'npc',look:'child',x:12,y:11,path:[[11,11],[12,11],[12,9],[11,9]],pause:30,talk:()=>say([N('«Mi papá dice que en el campo hay un río donde se bañaba. Dice que algún día. Siempre dice que algún día.»','"My dad says there is a river in the country where he used to swim. He says one day. He always says one day."')]),bub:['¡Mira, un perro azul!']},
     {id:'nc_perro',kind:'npc',look:'dog',x:20,y:12,path:[[18,12],[24,12]],pause:60,talk:()=>say([DOGN('Un quiltro de la plaza y Kallfütrewa se huelen un rato largo. El quiltro mira la llama azul, estornuda, y se echa como si la conociera de siempre.','A stray from the square and Kallfütrewa sniff each other for a long while. The stray looks at the blue flame, sneezes, and lies down as if he had known it all his life.')])}]});
 kyMap('nc_kofke',Object.assign({},NCIN,{name:'Kofketuwe',g:{es:'La panadería de don Anselmo',en:'Don Anselmo\'s bakery'},edges:{down:{to:'nc_waria',x:11,y:4}},
   ents:[ncThing('oven',3,2,'El horno está prendido desde las cuatro de la mañana. Huele a masa y a leña.','The oven has been lit since four in the morning. It smells of dough and firewood.'),ncThing('shelf',10,2,'Kofke, marraquetas, hallullas. Todavía tibios.','Kofke, marraquetas, hallullas. Still warm.'),
-    {id:'nc_ans',kind:'npc',look:'seller',x:6,y:2,dir:'down',fixed:1,talk:()=>ncAnselmo(),bub:['Kofke!','...']}]}));
+    {id:'nc_ans',kind:'npc',look:'anselmo',x:6,y:2,dir:'down',fixed:1,talk:()=>ncAnselmo(),bub:['Kofke!','...']}]}));
 kyMap('nc_ruka',Object.assign({},NCIN,{name:'Zoila ñi ruka',g:{es:'La casa verde',en:'The green house'},edges:{down:{to:'nc_waria',x:25,y:4}},
   ents:[ncThing('chair',10,3,'Un sillón con un choapino encima. El dibujo es de otra parte.','An armchair with a woven choapino on it. The pattern is from somewhere else.'),
-    {id:'nc_zoi',kind:'npc',look:'kuku',fem:1,x:4,y:3,dir:'right',fixed:1,seated:1,talk:()=>ncZoila(),bub:['...']},
-    {id:'nc_pam',kind:'npc',look:'gatherer',fem:1,x:8,y:4,dir:'left',fixed:1,talk:()=>ncPamela(),bub:['¿Abuela?','...']}]}));
+    {id:'nc_zoi',kind:'npc',look:'zoila',fem:1,x:4,y:3,dir:'right',fixed:1,talk:()=>ncZoila(),bub:['...']},
+    {id:'nc_pam',kind:'npc',look:'pamela',fem:1,x:8,y:4,dir:'left',fixed:1,talk:()=>ncPamela(),bub:['¿Abuela?','...']}]}));
 const NCD={region:'nm2',floor:'_',bg:'metro',pal:'metro',dungeon:1,song:'nmTerm'};
 kyMap('nc_t1',Object.assign({},NCD,{name:'Terminal',g:{es:'El terminal: los andenes',en:'The terminal: the platforms'},edges:{left:{to:'nc_waria',x:32,y:4}},stairs:{to:'nc_t2',x:1,y:5},
   konew:{k1:{q:L('','Amun · Amu___n','Una persiana cerrada. Alguien escribió con el dedo en el polvo: amun, «me fui». ¿Cómo dices «me fui de vuelta, a mi casa»?','A closed shutter. Someone wrote in the dust with a finger: amun, "I left". How do you say "I went back home"?'),

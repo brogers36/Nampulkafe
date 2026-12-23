@@ -184,3 +184,19 @@ The game teaches only this use of -tu- and says that -tu- does other things in o
 ## Stones that repeat, in Pire lolo
 
 ülkantu- 'sing', ngüma- 'cry', ayekan 'merriment'
+
+# San Pedro de la Paz (Dec 22): -we, the place, against -fe, the person
+
+| Form | Gloss | Note |
+|---|---|---|
+| chillkatuwe, ketrawe, trawüwe, awkantuwe, adkintuwe | school, garden plot, meeting place, playing field, lookout | |
+| weyelwe | where people swim | ⚑ or weyeltuwe |
+| challwawe | where people fish | ⚑ built on your reviewer's challwa- 'fish' against challwatu- 'eat fish' (the wrong option) |
+| michaywe | where the michay grows; put forward as what is behind the name Michaihue | ⚑⚑ my own reading: I found no source for the etymology |
+| -fe forms offered as wrong answers: chillkatufe, ketrafe, weyelfe, adkintufe, challwafe, trawüfe, awkantufe | | ⚑ some may not exist; they only need to look possible |
+| Rüngalfe | 'the one who buries', the wekufü of building fill | ⚑ rüngal- + -fe |
+| Kom üy rüngalafiñ. | I will bury every name | ⚑ |
+| Kom mapu üyngey. / Iñche ñi mapu üyngey. | every land has a name / my land has a name | ⚑ üy + -nge- |
+| Pun mew rüngalkey. | at night it usually buries things | |
+
+Facts: Boca Sur and the evictions of 1983 (somosbocasur.cl; Archivo Histórico de Concepción); Villa San Pedro inaugurated in 1964, Huertos Familiares, the feast of the Candelaria (Wikipedia); the vote of 2019 and the sanctuary of 2022, Laguna Grande and Los Batros (Cooperativa, BioBioChile). The sectors follow Brandon's list and the BCN map. The people are invented.

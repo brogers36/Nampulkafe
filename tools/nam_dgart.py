@@ -89,33 +89,14 @@ def main():
         for i,(c,m) in enumerate(cl):
             x0,y0,x1,y1=NS.box(m);c2,m2=c[y0:y1,x0:x1],m[y0:y1,x0:x1]
             for wd,px in((3,60),(5,82)):TW[pre+str(i)+'_'+str(wd)]=uri(NS.small(c2,m2,2*px/(x1-x0)))
-    # moving on the map
-    W=json.load(open(R+'/tools/namwalk_sdf.json'))
-    cl=NS.cells(NS.S+'n1chi.png',2,2);fr=[]
-    inf=[NS.body(m) for _,m in cl[:3]];bx=[NS.box(m) for _,m in cl[:3]];hw=max(max(i[1][0]-b[0],b[2]-i[1][0]) for i,b in zip(inf,bx));hv=max(max(i[1][1]-b[1],b[3]-i[1][1]) for i,b in zip(inf,bx))
-    for f in(0,1,0,2):cc=inf[f][1];fr.append(uri(NS.small(*NS.crop(*cl[f],int(cc[0]-hw),int(cc[1]-hv),int(cc[0]+hw),int(cc[1]+hv)),70/(2*hv))))
-    W['n1chi']=fr
-    a,ly,cen=huemul();H,Wd=a.shape[:2];body=a.copy();body[ly+6:,:]=0;legs=[];ed=[0]+[(p+q)//2 for p,q in zip(cen,cen[1:])]+[Wd]
-    for i,cx in enumerate(cen):L=np.zeros_like(a);L[ly-14:,ed[i]:ed[i+1]]=a[ly-14:,ed[i]:ed[i+1]];legs.append((L,cx))
-    n=len(legs);pad=40;fr=[]
-    for f in range(4):
-        cv=np.zeros((H+20,Wd+2*pad,4),np.float32);bob=(0,5,0,5)[f]
-        def put(img,dx,dy,k=1.):
-            M=np.float32([[1,0,pad+dx],[0,1,10+dy]]);w=cv2.warpAffine(img,M,(Wd+2*pad,H+20),flags=cv2.INTER_LINEAR);al=w[...,3:]/255>.5;cv[:]=np.where(al,np.dstack([w[...,:3]*k,w[...,3:]]),cv)
-        for far in(1,0):
-            for i,(L,cx) in enumerate(legs):
-                if i%2!=far and n>2:continue
-                ph=f*np.pi/2+(0 if i in(0,3) else np.pi);ang=17*np.sin(ph);lift=max(0,np.cos(ph))*13
-                M=cv2.getRotationMatrix2D((float(cx),float(ly-10)),ang,1);w=cv2.warpAffine(L,M,(Wd,H),flags=cv2.INTER_LINEAR);w[:ly-4]=np.where(w[:ly-4,:,3:]>0,0,w[:ly-4]);put(w,0,-lift-bob*.3,.8 if far else 1.)
-        put(body,0,-bob);m=cv[...,3]>127;fr.append((cv[...,:3].copy(),m))
-    ys,xs=np.where(np.any([m for _,m in fr],axis=0));W['n1wem']=[uri(NS.small(c[ys.min():ys.max()+1,xs.min():xs.max()+1],m[ys.min():ys.max()+1,xs.min():xs.max()+1],82/H)) for c,m in fr]
+    W={}   # the walking sheets are in src/nampeople.js (tools/nam_people.py)
     # Kallfütrewa in battle, twice the size: 0-3 standing (his walk, left), 4-7 run, 8 leap, 9 brace, 10 bark, 11 sniff, 12 struck
     WL=NS.cells(R+'/art/nam/walk_kallfutrewa.png',4,4)[:4];TB=NS.cells(NS.S+'tumble_kallfutrewa.png',4,3);DB=[]
     hw=np.median([NS.box(m)[3]-NS.box(m)[1] for _,m in WL]);ht=np.median([NS.box(m)[3]-NS.box(m)[1] for _,m in TB[4:8]])
     for (c,m),k in [(q,80/hw) for q in WL]+[(TB[i],76/ht) for i in(4,5,6,7,0,9,10,11,3)]:
         x0,y0,x1,y1=NS.box(m);cx=int(NS.body(m)[1][0]);w=max(cx-x0,x1-cx);a=NS.small(*NS.crop(c,m,cx-w,y0,cx+w,y1),k);DB.append(uri(a))
     js='/* made by tools/nam_dgart.py: the stone and the things of the dungeons, the painted town, and the wekufü moving on the map */\nconst NMDG='+json.dumps({'t':t,'o':o,'d':d})+',NMTOWN='+json.dumps(TW)+',NMWALK='+json.dumps(W)+',NMDOGB='+json.dumps(DB)+';\n'
-    open(R+'/src/namdgart.js','w',encoding='utf-8').write(js);print('namdgart',len(js)//1000,'KB legs',n,cen)
+    open(R+'/src/namdgart.js','w',encoding='utf-8').write(js);print('namdgart',len(js)//1000,'KB')
     # a look at it all
     B=np.full((980,1560,3),(70,110,80),np.uint8)
     def pt(u,x,y,z=1):

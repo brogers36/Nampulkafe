@@ -47,3 +47,6 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 - `docs/Nampulkafe_personajes_Gemini.docx`: 34 prompts for the character art still missing.
 
 - `src/namka.js` (Ka ke kewün): seven optional visits to other peoples. Sources of every word: `docs/otras_lenguas.md`. Art: `tools/nam_ka.py`.
+
+- `src/namsp.js`: San Pedro de la Paz, four maps by sector, the signs (-we), Rüngalfe. `tools/nam_people.py`: Brandon's walking sheets and people -> `src/nampeople.js`.
+- `docs/Nampulkafe_pueblos_SanPedro_Gemini.docx`: 28 prompts, the seven peoples and San Pedro.

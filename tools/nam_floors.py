@@ -173,6 +173,19 @@ F['pu_d2']=dict(skin='bar',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
  rows=carve(32,20,[(1,1,7,9),(8,5,11,5),(12,1,20,9),(21,5,23,5),(24,1,30,8),(12,12,20,18),(9,15,11,15),(1,12,8,18),(21,15,23,15),(24,11,30,18)],
   {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,7),(26,13),(15,17)],'e':[(10,5),(14,7),(26,5),(17,13)],'s':[(16,2)],'p':[(13,4)],'q':[(19,3)],'r':[(18,8)],'u':[(13,8)],'D':[(22,5)],
    'k':[(29,7)],'1':[(28,3),(14,14)],'L':[(10,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'K':[(22,15)],'C':[(28,16),(19,17)],'P':[(29,12)]}))
+# ---- Nütramkalayay, second half: the shaft under the tower of Temuco, where every message goes by
+F['tm_d1']=dict(skin='cbl',entry=[1,5],chests=['lawen1','murke2'],konew=['k1'],
+ arch=[[['pienew','me dijo','he told me'],['pienew','le dije','I told him']],[['pifiñ','me dijo','he told me'],['pifiñ','le dije','I told him']]],
+ signs=[["Cada pantalla dice quién le habló a quién. Una dice la verdad. La otra te devuelve, con mucha amabilidad.","Each screen says who spoke to whom. One tells the truth. The other sends you back, very politely."]],
+ rows=carve(32,20,[(1,1,6,9),(7,5,9,5),(10,1,19,8),(20,4,22,4),(23,1,30,6),(24,7,24,8),(26,7,26,8),(23,9,30,11),(27,12,27,13),(29,12,29,13),(23,14,30,18),(20,16,22,16),(11,12,19,18),(8,15,10,15),(1,12,7,18)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,7),(25,17),(14,17)],'*':[(12,6),(17,2),(14,14)],'B':[(13,3)],'O':[(17,5)],'G':[(21,4)],'e':[(8,5),(16,7),(26,16),(16,16)],
+   't':[(24,7),(29,12)],'x':[(26,7),(27,12)],'b':[(29,3),(24,10)],'K':[(21,16)],'M':[(8,15)],'^':[(3,14)],'>':[(2,14)],'P':[(29,17)],'C':[(29,1),(18,13)]}))
+F['tm_d2']=dict(skin='cbl',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['weñangkülen','estoy triste','I am sad'],['ayüwkülen','estoy feliz','I am happy'],['kisulen','estoy solo','I am alone'],['illkulen','estoy enojado','I am angry']]],
+ signs=[["Los mensajes bajan por la luz y salen por otra parte. Si cabe una frase, cabes tú.","The messages go down through the light and come out somewhere else. If a sentence fits, so do you."]],
+ rows=carve(32,20,[(1,1,7,9),(8,5,10,5),(11,1,19,9),(20,5,22,5),(23,1,30,8),(23,11,30,17),(11,12,19,18),(8,15,10,15),(1,12,7,18),(20,14,22,14)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(16,7),(26,13),(14,17)],'*':[(26,4),(15,15)],'e':[(9,5),(13,7),(25,6),(17,13)],'s':[(15,2)],'p':[(12,4)],'q':[(18,3)],'r':[(17,8)],'u':[(12,8)],'D':[(21,5)],
+   '1':[(28,2),(25,12)],'k':[(29,16)],'K':[(21,14)],'L':[(9,15)],'M':[(8,15)],'^':[(3,14)],'>':[(2,14)],'C':[(24,16),(18,17)],'P':[(29,12)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]

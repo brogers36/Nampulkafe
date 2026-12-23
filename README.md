@@ -20,6 +20,10 @@ New source files for this game: `src/namart.js` (Kallfütrewa sprites, from `too
 - Mapudungun to check: `docs/review.md`.
 - Save data is separate from Kuyfi and Kewün (`nampulkafe_v1`).
 
+## GitHub
+
+https://github.com/brogers36/Nampulkafe (public). The trilogy bible (story and ending) is kept out of it: `.gitignore`.
+
 ## Artifacts (private, claude.ai)
 
 Same two links every time; republish to them with `python3 tools/artifact.py <build> <out folder>` and `publish_files`.
@@ -74,5 +78,10 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 
 - `src/nampue.js`: the house across the mountains (region `nm6`): the yard with its six tasks (`PUT`, `puDone`, `puEx`), cows you push (`puCow`), the house, two floors of the wind cave and the fight. The music `nmPue0` to `nmPue6` gains one voice per task (`puSong`).
 - `tools/nam_pue.py`: cave, things, walking frames -> `src/nampuedata.js`. Battle art: `python3 tools/nam_foes.py n7`. Models 130 to 134 and 140 to 153 of `tools/namfoes/foes.c`.
+
+## Nütramkalayay, second half: Temuko (Dec 23)
+
+- `src/namtem.js`: the tower in the near future (region `nm7`, flags and maps `tm_`): the square, the lobby, four flats, two floors of the shaft and the fight. `TMG` holds the four messages and what the machine does to each; `tmFix` is the puzzle (find the change, put the original back), `TMH` the panel in the air; `tmAsk` the reporting (`pienew`, `pieymew`, `pifiñ`, `pieyu`). `S.flags.tm_st` is how far the messages have got (0 to 5).
+- `tools/nam_tem.py`: skins, things, walking frames and the residents -> `src/namtemdata.js`. The residents are painted neighbours of San Pedro and Candelaria recoloured, with the device at the ear (`tm_abu`) and without it (`tm_abu0`), until their own sheets are painted. Battle art: `python3 tools/nam_foes.py n8`. Models 135 to 139 and 154 to 176 of `tools/namfoes/foes.c`.
 - `docs/Nampulkafe_Puel_mapu_Gemini.docx`: 22 prompts for this chapter, reference pictures in the zip.
 - Seven walking sheets without faces (`H3` in `tools/nam_people.py`, `p_h_*.png`): Manke, Aukan, Ailén, a student, two neighbours, the Biotrén driver. Portraits for everyone with a sheet: end of `src/namvec.js`.

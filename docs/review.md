@@ -338,3 +338,36 @@ Grammar taught: the noun inside the verb, against -fi- with something particular
 | Ellkaülfe: Iñche ellkaülken. | the one who hides songs | ⚑ verb + noun + -fe |
 | imülkey, trarikey, katrükürüfkey, ellkaülkey, katrüülkey | what each one usually does | ⚑ |
 | kelü, kurü, lig | red, black, white (the wools) | |
+
+## Nütramkalayay, second half: Temuko (Dec 23)
+
+Names (Kinturay, Sayen, Linkoyan, Payllal, Lefitray, Rayenka, Wangülen) and all lines are Claude's drafts. ⚑ least sure.
+Grammar taught: pi- with two people in it, as the next step after the reportative pi of the wheat field.
+
+| Form | Gloss | Note |
+|---|---|---|
+| «...» pienew tami ñuke. | "...", your mother told me | ⚑ the quote first, then pi-, then who, as in the wheat field |
+| «...» pieymew tami ñuke / tami lamngen. | "...", your mother / brother told you | ⚑ pieymew for "he or she told you" |
+| «Küpange» pifiñ. | "come", I told him | |
+| Iñche pieyu: ... | I tell you: ... | ⚑ opening one's own words with pieyu |
+| Weñangkülen. Küpange. → Ayüwkülen. Küpakilnge. | I am sad. Come. → I am happy. Do not come. | message 1, and what the machine makes of it |
+| Allkütulaeyu. → Allkütueyu. | I did not listen to you. → I listened to you. | message 2 (the -la- taken out) |
+| Kisulen. → Kisulelan. | I am alone. → I am not alone. | message 3 (a -la- put in) ⚑ kisule- |
+| Trafofiñ tami metawe. → Kintufiñ tami metawe. | I broke your metawe. → I looked for it. | message 4 (another root) ⚑ trafo- with an object |
+| Illkulen. · Kümelen. · Amunge. | I am angry · I am well · go | wrong choices |
+| Eymi kay, chem pifimi? | and you, what did you tell him? | ⚑ pifimi |
+| Dungulayngün. Dungulelngekeyngün. | they are not speaking; somebody speaks for them | ⚑ dungu-lel-nge-ke- |
+| Dungulelfe: Dunguleleyu. | the one who speaks for others: I speak for you | ⚑ |
+| Allkütufe: Kom allkütuken. | the listener: I listen to everything | |
+| Küme dungufe | the one who talks nicely (a flatterer) | ⚑ |
+| Füw llalliñ | thread spider | ⚑ |
+| ngünenkakey | it usually deceives | |
+| weñangkülefun; allkütulaeyu, ñuke; kisulewelan | I was sad; I did not listen to you, mum; I am not alone any more | ⚑ kisulewelan |
+| Kansalen. → Ürkütunge. | I am tired. → Rest. | the nurse |
+| Iney pingeymi? → ... pingen. | what is your name? → my name is ... | |
+| Kümelay tüfachi kofke. | this bread is not good | |
+| Ngankachillan. | I sow wheat. | ⚑ noun inside the verb, ngan- + kachilla |
+| Fewla nütramkaleyngün. | now they are talking | |
+| Nütramkape, ka ñi pu püñeñ ñi pu püñeñ. | let them talk together, and my children's children too | second half of the oath, from the bible |
+| Dungu lolo · Fütra ruka | the shaft of the messages · the tower | ⚑ |
+| Iney am? | who is it? | |

@@ -413,16 +413,16 @@ Grammar taught: who taught whom, -enew / -eymew / -eyew against -fiñ, with kime
 |---|---|---|
 | Iney kimeleymew? | who taught you? | ⚑ -eymew for "he or she to you" (your eluaeymew) |
 | Kimelenew tañi ñuke / tañi chaw. | my mother / father taught me | |
-| Tañi ñuke kimeleyew ñi chaw. · Tañi ñuke kimeleyew ñi chuchu. | my mother was taught by her father / grandmother | ⚑ -eyew, and the order: the one taught, verb, the teacher |
-| Tüfa eluenew tañi chuchu. · Tañi chuchu eluenew tüfachi nemül. | my grandmother gave me this / this word | ⚑ elu-enew; order in the second |
+| Tañi ñuke kimeleyew ñi chaw. · Tañi ñuke kimeleyew ñi chuchu. | my mother was taught by her father / grandmother | **B** (Dec 23) |
+| Tüfa eluenew tañi chuchu. · Tañi chuchu eluenew tüfachi nemül. | my grandmother gave me this / this word | **B** for the first; ⚑ order in the second |
 | «Challwange» pienew tañi ñuke. | "go fishing," my mother told me | as in Temuko |
 | Tañi püñeñ kimelfiñ. · Kimelfiñ tañi pu püñeñ. | I taught my son / my children | a woman speaking |
 | La chuchu allkütukefuy · Kolüñir ketrakefuy · Segundo ülkantukefuy · Manke awkantukefuy · Elisa challwakefuy | used to listen, plough, sing, play, fish | from the first half |
-| Küyenray dewmakofkekefuy. · Dewmakofkeken. | used to make bread; I usually make bread | ⚑ noun inside the verb, like dewmakülkoken |
-| Kayngefuyngün. | there were six of them | ⚑ from your Kayngefuiñ |
-| Kayngelayayngün | wrong choice | |
+| Küyenray kofkekefuy. · Kofkeken. | used to make bread; I usually make bread | **B**: kofkekefuy, not dewmakofkekefuy; ⚑ Kofkeken follows from it |
+| Kayungefuyngün. | there were six of them | **B**: kayu- (he typed "kayungefuinün"; spelled here with -yngün, as everywhere in the game) |
+| Kayungelayayngün · Kayungefuiñ | wrong choices | ⚑ his earlier ruling for "we were six" was Kayngefuiñ: kayu- there too? |
 | Eymi tukulpakeymi? | do you remember? | ⚑ with -ke-, after your tukulpaken |
-| Tukulpaeyu. · Tukulpaenew. | I remembered you · he or she remembered me | ⚑ the last words of the chapter |
+| Tukulpaeyu. · Tukulpaenew. | I remembered you · he or she remembered me | **B** Tukulpaeyu; ⚑ Tukulpaenew |
 | Tukulpape, ka ñi pu püñeñ ñi pu püñeñ. | let them remember, and my children's children too | second half of the oath, from the bible |
 | Chew amuy lafken? | where did the sea go? | |
 | Tunten antü müley? | what time is it? | ⚑ |

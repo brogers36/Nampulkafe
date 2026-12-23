@@ -150,4 +150,4 @@ NM_TASKS.push(F=>{if(!F.cl_q)return [];const o=[];o.push(F.cl_met?[CLC,1,'Lo enc
 /* it is always fine weather at her house */
 {const _wk=wxKey;wxKey=function(){return CUR==='sp_cand'?null:_wk.apply(this,arguments)}}
 /* his portrait: the head of the big figure */
-{const _pf=portraitFor;let pc=null;portraitFor=function(l){if(!(l&&l.who===CLD&&CLI.big.im.complete&&CLI.big.im.naturalWidth))return _pf.apply(this,arguments);if(pc)return pc;const [cv0,c]=mk(44,40),g=c.createLinearGradient(0,0,0,40);g.addColorStop(0,'#5a6a9e');g.addColorStop(1,'#1a2250');c.fillStyle=g;c.fillRect(0,0,44,40);c.imageSmoothingEnabled=true;c.drawImage(CLI.big.im,62,2,124,110,0,1,44,39);return pc=cv0}}
+{const _pf=portraitFor;let pc=null;portraitFor=function(l){if(!(l&&l.who===CLD&&CLI.big.im.complete&&CLI.big.im.naturalWidth))return _pf.apply(this,arguments);if(pc)return pc;const [cv0,c]=mk(44,40),g=c.createLinearGradient(0,0,0,40);g.addColorStop(0,'#5a6a9e');g.addColorStop(1,'#1a2250');c.fillStyle=g;c.fillRect(0,0,44,40);c.imageSmoothingEnabled=true;c.drawImage(CLI.big.im,51,0,146,130,0,1,44,39);return pc=cv0}}

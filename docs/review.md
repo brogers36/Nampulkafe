@@ -302,7 +302,7 @@ Nineteen people from Brandon's sheets. Lines are Claude's drafts.
 | Sopaipilla lady | Iaymi? | are you going to eat? | |
 | Groundskeeper | Ayükefiñ tüfachi pu aliwen. | I am fond of these trees | **B**: good |
 | Dog walker | Fentren trewa nien. | I have many dogs | |
-| Basket weaver | Külko dewmaken. | I usually make baskets | ⚑ or dewmakülkoken, like dewmametaweken? |
+| Basket weaver | Dewmakülkoken. | I usually make baskets | **B**: like dewmametaweken |
 | Firefighter | Kütral ngelay. | there is no fire | |
 | Potter | Rag mew dewmametaweken. | I make metawe out of clay | **B**: the object goes inside the verb |
 | Student | Chillkatuan. | I am going to study | |

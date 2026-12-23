@@ -146,7 +146,7 @@ function kqCarmenTalk(){const F=S.flags,C='Carmen Lienkura';
         {m:'-ayu: los dos, él y tú',v:'yu'},{m:'-aiñ: todos nosotros',v:'in'},{m:'-ymi: solo tú',v:'ymi'}]),v=>{if(v===null)return;
       if(v!=='yu'){sfx('bad');return say([N(v==='in'?'-aiñ es «nosotros», tres o más. Aquí la terminación es -ayu: nosotros dos.':'-ymi es «tú». Aquí la terminación es -ayu: nosotros dos.',v==='in'?'-aiñ is "we", three or more. Here the ending is -ayu: the two of us.':'-ymi is "you". Here the ending is -ayu: the two of us.')],ask)}
       sfx('lvl');F.kq_carm_done=1;S.gold+=30;S.items.lawen=(S.items.lawen||0)+1;persist();
-      say([L(C,'Pewayu! Eymi iñchiu!','¡Nos vamos a ver! ¡Los dos!','We will see each other! The two of us!'),
+      say([L(C,'Pewayu! Eymi iñchiu!','¡Nos vamos a ver! ¡Tú y yo!','We will see each other! You and me!'),
         N('Carmen se tapa la cara con las manos y se ríe. «Y abajo decía algo más chico, ¿no? "En el próximo juego". Entonces lo voy a esperar.»','Carmen covers her face with her hands and laughs. "And underneath it said something smaller, didn\'t it? \'In the next game.\' Then I will wait for him."'),
         N('Te da küla mari (30) ngülliw y un lawen. «Por llevar la carta. No le cuentes a nadie.»','She gives you küla mari (30) ngülliw and a lawen. "For carrying the letter. Don\'t tell anyone."')])},true);
     ask()})}

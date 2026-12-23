@@ -19,7 +19,7 @@ Object.assign(ET,{
   n2pan:{name:'trafon komutuwe',hp:17,atk:5,xp:17,gold:[11,15],bs:64}});
 if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n2esp:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},
   n2nie:{r:'küpa',pre:'Trukur mew ',es:'Con la niebla suele venir.',en:'With the fog it usually comes.'},n2tim:{r:'wirintuku',pre:'Papel mew ',es:'Suele anotar en papeles.',en:'It usually writes on papers.'},
-  n2pan:{r:'dungu',pre:'Pun mew ',es:'De noche suele hablar.',en:'At night it usually talks.'}});
+  n2pan:{r:'dungu',pre:'Pun ',es:'De noche suele hablar.',en:'At night it usually talks.'}});
 {const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const t=e&&e.t;if(!t||!/^n2/.test(t))return _ea.apply(this,arguments);
   const s2=(es,en)=>{fx.push(e.label+' '+es);fxe.push(e.label+' '+en)};e.nk=(e.nk||0)+1;
   if(t==='n2esp'){if(e.nk%3===0){hitP(e,1.6,{es:' suelta de golpe todo lo que no puede decir',en:' lets out all at once everything it cannot say'});hitsFx.push(()=>B.shake=8);return true}return false}

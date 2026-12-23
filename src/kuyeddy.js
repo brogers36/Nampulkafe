@@ -43,11 +43,11 @@ Object.assign(KY_HABIT,{
   ed_echo:{r:'nagtu',pre:'Aliwen mew ',es:'Del árbol suele bajar.',en:'It usually comes down from the tree.'},
   ed_rewind:{r:'tripa',pre:'Ruka mew ',es:'De la ruka suele salir.',en:'It usually comes out of the ruka.'},
   ed_late:{r:'küpa',pre:'Konün antü mew ',es:'Al atardecer suele venir.',en:'It usually comes in the evening.'},
-  ed_stop:{r:'tripa',pre:'Puliwen mew ',es:'De mañana suele salir.',en:'It usually comes out in the morning.'},
+  ed_stop:{r:'tripa',pre:'Pu liwen ',es:'De mañana suele salir.',en:'It usually comes out in the morning.'},
   ed_circle:{r:'lef',pre:'Lelfün mew ',es:'En el campo suele correr.',en:'In the field it usually runs.'},
-  ed_rumor:{r:'tripa',pre:'Pun mew ',es:'De noche suele salir.',en:'It usually comes out at night.'},
+  ed_rumor:{r:'tripa',pre:'Pun ',es:'De noche suele salir.',en:'It usually comes out at night.'},
   ed_dusk:{r:'küpa',pre:'Konün antü mew ',es:'Al atardecer suele venir.',en:'It usually comes in the evening.'},
-  ed_morning:{r:'küpa',pre:'Puliwen mew ',es:'De mañana suele venir.',en:'It usually comes in the morning.'}});
+  ed_morning:{r:'küpa',pre:'Pu liwen ',es:'De mañana suele venir.',en:'It usually comes in the morning.'}});
 if(typeof BEST!=='undefined')Object.assign(BEST,{
   ed_echo:['Una polilla gris con bocas en las alas. Te devuelve tu palabra si la dices dos veces seguidas.','A grey moth with mouths on its wings. It throws your word back at you if you say it twice in a row.'],
   ed_rewind:['Una figura de hilo enrollado. Al final de cada ronda se rebobina y recupera la mitad de lo que perdió.','A figure of wound thread. At the end of each round it winds itself back and gets back half of what it lost.'],
@@ -192,8 +192,8 @@ function rmMouth(){choose({m:'Ñamlu antü',es:(rmF().ed_done?'Una piedra tallad
 
 /* ---------- the -ke- district ---------- */
 function rmHabitAsk(k){const F=rmF(),dog=k==='dog',V=dog?'umawtu':'lef',who=dog?'ti trewa':'ti ofisa',es=dog?['duerme','dormir']:['sale corriendo','salir corriendo'],en=dog?['sleeps','sleep']:['runs off','run off'];
-  const opts=[[ 'Puliwen mew '+V+'key '+who,'De mañana suele '+es[1]+'.','It usually '+en[0]+' in the morning.'],['Rangiantü mew '+V+'key '+who,'Al mediodía suele '+es[1]+'.','It usually '+en[0]+' at noon.'],
-    ['Puliwen mew '+V+'keymi '+who,'(-ymi: tú)','(-ymi: you)'],['Fewla '+V+'ley '+who,'Ahora '+(dog?'está durmiendo':'está corriendo')+'.','Right now it is '+(dog?'sleeping':'running')+'.']];
+  const opts=[[ 'Pu liwen '+V+'key '+who,'De mañana suele '+es[1]+'.','It usually '+en[0]+' in the morning.'],['Rangiantü mew '+V+'key '+who,'Al mediodía suele '+es[1]+'.','It usually '+en[0]+' at noon.'],
+    ['Pu liwen '+V+'keymi '+who,'(-ymi: tú)','(-ymi: you)'],['Fewla '+V+'ley '+who,'Ahora '+(dog?'está durmiendo':'está corriendo')+'.','Right now it is '+(dog?'sleeping':'running')+'.']];
   const h=!!S.hints;
   choose({m:'___',es:'¿Qué costumbre le das? (-ke-: lo que suele hacer)',en:'What habit do you give it? (-ke-: what it usually does)'},kyShuf(opts).map(o=>({m:o[0],v:o[0],g:h?o[S.gloss==='en'?2:1]:''})).concat([{m:S.gloss==='en'?'Not now':'Ahora no',v:'x'}]),v=>{
     if(!v||v==='x')return;

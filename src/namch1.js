@@ -97,10 +97,10 @@ Object.assign(ET,{
   n1oat:{name:'Ülkantulayay',hp:70,atk:5,xp:180,gold:[100,100],boss:true,bs:124,spres:1},
   n1oat2:{name:'Ülkantulayay',hp:70,atk:5,xp:180,gold:[100,100],boss:true,bs:124,spres:1}});
 const NM_OATHT=t=>t==='n1oat'||t==='n1oat2';
-if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n1nuk:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'},
+if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n1nuk:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'},
   n1ul:{r:'trafo',pre:'Antü mew ',es:'Con el sol suele quebrarse.',en:'In the sun it usually breaks.'},n1chi:{r:'nagtu',pre:'Kürüf mew ',es:'Con el viento suele bajar.',en:'With the wind it usually comes down.'},
   n1wem:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},n1kam:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},
-  n1thi:{r:'tripa',pre:'Pun mew ',es:'De noche suele salir.',en:'At night it usually goes out.'},n1oat:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'},n1oat2:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'}});
+  n1thi:{r:'tripa',pre:'Pun ',es:'De noche suele salir.',en:'At night it usually goes out.'},n1oat:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'},n1oat2:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'}});
 if(typeof KY_WP!=='undefined')KY_WP.n1oat=KY_WP.n1oat2=WP('Ülkantulayaymi.','No cantarás.','You will not sing.','Ülkantuan.','Cantaré.','I will sing.','Ülkantulayan.','No cantaré.','I will not sing.','Ülkantuy.','Cantó.','He/she sang.');
 if(typeof KY_BLV!=='undefined')KY_BLV.n1oat=KY_BLV.n1oat2=5;
 /* what each one does in its turn */

@@ -65,16 +65,16 @@ function kyEnemyAct(e,fx,fxe,hitsFx,hitP){const T=ET[e.t];
     return false}
   return false}
 /* the habits, for Kimün */
-Object.assign(KY_HABIT,{trangli:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'},
+Object.assign(KY_HABIT,{trangli:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'},
   piretrewa:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},kuruf:{r:'ñam',pre:'',es:'Suele desaparecer.',en:'It usually vanishes.'},
-  tromu:{r:'küpa',pre:'Puliwen ',es:'De madrugada suele venir.',en:'At dawn it usually comes.'},kilkil:{r:'nagtu',pre:'Pun mew ',es:'De noche suele bajar.',en:'At night it usually comes down.'},
+  tromu:{r:'küpa',pre:'Puliwen ',es:'De madrugada suele venir.',en:'At dawn it usually comes.'},kilkil:{r:'nagtu',pre:'Pun ',es:'De noche suele bajar.',en:'At night it usually comes down.'},
   aliwen:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},pirepiru:{r:'tripa',pre:'Pire mew ',es:'De la nieve suele salir.',en:'It usually comes out of the snow.'},
-  ngurufe:{r:'ñam',pre:'Pun mew ',es:'De noche suele desaparecer.',en:'At night it usually vanishes.'},ftrewa:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},
+  ngurufe:{r:'ñam',pre:'Pun ',es:'De noche suele desaparecer.',en:'At night it usually vanishes.'},ftrewa:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},
   ftrangli:{r:'küpa',pre:'Pukem mew ',es:'En invierno suele venir.',en:'In winter it usually comes.'},
   kuchifilu:{r:'tripa',pre:'Menoko mew ',es:'Del humedal suele salir.',en:'It usually comes out of the wetland.'},
   llufken:{r:'nagtu',pre:'Mawün mew ',es:'Con la lluvia suele bajar.',en:'With the rain it usually comes down.'},
   fiura:{r:'lef',pre:'Mawida mew ',es:'En el monte suele correr.',en:'In the forest it usually runs.'},
-  ifunche:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'}});
+  ifunche:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'}});
 /* counters: the frost and the Ifünche's thread wear off */
 {const _post=kyEnemyPost;kyEnemyPost=function(){if(B.kyFrozen>0)B.kyFrozen--;if(B.pt&&B.pt.mute>0)B.pt.mute--;if(B.kyGone)for(const r in B.kyGone)if(B.kyGone[r]>0)B.kyGone[r]--;return _post.apply(this,arguments)}}
 /* frozen and mute now disable only -ayu in the Iñchiw · Iñchiñ ending menu (kyYuWhy in kuyfi.js); -chi stays */
@@ -201,7 +201,7 @@ function kyStoryTalk(){const F=S.flags,en=S.gloss==='en';
   if(F.ky_q_epew)return say([L('Epewtufe','Feymu...','Así fue...','So it was...'),N('El viejo sigue contando historias junto al fuego, para quien quiera oír.','The old man goes on telling stories by the fire, for whoever wants to listen.')]);
   if(!F.kimke)return say([L('Epewtufe','Küpange, anünge.','Ven, siéntate.','Come, sit down.'),N('Un viejo de ojos vivos cuenta epew junto al fuego. «Cuando sepas decir lo que las cosas hacen siempre, vuelve: te cuento uno.»','An old man with bright eyes tells epew by the fire. "When you can say what things always do, come back: I will tell you one."')]);
   const Q=[{q:['Pukem mew ___. (En invierno suele nevar.)','In winter ___. (It usually snows.)'],o:['pirekey','pirey','pirekeymi'],a:'pirekey'},
-    {q:['Ifünche pun mew ___. (Suele salir de noche.)','The Ifünche ___ at night. (It usually comes out.)'],o:['tripakey','tripaken','tripakeymi'],a:'tripakey'},
+    {q:['Ifünche pun ___. (Suele salir de noche.)','The Ifünche ___ at night. (It usually comes out.)'],o:['tripakey','tripaken','tripakeymi'],a:'tripakey'},
     {q:['Eymi, weche, ___! (¡Tú sueles tener miedo!)','You, young one, ___! (You usually get scared!)'],o:['llükakey','llükakeymi','llükaken'],a:'llükakeymi'}];
   let i=0;const ask=()=>{if(i>=Q.length){F.ky_q_epew=1;persist();sfx('lvl');return gainPiwke([L('Epewtufe','Kümey! Kimnieymi.','¡Bien! Ya sabes.','Good! You know it.'),N('«El que sabe lo que el wekufü hace siempre, le gana antes de pelear», dice, y te pone algo rojo en la mano.','"Whoever knows what the wekufü always does has beaten it before the fight," he says, and puts something red in your hand.')])}
     const q=Q[i];choose({m:'-ke-',es:q.q[0],en:q.q[1]},kyShuf(q.o).map(o=>({m:o,v:o})),v=>{if(v===null)return;if(v!==q.a){sfx('bad');return say([N('El viejo niega con la cabeza, paciente. Otra vez.','The old man shakes his head, patiently. Again.')],ask)}i++;sfx('ok');ask()},true)};

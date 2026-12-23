@@ -96,7 +96,7 @@ function ktKukuMenu(){const en=S.gloss==='en';B.actor='pt';B.turnOf='pt';B.curso
     {m:'Chemkün',g:en?'Items':'Cosas',v:'i'},{m:'?',g:en?'what each one does':'qué hace cada una',v:'kyq'}];
   choose(ktHead('Kuku',en),o,v=>{
     if(v==='sing'){B.coverHero=99;const h=Math.min(12,Math.max(0,maxHP()-S.hp));S.hp+=h;B.kukuSing=70;sfx('heal');
-      return say([L('Kuku','♪ Ülkantun.','♪ Canto.','♪ I sing.'),N(h?'Su canto te llega: +'+h+'.':'Su canto te rodea: estás entero.',h?'Her song reaches you: +'+h+'.':'Her song surrounds you: you are whole.')],enemyPhase)}
+      return say([L('Kuku','♪ Ülkantun.','♪ Canté.','♪ I sang.'),N(h?'Su canto te llega: +'+h+'.':'Su canto te rodea: estás entero.',h?'Her song reaches you: +'+h+'.':'Her song surrounds you: you are whole.')],enemyPhase)}
     if(v==='i')return kmItems();
     if(v==='kyq')return kyHelp();
     ktKukuMenu()},false)}

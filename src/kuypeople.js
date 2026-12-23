@@ -63,7 +63,7 @@ function kwGoatTalk(){const F=S.flags;
 kyPushEnts('kw_pewen',[
   {id:'kw_goat',kind:'npc',look:'childf',fem:1,x:24,y:9,path:[[22,9],[26,9]],pause:90,talk:()=>kwGoatTalk(),bub:['Tañi kapüra...']},
   {id:'kw_clouds',kind:'npc',look:'kuku',fem:1,x:29,y:4,dir:'down',fixed:1,talk:()=>say([L('Papay','Tromü pengey.','Se ven nubes.','Clouds can be seen.'),N('Mira el cielo sobre los pewen con la mano en la frente. «Nubes como lana peinada: viento mañana. Nubes como lana sucia: lluvia. Y ese humo que no sube recto... ese no es humo de fogón.»','She looks at the sky over the pewen with her hand to her brow. "Clouds like combed wool: wind tomorrow. Clouds like dirty wool: rain. And that smoke that does not rise straight... that is no hearth smoke."')]),bub:['Tromü...']},
-  {id:'kw_camp',kind:'npc',look:'kona',x:21,y:8,dir:'left',fixed:1,talk:()=>say([L('Weche','Pun mew wangülen pengekey.','De noche se ven las estrellas.','At night the stars can be seen.'),N('Atiza el fuego del campamento. «Aquí arriba, de noche, hay más estrellas que ovejas. Y eso que tenemos muchas ovejas.»','He stirs the camp fire. "Up here, at night, there are more stars than sheep. And we have a lot of sheep."')]),bub:['Wangülen...']}]);
+  {id:'kw_camp',kind:'npc',look:'kona',x:21,y:8,dir:'left',fixed:1,talk:()=>say([L('Weche','Pun wangülen pengekey.','De noche se ven las estrellas.','At night the stars can be seen.'),N('Atiza el fuego del campamento. «Aquí arriba, de noche, hay más estrellas que ovejas. Y eso que tenemos muchas ovejas.»','He stirs the camp fire. "Up here, at night, there are more stars than sheep. And we have a lot of sheep."')]),bub:['Wangülen...']}]);
 
 /* ---------------- Rimü: the lof of the long evenings ---------------- */
 function krRoofTalk(){const F=S.flags;

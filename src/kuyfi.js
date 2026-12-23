@@ -34,7 +34,7 @@ const KY_WHY={chi:['-chi es solo para ti: «déjame...». Liwen no entra.','-chi
   nge:['-nge le habla a otro, a uno solo: es una orden, no algo que hacen juntos.','-nge speaks to someone else, just one: it is an order, not something you do together.'],
   mu:['-mu les habla a otros dos («ustedes dos»), no a ustedes dos.','-mu speaks to two others ("you two"), not to the two of you.']};
 /* each enemy's habit, for the -ke- reading: a root it "usually" does */
-const KY_HABIT={kolokolo_b:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'}};
+const KY_HABIT={kolokolo_b:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'}};
 function kyHabit(t){const T=ET[t];if(KY_HABIT[t])return KY_HABIT[t];
   if(T.fly)return{r:'nagtu',pre:'',es:'Suele bajar en picada.',en:'It usually swoops down.'};
   if(T.hide)return{r:'tripa',pre:'',es:'Suele salir de pronto.',en:'It usually comes out all of a sudden.'};

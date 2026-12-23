@@ -356,7 +356,7 @@ function renderMap(){
   if(typeof kchDraw==='function')kchDraw(c,cx,cy);   // the afeluwuchi choñchoñ flies: drawn above the trees
   atmos(c);
   if(CT)ctLight(c,glows);
-  if(typeof ngOverlay==='function')ngOverlay(c,cx,cy);   // Upewtuwün mapu: the grey goes over the light too
+  if(typeof ngOverlay==='function')ngOverlay(c,cx,cy);   // Ngoymatuchi nemül mapu: the grey goes over the light too
   drawHUD(c);
 }
 // palin wiño: a long wooden stick held at the hip, its curved head sweeping the ground

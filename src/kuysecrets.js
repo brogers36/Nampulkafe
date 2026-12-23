@@ -53,7 +53,7 @@ MAPS.k_lelfun.digs=Object.assign({},MAPS.k_lelfun.digs,{'16,11':{what:'ks_liwen'
 ksPut('k_mawida',2,12,'x');ksPut('k_winkul',30,13,'x');ksPut('k_lil',16,8,'x');
 Object.assign(KQ_PICK,{'k_mawida:2,12':'page','k_winkul:30,13':'page','k_lil:16,8':'page'});
 for(const [x,y,ch] of [[24,1,'#'],[25,1,'#'],[26,1,'#'],[27,1,'#'],[28,1,'#'],[24,2,'#'],[25,2,'.'],[26,2,'C'],[27,2,'.'],[28,2,'#'],[24,3,'#'],[25,3,'#'],[26,3,'K'],[27,3,'#'],[28,3,'#']])ksPut('k_winkul',x,y,ch);
-const KYK8={q:L('Konew','Pun mew pengekey, antü mew pengekelay. Wenu mew fentreke mülekey. Chem am ta tatey?','De noche se suele ver, de día no se suele ver. En el cielo hay muchas. ¿Qué será?','At night it is usually seen, by day it is not. In the sky there are many. What could it be?'),
+const KYK8={q:L('Konew','Pun pengekey, antü mew pengekelay. Wenu mew fentreke mülekey. Chem am ta tatey?','De noche se suele ver, de día no se suele ver. En el cielo hay muchas. ¿Qué será?','At night it is usually seen, by day it is not. In the sky there are many. What could it be?'),
   opts:[{m:'wangülen',es:'estrella',en:'star',ok:1},{m:'küyen',es:'luna',en:'moon'},{m:'antü',es:'sol',en:'sun'},{m:'pire',es:'nieve',en:'snow'}]};
 MAPS.k_winkul.konew=Object.assign({},MAPS.k_winkul.konew,{'26,3':KYK8});MAPS.k_winkul.chests=Object.assign({},MAPS.k_winkul.chests,{'26,2':'ks_star'});
 ksPut('k_lafken',30,0,'I');MAPS.k_lafken.signs=Object.assign({},MAPS.k_lafken.signs,{'30,0':()=>ksEcho()});   // Dec 18 playtest: in the tree line, read from 30,1, so the corner path stays open
@@ -146,7 +146,7 @@ function ksAsh(){const F=ksF();
   ksQuiz([N('En el suelo, la ceniza forma palabras que se mueven solas, a medio escribir. Son cosas que alguien iba a hacer, y que la Ceniza se está comiendo antes de que pasen.','On the floor the ash forms words that move by themselves, half written. They are things someone was going to do, and the Ash is eating them before they happen.'),
       N('-a- dice lo que va a pasar: amuan «iré», amuaymi «irás», amuay «irá».','-a- says what will happen: amuan "I will go", amuaymi "you will go", amuay "he/she will go".')],
     [{q:N('«Wüle Wente lof mew ___» (mañana iré a Wente lof)','"Wüle Wente lof mew ___" (tomorrow I will go to Wente lof)'),o:['amuan','amuaymi','amuay'],a:'amuan',no:{es:'Soy yo: amuan.',en:'It is me: amuan.'}},
-     {q:N('«Pun mew Liwen ___» (de noche Liwen cantará)','"Pun mew Liwen ___" (at night Liwen will sing)'),o:['ülkantuay','ülkantuan','ülkantuaymi'],a:'ülkantuay',no:{es:'Es ella: ülkantuay.',en:'It is her: ülkantuay.'}},
+     {q:N('«Pun Liwen ___» (de noche Liwen cantará)','"Pun Liwen ___" (at night Liwen will sing)'),o:['ülkantuay','ülkantuan','ülkantuaymi'],a:'ülkantuay',no:{es:'Es ella: ülkantuay.',en:'It is her: ülkantuay.'}},
      {q:N('«Eymi wüle ___» (tú volverás mañana)','"Eymi wüle ___" (you will come back tomorrow)'),o:['wiñotuaymi','wiñotuan','wiñotuay'],a:'wiñotuaymi',no:{es:'Eres tú: wiñotuaymi.',en:'It is you: wiñotuaymi.'}}],
     ()=>{F.ks_7=1;persist();gainPiwke([N('Cada palabra que completas deja de moverse y se queda escrita, firme, en la ceniza. Lo que va a pasar, pasará.','Each word you complete stops moving and stays written, firm, in the ash. What will happen, will happen.'),
       N('Bajo la última palabra, la ceniza se aparta y deja ver un pedazo de piwke.','Under the last word the ash parts and shows a piwke piece.')])})}

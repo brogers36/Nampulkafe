@@ -27,9 +27,9 @@ for(const t of ['trufkenw','ayling','trufken','ftromu']){const a=KY_ART[t];
 /* the old wekufü of the land walk the second arc beside the new ones (Dec 10): Ngoymalchefe's servants wake what was always here */
 Object.assign(KY_HABIT,{pire:{r:'küpa',pre:'Pukem mew ',es:'En invierno suele venir.',en:'In winter it usually comes.'},kura:{r:'trana',pre:'Winkul mew ',es:'Del cerro suele caerse.',en:'It usually tumbles down the hill.'},
   kowek:{r:'tripa',pre:'Leufü mew ',es:'Del río suele salir.',en:'It usually comes out of the river.'},nguruvilu:{r:'tripa',pre:'Ko mew ',es:'Del agua suele salir.',en:'It usually comes out of the water.'},
-  mewlen:{r:'ñam',pre:'',es:'Suele desaparecer.',en:'It usually vanishes.'},kurutrewa:{r:'lef',pre:'Pun mew ',es:'De noche suele correr.',en:'At night it usually runs.'},
-  chonchon:{r:'nagtu',pre:'Pun mew ',es:'De noche suele bajar.',en:'At night it usually comes down.'},trawko:{r:'tripa',pre:'Mawida mew ',es:'Del monte suele salir.',en:'It usually comes out of the forest.'},
-  laftrache:{r:'tripa',pre:'Mawida mew ',es:'Del monte suele salir.',en:'It usually comes out of the forest.'},kolokolo:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'},
+  mewlen:{r:'ñam',pre:'',es:'Suele desaparecer.',en:'It usually vanishes.'},kurutrewa:{r:'lef',pre:'Pun ',es:'De noche suele correr.',en:'At night it usually runs.'},
+  chonchon:{r:'nagtu',pre:'Pun ',es:'De noche suele bajar.',en:'At night it usually comes down.'},trawko:{r:'tripa',pre:'Mawida mew ',es:'Del monte suele salir.',en:'It usually comes out of the forest.'},
+  laftrache:{r:'tripa',pre:'Mawida mew ',es:'Del monte suele salir.',en:'It usually comes out of the forest.'},kolokolo:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'},
   kutral:{r:'tripa',pre:'Trufken mew ',es:'De la ceniza suele salir.',en:'It usually comes out of the ash.'},dewu:{r:'lef',pre:'Lolo mew ',es:'En la cueva suele correr.',en:'In the cave it usually runs.'}});
 Object.assign(KY_HABIT,{trufkenw:{r:'tripa',pre:'Kütral mew ',es:'Del fuego suele salir.',en:'It usually comes out of the fire.'},
   ayling:{r:'tripa',pre:'Trufken mew ',es:'De la ceniza suele salir.',en:'It usually comes out of the ash.'},
@@ -96,14 +96,14 @@ MAPS.k_menoko.edges.right={to:'k_rupu2',x:1,y:6,req:'ky_pukem_done',reqMsg:[N('R
 MAPS.k_menoko.rows=MAPS.k_menoko.rows.map((r,y)=>y===6?r.slice(0,28)+'====':r);
 const KYK5={q:L('Konew','Rumel amukey, welu turpu witralay. Pukem mew trangliñkey. Chem am ta tatey?','Siempre va, pero nunca se detiene. En invierno se escarcha. ¿Qué será?','It always goes, but it never stops. In winter it frosts over. What could it be?'),
   opts:[{m:'leufü',es:'río',en:'river',ok:1},{m:'kura',es:'piedra',en:'stone'},{m:'ruka',es:'casa',en:'house'},{m:'mamüll',es:'leña',en:'firewood'}],reward:'piwke'};
-const KYK6={q:L('Konew','Pun mew pekey, antü mew umawtukey. Mawida mew wirarkey: «kil-kil». Chem am ta tatey?','De noche ve, de día duerme. En el monte grita: «kil-kil». ¿Qué será?','It sees at night, it sleeps by day. In the forest it cries: "kil-kil". What could it be?'),
+const KYK6={q:L('Konew','Pun pekey, antü mew umawtukey. Mawida mew wirarkey: «kil-kil». Chem am ta tatey?','De noche ve, de día duerme. En el monte grita: «kil-kil». ¿Qué será?','It sees at night, it sleeps by day. In the forest it cries: "kil-kil". What could it be?'),
   opts:[{m:'kilkil',es:'lechuza',en:'owl',ok:1},{m:'ngürü',es:'zorro',en:'fox'},{m:'ufisa',es:'oveja',en:'sheep'},{m:'trewa',es:'perro',en:'dog'}],reward:'piwke'};
 const KYK7={q:L('Konew','Kütral chongle, fey mülekey. Kurü ngey, lig ngey, pichikey. Chem am ta tatey?','Cuando el fuego se apaga, ahí queda. Es negra, es gris, es liviana. ¿Qué será?','When the fire goes out, it stays behind. It is black, it is grey, it is light. What could it be?'),
   opts:[{m:'trufken',es:'ceniza',en:'ash',ok:1},{m:'pire',es:'nieve',en:'snow'},{m:'kura',es:'piedra',en:'stone'},{m:'ko',es:'agua',en:'water'}],reward:'piwke'};
 STONES.ke2={intro:[L('Kura','Kiñe wirintungechi kura pi: «Chem femkey pu che fill antü?»','Una piedra tallada pregunta: «¿Qué hace la gente todos los días?»','A carved stone asks: "What do people do every day?"'),
     N('-ke- va con quien hace la cosa: witrakey (él/ella suele), witraken (yo suelo), witrakeymi (tú sueles).','-ke- goes with whoever does the thing: witrakey (he/she usually), witraken (I usually), witrakeymi (you usually).')],
   qs:[{q:N('Kimche papay puliwen mew witra___ (suele levantarse temprano).','The wise papay ___ early in the morning (usually gets up).'),o:['witrakey','witraken','witrakeymi'],a:'witrakey'},
-      {q:N('Iñche pun mew umawtu___ (yo suelo dormir de noche).','At night I ___ (I usually sleep).'),o:['umawtukey','umawtuken','umawtukeymi'],a:'umawtuken'},
+      {q:N('Iñche pun umawtu___ (yo suelo dormir de noche).','At night I ___ (I usually sleep).'),o:['umawtukey','umawtuken','umawtukeymi'],a:'umawtuken'},
       {q:N('Eymi kütral mew anü___ (tú sueles sentarte junto al fuego).','You ___ by the fire (you usually sit).'),o:['anükey','anüken','anükeymi'],a:'anükeymi'}]};
 kyMap('k_rupu2',Object.assign({},KYOUT,{name:'Pire rüpü',g:{es:'El camino de invierno, río arriba',en:'The winter road, upriver'},song:'pew',
   edges:{left:{to:'k_menoko',x:30,y:6},right:{to:'k_wechun',x:1,y:7}},chests:{'25,2':'piwke','29,12':'murke2'},konew:{'25,3':KYK5},
@@ -233,7 +233,7 @@ function kqPapay2Talk(){const F=S.flags;
   if(F.kq_papay2_done)return say([L('Papay','Witrakey, kintukey, wüñokey.','Se levanta, busca, vuelve.','He gets up, he looks, he comes back.'),N('La papay repite las costumbres de su marido como una canción, para no perderlas otra vez.','The papay repeats her husband\'s habits like a song, so as not to lose them again.')]);
   if(!F.kq_makun_ask)return say([L('Papay','Tañi füta... chem femkey?','Mi marido... ¿qué es lo que hace?','My husband... what is it he does?'),N('Una anciana mira el fogón apagado con la cara de quien busca una palabra.','An old woman looks at the dead hearth with the face of someone searching for a word.')]);
   const Q=[{q:['Mi marido suele levantarse de madrugada: puliwen witra___','My husband usually gets up at dawn: puliwen witra___'],r:'witra',a:'key'},
-    {q:['Yo suelo dormir de noche: pun mew umawtu___','I usually sleep at night: pun mew umawtu___'],r:'umawtu',a:'ken'},
+    {q:['Yo suelo dormir de noche: pun umawtu___','I usually sleep at night: pun umawtu___'],r:'umawtu',a:'ken'},
     {q:['Tú sueles sentarte junto al fuego: kütral mew anü___','You usually sit by the fire: kütral mew anü___'],r:'anü',a:'keymi'}];
   let i=0;const ask=()=>{if(i>=Q.length){F.kq_papay2_done=1;persist();
       return gainPiwke([L('Papay','Fey! Witrakey, kintukey, wüñokey.','¡Eso! Se levanta, busca, vuelve.','That is it! He gets up, he looks, he comes back.'),N('«Se me habían ido las palabras de todos los días. Las tuyas me las devolvieron.» Te pone en la mano algo rojo que guardaba en el seno.','"The everyday words had left me. Yours brought them back." She puts in your hand something red she kept at her breast.')])}

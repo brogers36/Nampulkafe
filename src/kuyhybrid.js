@@ -56,7 +56,7 @@ kyLiwenTurn=function(){const pt=B.pt;
   if(B.kyFrozen>0)return say([N(pt.name+' tirita: la escarcha no la deja moverse.',pt.name+' shivers: the frost will not let her move.')],enemyPhase);
   B.actor='pt';B.turnOf='pt';kyLiwenMenu()};
 function kyLiwenAb(en){const F=S.flags||{},pt=B.pt,o=[],mute=pt.mute>0;
-  o.push({m:'Ülkantun · '+(en?'her song':'su canto'),g:mute?(en?pt.name+' cannot speak':pt.name+' no puede hablar'):(S.sp||0)<1?(en?'needs 1 newen':'necesita 1 newen'):(en?'«I sing»: heals one of you · 1 newen':'«canto»: cura a uno de los dos · 1 newen'),v:'kylk',dis:mute||(S.sp||0)<1});
+  o.push({m:'Ülkantun · '+(en?'her song':'su canto'),g:mute?(en?pt.name+' cannot speak':pt.name+' no puede hablar'):(S.sp||0)<1?(en?'needs 1 newen':'necesita 1 newen'):(en?'«I sang»: heals one of you · 1 newen':'«canté»: cura a uno de los dos · 1 newen'),v:'kylk',dis:mute||(S.sp||0)<1});
   if(F.ky_pe&&F.ky_open)o.push({m:'-pe · Mütrümün',g:mute?(en?pt.name+' cannot speak':pt.name+' no puede hablar'):(S.sp||0)<1?(en?'needs 1 newen':'necesita 1 newen'):(en?'the calls: call the weather · 1 newen':'llamados: llama al clima · 1 newen'),v:'kype',dis:mute||(S.sp||0)<1});
   return o}
 function kyLiwenMenu(){if(!B||!KY_PARTY()){if(B)B.actor=null;return enemyPhase()}
@@ -77,7 +77,7 @@ function kyLiwenSing(){const en=S.gloss==='en',pt=B.pt;
   choose({es:'¿Para quién canta?',en:'Whom does she sing for?'},[{m:S.name,g:S.hp+'/'+maxHP(),v:'h'},{m:pt.name,g:pt.hp+'/'+pt.max,v:'p'},{m:en?'Back':'Volver',v:'x'}],w=>{
     if(!w||w==='x')return kyLiwenMenu();S.sp=Math.max(0,(S.sp||0)-1);
     const a=w==='h'?Math.ceil(maxHP()*.25):Math.ceil(pt.max*.25);if(w==='h')S.hp=Math.min(maxHP(),S.hp+a);else pt.hp=Math.min(pt.max,pt.hp+a);
-    say([Object.assign(L(pt.name,'Ülkantun.','Canto.','I sing.'),{fx:()=>sfx('heal')}),N(w==='h'?'Canta bajito para ti: +'+a+'.':'Canta para sí misma: +'+a+'.',w==='h'?'She sings softly for you: +'+a+'.':'She sings for herself: +'+a+'.')],enemyPhase)},true)}
+    say([Object.assign(L(pt.name,'Ülkantun.','Canté.','I sang.'),{fx:()=>sfx('heal')}),N(w==='h'?'Canta bajito para ti: +'+a+'.':'Canta para sí misma: +'+a+'.',w==='h'?'She sings softly for you: +'+a+'.':'She sings for herself: +'+a+'.')],enemyPhase)},true)}
 /* while Liwen is choosing, "back" means her menu, and what she says carries her name */
 {const _bm=battleMenu;battleMenu=function(){if(B&&B.actor==='pt'&&!(B.ngenA&&!B.ngenA.done)&&!(B.defA&&!B.defA.done))return kyLiwenMenu();return _bm.apply(this,arguments)}}
 {const _ep=enemyPhase;enemyPhase=function(){if(B&&B.actor==='pt')B.actor=null;return _ep.apply(this,arguments)}}

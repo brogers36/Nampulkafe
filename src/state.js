@@ -156,7 +156,7 @@ const GEAR={
   newenwino:{m:'newen wiño',es:'el wiño de los campeones del füta palin: fuerza +6 (reemplaza al fütra wiño)',en:'the füta palin champions\' stick: strength +6 (replaces the fütra wiño)',p:0,hide:1},
   waiki:{m:'Epunamun ñi waiki',es:'la lanza del Epunamun: fuerza +2',en:"Epunamun's spear: strength +2",p:0,hide:1},
   trarilongko:{m:'trarilongko',es:'el trarilongko de las kuyfi chillka: defensa +3',en:'the trarilongko of the kuyfi chillka: defense +3',p:0,hide:1},
-  lafkenkura:{m:'lafkenkura',es:'la piedra del mar de los chumpall: recuperas 2 de newen cada turno de pelea',en:'the chumpall sea stone: you recover 2 newen every battle turn',p:0,hide:1}};
+  lafkenkura:{m:'lafkenkura',es:'la piedra del mar de los shumpall: recuperas 2 de newen cada turno de pelea',en:'the shumpall sea stone: you recover 2 newen every battle turn',p:0,hide:1}};
 function useItem(id){
   const it=ITEMS[id];if(!S.items[id])return null;S.items[id]--;const mx=maxHP();
   if(id==='kulon')S.hp=Math.min(mx,S.hp+8);

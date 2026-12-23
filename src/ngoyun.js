@@ -132,7 +132,7 @@ function ngKid(){
 function crackTalk(){const en=S.gloss==='en';
   say([N(S.flags.llaw_won?'La grieta sigue ahí, pero ya no es gris: adentro se ve el color del camino y del lof.':'Una grieta gris en el aire, del alto de una persona. Por ella se fue tu sombra. Adentro no hay color, y las palabras flotan como ceniza.',
     S.flags.llaw_won?'The crack is still there, but it is no longer grey: inside you can see the colours of the road and the lof.':'A grey crack in the air, the height of a person. Your shadow went through it. Inside there is no colour, and words drift like ash.')],()=>
-    choose({m:'Upewtuwün mapu',es:'¿Entras?',en:'Go in?'},[{m:en?'Go in':'Entrar',v:1},{m:en?'Not yet':'Todavía no',v:0}],v=>{
+    choose({m:'Konpayafuymi?',es:'¿Entras?',en:'Go in?'},[{m:en?'Go in':'Entrar',v:1},{m:en?'Not yet':'Todavía no',v:0}],v=>{
       if(!v)return;sfx('swirl');loadMap('y_rupu',1,6)},true,true))}
 function llawIntro(){
   S.flags.llaw_seen=1;persist();
@@ -146,7 +146,7 @@ loadMap=function(id){const r=_ngLoadMap.apply(this,arguments);
   if(id==='rupu'&&allSecrets()&&!S.flags.llaw_seen)setTimeout(()=>{if(!active&&mode==='map'&&CUR==='rupu')llawIntro()},700);
   if(MAPS[id]&&MAPS[id].ngoyun&&!S.flags['ng_in:'+id]){S.flags['ng_in:'+id]=1;persist();
     const T={y_rupu:[N('Todo es gris. El mar no se mueve, el fuego no da calor. Es el camino del mar, el primero... pero alguien le borró los colores y las letras.','Everything is grey. The sea does not move, the fire gives no warmth. It is the sea road, the very first one... but someone has erased its colours and its letters.'),
-        N('Por el aire flotan letras sueltas, como ceniza. Estás en Upewtuwün mapu: aquí viene a parar todo lo que se olvida.','Loose letters drift through the air like ash. You are in Upewtuwün mapu: everything that is forgotten ends up here.')],
+        N('Por el aire flotan letras sueltas, como ceniza. Estás en Ngoymatuchi nemül mapu: aquí viene a parar todo lo que se olvida.','Loose letters drift through the air like ash. You are in Ngoymatuchi nemül mapu: everything that is forgotten ends up here.')],
       y_lof:[N('El lof de siempre, en gris. La gente está en sus lugares, pero quieta, con la boca abierta a medio decir algo. A cada uno le falta una palabra.','The same old lof, in grey. The people are in their places, but still, their mouths open halfway through saying something. Each of them is missing a word.')],
       y_ruka:[]}[id];
     if(T&&T.length)setTimeout(()=>{if(!active&&mode==='map')say(T)},650)}
@@ -163,8 +163,8 @@ function llawTalk(){const en=S.gloss==='en',lw=llawName();
     L(lw,'Iñche tami llawfeñ.','Soy tu sombra.','I am your shadow.'),
     N('«Aquí guardé todo lo que se te olvidó en el camino: cada palabra que se te escapó, cada respuesta que fallaste. Las fui juntando una por una mientras tú seguías caminando.»','"Here I kept everything you forgot along the way: every word that slipped away, every answer you missed. I gathered them one by one while you kept walking."'),
     N('«No soy un wekufü. Soy lo que todavía te falta aprender. Si quieres que vuelva contigo, demuéstrame que ya no me necesitas para acordarte.»','"I am not a wekufü. I am what you still have to learn. If you want me back with you, show me you no longer need me to remember."')],()=>
-    choose(L(lw,'Weychayayu?','¿Peleamos tú y yo?','Shall we fight, you and I?'),
-      [{m:'May, weychayayu!',g:en?'Yes, let us fight!':'¡Sí, peleemos!',v:1},{m:'Pepikawkülelan petu',g:en?'I am not prepared yet':'Todavía no estoy preparado',v:0}],v=>{
+    choose(L(lw,'Weychayu?','¿Peleamos tú y yo?','Shall we fight, you and I?'),
+      [{m:'Weychayu may!',g:en?'Yes, let us fight!':'¡Sí, peleemos!',v:1},{m:'Pepikawkülelan petu',g:en?'I am not prepared yet':'Todavía no estoy preparado',v:0}],v=>{
       if(!v)return say([N('Tu sombra se vuelve a sentar junto al fuego apagado. «Aquí voy a estar», dice. «Siempre estoy.»','Your shadow sits back down by the dead fire. "I will be here," it says. "I always am."')]);
       ET.llawfen.name=lw;
       say([N('Tu sombra levanta los brazos igual que tú. A su alrededor se encienden tres sellos de luz: tus propias palabras.','Your shadow raises its arms just as you do. Three seals of light kindle around it: your own words.')],()=>{

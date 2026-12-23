@@ -356,7 +356,7 @@ function resolve(r,kil,tg,ei){
 }
 function enemyPhase(){
   const fx=[],fxe=[];let dmgTotal=0;const hitsFx=[];
-  if(B.o.chain==='llufu'&&B.turn%3===2&&S.hp<maxHP()){S.hp=Math.min(maxHP(),S.hp+6);fx.push('Los chumpall cantan a tu alrededor: su ül te devuelve fuerzas (+6).');fxe.push('The chumpall sing around you: their ül gives you strength back (+6).');hitsFx.push(()=>{spark(60,30,'#7ae0c0',10);sfx('heal')})}
+  if(B.o.chain==='llufu'&&B.turn%3===2&&S.hp<maxHP()){S.hp=Math.min(maxHP(),S.hp+6);fx.push('Los shumpall cantan a tu alrededor: su ül te devuelve fuerzas (+6).');fxe.push('The shumpall sing around you: their ül gives you strength back (+6).');hitsFx.push(()=>{spark(60,30,'#7ae0c0',10);sfx('heal')})}
   if(typeof kyEnemyPre==='function')kyEnemyPre(fx,fxe,hitsFx);
   const hitP=(e,mult,tag)=>{
     if(B.blocked&&B.blocked.has(e)){fx.push(e.label+': ¡bloqueado!');fxe.push(e.label+': blocked!');hitsFx.push(()=>{const p=epos(e);pop(p.x,p.y-10,'✋','#ffe080');sfx('block')});return}
@@ -570,15 +570,15 @@ function llufuStage(nx){
     llufu3:[N('¡Al Millalobo le brotan alas! Salta del agua en un gran arco, con las alas abiertas y las aletas tendidas: el agua entera se vuelve un remolino.','The Millalobo sprouts wings! He leaps from the water in a great arc, wings spread and flippers out: the whole water becomes a whirlpool.')],
     llufu4:[N('Su pecho se abre y aparece su piwke: un corazón de oro que late luz robada, protegido por barreras.','His chest opens and his piwke appears: a heart of gold beating with stolen light, guarded by barriers.')],
     llufu5:[N('El Millalobo entero se alza sobre una ola, más grande que la ruka más grande: Rüf Millalobo, el rey del mar.','The whole Millalobo rises on a swell, bigger than the biggest ruka: Rüf Millalobo, the king of the sea.')]}[nx];
-  forms.push(N('El chumpall '+snm+', '+sd+', canta a tu lado: tu piwke y tu newen se llenan de nuevo, y su ül alcanza al Millalobo (−12).','The chumpall '+snm+', '+sde+', sings at your side: your hearts and your newen fill again, and their ül reaches the Millalobo (−12).'));
+  forms.push(N('El shumpall '+snm+', '+sd+', canta a tu lado: tu piwke y tu newen se llenan de nuevo, y su ül alcanza al Millalobo (−12).','The shumpall '+snm+', '+sde+', sings at your side: your hearts and your newen fill again, and their ül reaches the Millalobo (−12).'));
   say(forms,battleMenu);
 }
 function postLlufu(){
   S.flags.chboss=1;S.gear.lafkenkura=1;persist();sfx('lvl');
-  say([N('El Rüf Millalobo deja de luchar: el ül de los chumpall lo envuelve y le enfría la furia. En paz, inclina la corona ante ti y se hunde despacio hacia su palacio, tan hondo que ni los chumpall lo conocen. El agua queda limpia y quieta.','The Rüf Millalobo stops fighting: the chumpall\'s ül wraps around him and cools his fury. At peace, he bows his crown to you and sinks slowly toward his palace, so deep not even the chumpall know it. The water is left clean and still.'),
-    L('Ñidol chumpall','Chaltu may, '+nm()+'. Taiñ lafken montulürkey.','Gracias, '+nm()+'. Nuestro mar se salvó.','Thank you, '+nm()+'. Our sea has been saved.'),
-    N('Los cinco cantores chumpall te rodean y cantan juntos una sola vez. El agua entera brilla.','The five chumpall singers surround you and sing together, just once. The whole water glows.'),
-    Object.assign(L('','Lafkenkura!','La ñidol chumpall te regala una lafkenkura, una piedra del mar: desde ahora recuperas 2 de newen en cada turno de pelea.','The chumpall leader gives you a lafkenkura, a sea stone: from now on you recover 2 newen every battle turn.'),{fx:()=>sfx('lvl')})],
+  say([N('El Rüf Millalobo deja de luchar: el ül de los shumpall lo envuelve y le enfría la furia. En paz, inclina la corona ante ti y se hunde despacio hacia su palacio, tan hondo que ni los shumpall lo conocen. El agua queda limpia y quieta.','The Rüf Millalobo stops fighting: the shumpall\'s ül wraps around him and cools his fury. At peace, he bows his crown to you and sinks slowly toward his palace, so deep not even the shumpall know it. The water is left clean and still.'),
+    L('Ñidol shumpall','Chaltu may, '+nm()+'. Taiñ lafken montulürkey.','Gracias, '+nm()+'. Nuestro mar se salvó.','Thank you, '+nm()+'. Our sea has been saved.'),
+    N('Los cinco cantores shumpall te rodean y cantan juntos una sola vez. El agua entera brilla.','The five shumpall singers surround you and sing together, just once. The whole water glows.'),
+    Object.assign(L('','Lafkenkura!','La ñidol shumpall te regala una lafkenkura, una piedra del mar: desde ahora recuperas 2 de newen en cada turno de pelea.','The shumpall leader gives you a lafkenkura, a sea stone: from now on you recover 2 newen every battle turn.'),{fx:()=>sfx('lvl')})],
     ()=>gainPiwke([N('Y entre las algas, algo rojo brilla...','And among the kelp, something red glints...')]));
 }
 function ngoyStage(n){
@@ -608,11 +608,11 @@ const NGENQ=[
   {m:'Amuymi.',es:'¿Quién fue?',en:'Who went?',o:['iñche','eymi','fey'],a:1},
   {m:'Umawtuy.',es:'¿Quién durmió?',en:'Who slept?',o:['iñche','eymi','fey'],a:2},
   {m:'Amuan.',es:'¿Qué dice?',en:'What does it say?',o:[['voy a ir','I will go'],['fui','I went'],['suelo ir','I usually go']],a:0},
-  {m:'Amuken.',es:'¿Qué dice?',en:'What does it say?',o:[['suelo ir','I usually go'],['voy a ir','I will go'],['no voy','I do not go']],a:0},
+  {m:'Amuken.',es:'¿Qué dice?',en:'What does it say?',o:[['suelo ir','I usually go'],['voy a ir','I will go'],['no fui','I did not go']],a:0},
   {m:'Umawtukefun.',es:'¿Qué dice?',en:'What does it say?',o:[['antes solía dormir','I used to sleep'],['voy a dormir','I will sleep'],['estoy durmiendo','I am sleeping']],a:0},
   {m:'Amurkey.',es:'¿Qué dice el -rke-?',en:'What does -rke- say?',o:[['dicen que fue','they say it went'],['fue dos veces','it went twice'],['quiere ir','it wants to go']],a:0},
-  {m:'Amulan.',es:'¿Qué dice?',en:'What does it say?',o:[['no voy / no fui','I do not go / did not go'],['voy a ir','I will go'],['ve tú','you go']],a:0},
-  {m:'Küpalay.',es:'¿Qué dice?',en:'What does it say?',o:[['no viene / no vino','it does not come / did not come'],['ya viene','it is coming'],['ven tú','you come']],a:0},
+  {m:'Amulan.',es:'¿Qué dice?',en:'What does it say?',o:[['no fui','I did not go'],['voy a ir','I will go'],['ve tú','you go']],a:0},
+  {m:'Küpalay.',es:'¿Qué dice?',en:'What does it say?',o:[['no vino','it did not come'],['ya viene','it is coming'],['ven tú','you come']],a:0},
   {m:'ñi ruka',es:'¿Qué significa?',en:'What does it mean?',o:[['mi casa','my house'],['tu casa','your house'],['nuestra casa','our house']],a:0},
   {m:'mi chaw',es:'¿Qué significa?',en:'What does it mean?',o:[['tu padre','your father'],['mi padre','my father'],['su padre','their father']],a:0},
   {m:'taiñ mapu',es:'¿Qué significa?',en:'What does it mean?',o:[['nuestra tierra','our land'],['mi tierra','my land'],['tu tierra','your land']],a:0},
@@ -631,7 +631,7 @@ const NGENQ=[
 function ngenQuiz(qb){
   const en=S.gloss==='en';
   const Q=NGENQ[rnd(NGENQ.length)];
-  const who=B.o.chain==='llufu'?['las voces de los chumpall',"the chumpall's voices"]:B.o.final?['las cinco voces de los ngen','the five voices of the ngen']:['la voz del ngen de esta tierra',"the voice of this land's ngen"];
+  const who=B.o.chain==='llufu'?['las voces de los shumpall',"the shumpall's voices"]:B.o.final?['las cinco voces de los ngen','the five voices of the ngen']:['la voz del ngen de esta tierra',"the voice of this land's ngen"];
   say([N(qb.label+' se tambalea, a punto de caer... y el tiempo se detiene. En tu cabeza suena, honda como la tierra, '+who[0]+'.',qb.label+' staggers, about to fall... and time stops. Deep as the earth, '+who[1]+' sounds inside your head.'),
     L('','Kiñe ramtun.','«Una pregunta. Si respondes bien, tu palabra será el golpe final.»','"One question. Answer well, and your word will be the final blow."')],()=>{
     const opts=Q.o.map((o,i)=>({m:Array.isArray(o)?(en?o[1]:o[0]):o,v:i}));

@@ -71,7 +71,7 @@ function kfMillakuraTalk(){const F=S.flags;
   kfTrade('Millakura','Chadi eluaeyu. Fün eluaen?','Te daré sal. ¿Me darás semilla?','I will give you salt. Will you give me seed?','fün','chadi',()=>{F.kf_seed--;F.kf_salt=1;persist()})}
 function kfNankuTalk(){const F=S.flags;
   if(F.kf_wool)return say([L('Ñanku','Kal mew küme makuñ ngürekayan.','Con la lana tejeré un buen makuñ.','With the wool I will weave a good makuñ.'),N('Ñanku ya está cardando. «Allá arriba, en la cordillera, el pewen da piñones, pero no trigo.»','Ñanku is already carding. "Up there in the mountains the pewen gives piñones, but not wheat."')]);
-  if(!F.ky_traf||(F.kf_seed||0)<1)return say([L('Ñanku','Mari mari. Pire mapu mew küpan.','Buenas. Vengo de la tierra de la nieve.','Hello. I come from the land of the snow.'),N('Una mujer pewenche sentada sobre un fardo de lana gris, con el telar plegado al lado.','A Pewenche woman sitting on a bale of grey wool, her loom folded beside her.')]);
+  if(!F.ky_traf||(F.kf_seed||0)<1)return say([L('Ñanku','Mari mari. Pire mapu mew küpan.','Buenas. Vine de la tierra de la nieve.','Hello. I came from the land of the snow.'),N('Una mujer pewenche sentada sobre un fardo de lana gris, con el telar plegado al lado.','A Pewenche woman sitting on a bale of grey wool, her loom folded beside her.')]);
   kfTrade('Ñanku','Kal eluaeyu. Fün eluaen?','Te daré lana. ¿Me darás semilla?','I will give you wool. Will you give me seed?','fün','kal',()=>{F.kf_seed--;F.kf_wool=1;persist()})}
 function kfLonkoTalk(){const F=S.flags;
   if(F.ky_pewun2_done)return say([L('Lonko','Trafkintu amuley.','El trafkintu sigue.','The trafkintu goes on.'),N('«Volvieron las palabras verdaderas. Gracias a ustedes dos.»','"The true words have come back. Thanks to you two."')]);

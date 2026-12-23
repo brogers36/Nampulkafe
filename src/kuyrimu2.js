@@ -50,7 +50,7 @@ Object.assign(KY_HABIT,{fnguru:{r:'koyla',pre:'Epew mew ',es:'En los epew suele 
 /* ============================================================ the ravine of the fox ============================================================ */
 const KYK15={q:L('Konew','Trewa reke ngey, welu trewa ngelay. Epew mew rumel koylakey. Iney am?','Es como un perro, pero no es perro. En los epew siempre miente. ¿Quién es?','It is like a dog, but it is not a dog. In the epew it always lies. Who is it?'),
   opts:[{m:'ngürü',es:'zorro',en:'fox',ok:1},{m:'trewa',es:'perro',en:'dog'},{m:'pangi',es:'puma',en:'puma'},{m:'ufisa',es:'oveja',en:'sheep'}]};
-const KYK16={q:L('Konew','Kachilla mew tripay, kütral mew afüy. Ngürü ka iñche ayükefiyu. Chem am?','Sale del trigo, se cuece en el fuego. Al zorro y a mí nos gusta. ¿Qué es?','It comes from wheat, it is cooked in the fire. The fox and I both like it. What is it?'),
+const KYK16={q:L('Konew','Kachilla mew tripay, kütral mew afüy. Ngürü ka iñche ayükefiyu. Chem am?','Salió del trigo, se coció en el fuego. Al zorro y a mí nos gusta. ¿Qué es?','It comes from wheat, it is cooked in the fire. The fox and I both like it. What is it?'),
   opts:[{m:'kofke',es:'pan',en:'bread',ok:1},{m:'ko',es:'agua',en:'water'},{m:'kachilla',es:'trigo',en:'wheat'},{m:'challwa',es:'pescado',en:'fish'}]};
 const KYK17={q:L('Konew','Pewen ñi püñeñ; rimü mew mapu mew müley. Chem am?','Hijo del pewen; en otoño está en el suelo. ¿Qué es?','Child of the pewen; in autumn it lies on the ground. What is it?'),
   opts:[{m:'ngülliw',es:'piñón',en:'pine nut',ok:1},{m:'tapül',es:'hoja',en:'leaf'},{m:'kura',es:'piedra',en:'stone'},{m:'pire',es:'nieve',en:'snow'}]};

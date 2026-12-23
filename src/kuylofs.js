@@ -33,7 +33,7 @@ const KYL_TRW={k_lof:{t:['-ke-: lo que pasa siempre','-ke-: what always happens'
       L0.doors[dx+','+dy]={to:id,x:6,y:7,req:'ky_ifun',reqMsg:[N('La puerta está amarrada con boqui negro. Desde adentro se oye un zumbido sordo, como de algo que espera.','The door is lashed shut with black vine. From inside comes a dull hum, like something waiting.')]}}
     else if(kind==='trawun'){const kp=lof==='kp_lof';
       MAPS[id]=Object.assign(base(id),{name:'Trawün ruka',g:{es:'La ruka del trawün: aquí la gente se reúne a aprender',en:'The trawün ruka: people gather here to learn'},rows:MAPS.l_trawun.rows,edges:back,
-        ents:[{id:'kyl_trw_'+lof,kind:'npc',look:'lonko',x:7,y:2,dir:'down',fixed:1,talk:()=>kp?trawunTalk('lof'):kylTrawun(lof),bub:['Trawüleaiñ!','Kimeltuaiñ...']},
+        ents:[{id:'kyl_trw_'+lof,kind:'npc',look:'lonko',x:7,y:2,dir:'down',fixed:1,talk:()=>kp?trawunTalk('lof'):kylTrawun(lof),bub:['Trawüaiñ!','Kimeltuaiñ...']},
           {kind:'npc',look:'kuku',fem:1,x:5,y:3,dir:'right',seated:1,fixed:1,talk:()=>trawunListener('lof',0)},{kind:'npc',look:'kona',x:9,y:3,dir:'left',seated:1,fixed:1,talk:()=>trawunListener('lof',1)},
           {kind:'npc',look:'child',x:5,y:5,dir:'up',seated:1,fixed:1,talk:()=>trawunListener('lof',2)},{kind:'npc',look:'weaver',fem:1,x:9,y:5,dir:'up',seated:1,fixed:1,talk:()=>trawunListener('lof',3)}]});
       L0.doors[dx+','+dy]={to:id,x:6,y:7}}
@@ -54,7 +54,7 @@ function kylTrawun(lof){const D=KYL_TRW[lof],F=S.flags,fl='kyl_trw_'+lof,done=!!
       sfx('bad');say([L(who,'Kangelu...','Casi...','Almost...'),N('Inténtalo de nuevo.','Try again.')],()=>run(i))},false,true)};
   say([done?L(who,'Mari mari! Kimeltuaiñ.','¡Volviste! ¿Repasamos?','You came back! Shall we go over it again?')
       :L(who,'Küme akunkonpayami fachi trawün.','Bienvenid'+fp+' a este trawün. Siéntate junto al kütral: hoy aprendemos juntos.','Welcome to this trawün. Sit by the kütral: today we learn together.')],()=>
-    choose({m:'Trawüleaiñ?',es:D.t[0],en:D.t[1]},[{m:'May',g:en?'Take the lesson'+(done?' again':''):'Tomar la lección'+(done?' otra vez':''),v:1},{m:'Wüla müten',g:en?'Later':'Después',v:0}],v=>{if(v)run(0)},true,true))}
+    choose({m:'Trawüaiñ?',es:D.t[0],en:D.t[1]},[{m:'May',g:en?'Take the lesson'+(done?' again':''):'Tomar la lección'+(done?' otra vez':''),v:1},{m:'Fey wüla müten',g:en?'Later':'Después',v:0}],v=>{if(v)run(0)},true,true))}
 /* ---------- Nemülwe (from Kewün's src/nemulwe.js) ---------- */
 function nemLearned(lof){const n=(S&&S.nem)||{};return (NEMW[lof]||[]).filter(w=>n[w[0]]>0).length}
 function nemTalk(lof){const en=enL(),T=NEMTHEME[lof],got=nemLearned(lof),tot=Object.keys(NEMW).length*10,all=Object.keys(NEMW).reduce((a,k)=>a+nemLearned(k),0);

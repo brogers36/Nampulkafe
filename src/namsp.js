@@ -126,7 +126,7 @@ function spVecino(){const F=S.flags;if(F.sp_run)return [L('El vecino','Iñche ñ
 
 /* ---------- Rüngalfe ---------- */
 Object.assign(ET,{n4run:{name:'Rüngalfe',hp:76,atk:6,xp:120,gold:[60,66],bs:104,mini:1}});
-if(typeof KY_HABIT!=='undefined')KY_HABIT.n4run={r:'rüngal',pre:'Pun mew ',es:'De noche suele enterrar.',en:'At night it usually buries things.'};
+if(typeof KY_HABIT!=='undefined')KY_HABIT.n4run={r:'rüngal',pre:'Pun ',es:'De noche suele enterrar.',en:'At night it usually buries things.'};
 {const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){if(!e||e.t!=='n4run')return _ea.apply(this,arguments);const s2=(a,b)=>{fx.push(e.label+' '+a);fxe.push(e.label+' '+b)};e.nk=(e.nk||0)+1;
   if(e.wind){e.wind=0;hitP(e,1.85,{es:' deja caer la pala con todo lo que traía',en:' lets the bucket drop with everything that was in it'});hitsFx.push(()=>{B.shake=14;B.flash=4});return true}
   if(e.nk%3===1){e.wind=1;s2('levanta la pala, llena, y la deja un momento en el aire. Detenlo, o cúbrete.','raises its bucket, full, and holds it in the air for a moment. Stop it, or cover yourself.');return true}

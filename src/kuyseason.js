@@ -94,7 +94,7 @@ function kyAsk3(prompt,opts,ok,why,done){const h=!!S.hints;const ask=()=>choose(
   if(F.ky_pewun2_done&&!F.ky_walung){F.ky_walung=1;persist();sfx('lvl');
     return say([L('Kimche papay','Pewün amuy. Walüng küpay.','La primavera se fue. Llegó el verano.','Spring has gone. Summer has come.'),
       N('El aire se vuelve tibio y pesado. En la llanura el pasto se seca en un día; al sur, el trigo de Rayen ya está alto y dorado.','The air turns warm and heavy. On the plain the grass dries in a day; to the south, Rayen\'s wheat already stands tall and golden.'),
-      L('Kimche papay','Pun mew, kiñe che lüpümkey kachilla.','De noche, alguien quema el trigo.','At night, someone burns the wheat.'),
+      L('Kimche papay','Pun, kiñe che lüpümkey kachilla.','De noche, alguien quema el trigo.','At night, someone burns the wheat.'),
       N('«La familia de Nawel, en los campos del sur, no duerme cuidando la cosecha. Si se quema el trigo, el invierno será largo. Vayan.»','"Nawel\'s family, in the southern fields, do not sleep for watching the harvest. If the wheat burns, the winter will be long. Go."')],()=>loadMap(CUR,P.x,P.y,true))}
   if(F.ky_walung2_done&&!F.ky_rimu){F.ky_rimu=1;persist();sfx('lvl');
     return say([L('Kimche papay','Walüng amuy. Rimü küpay.','El verano se fue. Llegó el otoño.','Summer has gone. Autumn has come.'),
@@ -106,7 +106,7 @@ function kwNawelTalk(){const F=S.flags;
   if(F.ky_nawel)return say([L('Nawel','Amuaiñ!','¡Vamos (todos)!','Let\'s go (all of us)!'),N('Nawel ya tiene la honda en la mano.','Nawel already has his sling in his hand.')]);
   say([L('Nawel','Mari mari! Eymi am Liwen ñi wenüy?','¡Hola! ¿Tú eres el amigo de Liwen?','Hello! Are you Liwen\'s friend?'),
     N('Un muchacho alto, con la hoz al hombro y paja en el pelo. Se ríe fácil. Algo en su risa te resulta conocido, como una canción que oíste de muy niño.','A tall young man, a sickle on his shoulder and straw in his hair. He laughs easily. Something in his laugh feels familiar, like a song you heard as a very small child.'),
-    L('Nawel','Pun mew kiñe kütral wekufü lüpümkey kachilla. Iñche ka amuan.','De noche un wekufü de fuego quema el trigo. Yo también voy a ir.','At night a fire wekufü burns the wheat. I will go too.'),
+    L('Nawel','Pun kiñe kütral wekufü lüpümkey kachilla. Iñche ka amuan.','De noche un wekufü de fuego quema el trigo. Yo también voy a ir.','At night a fire wekufü burns the wheat. I will go too.'),
     L('Liwen','Fewla küla ngeiñ.','Ahora somos tres.','Now there are three of us.'),
     N('Con dos, se dice «-ayu»: amuayu, «vamos los dos». Con tres o más, «-aiñ»: amuaiñ, «vamos todos».','With two, you say "-ayu": amuayu, "let\'s go, the two of us". With three or more, "-aiñ": amuaiñ, "let\'s go, all of us".')],
     ()=>kyAsk3({m:'___!',es:'Dile a Nawel y a Liwen: «¡vamos todos!»',en:'Tell Nawel and Liwen: "let\'s all go!"'},[['amuaiñ','vamos todos','let\'s all go'],['amuayu','vamos los dos','let\'s go, the two of us'],['amun','fui','I went']],'amuaiñ',
@@ -124,7 +124,7 @@ function kwNukeTalk(){const F=S.flags;
   if(F.ky_walung1_done)return say([L('Nawel ñi ñuke','Kachilla ñamlay. Chaltu may.','El trigo no se perdió. Gracias.','The wheat was not lost. Thank you.'),N('«Este invierno habrá pan. Y mi hijo volvió entero, que no es poco.»','"This winter there will be bread. And my son came back whole, which is no small thing."')]);
   say([L('Nawel ñi ñuke','Kuyfi walüng mew, kachilla küme tremfuy.','El verano pasado, el trigo creció bien.','Last summer, the wheat grew well.'),
     N('Una mujer de manos fuertes, atando gavillas. «-fu- es lo que fue antes: creció bien, pero este año no sé. Cada noche se quema un poco más.»','A woman with strong hands, binding sheaves. "-fu- is what was before: it grew well, but this year I do not know. Every night a little more burns."')])}
-const KYK11={q:L('Konew','Antü mew umawkey, pun mew trepekey; lig ngey, wenu mew müley. Chem am ta tatey?','Duerme de día, despierta de noche; es blanca, está en el cielo. ¿Qué será?','It sleeps by day, wakes at night; it is white, it is in the sky. What could it be?'),
+const KYK11={q:L('Konew','Antü mew umawkey, pun trepekey; lig ngey, wenu mew müley. Chem am ta tatey?','Duerme de día, despierta de noche; es blanca, está en el cielo. ¿Qué será?','It sleeps by day, wakes at night; it is white, it is in the sky. What could it be?'),
   opts:[{m:'küyen',es:'luna',en:'moon',ok:1},{m:'antü',es:'sol',en:'sun'},{m:'pire',es:'nieve',en:'snow'},{m:'kürüf',es:'viento',en:'wind'}]};
 STONES.in={intro:[L('Kura','Kiñe wirintungechi kura pi: «Tunten ngeymün?»','Una piedra tallada pregunta: «¿Cuántos son ustedes?»','A carved stone asks: "How many are you?"'),
     N('-ayu es «nosotros dos»; -aiñ, «nosotros, tres o más». Ülkantuayu: cantemos los dos. Ülkantuaiñ: cantemos todos.','-ayu is "we two"; -aiñ, "we, three or more". Ülkantuayu: let\'s sing, the two of us. Ülkantuaiñ: let\'s all sing.')],
@@ -137,7 +137,7 @@ kyMap('kw_kellu',Object.assign({},KYWL,{name:'Kachilla mapu',g:{es:'Los trigales
   signs:{'24,3':kwBurn(1),'8,10':kwBurn(2),'28,11':kwBurn(3)},
   ents:[{id:'kw_nawel',kind:'npc',look:'kona',x:14,y:9,path:[[12,9],[15,9]],pause:120,flag:'ky_nawel',talk:()=>kwNawelTalk(),bub:['Mari mari!','Kachilla!']},
     {id:'kw_nuke',kind:'npc',look:'cook',fem:1,x:10,y:5,dir:'down',fixed:1,talk:()=>kwNukeTalk(),bub:['Kachilla...','Walüng.']},
-    {id:'kw_child',kind:'npc',look:'childf',fem:1,x:21,y:8,path:[[20,8],[24,8]],pause:80,talk:()=>say([L('Pichi domo','Pun mew kütral purukey kachilla mew.','De noche el fuego baila en el trigo.','At night the fire dances in the wheat.'),N('«Yo lo vi desde la ruka. Tenía ojos.»','"I saw it from the ruka. It had eyes."')]),bub:['Kütral!','Pun mew...']},
+    {id:'kw_child',kind:'npc',look:'childf',fem:1,x:21,y:8,path:[[20,8],[24,8]],pause:80,talk:()=>say([L('Pichi domo','Pun kütral purukey kachilla mew.','De noche el fuego baila en el trigo.','At night the fire dances in the wheat.'),N('«Yo lo vi desde la ruka. Tenía ojos.»','"I saw it from the ruka. It had eyes."')]),bub:['Kütral!','Pun...']},
     {id:'kw_horse',kind:'animal',look:'kawellu',x:28,y:5,still:1,talk:()=>say([L('Kawellu','Hiii.','Hiii.','Neigh.'),N('El caballo de la trilla, descansando a la sombra.','The threshing horse, resting in the shade.')])},
     {kind:'enemy',x:26,y:2,party:['kutral','dewu']},{kind:'enemy',x:6,y:12,party:['chonchon','kowek']},{kind:'enemy',x:30,y:12,party:['kutral','kutral','dewu']}]}));
 kyMap('kw_ruka',Object.assign({},MAPS.l_ruka1,{region:'walung',era:'past',name:'Nawel ñi ruka',g:{es:'La ruka de la familia de Nawel',en:'Nawel\'s family ruka'},chests:{'11,2':'lawen1'},edges:{down:{to:'kw_kellu',x:4,y:4}},

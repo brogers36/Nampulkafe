@@ -193,7 +193,7 @@ function kmSing(){const en=S.gloss==='en',pt=B.pt;   // ülkantunge: you ask her
   choose({es:'¿Para quién canta '+pt.name+'?',en:'Whom does '+pt.name+' sing for?'},[{m:S.name,g:S.hp+'/'+maxHP(),v:'h'},{m:pt.name,g:pt.hp+'/'+pt.max,v:'p'},{m:en?'Back':'Volver',v:'x'}],w=>{
     if(!w||w==='x')return kmCatMenu('heal');
     const a=w==='h'?Math.ceil(maxHP()*.2):Math.ceil(pt.max*.2);if(w==='h')S.hp=Math.min(maxHP(),S.hp+a);else pt.hp=Math.min(pt.max,pt.hp+a);
-    say([Object.assign(L(pt.name,'Ülkantun.','Canto.','I sing.'),{fx:()=>sfx('heal')}),N(w==='h'?'Canta bajito para ti: +'+a+'.':'Canta para sí misma: +'+a+'.',w==='h'?'She sings softly for you: +'+a+'.':'She sings for herself: +'+a+'.')],enemyPhase)},true)}
+    say([Object.assign(L(pt.name,'Ülkantun.','Canto.','I sang.'),{fx:()=>sfx('heal')}),N(w==='h'?'Canta bajito para ti: +'+a+'.':'Canta para sí misma: +'+a+'.',w==='h'?'She sings softly for you: +'+a+'.':'She sings for herself: +'+a+'.')],enemyPhase)},true)}
 /* a promise, said straight from its category (the same promises as kyPromEnd, now one word) */
 function kmPromise(r,e){const en=S.gloss==='en';
   const go=tg=>{kmCost(2);B.promise={r,e,t:B.turn,tg:tg?B.en.indexOf(tg):-1};

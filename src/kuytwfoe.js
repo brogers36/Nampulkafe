@@ -19,7 +19,7 @@ Object.assign(ET,{
   tw_llalin:{name:'kura llaliñ',hp:44,atk:9,xp:32,gold:[14,18],bs:54,twf:1}});
 if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{
   tw_kutral:{r:'tripa',pre:'Kura mew ',es:'De la piedra suele salir.',en:'It usually comes out of the stone.'},
-  tw_filu:{r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'At night it usually comes.'},
+  tw_filu:{r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'At night it usually comes.'},
   tw_dungu:{r:'ñam',pre:'',es:'Suele desaparecer.',en:'It usually vanishes.'},
   tw_kura:{r:'trana',pre:'',es:'Suele caerse.',en:'It usually falls.'},
   tw_llalin:{r:'lef',pre:'Kura mew ',es:'Entre las piedras suele correr.',en:'Among the stones it usually runs.'}});

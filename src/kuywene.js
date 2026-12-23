@@ -16,7 +16,7 @@
    ============================================================ */
 Object.assign(ET,{wenepewmafe:{name:'Weñepewmafe',hp:270,atk:19,xp:360,gold:[150,150],boss:true,bs:112,secret:1,fly:1,spres:1}});
 KY_BLV.wenepewmafe=24;
-KY_HABIT.wenepewmafe={r:'küpa',pre:'Pun mew ',es:'De noche suele venir.',en:'It usually comes at night.'};
+KY_HABIT.wenepewmafe={r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'};
 KY_WP.wenepewmafe=WP('Pewmawelaymi.','Ya no sueñas.','You no longer dream.','Petu pewmaken.','Todavía sueño.','I still dream.','Pewmawelan.','Ya no sueño.','I no longer dream.','Petu pewmakey.','Todavía sueña.','He/she still dreams.');
 ARENA.push({g:1,t:'wenepewmafe',f:'ky_sb15',bg:'forest',av:null,from:'kr_lof'});
 /* the art (src/kuywenedata.js): its battle frames share one canvas; which one shows depends on the fight:

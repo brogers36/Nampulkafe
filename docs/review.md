@@ -403,3 +403,15 @@ Grammar taught: -rke- as discovery ("it turns out"), against the plain form for 
 | Kom kimün lolo · Kimelfe ñi umagtuwe · ka antü | the archive · where the machine sleeps · another time | ⚑ |
 | pen, allkün, kimün, ngoyman | I saw it, heard it, know it, forgot it | |
 | Tañi ñuke kimeli. | my mum taught | from the first half |
+
+### Ülkantulayay 2, the task names with -ke- (Dec 23, Brandon)
+
+Ruling: the answer to «Chem küdaw nieymi?» is **kintuwakaken** (not kintuwakan), because an unmarked action verb is past. This replaces the six bare forms above.
+
+| Form | Gloss | Note |
+|---|---|---|
+| ngillakofkeken, kintuwakaken, katrükachuken, kintumamüllken, nentupoñüken, dewmamakuñken | I buy bread, I look for cows... | **B** (kintuwakaken); ⚑ the other five follow the same pattern |
+| Ngillakofkeken, ülkantuken. (and the other five) | I buy bread, I sing. | the song now has -ke- in both verbs (your Kuyfi ruling on ülkantuken) |
+| Wiya kintuwakan. (and the other five) | Yesterday I looked for cows. | ⚑ lesson 5 is now the contrast: once and done, no -ke- |
+| ngillafiñ tüfachi kofke... | I bought this bread | glosses only: now past |
+| ellkafiñ, ellkaülün, ellkalan (cave door) | I hid it, I hid songs, I did not hide | glosses only: now past |

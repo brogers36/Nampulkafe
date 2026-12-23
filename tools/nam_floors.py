@@ -186,6 +186,19 @@ F['tm_d2']=dict(skin='cbl',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
  rows=carve(32,20,[(1,1,7,9),(8,5,10,5),(11,1,19,9),(20,5,22,5),(23,1,30,8),(23,11,30,17),(11,12,19,18),(8,15,10,15),(1,12,7,18),(20,14,22,14)],
   {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(16,7),(26,13),(14,17)],'*':[(26,4),(15,15)],'e':[(9,5),(13,7),(25,6),(17,13)],'s':[(15,2)],'p':[(12,4)],'q':[(18,3)],'r':[(17,8)],'u':[(12,8)],'D':[(21,5)],
    '1':[(28,2),(25,12)],'k':[(29,16)],'K':[(21,14)],'L':[(9,15)],'M':[(8,15)],'^':[(3,14)],'>':[(2,14)],'C':[(24,16),(18,17)],'P':[(29,12)]}))
+# ---- Kimlayay, second half: the archive under the school of the machines
+F['fu_d1']=dict(skin='arc',entry=[1,5],chests=['lawen1','murke2'],konew=['k1'],
+ signs=[["Aquí todo se desliza hacia su lugar, sin preguntar. Para detenerte, busca algo que te detenga.","Here everything slides to its place, without asking. To stop, find something that will stop you."]],
+ rows=carve(32,19,[(1,1,6,9),(7,5,9,5),(10,1,19,9),(20,7,22,7),(23,1,30,9),(26,10,26,11),(22,12,30,17),(18,14,21,14),(9,12,17,17),(7,15,8,15),(1,12,6,17)],
+  {'i':block(10,1,19,9),'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(28,3),(25,16),(13,13)],'e':[(8,5),(25,6),(25,14),(14,15)],'K':[(21,7)],'B':[(25,3)],'O':[(28,5)],'G':[(26,10)],
+   'k':[(29,16)],'L':[(20,14)],'M':[(8,15)],'^':[(3,14)],'>':[(2,14)],'C':[(29,1),(10,13)],'P':[(29,13)]}))
+F['fu_d2']=dict(skin='arc',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['pen','lo vi','I saw it'],['allkün','lo oí','I heard it'],['kimün','lo sé','I know it'],['ngoyman','lo olvidé','I forgot it']]],
+ arch=[[['ngey','lo vi yo','I saw it'],['ngey','recién me entero','I just found out']],[['ngerkey','lo vi yo','I saw it'],['ngerkey','recién me entero','I just found out']]],
+ signs=[["No es lo mismo haberlo visto que enterarse recién. El archivo no distingue. Tú sí.","Having seen it is not the same as only just finding out. The archive cannot tell the difference. You can."]],
+ rows=carve(32,20,[(1,1,7,9),(8,5,10,5),(11,1,20,8),(21,4,23,4),(24,1,30,7),(25,8,25,9),(27,8,27,9),(24,10,30,12),(25,13,25,13),(27,13,27,13),(24,14,30,18),(11,12,20,18),(8,15,10,15),(1,12,7,18)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,6),(26,17),(14,17)],'*':[(27,4),(16,14)],'e':[(9,5),(14,6),(25,16),(18,16)],'s':[(16,2)],'p':[(12,3)],'q':[(19,3)],'r':[(18,7)],'u':[(13,7)],'D':[(22,4)],
+   't':[(25,8),(27,13)],'x':[(27,8),(25,13)],'b':[(27,2),(29,11)],'1':[(29,17),(19,13)],'K':[(10,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'C':[(29,1),(12,17)],'P':[(29,15)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]
@@ -212,7 +225,7 @@ def slides(rows,ent,to):   # the longest of the shortest ways, counted in slides
             if (a,b) not in d:d[a,b]=d[x,y]+(1 if sl else 0);m=max(m,d[a,b]);q.append((a,b))
     return d.get(tuple(to),-1)
 def main():
-    ice('pu_d1',10,1,19,9,8,16,11,4,(20,2));ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
+    ice('pu_d1',10,1,19,9,8,16,11,4,(20,2));ice('fu_d1',10,1,19,9,8,16,23,4,(20,7));ice('n1_lolo1',10,1,20,9,9,18,5,5,(21,6));ice('n1_lolo2',23,1,29,7,6,12,3,4,(24,8))
     bad=0
     for k,sp in F.items():
         try:e=KC.check(k,sp)

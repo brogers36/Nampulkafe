@@ -20,6 +20,11 @@ New source files for this game: `src/namart.js` (Kallfütrewa sprites, from `too
 - Mapudungun to check: `docs/review.md`.
 - Save data is separate from Kuyfi and Kewün (`nampulkafe_v1`).
 
+## Kimlayay, second half: the school of the machines (Dec 23)
+
+- `src/namfu.js`: the school very far ahead (region `nm8`, flags and maps `fu_`): the yard, the classroom, the machine's room, two floors of the archive and the fight. `FUR` is the machine's record; `fuV0` to `fuV3` are the four proofs, `fuKids` the fifth, `fuEnd` the ending.
+- `tools/nam_fu.py`: skins, things, walking frames, the old machine and Millantu -> `src/namfudata.js`. Battle art: `python3 tools/nam_foes.py n9`, and then `tools/nam_tem_sheets.py` again. Models 178, 180 to 206 of `tools/namfoes/foes.c`.
+
 ## GitHub
 
 https://github.com/brogers36/Nampulkafe (public). The trilogy bible (story and ending) is kept out of it: `.gitignore`.

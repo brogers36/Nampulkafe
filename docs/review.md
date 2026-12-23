@@ -371,3 +371,35 @@ Grammar taught: pi- with two people in it, as the next step after the reportativ
 | Nütramkape, ka ñi pu püñeñ ñi pu püñeñ. | let them talk together, and my children's children too | second half of the oath, from the bible |
 | Dungu lolo · Fütra ruka | the shaft of the messages · the tower | ⚑ |
 | Iney am? | who is it? | |
+
+## Kimlayay, second half: the school of the machines (Dec 23)
+
+Names (Kimelfe the machine, Likanray, Lemunao, Millantu) and all lines are Claude's drafts. ⚑ least sure.
+Grammar taught: -rke- as discovery ("it turns out"), against the plain form for what you saw yourself. Kuyfi Mapu taught it as hearsay ("they say").
+
+| Form | Gloss | Note |
+|---|---|---|
+| Mawida ngerkey! · Üñüm ngerkey! · Pichikeche ngerkey! | it turns out there is a forest / there are birds / children | ⚑ -rke- for something just discovered; nge- for "there is" |
+| Üñüm ngey. Pefiñ. | there are birds; I saw one | ⚑ plain form = I vouch for it |
+| Mawida / Üñüm / Ko / Epew / Pichikeche ngelay. | there is no ... | |
+| Ko mülerkey. | they say there is water | ⚑ müle- here, nge- above: is the difference right? |
+| Kiñe ngürü mülerkey... | once there was a fox... | how an epew begins |
+| Iñche kimlarken. | it turns out I did not know | ⚑ kim-la-rke-n |
+| kimürken · kimlan · mülelay | wrong choices | |
+| Kom kimün. | I know everything | ⚑ |
+| Pefimi? | did you see it? | |
+| Kimelaen? · Kimelaeyu. · Kimelafiñ. | will you teach me? · I will teach you · I will teach him | ⚑ kimelaen |
+| Chew müleyngün? · Chew müleymi? · Faw mülen! | where are they? · where are you? · here I am! | |
+| Peen! | you saw me! (caught in hide-and-seek) | ⚑ |
+| Chem anta tüfa? · Chumngelu? · Iney am? | what is this? · why? · who is it? | ⚑ anta |
+| Müley ko. | there is water (now you can see it) | |
+| Rakife: Iñche rakiken. Iney rume ngelay. | the counter: I count. There is nobody. | |
+| Wirife: Kom weluley. | the marker: it is all wrong | ⚑ |
+| Ramtufe · Chillka kura | the asker · paper stone | ⚑ |
+| Chillkatuwe petu mongeley. | the school is still alive | |
+| Petu kimeltukey. | she is still teaching | |
+| Fewla kimi. | now it knows | |
+| Kimpe, ka ñi pu püñeñ ñi pu püñeñ. | let them know, and my children's children too | second half of the oath, from the bible |
+| Kom kimün lolo · Kimelfe ñi umagtuwe · ka antü | the archive · where the machine sleeps · another time | ⚑ |
+| pen, allkün, kimün, ngoyman | I saw it, heard it, know it, forgot it | |
+| Tañi ñuke kimeli. | my mum taught | from the first half |

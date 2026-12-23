@@ -1,0 +1,246 @@
+=== 1 · Likanray, who leaves the flowers  ->  fu_likanray.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche girl of ten, about two thirds of the height of an adult. Warm brown skin, long black hair in two loose braids, a RED RIBBON tied at the end of one of them. A mustard-yellow woven tunic over dark green trousers rolled up at the knee, bare feet with mud on them, a small cloth bag across her body. In row 4: 1 one finger on her lips, whispering. 2 looking down. 3 surprised. 4 laughing, both arms up. A very distant future, in which people live with the forest: practical clothes, hand-woven and mended, with a few leaves caught in them. An ordinary child or person, drawn with dignity; no feathers, no face paint, no armour, no robot parts. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 2 · Lemunao, who tells the epew  ->  fu_lemunao.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche boy of seven, about half the height of an adult. Warm brown skin, short black hair that stands up at the back, a missing front tooth. A dark red woven poncho too big for him over a cream shirt, patched brown shorts, old rubber boots. In row 4: 1 telling a story with both hands in the air. 2 trying to remember, a finger on his chin. 3 surprised. 4 laughing. A very distant future, in which people live with the forest: practical clothes, hand-woven and mended, with a few leaves caught in them. An ordinary child or person, drawn with dignity; no feathers, no face paint, no armour, no robot parts. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 3 · Millantu, who does not let them go near  ->  fu_millantu.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about sixty-five, tall and strong. Brown skin, deep laugh lines, grey hair under a moss-green headscarf. A rust-brown woven coat dress, a wide belt with a simple cream and black pattern, a basket of hazelnuts on one arm, leather sandals. She must NOT look like the woman in the picture: no apron, no checked cloth. In row 4: 1 speaking, one hand held out to stop somebody. 2 thoughtful and sad, the headscarf in her hands. 3 surprised. 4 smiling. A very distant future, in which people live with the forest: practical clothes, hand-woven and mended, with a few leaves caught in them. An ordinary child or person, drawn with dignity; no feathers, no face paint, no armour, no robot parts. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 4 · Kimelfe, the old teaching machine  ->  fu_kimelfe.png
+Attach: design_bot.png (DESIGN), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CHARACTER: the robot in the DESIGN picture (a rough 3D model: copy its shape, parts and colours, NOT its smooth 3D look): an old, gentle teaching machine, very clean. A square ivory head with a dark blue screen for a face and two round golden eyes, bronze ears; a rounded ivory body with a small green BLACKBOARD on its belly, a few chalk lines on it (no letters); bronze joints, ivory shoes, a thin wooden pointer in one hand. A cushion of moss and a small green SPROUT with three leaves grow on top of its head. Kind, a little slow, never frightening.
+The FORMAT picture is a person's sheet: use it only for the drawing style, the layout and how the views change.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK (no face, a small vent). ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 teaching, the pointer raised. 2 sad, head down, eyes half closed. 3 very surprised, eyes wide, both hands on its mouth. 4 happy, eyes curved like smiles, the sprout standing up straight.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the robot at the same size in every cell, feet on the same baseline of each row. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 5 · Ramtufe, the asker  ->  n9ask.png
+Attach: design_n9ask.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a flying exam: a thin ivory tablet with a dark blue screen on which there is one big golden QUESTION MARK, drawn with round dots of light. Two pairs of wings of green-blue glass with bronze edges, and four thin bronze legs hanging down.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The wings up, a little higher.
+3 (bottom left) The wings down, a little lower.
+4 (bottom right) Attack: it dives toward the left, a burst of small golden question marks made of dots flying out ahead of it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height, except where stated and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 6 · Chillka kura, the stone of papers  ->  n9pst.png
+Attach: design_n9pst.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a creature made of a pile of books and slabs of stone: six thick grey volumes stacked a little crooked, ivory page edges with small gold and cyan marks, two round stone arms, two short stone feet, two small cyan eyes between the volumes. A cushion of moss and three little ferns grow on top.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The pile leans a little to the left.
+3 (bottom left) The pile leans a little to the right, one book sticking out.
+4 (bottom right) Attack: it topples toward the left, volume by volume, arms out.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 7 · Rakife, the counter  ->  n9cnt.png
+Attach: design_n9cnt.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a giant ABACUS that walks: two bronze posts on heavy bronze feet, five steel wires with ivory, teal and gold beads. On top an ivory beam and an oval ivory head with one big dark eye with a golden pupil. One thin arm holds up a finger, counting; the other holds a paper list with lines (no letters).
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) Some beads have moved to the other side, one finger up.
+3 (bottom left) More beads have moved, two fingers up, looking at the list.
+4 (bottom right) Attack: it swings one post toward the left like a leg, all the beads flying along the wires.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 8 · Wirife, the marker  ->  n9mrk.png
+Attach: design_n9mrk.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a jointed ivory crane on a small rusty cart with four wheels: three long arm sections with bronze joints; at the end, a round white head with one worried golden eye, a bronze eyebrow, and a long RED PEN for a beak, a drop of red ink at its tip. Sheets of paper crossed out in red lie at the front of the cart (no letters).
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The head bent low, crossing out a sheet of paper.
+3 (bottom left) The head raised, the eye looking at the pen.
+4 (bottom right) Attack: the crane stretched far to the left, one long solid stroke of red ink in the air.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 9 · Kimlayay, that has all the answers  ->  n9kno.png
+Attach: design_n9kno.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a very tall, solemn figure in a long bell-shaped robe made of hundreds of overlapping lit PAGES, ivory, dark blue and gold, in rows like scales, over a dark lining. Ivory shoulders with bronze caps, ivory arms with bronze joints; one hand raised, the other holding a big golden KEY. Instead of a head, a globe of green-blue glass with bronze meridians and a golden ring round it, and NOTHING inside. Calm, important and empty; not a skeleton, no weapons, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The pages of the robe ripple a little to the right.
+3 (bottom left) It turns the key slowly; the ring round the globe tilts the other way.
+4 (bottom right) Attack: the free hand stretched out to the left, open, a stream of blank pages flying from the sleeve.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 10 · Kimlayay, the globe opens  ->  n9kno2.png
+Attach: design_n9kno_open.png (DESIGN), design_n9kno.png (THE SAME CREATURE BEFORE), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the same figure as in the picture "THE SAME CREATURE BEFORE", exactly the same size, robe, arms and key. What has changed: the glass globe has opened like a FLOWER, six petals of glass and ivory, and in the middle of it a small ordinary CANDLE is burning with a warm golden flame. White pages fly around it in a circle; on one of them there is a golden question mark. Its light warms the shoulders and the top of the robe.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) The pose of the DESIGN picture.
+2 (top right) The flame leans to the right, the pages a little higher.
+3 (bottom left) It tries to shut the petals round the candle with one hand; the light comes out between its fingers.
+4 (bottom right) Attack: both arms sweep toward the left, all the pages rushing the same way, the flame bent over.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 11 · Rakife loses count  ->  def_n9cnt.png
+Attach: design_n9cnt.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the walking abacus, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: tipped back to the right, the list flying off.
+2 (top right) Cracking: two wires snap, beads jumping in the air.
+3 (bottom left) Breaking apart: all the beads fly out in a ring, ivory, teal and gold.
+4 (bottom right) What is left: a small wooden abacus for children on the ground, five beads on its wire, and a snail walking across it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 12 · Wirife puts down the pen  ->  def_n9mrk.png
+Attach: design_n9mrk.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the marking crane, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: bent back to the right, the red pen flying off.
+2 (top right) Cracking: the joints opening, papers flying up.
+3 (bottom left) Breaking apart: the sheets of paper burst out in a flock, and the red crosses come off them like petals.
+4 (bottom right) What is left: an ordinary desk lamp, bent, switched on, shining on a child's drawing of a horse with five legs.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 13 · Kimlayay asks a question  ->  def_n9kno.png
+Attach: design_n9kno_open.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the figure in the robe of pages, a candle in the open globe, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: staggering back to the right, the key falling from its hand.
+2 (top right) Cracking: golden light between all the pages of the robe.
+3 (bottom left) Breaking apart: the robe comes undone and hundreds of pages fly upward like birds, each with a small golden question mark on its back.
+4 (bottom right) What is left: the little candle standing on the ground, still lit, the golden key lying beside it and one open copybook. Nobody is there.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 14 · The asker flies  ->  walk_n9ask.png
+Attach: design_n9ask.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a flying exam: a thin ivory tablet with a dark blue screen on which there is one big golden QUESTION MARK, drawn with round dots of light. Two pairs of wings of green-blue glass with bronze edges, and four thin bronze legs hanging down. It flies, leaning forward in the direction it goes; the wings beat. From the back we see a plain ivory board with no screen. In the side view the screen faces left.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 wings up. 2 wings halfway down. 3 wings down, a little higher. 4 wings halfway up.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, floating at the same height above the same line and centred. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 15 · The stone of papers walks  ->  walk_n9pst.png
+Attach: design_n9pst.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a creature made of a pile of books and slabs of stone: six thick grey volumes stacked a little crooked, ivory page edges with small gold and cyan marks, two round stone arms, two short stone feet, two small cyan eyes between the volumes. A cushion of moss and three little ferns grow on top. Heavy steps; the volumes slide a little over each other. From the back we see the spines of the books and no eyes.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 standing. 2 left foot forward, the pile leaning right. 3 standing. 4 right foot forward, the pile leaning left.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, on the same baseline and centred. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 16 · The classroom: floor and wall  ->  fu_sup_sala.png
+Attach: surfaces_luz.png (SURFACES), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: two square SURFACES side by side, as in the attached SURFACES picture (my rough version: keep what each one is, its scale and its colours, and draw it much better).
+LEFT SQUARE, a floor seen straight from above: large pale grey-green ceramic tiles, clean, with soft green MOSS growing in the joints and rounding some of the corners.
+RIGHT SQUARE, a wall seen straight from the front: smooth ivory panels with narrow joints. A few hanging green leaves of ivy come in from the top edge of each band; one thin straight line of cyan light runs across, and a bronze skirting board closes the band at the bottom. This band repeats exactly three times from top to bottom.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
+LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+=== 17 · The archive: floor and wall  ->  fu_sup_archivo.png
+Attach: surfaces_arc.png (SURFACES), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: two square SURFACES side by side, as in the attached SURFACES picture (my rough version: keep what each one is, its scale and its colours, and draw it much better).
+LEFT SQUARE, a floor seen straight from above: large slabs of very dark green-blue glass, with thin right-angled golden lines and small round golden points running through them, like the tracks of a machine.
+RIGHT SQUARE, a wall seen straight from the front: dark shelves packed with books and tablets, ivory, grey, teal and pale gold, a few with a small line of gold or cyan light on the spine; bronze shelf edges. Two shelves make one band, and the band repeats exactly three times from top to bottom. No letters.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
+LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+=== 18 · Battle background: the archive  ->  fu_fondo_archivo.png
+Attach: fondo_archivo.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of a battle at the bottom of an immense archive. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a round hall of shelves going up until the light no longer reaches them, millions of books and tablets, ladders, galleries with bronze rails; here and there one small light, cyan or gold. High up, a few ROOTS of a tree have come through the ceiling, and one shaft of green daylight.
+LOWER HALF: a wide, empty floor of dark green-blue glass with thin golden lines, in perspective. It must stay empty: the fighters stand there.
+MOOD: solemn, silent, enormous. The left and the right third are calm and rather dark, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 19 · The first lesson (a picture for the ending)  ->  fu_primera_clase.png
+Attach: yard.png (THE PLACE), design_bot.png (THE ROBOT), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one wide illustration for the end of the chapter, in warm morning light. THE PLACE picture is a screen of the game, seen from above and at dusk: use it to know what is there. THE ROBOT picture is a rough 3D model of the robot: copy its shape and colours, not its smooth look.
+A clearing in a forest of araucarias and ferns. Behind, among the trees, a long, low white school with a small clock tower and ivy on its walls; its door and all its windows are wide OPEN.
+IN THE MIDDLE, sitting on the ground in the mud like one more pupil, the old robot, a small green sprout on its head, its golden eyes very wide, holding out both hands: there is a small snail in them. In front of it, standing, a Mapuche girl of ten with two braids and a red ribbon, in a mustard tunic, barefoot, explaining something to it with one finger raised, very serious. ROUND THEM, five more children: a boy of seven in a dark red poncho too big for him telling a story with both hands in the air, a boy with a fern for a hat, a girl with a snail on her shoulder, two more laughing. A little apart, a tall older woman with a moss-green headscarf and a basket, smiling with one hand on her chest. In the foreground a large, friendly dog of blue flame lies on its back in the grass, and beside it a young traveller with long black hair and a wine-red cloak sits listening.
+Four little bronze bells hang from an old post. A small spring runs between the stones.
+No text, no letters. The people are drawn with dignity and joy, not as caricatures.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 20 · The school in the forest  ->  fu_school.png
+Attach: school.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one building, the one in the WHAT TO DRAW picture (a rough computer model: copy what it is, NOT its smooth 3D look). A long, low, one-storey school of ivory-white ceramic seen from the front and a little from above: a flat roof with a thin line of cyan light under it, eight tall windows, some lit warm gold and some dark blue, a double door of green glass with a bronze frame in the middle, and over it a small square tower with a round clock (no numbers) and a bronze cap. Ivy hangs from the roof, bushes grow at both ends, one thick root climbs the left side. The building itself is spotless.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. The school is centred and almost as wide as the picture. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 21 · A pewen  ->  fu_pewen.png
+Attach: pewen.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one tree, a tall pewen (Araucaria araucana, the monkey puzzle tree), like the rough model in the WHAT TO DRAW picture, but botanically right: a straight trunk with ringed grey-brown bark, branches in regular tiers only at the top, curving up at the ends, covered in stiff, dark green scale-like leaves; a few big round cones. Moss and a few pine nuts at its foot.
+LAYOUT: one 1024 x 1536 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. The tree fills the height of the picture and is centred. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 22 · The yard: nine things  ->  fu_things1.png
+Attach: things_yard.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the nine things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a wide clump of green ferns with tiny points of pale green light at the tips. 2 an old bronze post with a loudspeaker horn hanging from its arm, ivy growing up it. 3 a wooden post with four small bronze bells hanging from its arm, ivy growing up it. 4 a nest of straw and thin wires with a small brown bird with a red-brown breast (a chucao) in it. 5 a small spring among mossy stones, clear water running out of a rock. 6 a thick tree root lifting pale floor tiles, a new green sprout growing out of it. 7 one little round bronze bell on a cord. 8 a round green bush with a few red berries and two EYES looking out of it. 9 a loose page of a copybook with a red margin and lines, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 3 x 3 grid of equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 23 · The classroom: six things  ->  fu_things2.png
+Attach: things_class.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the six things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a school desk for two with its bench, ivory ceramic on bronze legs, a pale green glass top. 2 a wide dark blue board in a bronze frame, only lines of green and gold light on it, ivy over one corner; no letters. 3 a window full of roots and leaves pressing against the glass from outside. 4 a glass case with three small old PONCHOS hanging in it: one striped red, black and cream, one cream, one blue. 5 a round bronze platform with a tall ivory back, where a robot recharges, a little moss on top. 6 a small pile of old ivory tablets.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 24 · The archive: five things  ->  fu_things3.png
+Attach: things_archive.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the five things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a tall, slightly crooked stack of ivory tablets on a bronze base, with small lines of gold and cyan light. 2 an ivory chest with bronze ends, meant to be pushed, a green glass plate on its front and a little moss on the lid. 3 a reading stand with a sloping dark blue screen, three lines of light. 4 a double door of ivory with green glass panes in a bronze frame, a golden ring in the middle. 5 the same door with a big round golden lock. The sixth place, bottom right, stays empty magenta.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+

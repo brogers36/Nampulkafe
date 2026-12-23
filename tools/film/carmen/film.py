@@ -5,7 +5,7 @@ A1="Feypienew fentreke che 'Rume küme adngerkey feychi dewmalfilu tüfachi awka
 B1='Feymu mülepan kuyfi mew ñi kintuafiel faw püle tati.';B2='"\'Na küme lonko nierkey" pikeenew kom pu che. "Ñi nge ta lafken kechiley" pingeken tati.';B3='Müley ñi kimnieafiel. Müley ñi leliñmayafiel feychi nge...';B4='Re rakiduamfiel mew müten, pürümpürümkey ñi piwke.'
 C1='Wiñoturken Kuyfi Mapu mew.';C2='Epe tripaenew tañi püllü tañi kimnieafiel feychi dewmafilu fachi awkantun.';C3='Pefili, ñamngean feychi kallfü nge mew trokin...'
 D1="'Kiñe domo rume kümengelu pemekeymew' pingen.";D2='Eymi am ta feychi domo?';D3='Iñche dewmafiñ fachi awkantun.'
-E1='May! Iñche ürke tati!';E2='Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.';E3='Eymi iñchiw tayu ayünüwafiel wangelen wenu mapu mew wirintungey.'
+E1='May! Iñche ürke tati!';E2='Küpange ñi ruka mew mi kimnieafiel ñi reñmawen.';E3='Eymi iñchiw tayu ayüwafiel wangelen wenu mapu mew wirintungey.'
 def lag():
     return pre('lag','a/kb08_lagoon.png',1.6)
 HOUSE='/home/claude/Nampulkafe/art/nam/cand/carmen_house_brandon.png'

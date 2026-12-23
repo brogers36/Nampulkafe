@@ -47,7 +47,7 @@ seg(105,t1)
 def a(i,n):
     t=i/n;img=kb(ld('a_night',i),t,1.05,1.18,.42,.45)
     img=ImageEnhance.Color(img).enhance(.7);img=Image.blend(img,Image.new('RGB',img.size,(10,16,48)),.42);img=ImageEnhance.Contrast(img).enhance(1.1)
-    img=text_block(img,[('Ti Fütra Ngoyman cayó. Pero algunas palabras nunca volvieron.',F_E,CREAM),('Ti Fütra Ngoyman fell. But some words never came back.',F_N,SOFT)],ease(t/.15)*ease((1-t)/.12))
+    img=text_block(img,[('Fütra Ngoyman cayó. Pero algunas palabras nunca volvieron.',F_E,CREAM),('Fütra Ngoyman fell. But some words never came back.',F_N,SOFT)],ease(t/.15)*ease((1-t)/.12))
     return fade(img,1-ease(t/.12))
 seg(180,a)
 def b(i,n):

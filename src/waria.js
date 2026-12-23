@@ -1,5 +1,5 @@
 /* ======================================================================
-   THE SANTIAGO ACT (Waria mew): opens right after Ti Fütra Ngoymatulfe.
+   THE SANTIAGO ACT (Waria mew): opens right after Fütra Ngoymatulfe.
    Three pressures wear the language down in the city, each with a district,
    its puzzles and a warden; then Yewen, in the población cancha.
      · ngoyngoyün (noise): the feria and the community radio

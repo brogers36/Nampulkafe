@@ -15,38 +15,39 @@ if(!LOOKS.dewma)LOOKS.dewma=Object.assign({},LOOKS.walker);NMPFB.dewma='walker';
 
 /* ---------- the map ---------- */
 /* ł: the plot is a picture; these are the squares of it where nobody walks */
-/* streets on a grid (=), pavements and passages between the houses (.), small front gardens (Dec 22, Brandon: "it's more urban/suburban") */
-const CLWD=52,CLRD=[6,30];
-KYROWS.sp_cand=spRows(CLWD,38,',',(R,W)=>{R(0,0,CLWD,1,'T');
-  R(0,37,CLWD,1,'T');R(0,17,CLWD,2,',');R(0,21,CLWD,1,'.');R(0,27,CLWD,1,'.');R(0,30,CLWD,1,'.');
-  for(const x of [5,8,29,32])R(x,1,1,35,'.');for(const x of [0,33])R(x,17,x?CLWD-33:5,2,',');R(8,17,22,2,',');
-  R(12,1,1,18,'.');for(const x of [38,44])R(x,1,1,18,'.');for(const x of [14,20])R(x,21,1,15,'.');R(26,30,1,6,'.');for(const x of [38,44])R(x,30,1,6,'.');
-  R(33,8,CLWD-33,1,'.');for(const y of [6,11])R(8,y,5,1,'.');for(const y of [6,11])R(0,y,5,1,'.');R(0,36,CLWD,1,'.');R(48,21,1,7,'.');
-  R(0,19,CLWD,2,'=');R(0,28,CLWD,2,'=');for(const x of CLRD)R(x,x===6?0:1,2,x===6?36:35,'=');
+/* Dec 22, Brandon: "make the other houses more to match the size and graphics of Carmen's house": every neighbour's plot is as big as hers and
+   made of the parts of her picture (tools/nam_cand.py, neighbours()). k: picture · x,y · w tiles · g: column of the gate, from x */
+const CLN=[{k:'f',x:1,y:4,w:12,g:4},{k:'c',x:33,y:4,w:15,g:7},{k:'d',x:49,y:4,w:12,g:7},{k:'e',x:1,y:23,w:12,g:4},{k:'b',x:14,y:23,w:15,g:7},{k:'a',x:33,y:23,w:15,g:7},{k:'g',x:49,y:23,w:12,g:7}];
+/* streets (=) with his pavement on the north side, sidewalks and passages (.), a square and a court */
+const CLWD=62,CLRD=[30],CLSTR=[17,36],CLTR=[[3,17],[10,17],[36,17],[45,17],[51,17],[58,17],[3,36],[10,36],[17,36],[26,36],[36,36],[45,36],[51,36],[59,36]];
+KYROWS.sp_cand=spRows(CLWD,52,',',(R,W)=>{R(0,0,CLWD,1,'T');R(0,51,CLWD,1,'T');
+  R(0,2,CLWD,1,'.');for(const x of [0,61])R(x,2,1,39,'.');for(const x of [13,48]){R(x,2,1,15,'.');R(x,21,1,15,'.')}for(const x of [29,32])R(x,1,1,40,'.');
+  R(0,21,CLWD,1,'.');R(0,40,CLWD,1,'.');for(const y of CLSTR)R(0,y,CLWD,2,',');
+  R(0,19,CLWD,2,'=');R(0,38,CLWD,2,'=');R(30,0,2,40,'=');
+  const yard=(x,y,w,g)=>{R(x,y,w,13,'ł');W(x+g,y+10,'.');R(Math.max(x+2,x+g-3),y+11,Math.min(7,w-4),1,',');W(x+g,y+11,'.');W(x+g,y+12,'.')};for(const q of CLN)yard(q.x,q.y,q.w,q.g);
   R(CLX,CLY,15,13,'ł');W(CLX+7,CLY+10,'.');R(CLX+4,CLY+11,9,1,',');W(CLX+7,CLY+11,'.');W(CLX+7,CLY+12,'.');
-  for(const [x,y] of [[0,4],[0,9],[0,14],[33,5],[39,5],[45,5],[33,14],[39,14],[45,14],[0,24],[9,24],[15,24],[0,33],[9,33],[15,33],[21,33],[33,33],[39,33],[45,33]])R(x,y,5,2,'h');for(const y of [4,9,14])R(9,y,3,2,'h');
-  R(33,22,14,5,'.');R(21,22,8,5,'Y');R(24,22,2,5,'.');R(21,24,8,1,'.');W(23,23,'z');W(26,25,'z');W(24,24,'F'.replace('F','.'));
-  for(const [x,y] of [[13,2],[27,2],[21,2],[50,2],[33,11],[43,11],[50,11],[4,22],[9,22],[19,22],[21,22],[28,22],[21,26],[28,26],[47,22],[50,26],[13,31],[25,31],[43,31],[4,31],[37,31],[50,31]])W(x,y,'T');
-  for(const [x,y] of [[11,21],[27,21],[36,21],[45,21],[3,27],[18,27],[34,30],[47,30],[11,30],[24,27]])W(x,y,'l');
-  W(10,20,'cc');W(40,20,'ccc');W(17,28,'cc');W(37,29,'cc');W(2,20,'cc');W(46,28,'cc');
-  W(CLX-1,17,'ł');W(17,17,'ł');W(26,17,'ł')});
+  R(33,42,15,7,'.');R(14,42,15,7,'Y');R(21,42,1,7,'.');R(14,45,15,1,'.');R(20,44,3,3,'.');W(18,46,'z');W(24,46,'z');W(18,44,'z');W(24,44,'z');R(30,41,2,9,'.');
+  for(const [x,y] of [[3,43],[7,46],[11,43],[2,48],[9,49],[12,47],[13,42],[29,49],[13,49],[32,49],[50,47],[54,44],[58,42],[57,48],[52,49],[60,46],[5,1],[18,1],[25,1],[36,1],[44,1],[54,1]])W(x,y,'T');
+  for(const [x,y] of [[6,21],[24,21],[36,21],[45,21],[56,21],[5,40],[18,40],[25,40],[35,40],[46,40],[56,40]])W(x,y,'l');
+  W(8,20,'cc');W(40,20,'ccc');W(54,20,'cc');W(4,39,'cc');W(23,39,'cc');W(43,39,'cc');
+  W(17,17,'ł');W(26,17,'ł');for(const [x,y] of CLTR)W(x,y,'ł')});
 TILEX['ł']={draw(){},act(x,y){if(x>=CLX+1&&x<CLX+13&&y>=CLY+4&&y<=CLY+10&&x!==CLX+7)return say([N('Paredes amarillas, techo de zinc, macetas por todas partes. Alguien cuida esto con mucho cariño.','Yellow walls, a zinc roof, flowerpots everywhere. Somebody looks after this with a great deal of love.')]);
-  if(x===CLX+7&&y===CLY+9)return clDoorTalk();return say([N('La reja, las plantas, y al fondo la huerta: betarragas, puerros, tomates, un horno de barro.','The railing, the plants, and at the back the vegetable garden: beetroot, leeks, tomatoes, a clay oven.')])}};
-{const i=SPS.findIndex(s=>s.id==='awk');Object.assign(SPS[i],{map:'sp_cand',x:50,y:24,who:['child',47,24,0]})}
+  if(x===CLX+7&&y===CLY+9)return clDoorTalk();const n=CLN.find(q=>x>=q.x&&x<q.x+q.w&&y>=q.y&&y<q.y+13);if(n)return say([x===n.x+n.g&&y===n.y+9?N('Golpeas. Adentro hay una tele prendida y olor a sopa, pero nadie abre.','You knock. Inside there is a television on and a smell of soup, but nobody comes to the door.'):N('Techo de zinc, plantas en macetas, el horno de barro al lado. En esta calle todas las casas son primas.','A zinc roof, plants in pots, the clay oven at the side. On this street all the houses are cousins.')]);return say([N('La reja, las plantas, y al fondo la huerta: betarragas, puerros, tomates, un horno de barro.','The railing, the plants, and at the back the vegetable garden: beetroot, leeks, tomatoes, a clay oven.')])}};
+{const i=SPS.findIndex(s=>s.id==='awk');Object.assign(SPS[i],{map:'sp_cand',x:50,y:44,who:['child',50,46,0]})}
 /* Lomas Coloradas keeps its own neighbourhood; the 160 goes on south */
 KYROWS.sp_lomas=KYROWS.sp_lomas.map((r,y)=>{const a=[...r],W=(x,s)=>[...s].forEach((c,i)=>{a[x+i]=c});if(y>=15&&y<=25){if(y>=17&&y<=22)W(33,',,,,,,,,,,,,,');if(y===18||y===19)W(33,'hhhhh');if(y===21||y===22)W(26,'hhhhh');if(y===22)W(35,'T,,,T')}if(y>=14)W(42,'==');return a.join('')});
-{const m=MAPS.sp_lomas;Object.assign(m,{rows:KYROWS.sp_lomas,g:{es:'La 160 y el tren',en:'The 160 and the train'}});m.edges.down={to:'sp_cand',x:6,y:1};Object.assign(m.bld,{'33,18':{mural:'h3'},'26,21':{mural:'h0'}});
+{const m=MAPS.sp_lomas;Object.assign(m,{rows:KYROWS.sp_lomas,g:{es:'La 160 y el tren',en:'The 160 and the train'}});m.edges.down={to:'sp_cand',x:30,y:1};Object.assign(m.bld,{'33,18':{mural:'h3'},'26,21':{mural:'h0'}});
   m.ents=m.ents.filter(e=>!/^sp_p[67]$|awk/.test(e.id||''));for(const e of m.ents)if(e.id==='sp_p8')Object.assign(e,{talk:()=>say([N('«Siga por la 160 hacia abajo y llega a Candelaria. La fiesta es en febrero, con la Virgen del fuerte y harta gente a pie. Mi vecina mapuche va a la misa y después me dice cómo se llamaba esto antes del fuerte. Las dos cosas caben.»','"Keep going down the 160 and you get to Candelaria. The feast is in February, with the Virgin of the fort and lots of people on foot. My Mapuche neighbour goes to the mass, and afterwards she tells me what this was called before the fort. There is room for both."')])})}
-SPZ.sp_lomas=[[5,1,47,24,'Lomas Coloradas','la 160 y el tren','the 160 and the train']];SPZ.sp_cand=[[0,1,51,37,'Candelaria','la fiesta de febrero','the feast in February']];
+SPZ.sp_lomas=[[5,1,47,24,'Lomas Coloradas','la 160 y el tren','the 160 and the train']];SPZ.sp_cand=[[0,1,61,50,'Candelaria','la fiesta de febrero','the feast in February']];
 kyMap('sp_cand',Object.assign({},SPM,{name:'Candelaria',g:{es:'San Pedro de la Paz, al sur',en:'San Pedro de la Paz, to the south'},seed:47,
-  edges:{up:{to:'sp_lomas',x:42,y:24}},bld:{'0,4':{mural:'h2'},'0,9':{mural:'h4'},'0,14':{mural:'h1'},'9,4':{mural:'h0'},'9,9':{mural:'h3'},'9,14':{mural:'h2'},'33,5':{mural:'h1'},'39,5':{mural:'h5'},'45,5':{mural:'h0'},'33,14':{mural:'h3'},'39,14':{mural:'h2'},'45,14':{mural:'h4'},'0,24':{mural:'h5'},'9,24':{mural:'s1'},'15,24':{mural:'s2'},'0,33':{mural:'h0'},'9,33':{mural:'h4'},'15,33':{mural:'h1'},'21,33':{mural:'h3'},'33,33':{mural:'h2'},'39,33':{mural:'h0'},'45,33':{mural:'h5'}},
-  ents:[{id:'cl_door',kind:'npc',obj:'cl:door',x:CLX+7,y:CLY+8,fixed:1,talk:()=>clDoorTalk()},
+  edges:{up:{to:'sp_lomas',x:42,y:24}},ents:[{id:'cl_door',kind:'npc',obj:'cl:door',x:CLX+7,y:CLY+8,fixed:1,talk:()=>clDoorTalk()},
     {id:'cl_carm',kind:'npc',look:'carmen',fem:1,x:CLX+6,y:CLY+11,dir:'down',fixed:1,when:()=>!clF('cl_met'),talk:()=>clCarmen(),bub:['...','Pefili...','Wangelen...']},
     {id:'cl_vec',kind:'npc',look:'seller',x:27,y:18,dir:'left',fixed:1,talk:()=>say(clF('cl_met')?[N('«¿Vio quién entró? Con ese gorro. Yo le pregunté a mi señora si era famoso.» Se rasca la cabeza. «Dice que hace juegos.»','"Did you see who went in? With that cap. I asked my wife if he was famous." He scratches his head. "She says he makes games."')]:
       [N('«La señora Carmen volvió ayer. Nadie la vio llegar. Traía barro de otro lado en los zapatos y está desde temprano ahí afuera, mirando la calle.»','"Mrs Carmen came back yesterday. Nobody saw her arrive. She had mud from somewhere else on her shoes, and she has been out there since early, watching the street."')])},
-    spP('sp_p6','walker',36,23,['«¡Pásela! ¡Pásela!»','"Pass it! Pass it!"'],{path:[[34,23],[43,23],[43,26],[34,26]],pause:4}),spP('sp_p7','childf',38,25,['«Soy defensa. No pasa nadie. Bueno, él pasó. Una vez.»','"I\'m a defender. Nobody gets past. Well, he did. Once."'],{path:[[37,24],[41,25],[36,25]],pause:6,fem:1}),
-    spP('sp_p9','weaver',22,27,['«En febrero esta calle es puro olor a empanada», dice. «Vienen a pie desde el otro lado del río. Yo pongo una mesa afuera, y el que quiere se sienta.»','"In February this whole street smells of empanadas," she says. "They come on foot from across the river. I put a table outside, and whoever wants to sits down."'],{fixed:1,fem:1}),
-    {id:'sp_gato',kind:'npc',look:'dog',x:24,y:18,path:[[20,18],[29,18]],pause:80,talk:()=>say([DOGN('Un quiltro color pan hace guardia frente a la casa amarilla. Kallfütrewa lo saluda de colega a colega.','A bread-coloured stray is standing guard in front of the yellow house. Kallfütrewa greets him, one colleague to another.')])},spP('sp_p10','childf',12,8,['«Por este pasaje se llega más rápido a todas partes», dice. «Menos a la hora de once.»','"This passage is the quickest way to everywhere," she says. "Except home at tea time."'],{path:[[12,4],[12,15]],pause:20,fem:1}),
+    spP('sp_p6','walker',36,43,['«¡Pásela! ¡Pásela!»','"Pass it! Pass it!"'],{path:[[34,43],[45,43],[45,47],[34,47]],pause:4}),spP('sp_p7','childf',39,45,['«Soy defensa. No pasa nadie. Bueno, él pasó. Una vez.»','"I\'m a defender. Nobody gets past. Well, he did. Once."'],{path:[[37,44],[42,46],[36,45]],pause:6,fem:1}),
+    spP('sp_p9','weaver',21,43,['«En febrero esta calle es puro olor a empanada», dice. «Vienen a pie desde el otro lado del río. Yo pongo una mesa afuera, y el que quiere se sienta.»','"In February this whole street smells of empanadas," she says. "They come on foot from across the river. I put a table outside, and whoever wants to sits down."'],{fixed:1,fem:1}),
+    {id:'sp_gato',kind:'npc',look:'dog',x:24,y:18,path:[[20,18],[29,18]],pause:80,talk:()=>say([DOGN('Un quiltro color pan hace guardia frente a la casa amarilla. Kallfütrewa lo saluda de colega a colega.','A bread-coloured stray is standing guard in front of the yellow house. Kallfütrewa greets him, one colleague to another.')])},spP('sp_p10','childf',13,8,['«Por este pasaje se llega más rápido a todas partes», dice. «Menos a la hora de once.»','"This passage is the quickest way to everywhere," she says. "Except home at tea time."'],{path:[[13,4],[13,15]],pause:20,fem:1}),
+    spP('sp_p11','cook',42,15,['«Esta calle la pintamos entre todos, un verano», dice la vecina. «Cada uno eligió su color. La señora Carmen pidió el del sol.»','"We painted this street together, one summer," says the neighbour. "Everyone chose a colour. Mrs Carmen asked for the one of the sun."'],{fixed:1,fem:1,dir:'down'}),
     ...spSigns('sp_cand')]}));
 
 /* ---------- the plot, drawn ---------- */
@@ -55,7 +56,9 @@ function clStreet(){if(CLP.st)return CLP.st;const q=CLI.street;if(!q.im.complete
 /* the engine leaves out anything whose corner is far off the screen, so the big pictures go in squares of 64 */
 function clCut(cv0){if(cv0._cut)return cv0._cut;const h=cv0._hd2(),o=[];for(let y=0;y<cv0.height;y+=64)for(let x=0;x<cv0.width;x+=64){const w=Math.min(64,cv0.width-x),k=Math.min(64,cv0.height-y),[a,ac]=mk(w,k),[b,bc]=mk(w*2,k*2);ac.drawImage(cv0,x,y,w,k,0,0,w,k);bc.drawImage(h,x*2,y*2,w*2,k*2,0,0,w*2,k*2);a._hd2=()=>b;o.push({c:a,x,y})}return cv0._cut=o}
 function clProps(){const st=clStreet(),lot=clCv('lot'),fe=clCv('fence'),t=[0,1,2].map(i=>clCv('tree'+i));if(!st||!lot||!fe||t.some(q=>!q))return false;const X=CLX*T,Y=CLY*T,o=(y,cv0,dx,dy)=>{dx=Math.round(dx*2)/2;dy=Math.round(dy*2)/2;for(const q of clCut(cv0))PROPS.push({y,cvs:q.c,dx:dx+q.x,dy:dy+q.y,sh:[dx+q.x,dy+q.y,0,0]})},k=240/712;
-  o(-1,st,0,17*T);o(-.9,lot,X,Y);o(CLY+12.9,fe,X,Y+(612-90)*k);[[96,622],[312,622],[714,620]].forEach(([x,y],i)=>o(17.9,t[i],X+(x-181)*k,Y+(y-90)*k));return true}
+  const nb=CLN.map(q=>[q,clCv('n'+q.k),clCv('nf'+q.k)]);if(nb.some(q=>!q[1]||!q[2]))return false;
+  for(const y of CLSTR)o(-1,st,0,y*T);o(-.9,lot,X,Y);o(CLY+12.9,fe,X,Y+(612-90)*k);[[96,622],[312,622],[714,620]].forEach(([x,y],i)=>o(17.9,t[i],X+(x-181)*k,Y+(y-90)*k));
+  for(const [q,a,f] of nb){o(-.9,a,q.x*T,q.y*T);o(q.y+12.9,f,q.x*T,q.y*T+(612-90)*k)}CLTR.forEach(([x,y],i)=>o(y+.9,t[i%3],x*T-7,y*T-29));return true}
 {const _bl=buildLayers;buildLayers=function(){const r=_bl.apply(this,arguments);if(CUR==='sp_cand'&&!clProps()){const iv=setInterval(()=>{if(CUR!=='sp_cand'||clProps())clearInterval(iv)},120)}return r}}
 let CLDO=0,CLGO=0;   // how far the front door is open, and where it is going
 {const _do=drawObj;drawObj=function(c,o,sx,sy,e){if(typeof o!=='string'||!o.startsWith('cl:'))return _do.apply(this,arguments);

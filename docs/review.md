@@ -246,3 +246,38 @@ Brandon's own lines, kept letter by letter and shown without a translation: her 
 | Chaltu may, (name)! Rume kelluen. | thank you! you helped me a lot | mine: her thanks, shown untranslated; approved by Brandon |
 | Maki. Kofke. Wangelen. | what she asks for | wangelen spelled as in her line (elsewhere wangülen) |
 | Femngelay. | it is not like that | ⚑ the machi or lonko, when a line is wrong |
+
+## Tukulpalayay, first half: the quiet house (Dec 22-23)
+
+The story, the names (Küyenray, Manke, Suyai, Kolüñir, Elisa, Segundo, Nekul) and every line are Claude's drafts. Manke, Kolüñir and Nekul are
+meant as attested names or surnames; Küyenray and Suyai as present-day names: check. ⚑ marks what I am least sure of.
+Grammar taught: -ke-fu- "used to" and -we-la- "no longer", against -la- "not", with petu "still". The game says that -fu- does not tell
+you whether the habit goes on (your ruling), and leaves "no longer" to -we-la-.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Tukulpalayay / Tukulpape tañi pu püñeñ. | my children will not / let my children remember | the oath, already in the bible |
+| tukulpa-n used without an object | remember | ⚑ is "Petu tukulpan" fine alone, or does it want an object (tukulpafiñ, tukulpaken)? |
+| allkütukefuy, ketrakefuy, ülkantukefuy, awkantukefuy, challwakefuy | used to listen, plough, sing, play, fish | taught forms |
+| allkütuwelay, ketrawelay, ülkantuwelay, awkantuwelay, challwawelay | no longer ... | taught forms, -we-la-y |
+| Kuyfi amukefun. Fantepu amuwelan. | I used to go. Nowadays I no longer go. | ⚑ would you say amuwekelan here? |
+| petu tukulpay / tukulpawelay / tukulpalayay | still remembers / no longer / will not | the contrast at the end of the memories |
+| Tüfachi ruka ngillangelayay. | this house will not be bought | ⚑ passive -nge- with -la-ya-y |
+| Iney faw anülekefuy? | who used to sit here? | ⚑ or anükefuy; spelling anü- |
+| Kayu che ngefuyiñ. | there were six of us | ⚑ |
+| Kayu wangku. | six chairs | wangku for a dining chair |
+| Tüfachi ruka ñüküfküley. | this house is silent | |
+| Allkütuken. / Ketraken. / Challwaan. / Ülkantuaiñ! / Awkantuaiñ! | what each one says in the memory | |
+| Anünge. / Anümün! | sit down (one / many) | |
+| Witrankontuken. | I usually go visiting | ⚑ |
+| Petu mongeley! | he is still alive! | |
+| Küpatun. | I came back | Elisa; ⚑ or wiñotun |
+| Lamngen. | sister | Manke to Elisa |
+| kom reñma tukulpay | the whole family remembered | ⚑ reñma or reyñma |
+| Kuyfi, faw challwakefuiñ. · Tañi chuchu allkütukefuy. · Iñche awkantukefun. · Kom reñma trawükefuy. | on the back of the photographs | |
+| Trufür llampüdken | dust moth | ⚑ trufür 'dust' |
+| Takun wangku | covered chair | ⚑ |
+| Ellkafe: Iñche ellkaken. | the hider: I hide things | ⚑ |
+| Katrütufe: Rupalayay antü. | the one who stops: the days will not go by | ⚑ |
+| Ropero mew | in the wardrobe | Spanish loan on purpose |
+| Challwa quest, chuchu 'maternal grandmother' | | used as elsewhere in the trilogy |

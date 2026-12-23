@@ -137,6 +137,29 @@ F['ki_d2']=dict(skin='chi',entry=[1,6],chests=['lawen1','murke2','piwke'],konew=
  '#############...^>...M.........#',
  '#############*....*#########*.*#',
  '################################'])
+# ---- Tukulpalayay: inside the wardrobe. Rooms are carved from a list: rectangles, then what stands in them
+def carve(w,h,rects,puts,corner=1):
+    g=[['#']*w for _ in range(h)]
+    for x0,y0,x1,y1 in rects:
+        for y in range(y0,y1+1):
+            for x in range(x0,x1+1):g[y][x]='.'
+        if corner and x1-x0>3 and y1-y0>2:
+            for x,y in((x0,y0),(x1,y0),(x0,y1),(x1,y1)):g[y][x]='*'
+    for ch,ps in puts.items():
+        for x,y in ps:g[y][x]=ch
+    return [''.join(r) for r in g]
+F['tk_d1']=dict(skin='arm',entry=[1,5],chests=['lawen1','murke2'],konew=['k1'],
+ signs=[["Una manga vacía entra en la pared y sale por otra parte. Métete por ella: también las cosas guardadas tienen caminos.","An empty sleeve goes into the wall and comes out somewhere else. Go in through it: things that are put away have their own ways too."]],
+ rows=carve(32,19,[(1,1,6,9),(11,1,18,7),(7,5,10,5),(11,9,15,11),(23,1,30,7),(26,8,26,9),(22,10,30,16),(9,13,18,17),(1,12,6,17),(7,15,8,15)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(13,6),(28,13),(12,16)],'e':[(9,5),(15,5),(25,14),(13,14)],'K':[(13,8)],'P':[(14,10)],'1':[(16,2),(25,5)],'B':[(28,4)],'O':[(28,2)],'G':[(26,8)],
+   'k':[(28,15)],'2':[(24,12),(16,16)],'C':[(29,12),(11,16)],'L':[(8,15)],'M':[(7,15)],'^':[(3,14)],'>':[(2,14)]}))
+F['tk_d2']=dict(skin='arm',entry=[1,5],chests=['lawen1','murke2'],konew=['k2'],
+ echo=[[['petu','todavía','still'],['kuyfi','antes, hace mucho','long ago'],['fantepu','hoy en día','nowadays'],['wüle','mañana','tomorrow']]],
+ arch=[[['Challwakefuy','Elisa','Elisa'],['Challwakefuy','Segundo','Segundo']],[['Allkütukefuy','el papá','the father'],['Allkütukefuy','la chuchu','the chuchu']]],
+ signs=[["Cada espejo dice quién hacía qué. Uno se acuerda bien. El otro te devuelve por donde viniste.","Each mirror says who used to do what. One remembers well. The other sends you back the way you came."]],
+ rows=carve(32,20,[(1,1,7,9),(12,1,20,9),(8,5,11,5),(24,1,30,7),(21,5,23,5),(25,8,25,9),(27,8,27,9),(24,10,30,12),(25,13,25,13),(27,13,27,13),(24,14,30,17),(13,12,20,17),(1,12,8,17),(21,15,23,15),(9,15,12,15)],
+  {'.':[(0,5)],'<':[(1,5)],'I':[(4,3)],'F':[(1,8)],',':[(3,7),(17,7),(26,16)],'t':[(25,8),(27,13)],'x':[(27,8),(25,13)],'b':[(27,3),(29,11)],'e':[(9,5),(14,7),(27,15),(16,14)],
+   's':[(16,2)],'p':[(13,4)],'q':[(19,3)],'r':[(18,8)],'u':[(13,8)],'D':[(21,5)],'K':[(22,15)],'M':[(9,15)],'^':[(3,14)],'>':[(2,14)],'P':[(29,16)],'C':[(29,2),(19,16)]}))
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]

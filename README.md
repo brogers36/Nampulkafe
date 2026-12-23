@@ -59,3 +59,8 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 ## Candelaria (Dec 22)
 
 - `src/namcand.js`: the area, Carmen Lienkura's house, her last quest, the scene, the translation read to any machi or lonko (`clAsk` wraps every NPC whose look starts with lonko or machi), the silver star. `tools/nam_cand.py` cuts Brandon's two pictures (`art/nam/cand/`) into `src/namcanddata.js`.
+
+## Tukulpalayay, first half (Dec 23)
+
+- `src/namtuk.js`: the quiet house (region `nm5`): the yard, the room, `tk_mem` (the same room as it was; `S.flags.tk_mi` says whose memory), the six chairs (`TKP[i].c` is each person's chair, `tkSolved`), two floors inside the wardrobe and the fight. `TKSUB` / `TKTINT` name the painted people who stand in until their sheets arrive.
+- `tools/nam_tuk.py`: rooms, things and walking frames -> `src/namtukdata.js`. Battle art: `python3 tools/nam_foes.py n6`. Models 25 to 29 and 111 to 124 of `tools/namfoes/foes.c`.

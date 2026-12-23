@@ -120,4 +120,4 @@ def main():
             for u in P[k][dr][:2]:x+=pt(u,x,560 if 'tm_v' not in k else 720,2)+2
         if k=='tm_pay':x=0
     cv2.imwrite('/home/claude/work/dg.png',B[...,::-1])
-main()
+if __name__=='__main__':main()

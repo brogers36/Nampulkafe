@@ -32,4 +32,4 @@ def main():
             if x+w<1900:B[y+92-min(92,h):y+92,x:x+w][m[-92:]]=a[-92:][m[-92:]][:,:3]
             x+=w+4
     cv2.imwrite('/home/claude/work/people.png',B[...,::-1])
-main()
+if __name__=='__main__':main()

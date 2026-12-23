@@ -50,3 +50,8 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 
 - `src/namsp.js`: San Pedro de la Paz, four maps by sector, the signs (-we), Rüngalfe. `tools/nam_people.py`: Brandon's walking sheets and people -> `src/nampeople.js`.
 - `docs/Nampulkafe_pueblos_SanPedro_Gemini.docx`: 28 prompts, the seven peoples and San Pedro.
+
+## Kimlayay, first half (Dec 22)
+
+- `src/namkim.js`: the school in the past: yard, classroom, kitchen, the corridor at night (stealth: `lam:1` people carry light, `kiLit()` works out the lit tiles), the attic, two cellars and the fight.
+- `tools/nam_kim.py`: rooms, cellars, things and walking frames -> `src/namkimdata.js`. Battle art: `python3 tools/nam_foes.py n5`. Models 19 to 24 and 101 to 110 of `tools/namfoes/foes.c`.

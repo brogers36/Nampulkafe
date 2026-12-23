@@ -4,7 +4,7 @@
    ============================================================ */
 function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')return false;
   if(!MCHK.some(c=>/^Ñampulkafe/.test(c.m))){
-    Object.assign(MSET,{nmdog:s=>{s.flags.nm_dog=1},nmc1in:s=>{s.flags.nm_c1_in=1;s.flags.nm_c1_arr=1},
+    Object.assign(MSET,{kia:s=>{for(const f of ['ki_in','ki_llan','ki_lik'])s.flags[f]=1},kib:s=>{s.flags.ki_noche=1;s.flags.ki_pas=1},kic:s=>{s.flags.ki_alt=1},kid:s=>{s.flags.ki_boss=1;s.flags.ki_m1=1;s.flags.ki_m2=1},nmdog:s=>{s.flags.nm_dog=1},nmc1in:s=>{s.flags.nm_c1_in=1;s.flags.nm_c1_arr=1},
       nmc1lof:s=>{for(const f of ['nm_c1_lonko','nm_c1_pew','nm_c1_papay'])s.flags[f]=1},
       nmc1m1:s=>{s.flags.nm_c1_m1=1},nmc1m2:s=>{s.flags.nm_c1_m2=1;0},
       nmc1boss:s=>{s.flags.nm_c1_boss=1;s.flags.nm_c1_rayen=1},nmc1done:s=>{s.flags.nm_c1_done=1;s.flags.nm_h_ulk_1=1;s.flags.nm_c1_kids=1;s.flags.nm_c1_weave=1},nw:s=>{s.flags.nm_dog=1;s.flags.nw_in=1;s.flags.nw_rift1=1},ncp:s=>{s.flags.nc_in=1;s.flags.nc_ans=1;s.flags.nc_zoi=1;s.flags.nc_pam=1;s.flags.nm_h_ulk_1=1},kaone:s=>{s.flags.ka_first=1},kasix:s=>{s.flags.ka_first=1;for(const k of ['kaw','yag','sel','teh','aym','que'])s.flags['ka_'+k+'_done']=1},spq:s=>{for(const k of ['sp_in','sp_q'])s.flags[k]=1},sp8:s=>{for(const k of ['chi','ket','wey','adk','cha','mic','tra','awk']){s.flags['sp_'+k]=1;s.flags['sp_t_'+k]=1}},ncb:s=>{s.flags.nc_m1=1;s.flags.nc_m2=1},nce:s=>{s.flags.nc_boss=1},nk3:s=>{s.flags.nk_1=1;s.flags.nk_2=1;s.flags.nk_3=1;s.flags.nw_h1=1}});
@@ -26,6 +26,13 @@ function nmMasterSet(){if(typeof MCHK==='undefined'||typeof MSET==='undefined')r
       {m:'Ñampulkafe · San Pedro · Boca Sur',es:'Boca Sur, Michaihue y el humedal',en:'Boca Sur, Michaihue and the wetland',lvl:5,at:['sp_boca',30,9],set:['nw','ncp','spq']},
       {m:'Ñampulkafe · San Pedro · Lomas Coloradas',es:'Lomas Coloradas y Candelaria',en:'Lomas Coloradas and Candelaria',lvl:5,at:['sp_lomas',18,12],set:['nw','ncp','spq']},
       {m:'Ñampulkafe · San Pedro · Rüngalfe',es:'Los ocho letreros listos: el humedal',en:'The eight signs done: the wetland',lvl:5,at:['sp_boca',36,9],set:['nw','ncp','spq','sp8']},
+      {m:'Ñampulkafe · Kimlayay · la escuela',es:'El patio, recién llegado',en:'The yard, just arrived',lvl:5,at:['ki_patio',14,10],set:['nw']},
+      {m:'Ñampulkafe · Kimlayay · el pasillo',es:'De noche, con la luz que camina',en:'At night, with the walking light',lvl:5,at:['ki_pas',1,12],set:['nw','kia','kib']},
+      {m:'Ñampulkafe · Kimlayay · la clase',es:'El entretecho: los niños se enseñan entre ellos',en:'The attic: the children teach each other',lvl:5,at:['ki_alt',7,6],set:['nw','kia','kib']},
+      {m:'Ñampulkafe · Kimlayay · las hojas',es:'Debajo de la escuela, piso 1',en:'Under the school, floor 1',lvl:5,at:['ki_d1',1,5],set:['nw','kia','kib','kic']},
+      {m:'Ñampulkafe · Kimlayay · la tinta',es:'Debajo de la escuela, piso 2',en:'Under the school, floor 2',lvl:6,at:['ki_d2',1,6],set:['nw','kia','kib','kic']},
+      {m:'Ñampulkafe · Kimlayay · la pelea',es:'La pelea con Kimlayay',en:'The fight with Kimlayay',lvl:6,at:['ki_den',8,9],set:['nw','kia','kib','kic']},
+      {m:'Ñampulkafe · Kimlayay · el final',es:'De día: la cocina',en:'By day: the kitchen',lvl:6,at:['ki_coc',6,6],set:['nw','kia','kib','kic','kid']},
       {m:'Ñampulkafe · Ka ke kewün · la puerta del sur',es:'En la costa sur, junto a la salida hacia los canales',en:'On the south coast, by the way out to the channels',lvl:4,at:['nw_k',19,85],set:['nw']},
       {m:'Ñampulkafe · Ka ke kewün · Kawésqar',es:'Los canales, en el pasado',en:'The channels, in the past',lvl:4,at:['ka_kaw',KA.kaw.at[0],KA.kaw.at[1]-1],set:['nw','kaone']},
       {m:'Ñampulkafe · Ka ke kewün · Yagan',es:'Las islas del sur, en el pasado',en:'The southern islands, in the past',lvl:4,at:['ka_yag',KA.yag.at[0],KA.yag.at[1]-1],set:['nw','kaone']},

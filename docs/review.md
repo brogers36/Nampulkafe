@@ -200,3 +200,39 @@ The game teaches only this use of -tu- and says that -tu- does other things in o
 | Pun mew rüngalkey. | at night it usually buries things | |
 
 Facts: Boca Sur and the evictions of 1983 (somosbocasur.cl; Archivo Histórico de Concepción); Villa San Pedro inaugurated in 1964, Huertos Familiares, the feast of the Candelaria (Wikipedia); the vote of 2019 and the sanctuary of 2022, Laguna Grande and Los Batros (Cooperativa, BioBioChile). The sectors follow Brandon's list and the BCN map. The people are invented.
+
+# Kimlayay, first half (Dec 22): the causative -l-, against -la- 'not'
+
+The game teaches kim-/kimel-, küpa-/küpal-, aku-/akul-, and only mentions -üm- (ñam-/ñamüm-) in the names of the wekufü. It says that after this -l- 'he, she' is -i.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Kimlayay tañi pu püñeñ. / Kimpe tañi pu püñeñ. | the oath and its answer | |
+| Tañi ñuke kimeli. | my mother taught (made it known) | lesson 1. ⚑⚑ bare kimel-i without object marking; would -fi or kimeltu- be needed? |
+| Kimelafiñ. / Kimelafiñ tañi pu püñeñ. | I will teach him, her / my children | lesson 2. ⚑ kimel- or kimeltu- here |
+| Kimafiñ, Kimellafiñ | I will know it; I did not teach him (wrong answers) | |
+| Kiñe makuñ küpalün. / küpan / küpalan | I brought a poncho / I came / I did not come | the father. ⚑ küpalan can also be read küpa-l-a-n 'I will bring'; the game only gives 'I did not come' |
+| Tami chaw küpali. / Tañi chaw küpali. | your / my father brought it | |
+| Tañi ñuke kofke küpali. | my mother brought bread | door 1 (-li, -lay, -y) |
+| Wekufü nemül ñamümi. / ñamlay / ñamkey | the wekufü made the words get lost | door 2. ⚑ nemül 'word' |
+| Kimlan. / Kimelan. / Kimlay. | I do not know / I will teach / he does not know | the teacher |
+| Kimlan, welu kimuan. | I do not know, but I will come to know | ⚑ kimu- |
+| Kimlaymi. / Kimün. / Kimlan. / Kimi. | battle | |
+| Kimün! Petu kimün! | I know! I still know! | ⚑ petu |
+| Faw pu pichikeche ñüküfküley. | here the children are silent | ⚑ ñüküf- + -küle- |
+| Iney am? | who is there? | ⚑ |
+| Iñche ñamümken. | I (always) make things get lost | ⚑ no object |
+| Norümaeyu. | I am going to straighten you out | ⚑ norüm- 'make straight' |
+| Mari mari. Iñche Likan pingen. | Hello. I am called Likan. | |
+| Foye, triwe, küla, koywe | canelo, laurel, quila, coigüe | |
+| Tañi ñuke küdawkey. | my mother works | |
+| Ngürü amuy lewfü mew. | the fox went to the river | |
+| Kiñe che kimi, epu che kimi, küla che kimi | one person knew, two people knew... | ⚑ singular verb |
+| Adkintufe, Ñamümfe, Norümfe | the one who watches, who makes things get lost, who straightens | ⚑ -fe on the causatives |
+| Kurü ko; chillka dewü | ink ('black water'); the mouse that eats copybooks | ⚑ is there a word in use for ink? |
+| Chillka ñi eltun | 'the copybooks' burial ground', under the school | ⚑ |
+| Iyaelwe ruka; Pun kimeltun; Pun mew | the kitchen; the night lesson; at night | ⚑ iyaelwe |
+| Kiñe chaw | a father (as his name label) | |
+| May. / Petu ngelay. | yes / not yet | ⚑ petu ngelay for 'not yet' |
+
+Names: Llankiray, Likan, Lemu (invented people). What was done to the children is told in one sentence by their mother and never shown.

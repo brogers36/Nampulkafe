@@ -93,6 +93,50 @@ F['nc_t2']=dict(skin='term',entry=[1,5],chests=['lawen1','piwke','murke2'],pz=['
  '#C...K..^>....M..............#####',
  '##############*......####.b..#####',
  '##################################'])
+# ---- Kimlayay: under the school, where the copybooks go at night: loose pages you can step on once; and the cellar of ink
+F['ki_d1']=dict(skin='chi',entry=[1,5],chests=['lawen1','piwke','murke2'],konew=['k1'],
+ signs=[["Hojas sueltas, escritas a mano. Cada una aguanta un solo paso: después se le corre la tinta. Písalas todas.","Loose pages, written by hand. Each one takes a single step: after that the ink runs. Step on them all."]],rows=[
+ '################################',
+ '#*....*####*......*####*......*#',
+ '#......####........####........#',
+ '#..,...####..aaaa..####...C....#',
+ '#......####..aaaa..####........#',
+ '.<...........a*aa..####...e....#',
+ '#...I..####..aaaa..####........#',
+ '#......####........####..,.....#',
+ '#F.....####*......*####.......*#',
+ '#*....*#######D########.########',
+ '##############.#######*......*##',
+ '#*.....*##*......*####........##',
+ '#.........,...e...K....aaaaa..##',
+ '#..C...*##........####.a*aaa..##',
+ '#......###*......*####.aaaaa..##',
+ '#*..e..*##############........##',
+ '#..,...*#..^>..M......D..e..C*##',
+ '#*.....*#*....*###############*#',
+ '################################'])
+F['ki_d2']=dict(skin='chi',entry=[1,6],chests=['lawen1','murke2','piwke'],konew=['k2'],
+ signs=[["TINTERO. El tapón la vacía, el tapón la llena. Las pizarras solo flotan cuando hay en qué.","INKWELL. The stopper empties it, the stopper fills it. The slates only float when there is something to float on."]],rows=[
+ '################################',
+ '#*....*ww.......ww*...T..*~~..*#',
+ '#......ww..,.T..ww........~~...#',
+ '#......ww.......ww...aaa..~~.C.#',
+ '#..,...ww.......ww...aaa..~~...#',
+ '#......ww...e...ww...aaa..~~...#',
+ '.<.....ll.......ww........ll...#',
+ '#...I..ww.......ww*..e...*~~..e#',
+ '#......ww..*....ww####D###~~...#',
+ '#F.....ww.......ww####.###~~...#',
+ '#*....*ww*.....*ww####.###~~..*#',
+ '#######ww#########*......*##K###',
+ '#*.....ww#########........#*..*#',
+ '#..C...ww#########...C.,..#..,.#',
+ '#*....*ww#########*......*#..e.#',
+ '##########################.....#',
+ '#############*....*#########...#',
+ '#############...^>...M.........#',
+ '#############*....*#########*.*#',
+ '################################'])
 import random
 def ice(fid,x0,y0,x1,y1,lo,hi,seed,mn,to):   # the rocks on the ice: tried until the floor can be finished, and not in a couple of slides
     random.seed(seed);sp=F[fid];base=[list(r) for r in sp['rows']]

@@ -11,6 +11,9 @@ A={'n1nuk':(1,0,0,.05,3.4,52),'n1ul':(2,0,0,-.05,2.6,48),'n1chi':(3,0,-.05,.45,3
    'n3mal':(12,0,0,-.4,2.6,50),'n3mot':(13,0,0,.3,2.6,54),'n3tor':(14,0,0,-.2,3.4,88),'n3bus':(15,0,0,-.1,3.3,92),'n4run':(18,0,-.05,-.05,3.3,104),'n3oat':(16,0,0,-.1,4.4,124),'n3oat2':(16,10,-.2,-.1,4.4,124)}
 # the painted sheets of chapter 1 replace these, so they are not rendered any more
 for k in ('n1nuk','n1ul','n1chi','n1wem','n1kam','n1thi','n1oat','n1oat2','n2esp','n2nie','n2tim','n2pan'):A.pop(k)
+A.update({'n5ink':(19,0,0,-.05,2.7,52),'n5dew':(20,0,0,-.2,2.7,46),'n5lam':(24,0,0,0,3.6,74),'n5reg':(21,0,0,.1,3.4,90),'n5gom':(22,0,0,-.1,3.2,84),'n5sab':(23,0,0,.15,4.6,126),'n5sab2':(23,10,0,.15,4.6,126)})   # Kimlayay: the school
+import sys
+if len(sys.argv)>1:A={k:v for k,v in A.items() if k.startswith(sys.argv[1])}   # only these; the others keep what they have
 # walking or flying on the map: phases 20 to 23 of each model
 WALKS=()   # Dec 22: all ten have painted walking sheets now (tools/nam_people.py)
 OUT=(46,26,24)  # BGR of the outline

@@ -55,3 +55,7 @@ One Wallmapu (100 x 92 tiles) walked in three times: `nw_k` (kuyfi), `nw_f` (fan
 
 - `src/namkim.js`: the school in the past: yard, classroom, kitchen, the corridor at night (stealth: `lam:1` people carry light, `kiLit()` works out the lit tiles), the attic, two cellars and the fight.
 - `tools/nam_kim.py`: rooms, cellars, things and walking frames -> `src/namkimdata.js`. Battle art: `python3 tools/nam_foes.py n5`. Models 19 to 24 and 101 to 110 of `tools/namfoes/foes.c`.
+
+## Candelaria (Dec 22)
+
+- `src/namcand.js`: the area, Carmen Lienkura's house, her last quest, the scene, the translation read to any machi or lonko (`clAsk` wraps every NPC whose look starts with lonko or machi), the silver star. `tools/nam_cand.py` cuts Brandon's two pictures (`art/nam/cand/`) into `src/namcanddata.js`.

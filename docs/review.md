@@ -236,3 +236,13 @@ The game teaches kim-/kimel-, küpa-/küpal-, aku-/akul-, and only mentions -üm
 | May. / Petu ngelay. | yes / not yet | ⚑ petu ngelay for 'not yet' |
 
 Names: Llankiray, Likan, Lemu (invented people). What was done to the children is told in one sentence by their mother and never shown.
+
+# Candelaria and Carmen Lienkura (Dec 22)
+
+Brandon's own lines, kept letter by letter and shown without a translation: her three (Wiñoturken..., Epe traipaenew..., Pefili...), his three and her last three. Two spellings to confirm with him: **traipaenew** (tripaenew?) and **trokiñ** (trokin?). His name label: Dewmaawkantunfe.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Chaltu may, (name)! Rume kelluen. | thank you! you helped me a lot | ⚑ mine: her thanks, shown untranslated |
+| Maki. Kofke. Wangelen. | what she asks for | wangelen spelled as in her line (elsewhere wangülen) |
+| Femngelay. | it is not like that | ⚑ the machi or lonko, when a line is wrong |

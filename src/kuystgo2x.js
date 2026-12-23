@@ -6,7 +6,7 @@
    - the blocks: drawn here in code at 2x (the game makes them in many sizes): dark steel with panel seams, floor bands with a
      thread of neon, windows with frames, blinds and the glow of the room behind (a third dark, as before), air conditioners,
      balconies, cables, conduits, roof gear with a red warning light; shutters and lit shopfronts on the street; doors lit
-     from inside; the metro stair; murals become blank screens (Ngoymatulfe has taken the words)
+     from inside; the metro stair; murals become blank screens (Ngoymalchefe has taken the words)
    - railings and benches: drawn here at 2x (they tile along the street)
    - lamps, stalls, the shelter, cars, the metro sign and the trees: Gemini's 2x drawings, keyed "<object>@future" in
      KYLAND (tools/kuyfi_land.py); until they come, the filtered classic object, enlarged

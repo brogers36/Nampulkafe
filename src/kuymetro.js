@@ -1,11 +1,11 @@
 /* ============================================================
    THE METRO OF ANOTHER TIME, its own (Dec 13). Brandon: "make the metro unique to Kuyfi. Have the player confront
-   Ngoymatulfe in the metro and have it be the form at the end credit scene of Kewün."
+   Ngoymalchefe in the metro and have it be the form at the end credit scene of Kewün."
    Not Game 1's station recoloured: two maps of this game's own.
      kf_metro  the concourse: a hall of lit pillars, a line map whose stations have no names, blank boards, a row of
                turnstiles that tells you «Konlayaymi» until you tell it «Konan», the escalator down
      kf_m1     the platform: two platforms either side of the track pit, a lit footbridge, the tunnel mouth; at the
-               far end, where the tunnel starts, Fütra Ngoymatulfe itself
+               far end, where the tunnel starts, Fütra Ngoymalchefe itself
    The form is the one the player saw through the tear in the air at the end of Kewün (src/finale.js there, FIN.ngw):
    hooded, horned, its rags cracked red like a wound that has not closed, floating over the towers of a future Santiago.
    Here it turns, as it turned then, and its eyes open; the fight plays Kewün's own song from that scene (riftDread).
@@ -14,7 +14,7 @@
    Then the emergency stairs lead up to the street between the glass towers, where the whole tower is seen for the first
    time (kmReveal), and the climb begins.
    Art: tools/kuyfi_extra.py -> src/kuyextra.js (the figure cut from Kewün's strip; the kuku at full size for battle).
-   New Mapudungun, unverified: Ngoymayaymi, Ngoymalayan, Konlayaymi, Konan, Konlayan, Koni, Fey ta Ngoymatulfe.
+   New Mapudungun, unverified: Ngoymayaymi, Ngoymalayan, Konlayaymi, Konan, Konlayan, Koni, Fey ta Ngoymalchefe.
    ============================================================ */
 const KXEI={};
 if(typeof KXE!=='undefined'){const ld=(u,f)=>{const i=new Image();i.onload=()=>{f(i);knWoundArt()};i.src=u;return i};
@@ -24,11 +24,11 @@ function knWoundArt(){if(typeof GEMI==='undefined'||!GEMI.en)return;const ok=i=>
   if(typeof ECACHE!=='undefined')for(const k in ECACHE)if(k.indexOf('ng_wound')>=0)delete ECACHE[k]}
 setInterval(knWoundArt,1500);
 /* ---- the form ---- */
-ET.ng_wound={name:'Fütra Ngoymatulfe',hp:280,atk:15,xp:420,gold:[160,160],boss:true,bs:128,spres:1,ngw:1,forget:1};   // it is the forgetting itself: a fog, not a walker
+ET.ng_wound={name:'Fütra Ngoymalchefe',hp:280,atk:15,xp:420,gold:[160,160],boss:true,bs:128,spres:1,ngw:1,forget:1};   // it is the forgetting itself: a fog, not a walker
 if(typeof KY_HABIT!=='undefined')KY_HABIT.ng_wound={r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'};
-if(typeof BEST!=='undefined'&&Array.isArray(BEST))BEST.push(['ng_wound','Fütra Ngoymatulfe, herido: el mismo que se vio por la grieta del aire al final de Kewün, flotando sobre las torres de otro Santiago. Lo que quedaba de él después de la isla. Se juntaba los pedazos de la sombra con las manos.','Fütra Ngoymatulfe, wounded: the same one seen through the tear in the air at the end of Kewün, floating over the towers of another Santiago. What was left of it after the island. It held the pieces of its shadow together with its hands.']);
+if(typeof BEST!=='undefined'&&Array.isArray(BEST))BEST.push(['ng_wound','Fütra Ngoymalchefe, herido: el mismo que se vio por la grieta del aire al final de Kewün, flotando sobre las torres de otro Santiago. Lo que quedaba de él después de la isla. Se juntaba los pedazos de la sombra con las manos.','Fütra Ngoymalchefe, wounded: the same one seen through the tear in the air at the end of Kewün, floating over the towers of another Santiago. What was left of it after the island. It held the pieces of its shadow together with its hands.']);
 {const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const T=ET[e.t]||{};if(!T.ngw)return _ea.apply(this,arguments);e.wk=(e.wk||0)+1;
-  if(e.wk%3===0&&e.hp<e.max){const h=Math.min(20,e.max-e.hp);e.hp+=h;fx.push('Fütra Ngoymatulfe se aprieta la herida y junta los pedazos de su sombra (+'+h+').');fxe.push('Fütra Ngoymatulfe presses on its wound and gathers the pieces of its shadow (+'+h+').');hitsFx.push(()=>{const p=epos(e);pop(p.x,p.y-10,'+'+h,'#ff6070')});return true}
+  if(e.wk%3===0&&e.hp<e.max){const h=Math.min(20,e.max-e.hp);e.hp+=h;fx.push('Fütra Ngoymalchefe se aprieta la herida y junta los pedazos de su sombra (+'+h+').');fxe.push('Fütra Ngoymalchefe presses on its wound and gathers the pieces of its shadow (+'+h+').');hitsFx.push(()=>{const p=epos(e);pop(p.x,p.y-10,'+'+h,'#ff6070')});return true}
   if(e.wk%4===2){if((S.sp||0)>0)S.sp--;hitP(e,1.6,{es:' te mira con los ojos rojos, y por un momento olvidas qué ibas a decir',en:' looks at you with its red eyes, and for a moment you forget what you were going to say'});hitsFx.push(()=>{B.shake=8});return true}
   return _ea.apply(this,arguments)}}
 {const _sb=startBattle;startBattle=function(party,o){if(party&&party.indexOf('ng_wound')>=0)o=Object.assign({},o,{song:SONGS.kfDread?'kfDread':'kfChase'});return _sb.call(this,party,o)}}
@@ -64,7 +64,7 @@ const kmBase={region:'future',era:'future',fog:0,cyber:1,indoor:1,kuku:1,song:'k
 kmAdd('kf_metro',Object.assign({},kmBase,{name:'Metro · ka antü',g:{es:'El metro, en otro tiempo: la estación',en:'The metro, in another time: the station'},rows:KM_C,
   screens:[[19,1],[22,7]],linemap:[2,8,9],
   edges:{down:{to:'kf_calle',x:31,y:7}},stairs:{to:'kf_m1',x:2,y:1},
-  konew:{'17,4':{gram:1,sign:1,q:L('Ngoymatulfe','Konlayaymi.','Los torniquetes tienen pantallas en blanco. Cuando te acercas se encienden todas, con una sola frase: «no entrarás». Contéstales: «yo entraré».','The turnstiles have blank screens. As you come near they all light up, with a single phrase: "you will not enter". Answer them: "I will enter".'),
+  konew:{'17,4':{gram:1,sign:1,q:L('Ngoymalchefe','Konlayaymi.','Los torniquetes tienen pantallas en blanco. Cuando te acercas se encienden todas, con una sola frase: «no entrarás». Contéstales: «yo entraré».','The turnstiles have blank screens. As you come near they all light up, with a single phrase: "you will not enter". Answer them: "I will enter".'),
     okMsg:N('Las pantallas se quedan en blanco otra vez, y el torniquete gira solo.','The screens go blank again, and the turnstile turns by itself.'),
     opts:[{m:'Konan',es:'yo entraré',en:'I will enter',ok:1},{m:'Konlayaymi',es:'no entrarás',en:'you will not enter'},{m:'Konlayan',es:'no entraré',en:'I will not enter'},{m:'Koni',es:'entró',en:'it went in'}]}},
   ents:[{id:'kn_m_w1',kind:'npc',look:'walker',x:8,y:4,path:[[3,4],[14,4]],pause:24,talk:()=>say([N('Mira el plano de las líneas. Todas las estaciones están encendidas, y ninguna tiene nombre.','He is looking at the map of the lines. Every station on it is lit, and not one has a name.')])},
@@ -85,10 +85,10 @@ kmAdd('kf_m1',Object.assign({},kmBase,{name:'Metro · andén',g:{es:'El metro, e
     {id:'kn_ng_wound',kind:'enemy',x:27,y:9,party:['ng_wound'],fixed:1,boss:1,req:'kn3',flag:'kn4',
       pre:[N('Al final del andén, donde empieza el túnel, algo flota un palmo sobre los rieles. Una capucha, dos cuernos, una capa hecha jirones, y en el pecho unas grietas rojas, como una herida que no se ha cerrado. Se aprieta la herida con las manos.','At the end of the platform, where the tunnel begins, something floats a hand\'s breadth above the rails. A hood, two horns, a cloak in rags, and across its chest red cracks, like a wound that has not closed. It is pressing on the wound with its hands.'),
         N('Ya lo viste una vez: por una grieta en el aire, sobre la isla, al final de todo. Flotaba sobre estas mismas torres.','You have seen it once before: through a tear in the air over the island, at the end of everything. It was floating over these same towers.'),
-        L('Kuku','Fey ta Ngoymatulfe ürke, fey ta chi tati.','Así que ese es Ngoymatulfe. Es ese mismo.','So that is Ngoymatulfe. That is the one.'),
-        N('Es el mismo que derrotaste en Ngoyman mapu, el que allá llamaban Fütra Ngoymatulfe. No murió esa vez: retrocedió, herido, y los juramentos lo siguieron alimentando. La herida del pecho es la tuya.','It is the same one you defeated at Ngoyman mapu, the one they called Fütra Ngoymatulfe there. It did not die that time: it drew back, wounded, and the oaths kept feeding it. The wound in its chest is the one you gave it.'),
+        L('Kuku','Fey ta Ngoymalchefe ürke, fey ta chi tati.','Así que ese es Ngoymalchefe. Es ese mismo.','So that is Ngoymalchefe. That is the one.'),
+        N('Es el mismo que derrotaste en Ngoyman mapu, el que allá llamaban Fütra Ngoymalchefe. No murió esa vez: retrocedió, herido, y los juramentos lo siguieron alimentando. La herida del pecho es la tuya.','It is the same one you defeated at Ngoyman mapu, the one they called Fütra Ngoymalchefe there. It did not die that time: it drew back, wounded, and the oaths kept feeding it. The wound in its chest is the one you gave it.'),
         {...N('Se da vuelta, despacio, como esa vez. Y abre los ojos.','It turns, slowly, as it did that time. And it opens its eyes.'),fx:()=>knEyes()},
-        L('Ngoymatulfe','Ngoymayaymi.','Vas a olvidar.','You will forget.'),
+        L('Ngoymalchefe','Ngoymayaymi.','Vas a olvidar.','You will forget.'),
         L(S&&S.name||'','Ngoymalayan!','¡No voy a olvidar!','I will not forget!')],
       post:()=>kmRaise()}]}));
 /* the ways in and out */
@@ -173,7 +173,7 @@ function kmShaft(c,cx,cy,y0,y1,x1){const fx=(x1-1)*T+6-cx,Y0=y0*T-cy,H=(y1-y0+1)
    ============================================================ */
 function kmRaise(){const F=S.flags;F.kn4=1;persist();
   say([N('No cae. Las grietas rojas se encienden todas a la vez, y se hunde despacio entre los rieles, como en agua.','It does not fall. The red cracks all flare at once, and it sinks slowly between the rails, as if into water.'),
-    L('Ngoymatulfe','Dungulayay.','No hablarán.','They will not speak.'),
+    L('Ngoymalchefe','Dungulayay.','No hablarán.','They will not speak.'),
     N('La voz que no es suya tiembla. Y el andén entero empieza a temblar con ella.','The voice that is not its own shakes. And the whole platform begins to shake with it.')],()=>
     kmRaiseAnim(()=>{F.ky_raised=1;persist();kyHidePanel&&kyHidePanel();
       say([N('Cuando el polvo baja, el andén ya no tiene techo. Donde estaba la boca del túnel hay un pozo, y por el pozo cae una luz violeta.','When the dust settles, the platform has no roof. Where the mouth of the tunnel was there is a shaft, and violet light falls down it.'),
@@ -196,7 +196,7 @@ setTimeout(()=>{if(typeof MCHK==='undefined'||typeof MSET==='undefined')return;M
    The real giant (Gemini's tw_giant_front, cut into body, arms and spheres by tools/kuyfi_rise.py -> src/kuyrise.js)
    comes up through the city, drawn at four times the game's resolution in true perspective: buildings, street lights,
    the two hills and the Andes all sit at their own depth, so as the camera pulls back and up from the street the city
-   moves past it the way a real one would. Under the street first: Ngoymatulfe sinks into the track and the crown breaks
+   moves past it the way a real one would. Under the street first: Ngoymalchefe sinks into the track and the crown breaks
    the floor (Gemini's ilu_rise_01/02 are used for this part if they are ever drawn; otherwise it is drawn here). */
 const KRI={},KRC={};
 if(typeof KRISE!=='undefined')for(const k of ['body','armL','armR','s_moon','s_sun','s_violet']){const i=new Image();i.src=KRISE[k].u;KRI[k]=i}

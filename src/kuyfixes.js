@@ -268,7 +268,7 @@ function kyLossK(t){return Math.min(3,(S&&S.kyLoss&&S.kyLoss[t])||0)}
 {const _d=defeat;defeat=function(){try{if(B&&B.en){S.kyLoss=S.kyLoss||{};for(const e of B.en)if(KY_TUNE[e.t])S.kyLoss[e.t]=(S.kyLoss[e.t]||0)+1}}catch(err){}return _d.apply(this,arguments)}}
 {const _v=victory;victory=function(){try{if(B&&B.en&&S.kyLoss&&!(B.defA&&!B.defA.done))for(const e of B.en)delete S.kyLoss[e.t]}catch(err){}return _v.apply(this,arguments)}}
 
-/* ---------- Dec 18 (Brandon): Wewpin with Ngoymatulfe in Santiago (its three forms in the streets and the wounded one under the
+/* ---------- Dec 18 (Brandon): Wewpin with Ngoymalchefe in Santiago (its three forms in the streets and the wounded one under the
    tower) is its own line, not the generic «Dungulaymi.» ---------- */
 {const W=WP('Kim mapudungukelaymi.','No sabes hablar mapudungun.','You do not know how to speak Mapudungun.',
   'Kim mapudunguken llemay.','Sí sé hablar mapudungun.','I do know how to speak Mapudungun.',

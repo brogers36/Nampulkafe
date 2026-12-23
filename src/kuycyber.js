@@ -8,7 +8,7 @@
      in cyan with a magenta centre line, crossings of light, the fountain a lit pool
    - over it, moving: lamps that pour coloured light, neon signs on the blocks, holograms over the lawns, vehicles
      passing overhead with their shadows, rain
-   The story decides what the signs show. Ngoymatulfe has taken the words, so every sign is lit and EMPTY: bars of
+   The story decides what the signs show. Ngoymalchefe has taken the words, so every sign is lit and EMPTY: bars of
    light where letters were, a voice-line on the hologram that runs flat. Drawn before the HUD, and without the grey
    tint of "another time" (which would kill the colour).
    ============================================================ */

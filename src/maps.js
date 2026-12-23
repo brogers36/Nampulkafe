@@ -478,7 +478,7 @@ ngen5:{region:'puelmapu',ngenmap:1,name:'Ngen-lelfün',g:{es:'El círculo de pie
    say(ls)}}]},
 ngoyman:{region:'ngoyman',name:'Ngoyman mapu',g:{es:'La tierra del olvido: el umbral de la niebla',en:'The land of forgetting: the threshold of the fog'},floor:',',bg:'fjord',song:'ngoy',pal:'niebla',trees:'mawida',fog:1,
  edges:{right:{to:'rupu',x:1,y:10},left:{to:'g_lafken',x:30,y:7}},
- signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Fütra Ngoymatulfe ñi wülngiñ».','Una piedra tallada dice: «Aquí está el umbral del gran olvido».','A carved stone says: «Here is the threshold of the great forgetting».')]},
+ signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw müley Fütra Ngoymalchefe ñi wülngiñ».','Una piedra tallada dice: «Aquí está el umbral del gran olvido».','A carved stone says: «Here is the threshold of the great forgetting».')]},
  ents:[{id:'ngoyku',kind:'npc',look:'elder2',fem:1,x:8,y:4,dir:'down',fixed:1,talk:()=>ngoymanTalk(),bub:['...']},
    {id:'epuwar',kind:'npc',look:'kona',x:4,y:8,dir:'right',fixed:1,req:'sbAll',talk:()=>epunamunTalk(),bub:['Newen...','Epu ange...']}]},
 g_lafken:{region:'ngoyman',name:'Ngoyman lafken',g:{es:'La costa robada',en:'The stolen coast'},floor:'.',bg:'coast',song:'ngoy',pal:'ngoylaf',fog:1,
@@ -510,13 +510,13 @@ g_puel:{region:'ngoyman',name:'Ngoyman chadi',g:{es:'La pampa robada',en:'The st
 g_wulngin:{region:'ngoyman',name:'Ngoyman ñi wülngiñ',g:{es:'La puerta del gran olvido',en:'The gate of the great forgetting'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoycave',fog:1,
  edges:{right:{to:'g_puel',x:1,y:7}},stairs:{to:'g_ngoyman',x:8,y:10,req:'gm_all',reqMsg:[N('Una puerta de niebla sólida, fría como la piedra. Dentro de ella giran cinco sombras: un niño de la costa, un pescador, una recolectora, una pescadora del sur y un werken.','A door of solid fog, cold as stone. Inside it five shadows turn: a child of the coast, a fisherman, a gatherer, a fisherwoman of the south and a werken.'),
    N('La puerta solo se abrirá cuando los cinco cautivos hayan vuelto a sus tierras.','The door will only open when all five captives have returned to their lands.')]},
- signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw umawtuley Fütra Ngoymatulfe».','Una piedra tallada dice: «Aquí duerme el gran olvido». Detrás de la puerta, la niebla es tan espesa que parece piedra.','A carved stone says: «Here sleeps the great forgetting». Beyond the door, the fog is so thick it looks like stone.')]},
+ signs:{'8,5':[L('','Kiñe wirintungechi kura pi: «Faw umawtuley Fütra Ngoymalchefe».','Una piedra tallada dice: «Aquí duerme el gran olvido». Detrás de la puerta, la niebla es tan espesa que parece piedra.','A carved stone says: «Here sleeps the great forgetting». Beyond the door, the fog is so thick it looks like stone.')]},
  ents:[]},
-g_ngoyman:{region:'ngoyman',name:'Fütra Ngoymatulfe',g:{es:'El corazón de la niebla',en:'The heart of the fog'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoyheart',wall:'ngoyblood',fog:1,
+g_ngoyman:{region:'ngoyman',name:'Fütra Ngoymalchefe',g:{es:'El corazón de la niebla',en:'The heart of the fog'},floor:'_',bg:'fjord',song:'ngoy',dungeon:1,pal:'ngoyheart',wall:'ngoyblood',fog:1,
  stairs:{to:'g_wulngin',x:8,y:3},
  ents:[{id:'boss',kind:'enemy',x:8,y:8,party:['ngoyman1'],fixed:1,boss:1,final:1,flag:'bossF',
    pre:[N('Aquí la niebla no flota: se acumula, como siglos. En el centro de la sala respira algo enorme que no tiene forma... o que las tiene todas.','Here the fog does not drift: it piles up, like centuries. In the middle of the hall something enormous breathes, something with no shape... or with all of them.'),
-     L('','Wefi Fütra Ngoymatulfe!','¡Apareció el gran olvido!','The great forgetting appeared!'),
+     L('','Wefi Fütra Ngoymalchefe!','¡Apareció el gran olvido!','The great forgetting appeared!'),
      N('Un velo de niebla lo envuelve por completo. Lo que se esconde... sale cuando se le dice.','A veil of fog wraps it completely. What hides... comes out when it is told to.')]}]},
 u_grotto:{region:'chumpall',name:'Münche lafken wülngiñ',g:{es:'La gruta bajo el lago',en:'The grotto beneath the lake'},floor:'_',bg:'deep',song:'deep',dungeon:1,pal:'munchedeep',under:1,
  edges:{right:{to:'u_garden',x:1,y:7}},stairs:{to:'w_wapi',x:16,y:9},
@@ -619,11 +619,11 @@ MAPS.w_wapi.pz.hint=N('Pista: de lo chico a lo hondo. El ko es lo primero que te
 
 /* ---- Ngoyman ñi lolo: the cave of forgetting, three floors under the gate of the great forgetting (g_wulngin) and above
    the heart of the fog (g_ngoyman). Each floor has its puzzle and its miniboss: shades (ñi püllü) of the five wekufü the hero
-   has already beaten, which Fütra Ngoymatulfe keeps in its fog. ---- */
+   has already beaten, which Fütra Ngoymalchefe keeps in its fog. ---- */
 const KF={reward:'piwke',q:L('Konew','Pun mew küpakey, antü mew amukey; kiñeke mew fücha, kiñeke mew pichi. Chem am ta tatey?','Llega de noche y se va de día; a veces es grande, a veces pequeña. ¿Qué será?','It comes at night and leaves by day; sometimes it is big, sometimes small. What could it be?'),
   opts:[{m:'küyen',es:'luna',en:'moon',ok:1},{m:'antü',es:'sol',en:'sun'},{m:'pun',es:'noche',en:'night'},{m:'wangülen',es:'estrella',en:'star'}]};
 const FD_PRE={
-  strelke:[N('La niebla se junta frente a la escalera y toma una forma que ya conoces: el Trelke-wekufü... pero gris, hecho de olvido. Fütra Ngoymatulfe guarda aquí la sombra de todo lo que venciste.','The fog gathers in front of the stairs and takes a shape you already know: the Trelke-wekufü... but grey, made of forgetting. Fütra Ngoymatulfe keeps here the shade of everything you defeated.')],
+  strelke:[N('La niebla se junta frente a la escalera y toma una forma que ya conoces: el Trelke-wekufü... pero gris, hecho de olvido. Fütra Ngoymalchefe guarda aquí la sombra de todo lo que venciste.','The fog gathers in front of the stairs and takes a shape you already know: the Trelke-wekufü... but grey, made of forgetting. Fütra Ngoymalchefe keeps here the shade of everything you defeated.')],
   switra:[N('Una sombra alta y flaca se endereza frente a la escalera: el Witranalwe, hecho de niebla. No te reconoce. Ya no recuerda haber perdido.','A tall, thin shade straightens up in front of the stairs: the Witranalwe, made of fog. It does not know you. It no longer remembers losing.')],
   scherufe:[N('La niebla se calienta y se agrieta como roca: la sombra del Cherufe te espera, con brasas grises en vez de lava.','The fog grows hot and cracks like rock: the shade of the Cherufe waits for you, with grey embers instead of lava.')],
   skaleuche:[N('Entre la niebla se oyen velas que crujen. La sombra del Kaleuche flota frente a la escalera, sin mar debajo.','Through the fog you hear sails creaking. The shade of the Kaleuche floats in front of the stairs, with no sea beneath it.')],

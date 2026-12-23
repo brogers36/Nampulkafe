@@ -149,7 +149,7 @@ def main(keys):
             data['en'][k]=uri(fr[0]);data['idl'][k]=[uri(c) for c in fr];sm=crisp(fit(fr[0],40));data['mp'][k]=uri(sm);data['mm'][k]=uri(sm);   # on the map, a small figure
             data['sz'][k]={'cw':sm.width,'ch':sm.height,'bw':fr[0].width,'bh':fr[0].height}
             print(k,'frames',[c.size for c in fr]);continue
-        if k=='tt_attacks':   # Ngoymatulfe's three throws in the passage (Dec 12): a broken ring, a thread, a hollow, each at its own size
+        if k=='tt_attacks':   # Ngoymalchefe's three throws in the passage (Dec 12): a broken ring, a thread, a hollow, each at its own size
             cs=grid_cells(Image.open(f),3,1,None,True)
             if any(c is None for c in cs):print('empty cell in',f);continue
             fr=[crisp(fit(c,h)) for c,h in zip(cs,(30,36,26))]

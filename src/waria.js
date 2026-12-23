@@ -1,10 +1,10 @@
 /* ======================================================================
-   THE SANTIAGO ACT (Waria mew): opens right after Fütra Ngoymatulfe.
+   THE SANTIAGO ACT (Waria mew): opens right after Fütra Ngoymalchefe.
    Three pressures wear the language down in the city, each with a district,
    its puzzles and a warden; then Yewen, in the población cancha.
      · ngoyngoyün (noise): the feria and the community radio
-     · pu mapuche ñi ngamleftripael (dispersion): the Metro
-     · pu che ñi mapudungukenoael fillantü (no everyday use): the blocks
+     · pu mapuche ñi ngamkülen (dispersion): the Metro
+     · pu che ñi mapudungukenoel fillantü (no everyday use): the blocks
    All new Mapudungun is listed in docs/review.md (Tanda 25) with ⚠.
    ====================================================================== */
 function stgoOpen(){return !!(S&&S.flags&&S.flags.won)}
@@ -99,7 +99,7 @@ addMap('s_radio',Object.assign({},DEPTO,{name:'Radio · Wallmapu Waria',g:{es:'L
    {id:'radio',kind:'npc',obj:'radio',x:7,y:3,fixed:1,talk:()=>radioTune()}]}));
 addMap('s_metro',Object.assign({},METRO,{name:'Metro · estación',g:{es:'Una estación sin nombre',en:'A station with no name'},spot:'st_metro',metroName:1,
  edges:{down:{to:'s_calle',x:30,y:2}},stairs:{to:'s_m1',x:1,y:2},
- ents:[{id:'mworker',kind:'npc',look:'lonko2',x:4,y:3,dir:'right',fixed:1,talk:()=>metroWorkerTalk(),bub:['Ngamleftripael...','¿dónde están todos?']},
+ ents:[{id:'mworker',kind:'npc',look:'lonko2',x:4,y:3,dir:'right',fixed:1,talk:()=>metroWorkerTalk(),bub:['Ngamkülen...','¿dónde están todos?']},
    {id:'msign',kind:'npc',obj:'letrero',spot:'st_metro',x:7,y:1,fixed:1,talk:()=>nameSpot('st_metro')},
    {id:'torno1',kind:'npc',obj:'torno',x:12,y:4,fixed:1,flag:'torno1',talk:()=>tornoTalk(1)},
    {id:'mpas',kind:'npc',look:'walker',x:16,y:5,path:[[16,5],[19,5],[19,3],[16,3]],pause:50,talk:()=>say([L('Pasajero','¡Permiso, permiso! Voy atrasado.','¡Permiso, permiso! Voy atrasado.','Excuse me, excuse me! I am late.')]),bub:['¡Permiso!']}]}));
@@ -122,7 +122,7 @@ addMap('s_m3',Object.assign({},METRO,{name:'Metro · cocheras',g:{es:'Donde la l
    {kind:'enemy',x:3,y:4,party:['dewu','wirarun']},
    {id:'ngamlef',song:'stgoBoss2',kind:'enemy',x:15,y:5,party:['ngamlef'],fixed:1,boss:1,req:'spk_all',flag:'sw2',
     pre:[N('Cuando los tres hablantes se miran por fin, algo se interpone entre ellos: una figura hecha de líneas de metro que tiran cada una para su lado.','When the three speakers finally look at one another, something steps between them: a figure made of metro lines, each pulling its own way.'),
-      L('','Pu mapuche ñi ngamleftripael!','La dispersión: la gente mapuche repartida por toda la ciudad, cada uno creyendo que está solo. Llámalos (küpa-), que salgan (tripa-), y que no retrocedan (wüñotreka-, en negativo).','The dispersion: the Mapuche people scattered across the whole city, each believing they are alone. Call them (küpa-), have them come out (tripa-), and do not let them step back (wüñotreka-, negated).')],
+      L('','Pu mapuche ñi ngamkülen!','La dispersión: la gente mapuche repartida por toda la ciudad, cada uno creyendo que está solo. Llámalos (küpa-), que salgan (tripa-), y que no retrocedan (wüñotreka-, en negativo).','The dispersion: the Mapuche people scattered across the whole city, each believing they are alone. Call them (küpa-), have them come out (tripa-), and do not let them step back (wüñotreka-, negated).')],
     post:()=>postWarden(2)}]}));
 addMap('s_blocks',Object.assign({},WARIA,{bg:'blocks',name:'Santiago · los blocks',g:{es:'Los departamentos, al este de la población',en:'The apartment blocks, east of the población'},seed:13,
  edges:{left:{to:'s_poblacion',x:32,y:2}},doors:{'12,2':{to:'s_depto',x:6,y:6},'22,2':{to:'s_chuchu',x:5,y:6}},
@@ -134,7 +134,7 @@ addMap('s_blocks',Object.assign({},WARIA,{bg:'blocks',name:'Santiago · los bloc
    {kind:'enemy',x:30,y:10,party:['drone','wirarun'],flag:'sw3'},{kind:'enemy',x:6,y:10,party:['drone'],flag:'sw3'},
    {id:'fillantu',song:'stgoBoss3',kind:'enemy',x:17,y:8,party:['fillantu'],fixed:1,boss:1,req:'blocks_ready',flag:'sw3',
     pre:[N('En el patio de los blocks, entre el ruido de las teles y los portazos, baja de la oscuridad una cabeza enorme que aletea con las orejas: un chonchón grande como una casa. Tiene la boca cerrada con un cierre; ni siquiera puede gritar «tue tue».','In the courtyard of the blocks, among the noise of TVs and slammed doors, a huge head drops out of the dark, beating its ears like wings: a chonchón as big as a house. Its mouth is closed with a zipper; it cannot even cry "tue tue".'),
-      L('','Pu che ñi mapudungukenoael fillantü!','Que la gente no hable mapudungun todos los días. No odia la lengua: solo la deja para «después», siempre para después. Despiértalo (nepe-), sácalo afuera (tripa-) y que no se duerma (umawtu-, en negativo).','That people do not speak Mapudungun every day. It does not hate the language: it just leaves it for "later", always for later. Wake it (nepe-), bring it out (tripa-) and do not let it sleep (umawtu-, negated).')],
+      L('','Pu che ñi mapudungukenoel fillantü!','Que la gente no hable mapudungun todos los días. No odia la lengua: solo la deja para «después», siempre para después. Despiértalo (nepe-), sácalo afuera (tripa-) y que no se duerma (umawtu-, en negativo).','That people do not speak Mapudungun every day. It does not hate the language: it just leaves it for "later", always for later. Wake it (nepe-), bring it out (tripa-) and do not let it sleep (umawtu-, negated).')],
     post:()=>postWarden(3)}]}));
 addMap('s_depto',Object.assign({},DEPTO,{name:'Santiago · departamento',g:{es:'El departamento de una familia',en:'A family\'s flat'},
  edges:{down:{to:'s_blocks',x:12,y:3}},
@@ -216,7 +216,7 @@ function radioTune(){
       if(g){sfx('ok');ask(i+1)}else{sfx('bad');say([N('Kshhhh... Solo estática. Esa frase no dice lo que buscas.','Kshhhh... Only static. That sentence does not say what you are looking for.')],()=>ask(i))}},false,true)};
   ask(0)}
 
-/* ---------- district 2: the Metro (pu mapuche ñi ngamleftripael) ---------- */
+/* ---------- district 2: the Metro (pu mapuche ñi ngamkülen) ---------- */
 function metroWorkerTalk(){
   if(S.flags.sw2)return say([L('Trabajador','Mari mari! Kiñekiñe akuyngün.','¡Hola! Van llegando de a uno.','Hello! They keep arriving one by one.'),N('«Los jueves, en la ruka urbana, se juntan los que encontraste. Y cada semana llega uno más.»','"On Thursdays, at the urban ruka, the people you found get together. And every week one more arrives."')]);
   say([L('Trabajador','Mari mari, '+addr(false)+'.','Hola.','Hello.'),
@@ -250,7 +250,7 @@ function speakerTalk(n){const D=SPEAKERS[n];
     const k=['spk1','spk2','spk3'].filter(f=>S.flags[f]).length;
     say(D.end.concat([L(D.who,'Trawüleaiñ!','¡Juntémonos!','Let us gather!'),N('Encontraste '+k+' de 3 hablantes.'+(k===3?' Algo se mueve en las cocheras, al final de la línea: algo que no quiere que se junten.':''),'You have found '+k+' of 3 speakers.'+(k===3?' Something stirs in the depot, at the end of the line: something that does not want them to meet.':''))]))},'hablantes del metro')}
 
-/* ---------- district 3: the blocks (pu che ñi mapudungukenoael fillantü) ---------- */
+/* ---------- district 3: the blocks (pu che ñi mapudungukenoel fillantü) ---------- */
 function blocksTalk(i){
   if(S.flags.sw3)return say([[L('Ñuke','Küpamün, pu pichikeche!','¡Vengan, niños!','Come, children!'),N('Ahora la mamá llama a sus hijos en mapudungun. Ellos todavía contestan en castellano... pero vienen.','Now the mother calls her children in Mapudungun. They still answer in Spanish... but they come.')],
     [L('Weche domo','Mari mari! Ka iñche kimnierpuken.','¡Hola! Yo también voy aprendiendo.','Hello! I am learning too.')],[L('Pichikeche','Kiñe, epu, küla!','¡Uno, dos, tres!','One, two, three!')],[L('Chachay','Fillantü, fillantü.','Todos los días, todos los días.','Every day, every day.'),N('«Así se aprende: un poquito, todos los días.»','"That is how you learn: a little, every day."')]][i]);
@@ -309,8 +309,8 @@ Object.assign(BEST,{
   drone:['Un dron: un pájaro de metal que zumba sobre la ciudad, mirando todo y repitiendo avisos por su parlante. Vuela alto: bájalo con nagtu-.','A drone: a metal bird buzzing over the city, watching everything and repeating announcements through its speaker. It flies high: bring it down with nagtu-.'],
   dewu:['El dewü (ratón) de los túneles del metro: rápido, mordedor, y siempre de a muchos.','The dewü (rat) of the metro tunnels: fast, biting, and always in numbers.'],
   ngoyngoyün:['Ngoyngoyün: el ruido confuso, como de mucha gente reunida. No odia el mapudungun: lo tapa.','Ngoyngoyün: confused noise, like a crowd all talking at once. It does not hate Mapudungun: it drowns it out.'],
-  ngamlef:['Pu mapuche ñi ngamleftripael: la dispersión de la gente mapuche por la ciudad, cada uno creyéndose solo.','Pu mapuche ñi ngamleftripael: the scattering of the Mapuche people across the city, each one believing they are alone.'],
-  fillantu:['Pu che ñi mapudungukenoael fillantü: que la gente no hable mapudungun todos los días. Siempre lo deja para después. Aquí vuela como un chonchón gigante, con la boca cerrada con un cierre y los días tachados en el cráneo.','Pu che ñi mapudungukenoael fillantü: people not speaking Mapudungun every day. It always leaves it for later. Here it flies as a giant chonchón, its mouth zipped shut and the days crossed out on its skull.']});
+  ngamlef:['Pu mapuche ñi ngamkülen: la dispersión de la gente mapuche por la ciudad, cada uno creyéndose solo.','Pu mapuche ñi ngamkülen: the scattering of the Mapuche people across the city, each one believing they are alone.'],
+  fillantu:['Pu che ñi mapudungukenoel fillantü: que la gente no hable mapudungun todos los días. Siempre lo deja para después. Aquí vuela como un chonchón gigante, con la boca cerrada con un cierre y los días tachados en el cráneo.','Pu che ñi mapudungukenoel fillantü: people not speaking Mapudungun every day. It always leaves it for later. Here it flies as a giant chonchón, its mouth zipped shut and the days crossed out on its skull.']});
 BEST.ngoyngoyun=BEST.ngoyngoyün;
 // more kutral in Santiago: before, the only one was inside the urban ruka, so a long city stretch had nowhere to rest and save
 for(const [k,x,y] of [['s_plaza',14,9],['s_calle',37,13],['s_feria',38,10],['s_metro',2,6],['s_m2',2,8],['s_m3',9,9],['s_blocks',33,9]])

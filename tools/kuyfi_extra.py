@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Odd pieces of art cut for the game -> src/kuyextra.js (KXE), Dec 13.
-   ng_wound_strip.png: Kewün's credits figure of Fütra Ngoymatulfe, wounded (5 frames, 63 x 145, transparent; the last two
+   ng_wound_strip.png: Kewün's credits figure of Fütra Ngoymalchefe, wounded (5 frames, 63 x 145, transparent; the last two
    look at you with red eyes). Cut to a battle figure (bat, two frames: eyes dim and bright) and a map figure (map).
    ng_wound_close.png: its eyes, close up (shown when it turns on you in the metro).
    docs/refs_subida/cast.png: the kuku at full size, for a clearer battle figure than her map sprite doubled."""
@@ -44,5 +44,5 @@ if os.path.exists(kb):
     for r in range(2):
         for q in range(2):cells.append(crop(im.crop((q*W2//2,r*H2//2,(q+1)*W2//2,(r+1)*H2//2))))
     h0=cells[0].size[1];D['kukub']=[url(small(x,round(54*x.size[1]/h0))) for x in cells];print('kuku battle sheet cut')
-open(OUT,'w').write('/* built by tools/kuyfi_extra.py: the wounded Ngoymatulfe of Kewün\'s credits, and the kuku at full size */\nconst KXE='+json.dumps(D)+';\n')
+open(OUT,'w').write('/* built by tools/kuyfi_extra.py: the wounded Ngoymalchefe of Kewün\'s credits, and the kuku at full size */\nconst KXE='+json.dumps(D)+';\n')
 print('kuyextra.js',os.path.getsize(OUT)//1024,'KB')

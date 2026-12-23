@@ -1,0 +1,258 @@
+=== 1 · Llankiray, the cook  ->  ki_llankiray.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about thirty-five who works as the cook of a boarding school in the south of Chile, about 1920. Warm brown skin, long black hair in two braids pinned under a plain white kerchief, tired, watchful, kind eyes. A plain dark blue-grey work dress to the ankles, sleeves rolled up, a long cream apron, worn black shoes. No silver jewellery: she hides who she is. In row 4 she holds a cloth and dries her hands with it. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 2 · Likan, the girl with the copybook  ->  ki_likan.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche girl of about eleven, about 1920, about four fifths of the height of an adult. Warm brown skin, serious bright eyes, very straight back. She wears the school uniform: a plain grey-blue cotton smock buttoned to the neck with a white collar, dark trousers or skirt to below the knee, worn black shoes too big for the feet. Hair cut short and uneven by the school. Healthy and unhurt, no bruises, no bandages. One small red ribbon tied where it hardly shows, behind her ear. In row 4 she holds a small blue copybook against her chest. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 3 · Lemu, who tells stories  ->  ki_lemu.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche boy of about seven, about 1920, about two thirds of the height of an adult. Warm brown skin, round face, big lively eyes, one front tooth missing. He wears the school uniform: a plain grey-blue cotton smock buttoned to the neck with a white collar, dark trousers or skirt to below the knee, worn black shoes too big for the feet. Hair cut short and uneven by the school. Healthy and unhurt, no bruises, no bandages, the sleeves too long for him. In row 4, pose 1, he tells a story with both hands in the air. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 4 · The boy with the poncho  ->  ki_antu.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche boy of about nine, about 1920, about three quarters of the height of an adult. Warm brown skin, thin, quiet face. He wears the school uniform: a plain grey-blue cotton smock buttoned to the neck with a white collar, dark trousers or skirt to below the knee, worn black shoes too big for the feet. Hair cut short and uneven by the school. Healthy and unhurt, no bruises, no bandages. Under the hem of the smock an edge of a brown and cream wool poncho is showing. In row 4 he presses that edge of wool to his chest with one hand. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 5 · The girl who counts plants  ->  ki_plantas.png
+Attach: people_e.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche girl of about eight, about 1920, about three quarters of the height of an adult. Warm brown skin, freckles of ink on one cheek, a curious face. She wears the school uniform: a plain grey-blue cotton smock buttoned to the neck with a white collar, dark trousers or skirt to below the knee, worn black shoes too big for the feet. Hair cut short and uneven by the school. Healthy and unhurt, no bruises, no bandages. In row 4 she counts on her fingers. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 6 · The young teacher  ->  ki_profesor.png
+Attach: people_b2.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a school teacher of about twenty-three, about 1920, a Chilean from the city. Light skin, brown hair parted at the side, thin, unsure of himself. A black jacket a size too big, a white shirt with a stiff collar, a narrow dark tie, grey trousers, polished shoes with mud on them. In rows 1 to 3 he carries one book under his arm; in row 4 he holds a piece of chalk. No ruler, no stick. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 7 · The father at the gate  ->  ki_chaw.png
+Attach: people_d.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche farmer of about forty, about 1920, who has walked for two days. Warm brown skin, black hair to the neck with a plain woven band round the forehead, mud up to the knees. A brown wool poncho with one cream stripe and a small stepped pattern, dark trousers rolled up, leather sandals. In rows 1 to 3 he carries a folded poncho under one arm; in row 4 he offers it with both hands. No walking stick. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 8 · Kurü ko, the ink  ->  n5ink.png
+Attach: design_n5ink.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a blob of dark blue ink standing up in a puddle of itself, glossy, with a pointed curl on top and two big cream eyes. A wooden dip pen with a steel nib is stuck in its back, and a small open glass inkwell sits at its side. No mouth, no arms, no legs.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) It sinks a little and spreads, the curl leaning right.
+3 (bottom left) It stretches up, thinner, the curl leaning left.
+4 (bottom right) Attack: it tips over to the left like a wave, drops of ink flying.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 9 · Chillka dewü, the mouse that eats copybooks  ->  n5dew.png
+Attach: design_n5dew.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a fat brown mouse on four short legs, long flesh-beige tail, whiskers, bright dark eyes. An open copybook stands on its back like two paper wings, and a closed blue copybook lies behind it; it holds a torn page in its mouth. Lines on the paper, but no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) It chews: the page in its mouth is shorter, the cheeks full.
+3 (bottom left) It sniffs, nose up, the paper wings a little more open.
+4 (bottom right) Attack: leaping to the left, teeth first, the paper wings spread wide.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 10 · Ñamümfe, the eraser  ->  n5gom.png
+Attach: design_n5gom.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a huge school eraser, blue above and pale brick-orange below with a worn cream line between (brick-orange even where the picture shows pink), standing on two stubby brick-orange feet, with two thick arms of the same colour. Two round cream eyes, one small round open mouth. One hand presses down a sheet of ruled paper and rubs it; crumbs of eraser all round its feet. Heavy, slow, almost gentle.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) It rubs: the arm moves left, more crumbs.
+3 (bottom left) It stops and blows the crumbs away, eyes half closed.
+4 (bottom right) Attack: tilted up on one edge, about to fall with all its weight to the left, both arms raised.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 11 · Norümfe, the ruler  ->  n5reg.png
+Attach: design_n5reg.png (DESIGN), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a long yellow wooden folding ruler that has come alive like a centipede: five segments in a zigzag joined by brass hinges, standing up, small thin wooden legs on the lower segments, black measuring marks without any numbers. The top segment is its head: two narrow slanted red eyes and a row of small steel teeth underneath.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The zigzag closes a little: lower and wider.
+3 (bottom left) The zigzag opens a little: taller, the head tilted down to look at you.
+4 (bottom right) Attack: all its segments snapped into ONE straight line, coming down to the left like a rod on a desk.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 12 · Kimlayay, the third oath  ->  n5sab.png
+Attach: design_n5sab.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: a very tall, stern figure, an oath given a body. Its head is an old cream-coloured globe of the world in a brass ring, with only a grid of lines on it, two thin slanted dark eyes and two long grey donkey ears. Its body is a long heavy robe made of dark slate, hung with small wooden-framed school slates that have a few plain chalk strokes on them. Slate sleeves, white chalk hands. One hand holds a long yellow wooden ruler, the other a blue copybook. No feet, no mouth, no letters or numbers. Sad more than cruel.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) The head bows a little, the ears droop, the slates swing right.
+3 (bottom left) The head lifts, the ears stand up, the slates swing left.
+4 (bottom right) Attack: it swings the ruler forward to the left; its eyes are white.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 13 · Kimlayay, the slates split  ->  n5sab2.png
+Attach: design_n5sab_open.png (DESIGN), design_n5sab.png (THE SAME CREATURE BEFORE), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the same figure as in the picture "THE SAME CREATURE BEFORE", exactly the same size, head, ears, robe and ruler. What has changed: the front of the robe has split from top to bottom and warm gold light pours out; in the light, small pale-blue stars, scraps of paper and green leaves drift away to the left; its eyes are now gold.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) The pose of the DESIGN picture.
+2 (top right) The light brighter, the scraps a little further out.
+3 (bottom left) It presses the copybook against the crack to close it; the light is dimmer.
+4 (bottom right) Attack: it strikes down to the left with the ruler, slates flying off its robe.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 14 · Ñamümfe wears away  ->  def_n5gom.png
+Attach: design_n5gom.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the giant school eraser, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: knocked back to the right, a corner missing, eyes shut.
+2 (top right) Cracking: a deep split where the blue meets the orange, crumbs pouring out.
+3 (bottom left) Breaking apart: it crumbles into a heap of orange and blue crumbs, blank sheets of paper rising out of it.
+4 (bottom right) What is left: one small, ordinary school eraser on a pile of papers whose pencil lines have come back. No face.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 15 · Norümfe unfolds  ->  def_n5reg.png
+Attach: design_n5reg.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the ruler that moves like a centipede, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: bent back to the right, one hinge open.
+2 (top right) Cracking: a crack along two segments, the small legs falling off.
+3 (bottom left) Breaking apart: the five segments come loose from their hinges in the air, sawdust.
+4 (bottom right) What is left: an ordinary folding ruler lying open on the ground. No eyes, no teeth, no legs.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 16 · Kimlayay lets go  ->  def_n5sab.png
+Attach: design_n5sab_open.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the tall figure of slate with a globe for a head, already split open, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck: staggering back to the right, the ruler flying from its hand.
+2 (top right) Cracking: the robe splits open from top to bottom, gold light, slates sliding off.
+3 (bottom left) Breaking apart: the robe falls in pieces, a burst of light, leaves, stars and dozens of copybooks flying up like birds.
+4 (bottom right) What is left: a small school globe standing on the ground, tilted, and a neat ring of slates round it with children's chalk drawings on them: a horse, a sun, a tree. No letters, no face, no ears.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, standing on the same baseline and centred on the same spot in every cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 17 · Kurü ko slides and hops  ->  walk_n5ink.png
+Attach: design_n5ink.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a blob of dark blue ink standing up in a puddle of itself, glossy, with a pointed curl on top and two big cream eyes. A wooden dip pen with a steel nib is stuck in its back, and a small open glass inkwell sits at its side. No mouth, no arms, no legs. From the back we see the pen and no eyes.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 low and wide. 2 rising, stretched, the edge of the puddle lifted. 3 at the top of the hop, thin. 4 landing, splashing at both sides.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, on the same baseline; in frames 2 and 3 it is higher and centred. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 18 · Chillka dewü runs  ->  walk_n5dew.png
+Attach: design_n5dew.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): a fat brown mouse on four short legs, long flesh-beige tail, whiskers, bright dark eyes. An open copybook stands on its back like two paper wings, and a closed blue copybook lies behind it; it holds a torn page in its mouth. Lines on the paper, but no letters. Exactly four legs and one tail in the side view.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 left front and right hind legs forward. 2 legs under the body, body higher. 3 right front and left hind legs forward. 4 legs under the body, body higher.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, on the same baseline and centred. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 19 · Adkintufe, the lantern that watches  ->  walk_n5lam.png
+Attach: design_n5lam.png (CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows.
+THE CREATURE: exactly the one in the CREATURE picture (a 3D model: copy its shape and colours, not its smooth 3D look): an old steel storm lantern that walks. Its lit yellow glass is its body, with ONE eye drawn in the flame: a pale oval with a dark vertical pupil. A pointed steel cap, a wire handle on top. Two long thin black legs with brown shoes, one thin black arm holding a ring of old brass keys. From the back we see the lit glass without the eye. In the side view the eye looks LEFT. This creature is never fought: this sheet is all of it, so draw it with special care.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, for the layout and for how the views change.
+It must clearly MOVE from frame to frame, never slide.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT.
+In each row, a loop of four frames: 1 left leg forward. 2 legs together, body higher. 3 right leg forward. 4 legs together, body higher. The keys swing against the legs.
+LAYOUT: one 1024 x 768 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell, on the same baseline and centred. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 20 · The school: eight things  ->  ki_things.png
+Attach: things_school.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour, the same view: from the front and a little from above. No anti-aliasing, no gradients, no blur.
+WHAT TO DRAW: the eight things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 a wooden school desk for two with its bench joined on, one sheet of paper and an inkwell on it. 2 a blackboard on two legs with a wooden frame, a red duster and one piece of chalk on its ledge, the board empty. 3 a teacher's desk with a small globe, a closed blue book and a yellow wooden ruler. 4 a coat rail on two posts with three children's garments hanging: a red wool poncho with a cream stripe, a white smock, a blue smock. 5 a round black iron stove with a long pipe, fire glowing in its small window. 6 a wooden post frame for a school bell, with an empty iron ring where the bell used to be. 7 a tall crooked pile of seven old copybooks with blue, red and green covers. 8 a wooden door with a small slate set into it, three plain chalk strokes on the slate. The ninth place, bottom right, stays empty magenta.
+MATERIALS: old dark wood, chalk, iron, paper. No letters or numbers anywhere.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 3 x 3 grid of equal cells, each thing centred in its cell. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 21 · The creator of the game: talking, flexing, winking  ->  p_dewma_escena.png
+Attach: creator_walk.png (CHARACTER)
+
+Create 16-bit, SNES-era pixel art, matching the attached CHARACTER picture exactly: the same man, the same chunky pixel size, dark outlines, cel shading, head-to-body proportions and size. Do not redesign him.
+THE CHARACTER: a strong man with light tanned skin, brown hair to the neck, a thick brown moustache, a black baseball cap worn BACKWARDS, a black T-shirt with the same white print as in the CHARACTER picture, blue jeans, brown shoes. ONE CHANGE: his eyes are bright BLUE in every frame.
+SIXTEEN POSES:
+Row 1, seen from the front: 1 standing relaxed, arms down. 2 talking, one hand open. 3 talking, one hand on his heart. 4 a shy smile, one hand behind his neck.
+Row 2, seen from the BACK: 1 standing relaxed, arms down. 2 and 3 walking, arms down, left foot and then right foot. 4 looking over his shoulder toward us.
+Row 3, seen from the front, a flex in four steps: 1 arms down, a big breath. 2 both fists up beside his head. 3 both arms bent, muscles at their biggest, teeth showing in a grin. 4 the same, WINKING with the eye on the right side of the picture, a big smile.
+Row 4: 1 to 4, walking in SIDE view facing LEFT, arms swinging normally, NOT flexed: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the man at the same size in every cell, feet on the same baseline of each row. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 22 · Carmen Lienkura: the scene  ->  p_carmen_escena.png
+Attach: carmen_walk.png (CHARACTER)
+
+Create 16-bit, SNES-era pixel art, matching the attached CHARACTER picture exactly: the same woman, the same chunky pixel size, dark outlines, cel shading, head-to-body proportions and size. Do not redesign her.
+THE CHARACTER: Carmen Lienkura, a Mapuche woman with warm brown skin, long black hair, glasses, a silver headband of small discs, a silver chest ornament, a black dress with a woven belt, dark shoes, all exactly as in the CHARACTER picture. Beautiful and full of life; drawn with dignity, not as a caricature.
+SIXTEEN POSES:
+Row 1, seen from the front, waiting: 1 standing, hands joined, looking down the street to the left. 2 the same, looking to the right. 3 fixing her hair with one hand. 4 laughing to herself, eyes closed, blushing.
+Row 2, seen from the front, meeting him: 1 eyes wide open. 2 a gasp, BOTH hands over her mouth. 3 one hand on her heart, smiling, eyes shining. 4 talking, one hand held out in invitation.
+Row 3, seen from the front, with the gifts: 1 receiving something with both hands. 2 holding a small glowing white star in both hands, looking at it. 3 holding a round loaf of bread wrapped in a cloth. 4 waving goodbye.
+Row 4: 1 and 2, seen from the BACK, opening a door that is NOT drawn, one arm forward. 3 seen from the back, looking over her shoulder with a smile. 4 seen from the back, walking.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the woman at the same size in every cell, feet on the same baseline of each row. Clothes, hair, glasses and silver are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 23 · The house in the evening, door open  ->  carmen_house_noche.png
+Attach: carmen_house.png (PICTURE TO EDIT)
+
+Edit the attached picture. Keep the drawing, the size, the framing and every object EXACTLY where they are: the house, the roof, the railing, the open gate, the trees, the plants, the oven, the street. Do not move, add or remove anything, except for what follows.
+1. It is now early evening: the whole picture in soft blue and violet light, the sky is not visible.
+2. The front door is OPEN inward: where the door was we see a warm golden room, and golden light falls on the steps and on the stone path as far as the gate.
+3. Both windows are lit from inside with the same warm light, curtains drawn. No people and no silhouettes.
+4. A thin line of smoke rises from the clay oven, and there are a few small fireflies, single yellow pixels, over the garden.
+The same pixel art style, the same pixel size, dark outlines, cel shading. No blur, no soft glow: light is made of flat steps of colour. No text. The same width and height as the attached picture.
+
+=== 24 · Four small things of the quest  ->  cl_things.png
+Attach: style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur.
+WHAT TO DRAW, four things:
+1 (top left) A maqui bush (Aristotelia chilensis): glossy green oval leaves with slightly toothed edges, reddish stems, heavy with small round berries, black-purple and shiny.
+2 (top right) A fallen star lying on the ground, tilted: a plump four-pointed star of white and ice-blue light with four short solid-pixel rays. No face.
+3 (bottom left) A round, golden, home-made loaf of bread half wrapped in a white cloth with one red stripe.
+4 (bottom right) A small four-pointed star made of old hammered silver, hanging from a thin silver chain, with a few scratches on it. No face, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, each thing centred. The berries are black-purple, never pink or magenta. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+

@@ -26,11 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-<<<<<<< HEAD
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='d589c20-202612231355';
-=======
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='27c3cf5-202612231342';
->>>>>>> origin/main
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='952b3d8-202612231359';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */

@@ -309,7 +309,7 @@ Nineteen people from Brandon's sheets. Lines are Claude's drafts.
 | Bread man | Are kofke! | hot bread | **B**: good |
 | Nurse | Kümelekaymi? | are you well? | |
 | Mail carrier | Kiñe chillka küpalün. | I have brought a letter | |
-| Train driver | Konmün! | get in, all of you | ⚑ kon- for boarding |
+| Train driver | Konpamün! | get in, all of you | **B** |
 
 ## Ülkantulayay, second half: Puel mapu (Dec 23)
 

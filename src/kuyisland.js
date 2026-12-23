@@ -1,6 +1,6 @@
 /* ============================================================
    KUYFI MONGELECHI WAPI, "the ancient living island" (Dec 18, Brandon names it). The island of Kewün where the tower fight took place
-   was itself made by Ngoymatulfe: a giant that sleeps in the sea with the land on its back. Once every secret boss of
+   was itself made by Ngoymalchefe: a giant that sleeps in the sea with the land on its back. Once every secret boss of
    Kuyfi is beaten (ky_sb1..ky_sb14), the fisher of Lafken rüpü has seen it move; he lends you his wampo.
    - Getting there: in today's time, talk to the fisher. From the old time, any kütral offers the trip (the fire shows
      you today's sea for a while; afterwards you wake by that same fire).
@@ -90,7 +90,7 @@ function kyIslOffer(fromPast){const F=S.flags,en=S.gloss==='en',first=!F.ky_isl_
   const back=()=>{if(F.ky_isl_trip)kyIslHome()};
   say((first?[L('Challwafe','Lafken mew müley ngoyman.','En el mar hay olvido.','There is forgetting on the sea.'),
       N('«Anoche la isla del olvido se movió», dice el pescador, sin mirarte. «No es una isla. Tiene ojos. Respira bajo el agua, y con cada respiro sube la marea.»','"Last night the island of forgetting moved," says the fisher, without looking at you. "It is not an island. It has eyes. It breathes under the water, and with every breath the tide comes up."'),
-      N('«Ngoymatulfe la hizo, hace mucho: le puso la tierra en la espalda para esconder lo que robaba. Ahora que despertaste a tantos grandes, ella también despierta.»','"Ngoymatulfe made it, long ago: it put the land on its back to hide what it stole. Now that you have woken so many great ones, it is waking too."'),
+      N('«Ngoymalchefe la hizo, hace mucho: le puso la tierra en la espalda para esconder lo que robaba. Ahora que despertaste a tantos grandes, ella también despierta.»','"Ngoymalchefe made it, long ago: it put the land on its back to hide what it stole. Now that you have woken so many great ones, it is waking too."'),
       N('«Si vas, vas en mi wampo. Será la pelea más dura de tu vida: lleva toda tu fuerza, comida y lawen, y tus palabras.»','"If you go, you go in my wampo. It will be the hardest fight of your life: take all your strength, food and lawen, and your words."')]
     :[N('El pescador te señala el wampo en la orilla. Al fondo, en el mar gris, la isla respira.','The fisher points to the wampo on the shore. Far out on the grey sea, the island breathes.')]),
     ()=>choose({m:'Wampo',es:'¿Sales al mar? (vida '+S.hp+'/'+maxHP()+')',en:'Do you go out to sea? (life '+S.hp+'/'+maxHP()+')'},

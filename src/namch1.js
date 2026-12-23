@@ -3,7 +3,7 @@
    The first half of Ülkantulayay: «Ülkantulayay tañi pu püñeñ.» A Pewenche lof in the snow, in the years of the mission
    schools. Pewenray's son came home from the school punished for singing in Mapudungun; that night she swore over her
    children that they would not sing, so they would never be punished again. Since then nobody sings in the lof, and now the
-   songs themselves are leaving: Ngoymatulfe, thin, has been coming through the snow at night to carry them off to the cave in
+   songs themselves are leaving: Ngoymalchefe, thin, has been coming through the snow at night to carry them off to the cave in
    the rocks north of the lof, and it is after the half of the oath too.
    The hero (with Kallfütrewa) brings the songs back from Pire lolo and helps the house reach the answer: Pewenray says
    «Ülkantupe tañi pu püñeñ», the half comes loose with its answer, and the hero takes it.
@@ -59,7 +59,7 @@ kyMap('n1_den',Object.assign({},NM1D,{name:'Ül ñi ruka',g:{es:'Donde el olvido
   stairs:{to:'n1_lolo2',x:2,y:8},
   ents:[{id:'n1_boss',kind:'enemy',x:8,y:4,party:['n1oat'],fixed:1,boss:1,flag:'nm_c1_boss',
     pre:[N('Al fondo, colgados del hielo como carámbanos, hay cantos: se oyen bajito, cada uno atrapado en su pedazo de hielo. Debajo se levanta algo alto y flaco, con cuernos de hielo y las costillas cerradas como una jaula.','At the back, hanging from the ice like icicles, are songs: you can hear them faintly, each caught in its piece of ice. Beneath them something tall and thin is standing up, with horns of ice and its ribs shut like a cage.'),
-      N('Lo conoces, aunque no con este cuerpo. Es Ngoymatulfe, que se ha vestido con el juramento: aquí se llama como lo que dijo Pewenray. Se lleva un dedo a donde tendría la boca.','You know it, though not in this body. It is Ngoymatulfe, dressed in the oath: here its name is what Pewenray said. It lifts a finger to where its mouth would be.'),
+      N('Lo conoces, aunque no con este cuerpo. Es Ngoymalchefe, que se ha vestido con el juramento: aquí se llama como lo que dijo Pewenray. Se lleva un dedo a donde tendría la boca.','You know it, though not in this body. It is Ngoymalchefe, dressed in the oath: here its name is what Pewenray said. It lifts a finger to where its mouth would be.'),
       L('Ülkantulayay','Ülkantulayay.','No cantarán.','They will not sing.'),
       N('Habla con la voz de Pewenray.','It speaks with Pewenray\'s voice.')],
     post:()=>n1BossWon()}]}));
@@ -250,7 +250,7 @@ function n1Cook(){say([L('Domo','Iyael!','¡Comida!','Food!'),N('Una mujer cuida
 
 /* ---------- the songs come back ---------- */
 function n1BossWon(){const F=S.flags;F.nm_c1_boss=1;persist();
-  say([N('El cuerpo de hielo se viene abajo. Lo que había adentro, Ngoymatulfe, se estira hacia arriba, cada vez más delgado, hasta que es solo un hilo de niebla que se mete en una grieta del hielo... y se va, a lo largo de los años. No se muere: se va a otra parte.','The body of ice comes down. What was inside it, Ngoymatulfe, stretches upward, thinner and thinner, until it is only a thread of fog slipping into a crack in the ice... and it goes, along the years. It does not die: it goes somewhere else.'),
+  say([N('El cuerpo de hielo se viene abajo. Lo que había adentro, Ngoymalchefe, se estira hacia arriba, cada vez más delgado, hasta que es solo un hilo de niebla que se mete en una grieta del hielo... y se va, a lo largo de los años. No se muere: se va a otra parte.','The body of ice comes down. What was inside it, Ngoymalchefe, stretches upward, thinner and thinner, until it is only a thread of fog slipping into a crack in the ice... and it goes, along the years. It does not die: it goes somewhere else.'),
     KUKU('Ka kiñe tripantu mew...','A otro año...','To another year...'),
     N('«Se fue a buscar la otra mitad», canta tu kuku. «Ya sabe que estás aquí.»','"It went to look for the other half," your kuku sings. "It knows you are here now."'),
     N('Los carámbanos del techo se rajan uno por uno. De cada uno sale un canto, como un pájaro que se suelta, y todos vuelan hacia la boca de la cueva, hacia el lof.','The icicles on the ceiling crack one by one. Out of each comes a song, like a bird set loose, and they all fly toward the cave mouth, toward the lof.'),
@@ -269,7 +269,7 @@ function n1Final(){const F=S.flags;
           N('Lo dice despacio, con la misma voz con que lo juró. Kallfükura, en la puerta, suelta el aire como si lo hubiera tenido guardado desde el otoño. Y tararea.','She says it slowly, in the same voice she swore it with. Kallfükura, in the doorway, lets out his breath as if he had been holding it since autumn. And he hums.'),
           DOGN('Kallfütrewa salta y atrapa algo en el aire con la boca, con mucho cuidado, como quien agarra un pájaro. Te lo trae.','Kallfütrewa leaps and catches something in the air with his mouth, very carefully, as one catches a bird. He brings it to you.')],
         ()=>nmGainHalf(NMO1,1,()=>{F.nm_c1_done=1;persist();
-          say([N('«La otra mitad», canta tu kuku, «"ka ñi pu püñeñ ñi pu püñeñ", los hijos de los hijos... está en otro año, más adelante. Ngoymatulfe se fue detrás de ella. Ya la voy a oír.»','"The other half," your kuku sings, "\'ka ñi pu püñeñ ñi pu püñeñ\', the children\'s children... is in another year, further on. Ngoymatulfe went after it. I will hear it soon."'),
+          say([N('«La otra mitad», canta tu kuku, «"ka ñi pu püñeñ ñi pu püñeñ", los hijos de los hijos... está en otro año, más adelante. Ngoymalchefe se fue detrás de ella. Ya la voy a oír.»','"The other half," your kuku sings, "\'ka ñi pu püñeñ ñi pu püñeñ\', the children\'s children... is in another year, further on. Ngoymalchefe went after it. I will hear it soon."'),
             N('Afuera, al oeste de la loma, el mapu sigue abierto. Las otras mitades esperan, en el orden que tú quieras.','Outside, west of the slope, the land is still open. The other halves are waiting, in whatever order you like.'),
             L('','Ülkantupe tañi pu püñeñ.','Una mitad respondida.','One half answered.')])}))))})}
 

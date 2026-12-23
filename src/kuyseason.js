@@ -7,7 +7,7 @@
    Rimü I     the long evenings: four tellers, four epew; retelling with -rke-; -me- (thither), -pa- (hither), -chi (let me).
               Fütra llalliñ, the Spider, who weaves stolen endings → the wada. Secret: Fütra kilkil, the owl of the long nights.
    Rimü II    the storm front: an echo that turns your words; negatives in every person. Weda Awkiñ, the bad echo, the first face
-              of Ngoymatulfe → the ñolkiñ, the eighth. The song is whole. Secret: Kurü trapial, the black puma of the storm.
+              of Ngoymalchefe → the ñolkiñ, the eighth. The song is whole. Secret: Kurü trapial, the black puma of the storm.
    Stops before the finale (docs/finale-plan.md).
    ============================================================ */
 

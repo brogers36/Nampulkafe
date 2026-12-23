@@ -4,7 +4,7 @@
    different mapus); gather all ten, find the kimün chillka and write the oaths down so they are kept for good, then read them
    one by one in a final battle of several stages.
    How the halves fit Kuyfi's ending (trilogy bible §7.4, Claude's proposal, flagged): Kallfüray named one place per oath
-   because her voice sent each oath out whole; once her voice was freed, Ngoymatulfe tore every oath in two and sent the second
+   because her voice sent each oath out whole; once her voice was freed, Ngoymalchefe tore every oath in two and sent the second
    halves where she cannot hear. Each oath is a sentence of two clauses, on the pattern of Kallfüray's own:
      «Ülkantulayay tañi pu püñeñ.» (first half: over the children)  ·  «Ülkantulayay, ka ñi pu püñeñ ñi pu püñeñ.» (second half)
    A half is taken only when the people of that house, in that time, answer it (Kuyfi's "answered there"), so what the hero

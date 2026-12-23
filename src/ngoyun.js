@@ -1,6 +1,6 @@
 /* ======================================================================
    UPEWTUWÜN MAPU, the secret level (opens once every secret is done:
-   the six hidden wekufü, Münche lafken, Fütra Ngoymatulfe, the
+   the six hidden wekufü, Münche lafken, Fütra Ngoymalchefe, the
    Epunamun and the Yewen). Your shadow walks away from you on the sea
    road and into a grey crack: inside is the land where everything you
    forgot goes. Its places are grey copies of the first ones (the sea

@@ -54,7 +54,7 @@ kyMap('kd_deep',{floor:'.',bg:'field',fog:1,pal:'ash',wxk:'deep',trees:'koyam',e
     {id:'kd_first',kind:'enemy',x:29,y:7,party:['nf_walk'],fixed:1,boss:1,flag:'ky_first',
      pre:[N('En el anillo de piedras la niebla no se va. Se junta, y se junta, como agua que encuentra un hoyo. No tiene cara. No tiene voz. Pero algo, por primera vez, se queda.','In the ring of stones the fog does not go. It gathers, and gathers, like water finding a hollow. It has no face. It has no voice. But something, for the first time, stays.'),
        L('Liwen','Fey ta... ñi wüne ngen.','Es eso... su primera forma.','That is it... its first form.'),
-       N('Liwen baja la voz: «Todavía no es Ngoymatulfe. Es el olvido de siempre, el que viene y se va, que se quedó atrapado en un hoyo. No tiene voz. Un día una madre le va a prestar la suya, y entonces tendrá nombre.»','Liwen lowers her voice: "It is not Ngoymatulfe yet. It is the old forgetting, the kind that comes and goes, caught in a hollow. It has no voice. One day a mother will lend it hers, and then it will have a name."'),
+       N('Liwen baja la voz: «Todavía no es Ngoymalchefe. Es el olvido de siempre, el que viene y se va, que se quedó atrapado en un hoyo. No tiene voz. Un día una madre le va a prestar la suya, y entonces tendrá nombre.»','Liwen lowers her voice: "It is not Ngoymalchefe yet. It is the old forgetting, the kind that comes and goes, caught in a hollow. It has no voice. One day a mother will lend it hers, and then it will have a name."'),
        L('Liwen','Kom ül mew! Petu dungulay: ülkantuayu!','¡Con todo el canto! Todavía no habla: ¡cantemos los dos!','With the whole song! It cannot speak yet: let\'s sing, the two of us!')],post:()=>kfFirstWon()}]});
 function kfElder(){const F=S.flags;
   if(F.kd_word)return say([L('Chachay','Tromü küpay, tromü amuy.','La niebla viene, la niebla se va.','The fog comes, the fog goes.'),N('«Así ha sido siempre. Se te va una palabra, y vuelve. Nadie se queda sin palabras para siempre.» Mira hacia el anillo de piedras, al este, y frunce la frente.','"That is how it has always been. A word slips away, and comes back. Nobody is left without words forever." He looks toward the ring of stones, to the east, and frowns.')]);
@@ -98,7 +98,7 @@ const kfSongReady=()=>{const bo=B&&aliveE().find(e=>ET[e.t]&&ET[e.t].first&&e.hp
 function kfFirstWon(){const F=S.flags;F.ky_first=1;persist();
   say([{...N('La primera niebla se abre como un puño que se suelta. Adentro no hay nada: ni cara, ni voz, ni nombre. Solo un frío que se va.','The first fog opens like a fist letting go. Inside there is nothing: no face, no voice, no name. Only a cold that leaves.'),fx:()=>kzPan('ilu_first_end')},
     N('Pero no se va hacia atrás. Se va hacia adelante: un hilo gris, larguísimo, que tira hacia lo que todavía no ha pasado, como si alguien lo estuviera enrollando desde muy lejos.','But it does not go backward. It goes forward: a grey thread, endlessly long, pulling toward what has not happened yet, as if someone were winding it in from very far away.'),
-    L('Liwen','Ngoymatulfe... kuyfi mew ngelay, fewla mew ka ngelay. Ka antü mew müley.','Ngoymatulfe... no está en lo antiguo, y tampoco en el ahora. Está en otro tiempo.','Ngoymatulfe... it is not in the old time, and not in the now either. It is in another time.')],()=>kfPull())}
+    L('Liwen','Ngoymalchefe... kuyfi mew ngelay, fewla mew ka ngelay. Ka antü mew müley.','Ngoymalchefe... no está en lo antiguo, y tampoco en el ahora. Está en otro tiempo.','Ngoymalchefe... it is not in the old time, and not in the now either. It is in another time.')],()=>kfPull())}
 
 /* the very old time is drawn pale and cold, like a memory nobody has told yet */
 {const _et=kyEraTint;kyEraTint=function(c){if(M&&M.era==='deep'){c.save();c.globalCompositeOperation='color';c.fillStyle='rgba(150,170,190,.38)';c.fillRect(0,0,LW,LH);
@@ -129,7 +129,7 @@ setTimeout(()=>{if(typeof MCHK==='undefined'||typeof MSET==='undefined')return;
      whole song with her eyes closed. She knows it because she sang it as a girl. She shows the faded cord Ayün tied on her
      wrist, and says who she is: "Iñche Liwen. Eymi tañi kuku." (kuku goes both ways, between a woman and her son's child)
    - She grabs the hero's wrist as the thread pulls again ("Amuayu!"), and is carried along. In the passage between the
-     times Ngoymatulfe throws what it has (broken rings, threads, hollows that swallow); the hero dodges while the kuku sings
+     times Ngoymalchefe throws what it has (broken rings, threads, hollows that swallow); the hero dodges while the kuku sings
      and calls out where each one comes from (wenu, minche, wele, man). Her song keeps the hero whole: you cannot lose.
    - They land in a Santiago of another time, grey and quiet. Stage 4 (the tower) is next.
    ============================================================ */
@@ -156,7 +156,7 @@ function kfPresent(){const F=S.flags,n=nm();
       {amuaiñ:['-aiñ son tres o más. Esta vez son dos: ella y tú.','-aiñ is three or more. This time it is two: her and you.'],_:['-n eres tú solo. Ella viene contigo.','-n is you alone. She is coming with you.']},
       ()=>{F.ky_kuku_known=1;persist();
         say([L(S.name,'Amuayu!','¡Vamos, los dos!','Let\'s go, the two of us!'),{...N('Tu kuku te agarra de la muñeca, fuerte, como agarraba Liwen. El hilo tira, y esta vez arrastra a tu kuku contigo.','Your kuku grabs your wrist, hard, the way Liwen did. The thread pulls, and this time it drags your kuku along with you.'),fx:()=>kzPan('ilu_kuku_reveal')},
-          N('(En el paso entre los tiempos, Ngoymatulfe les va a tirar lo que tenga. Tu kuku canta y te avisa de dónde viene cada cosa: wenu, arriba; minche, abajo; wele, a la izquierda; man, a la derecha. Muévete con las flechas, o arrastrando.)','(In the passage between the times Ngoymatulfe will throw whatever it has at you. Your kuku sings and warns you where each thing comes from: wenu, above; minche, below; wele, from the left; man, from the right. Move with the arrows, or by dragging.)')],
+          N('(En el paso entre los tiempos, Ngoymalchefe les va a tirar lo que tenga. Tu kuku canta y te avisa de dónde viene cada cosa: wenu, arriba; minche, abajo; wele, a la izquierda; man, a la derecha. Muévete con las flechas, o arrastrando.)','(In the passage between the times Ngoymalchefe will throw whatever it has at you. Your kuku sings and warns you where each thing comes from: wenu, above; minche, below; wele, from the left; man, from the right. Move with the arrows, or by dragging.)')],
           ()=>kfOverlay('dodge',r=>kfArrive(r)))})),500)}
 function kfArrive(r){const F=S.flags;F.ky_pass=1;F.ky_pass_hits=r&&r.hits||0;persist();
   loadMap('kf_stgo',17,3,true);P.dir='down';
@@ -252,7 +252,7 @@ function kfOverlay(kind,done){
       c.save();c.textAlign='center';c.globalAlpha=v;c.fillStyle='#f3ead2';c.font='bold 18px serif';c.fillText('KUYFI MAPU',W/2,H/2-14);c.font='bold 11px sans-serif';c.fillStyle='#ffe890';c.fillText(en?'The end':'Fin',W/2,H/2+6);
       c.font='10px sans-serif';c.fillStyle='#c8c0e0';c.fillText(en?'The story goes on.':'La historia sigue.',W/2,H/2+24);c.restore();
       if(t>=9*60)return end();requestAnimationFrame(loop)})();return}
-  /* the passage: dodge what Ngoymatulfe throws while the kuku sings */
+  /* the passage: dodge what Ngoymalchefe throws while the kuku sings */
   const DUR=40*60,SIDES={up:['Wenu!',en?'above':'arriba'],down:['Minche!',en?'below':'abajo'],left:['Wele!',en?'from the left':'por la izquierda'],right:['Man!',en?'from the right':'por la derecha']};
   let px=W/2,py=H/2,ptr=null,next=90,warn=null,flash=0,inv=0;const hz=[];
   ov.addEventListener('pointerdown',e=>{const b=ov.getBoundingClientRect();ptr={x:(e.clientX-b.left)*W/b.width,y:(e.clientY-b.top)*H/b.height};ov.setPointerCapture(e.pointerId)});
@@ -329,7 +329,7 @@ let kfPulling=0;
 
 /* ============================================================
    STAGES 4 AND 5 (Dec 12): the tower, the climb, the scattering, Dungupe
-   - In the plaza, Ngoymatulfe does not fight. It raises Fütra Langümkewünfe over Santiago, the size of the city
+   - In the plaza, Ngoymalchefe does not fight. It raises Fütra Langümkewünfe over Santiago, the size of the city
      (ilu_future_tower), and begins to pull the oaths out of it to scatter them through time.
    - The climb: five floors (kx1-kx5), each with a ring carved with a "will not" (-la-a-y) that opens to its answer in -pe
      (the rehearsal of Dungupe), and one part of the tower to break: the coils, the two hands, the shoulder vent, a sphere
@@ -339,7 +339,7 @@ let kfPulling=0;
      the hero once more (there is no game over in the climb). On each floor she waits by the way in and heals.
    - The crown: when it is worn down, the hero brings the kuku to the centre ring and she says Dungupe. Only Kallfüray's
      oath comes loose (the others were stripped off and scattered). Her voice joins the song as the ninth.
-     Ngoymatulfe loses the only voice it had, and survives spread through time: the third game. The kuku can hear
+     Ngoymalchefe loses the only voice it had, and survives spread through time: the third game. The kuku can hear
      where each oath went: she will be the one to ask about time.
    ============================================================ */
 const KF_TW=['tw_coil','tw_hand_grab','tw_hand_crush','tw_vent','tw_sphere','tw_crown'];
@@ -407,7 +407,7 @@ const kfDunguReady=()=>{const bo=B&&aliveE().find(e=>ET[e.t]&&ET[e.t].crown&&e.h
 /* ---------------- the plaza: the tower rises ---------------- */
 function kfRaise(){const F=S.flags;if(F.ky_raised)return;
   say([N('Ya no se pone ninguna cara. Habla una vez más con la voz que no es suya, y esta vez la voz tiembla.','It puts on no face now. It speaks once more with the voice that is not its own, and this time the voice shakes.'),
-    L('Ngoymatulfe','Dungulayay.','No hablarán.','They will not speak.'),
+    L('Ngoymalchefe','Dungulayay.','No hablarán.','They will not speak.'),
     {...N('Ya no pelea. La calle se abre. De abajo del Mapocho suben anillos de piedra y de bronce, uno sobre otro, más altos que las torres de vidrio: los brazos caen sobre los cerros, y arriba, sobre las nubes, gira la corona con la cara de Kallfüray en el centro. Fütra Langümkewünfe, del tamaño de la ciudad.','It fights no more. The street opens. From under the Mapocho rise rings of stone and bronze, one above another, taller than the glass towers: the arms come down on the hills, and above, over the clouds, turns the crown with Kallfüray\'s face at its centre. Fütra Langümkewünfe, the size of the city.'),fx:()=>{sfx('bad');kzPan('ilu_future_tower')}},
     N('Y mientras sube, se va vaciando. De cada anillo sale una luz, un «no hablarán» dicho alguna vez en una casa, y la niebla se lo lleva volando hacia otro año. Los está repartiendo por el tiempo, para que nadie pueda contestarlos todos en un solo lugar.','And as it rises, it empties. Out of each ring comes a light, a "they will not speak" said once in some house, and the fog carries it off toward another year. It is scattering them through time, so that no one can answer them all in one place.'),
     L('Kuku','Rangiñ mew müley Kallfüray. Wenu mew.','Kallfüray está en el centro. Arriba.','Kallfüray is at the centre. Up there.'),
@@ -480,7 +480,7 @@ function kfEnd(){const F=S.flags;try{playSong(SONGS.ending?'ending':'ngen')}catc
     L('Kuku','Kallfüray... Iñche Liwen. Ayün ñi koñi ñi koñi.','Kallfüray... Yo soy Liwen. La hija de la hija de Ayün.','Kallfüray... I am Liwen. The daughter of Ayün\'s daughter.'),
     {...N('Kallfüray la mira. Mira el cordón rojo y negro en su muñeca, y el de la tuya. Sonríe. Y no se deshace: baja del anillo y pisa la piedra, una mujer de luz, con los bordes que se le van como humo.','Kallfüray looks at her. She looks at the red and black cord on her wrist, and at the one on yours. She smiles. And she does not come apart: she steps down from the ring onto the stone, a woman of light, her edges drifting off like smoke.'),fx:()=>kzPan('ilu_dungupe')},
     N('La torre se queda sin cara. Piedra y bronce, nada más. Empieza a deshacerse en niebla, anillo por anillo, desde arriba.','The tower is left without a face. Stone and bronze, nothing more. It begins to come apart into fog, ring by ring, from the top.'),
-    N('Y de la niebla sale un sonido que no es una voz. Ngoymatulfe abre lo que tiene por boca, y no le sale nada. La única voz que tuvo era la de ella, y ella se la llevó.','And out of the fog comes a sound that is not a voice. Ngoymatulfe opens what it has for a mouth, and nothing comes out. The only voice it ever had was hers, and she has taken it with her.'),
+    N('Y de la niebla sale un sonido que no es una voz. Ngoymalchefe abre lo que tiene por boca, y no le sale nada. La única voz que tuvo era la de ella, y ella se la llevó.','And out of the fog comes a sound that is not a voice. Ngoymalchefe opens what it has for a mouth, and nothing comes out. The only voice it ever had was hers, and she has taken it with her.'),
     N('Pero no se acaba. Lo ves irse, delgado, por todos los hilos a la vez: hacia cada año donde dejó un juramento. Ya no está en un solo tiempo. Está en todos, un poco.','But it does not end. You see it go, thin, along all the threads at once: toward every year where it left an oath. It is no longer in one time. It is in all of them, a little.'),
     {...L('Kallfüray','Kimün chew ñi mülen.','Sé dónde están.','I know where they are.'),fx:()=>kzPan('ilu_kallfuray_tells')},   // the five years in their rings (Gemini, Dec 15)
     N('«Estuve adentro más de cien años. Con mi voz hizo cada uno de sus juramentos, y con mi voz les dijo adónde ir. Los oí salir, uno por uno.»','"I was inside it for more than a hundred years. With my voice it made each of its oaths, and with my voice it told them where to go. I heard them leave, one by one."'),
@@ -489,7 +489,7 @@ function kfEnd(){const F=S.flags;try{playSong(SONGS.ending?'ending':'ngen')}catc
     L('Kallfüray','Kimlayay amuy kiñe chillkatuwe ruka mew.','«No sabrán» se fue a una escuela.','"They will not know" went to a school.'),
     L('Kallfüray','Wiñolayay amuy waria mew.','«No volverán» se fue a la ciudad.','"They will not come back" went to the city.'),
     L('Kallfüray','Tukulpalayay amuy kiñe ñüküf ruka mew.','«No recordarán» se fue a una casa callada.','"They will not remember" went to a quiet house.'),
-    N('«A cada uno hay que contestarle allá, en su año, con la gente de su propia casa. Ngoymatulfe va detrás de ellos, delgado. Hay que llegar antes.»','"Each one has to be answered there, in its year, with the people of its own house. Ngoymatulfe is going after them, thin. Someone has to get there first."'),
+    N('«A cada uno hay que contestarle allá, en su año, con la gente de su propia casa. Ngoymalchefe va detrás de ellos, delgado. Hay que llegar antes.»','"Each one has to be answered there, in its year, with the people of its own house. Ngoymalchefe is going after them, thin. Someone has to get there first."'),
     N('Levanta una mano. Ya casi no se le ve. «Me queda poco. Me alcanza para abrir una puerta, una vez, para una sola persona.»','She raises a hand. You can hardly see it now. "I have little left. Enough to open one door, once, for one person."'),
     L('Kallfüray','Kiñe müten.','Solo una.','Only one.'),
     N('Tu kuku no lo piensa. Te toma la cara con las dos manos.','Your kuku does not stop to think. She takes your face in both hands.'),
@@ -521,7 +521,7 @@ setTimeout(()=>{if(typeof MCHK==='undefined'||typeof MSET==='undefined')return;
   MSET.kyraised=s=>{s.flags.ky_raised=1};
   MSET.kytw4=s=>{for(const f of ['tw_coil','tw_grab','tw_crush','tw_hands','tw_vent','tw_sphere'])s.flags[f]=1;for(const m of ['kx1','kx2','kx3','kx4'])s.flags['t:'+m+':'+KX_RING[m]]=1};
   const B0=['intro','pentu','kyarc2','kywlof','kymakun','kytruf','kypewun','kvlow','kypewun1','kytraf','kypewun2','kywal1','kywal1d','kywal2d','kyrim','kyrim1d','kyecho','kybar0','kybar','kyfirst','kypass'];
-  MCHK.push({m:'Kuyfi · Final 4 · la torre se levanta',es:'Santiago: Ngoymatulfe levanta la torre',en:'Santiago: Ngoymatulfe raises the tower',lvl:26,at:['kf_stgo',17,4],set:B0},
+  MCHK.push({m:'Kuyfi · Final 4 · la torre se levanta',es:'Santiago: Ngoymalchefe levanta la torre',en:'Santiago: Ngoymalchefe raises the tower',lvl:26,at:['kf_stgo',17,4],set:B0},
     {m:'Kuyfi · Final 4 · la superficie',es:'Arriba, en la calle: la torre entera, por primera vez',en:'Up in the street: the whole tower, for the first time',lvl:26,at:['kf_torres',3,10],set:B0.concat(['kyraised'])},
     {m:'Kuyfi · Final 4 · la subida',es:'El pie de la torre: los anillos de abajo',en:'The foot of the tower: the lowest rings',lvl:26,at:['kx1',10,38],set:B0.concat(['kyraised','kmrev'])},
     {m:'Kuyfi · Final 5 · la corona',es:'Lo más alto: la corona y Dungupe',en:'The very top: the crown and Dungupe',lvl:28,at:['kx5',10,38],set:B0.concat(['kyraised','kytw4'])},

@@ -95,7 +95,7 @@ ctCharSpriteBig=function(look,dir,fr){
 const OWH={};function owScale(t,im){let h=OWH[t];if(!h){const[cv,c]=mk(im.width,im.height);c.drawImage(im,0,0);const d=c.getImageData(0,0,im.width,im.height).data;let top=-1,bot=-1;
   for(let y=0;y<im.height;y++)for(let x=0;x<im.width;x++)if(d[(y*im.width+x)*4+3]>40){if(top<0)top=y;bot=y}h=OWH[t]=Math.max(8,bot-top+1)}
   const bs=(ET[t]&&ET[t].bs)||44;return (bs>=60?39:31)/h}
-enemyCanvas=function(t,size,fr){if(t==='ngamlef'&&size===((ET[t]&&ET[t].bs)||0)&&GEM_ON&&GEM_READY&&GEMI.en[t]){   /* Ngamleftripael in battle is drawn at four fifths so there is room above it for the strand it hangs from */
+enemyCanvas=function(t,size,fr){if(t==='ngamlef'&&size===((ET[t]&&ET[t].bs)||0)&&GEM_ON&&GEM_READY&&GEMI.en[t]){   /* Ngamkülen in battle is drawn at four fifths so there is room above it for the strand it hangs from */
     const key='GEMNG'+fr;if(ECACHE[key])return ECACHE[key];const full=_gEC2(t,size,fr),k=NGK,[cv,c]=mk(Math.round(full.width*k),Math.round(full.height*k));c.imageSmoothingEnabled=false;c.drawImage(full,0,0,cv.width,cv.height);return ECACHE[key]=cv}
   return _gEC2.apply(this,arguments)};
 const NGK=.8;const _gEC2=function(t,size,fr){const im=GEM_ON&&GEM_READY&&GEMI.en[t];if(!im)return _gEC.apply(this,arguments);

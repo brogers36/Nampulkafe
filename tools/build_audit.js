@@ -21,7 +21,7 @@ kids.push(P([I('18 de diciembre de 2026 · build cfd9fc5 (master) · nothing in 
 kids.push(H1('Summary'));
 kids.push(P('The story holds together well across the year: the four seasons, Liwen, Nawel, Ayün, Kallfüray and the kuku connect, and the family line (Kallfüray → Ayün → Ayün\'s daughter → Liwen → the hero\'s parent → the hero) is consistent wherever it is stated. The machinery is in good shape: no errors anywhere I probed, every map link resolves, every enemy has stats and art.'));
 kids.push(P('The real problems are of one kind: the finale and late scenes rely on things the player may never have seen, because those scenes are optional. Below that, the guide points the wrong way at two moments of the main story, the Spanish speaks to every hero in the masculine, and two lines of the plot need a bridge.'));
-kids.push(tbl([['Severity','Findings'],['MAJOR','1 to 6: the old pewen and the cord, the coast woman, the two births of Ngoymatulfe, the kuku in two places after the end, the guide after the time jump and after the climb'],['MINOR','7 to 11: masculine Spanish for heroines, the name "Kuyfi kuyfi" for two times, Fütra Ngoyman / Ngoymatulfe, guides inside dungeons, a river exit onto water'],['POLISH','12 to 13: one line about the kuku\'s name, the post-game way back to the past']]));
+kids.push(tbl([['Severity','Findings'],['MAJOR','1 to 6: the old pewen and the cord, the coast woman, the two births of Ngoymalchefe, the kuku in two places after the end, the guide after the time jump and after the climb'],['MINOR','7 to 11: masculine Spanish for heroines, the name "Kuyfi kuyfi" for two times, Fütra Ngoyman / Ngoymalchefe, guides inside dungeons, a river exit onto water'],['POLISH','12 to 13: one line about the kuku\'s name, the post-game way back to the past']]));
 
 kids.push(H1('How I checked'));
 kids.push(UL('Read the story text of the main chapters in order (present lof, Pukem I and II, Pewün I with Kuyfi kuyfi, the trafkintu, Walüng, Rimü with the old pewen, the finale, Santiago, the metro, the tower), about 1,400 lines, and followed the threads across them (Ayün, the cord, Kallfüray, Nawel, the kuku, the instruments).'));
@@ -40,10 +40,10 @@ F_('MAJOR','The coast woman is remembered even if she was never met',[
  ['What','On the path to the old pewen: "It is the old woman from the coast, the one who gave you the knot" (kuyrimu2.js:125). That meeting is kf_silent on the Lafken shore (kuypewun2.js:133, mys2): optional, after Koylatufe, on a side map.'],
  ['Effect','A player who skipped it meets a stranger introduced as someone they know.'],
  ['Fix','An alternative line when !mys2 (for example: "an old woman you have never seen, with a red and black cord on her wrist").']]);
-F_('MAJOR','Ngoymatulfe is born twice',[
- ['What','In Kuyfi kuyfi it is born from Kallfüray\'s oath: the fog comes out of her mouth, takes her shape, and the cord becomes the rings of the tower; "Ngoymatulfe has no body of its own and no words of its own. Its body is oaths" (kuyoath.js:110-126). In the finale the song sets you down in a time when "Kallfüray has not been born yet" (kuyfinale.js:43), and there the fog takes its "first form" and is pulled forward (kuyfinale.js:55-100).'],
+F_('MAJOR','Ngoymalchefe is born twice',[
+ ['What','In Kuyfi kuyfi it is born from Kallfüray\'s oath: the fog comes out of her mouth, takes her shape, and the cord becomes the rings of the tower; "Ngoymalchefe has no body of its own and no words of its own. Its body is oaths" (kuyoath.js:110-126). In the finale the song sets you down in a time when "Kallfüray has not been born yet" (kuyfinale.js:43), and there the fog takes its "first form" and is pulled forward (kuyfinale.js:55-100).'],
  ['Effect','Read in order, the creature exists before the oath that the game says created it. The old man\'s line "the fog comes, the fog goes" suggests the intended answer (the first fog is ordinary forgetting, with no voice; the oath gives it one), but no line says so.'],
- ['Options','One sentence at the first form, from Liwen or the narration, tying the two: this fog has no voice yet; one day a mother will lend it hers. Or name the first form differently from Ngoymatulfe.']]);
+ ['Options','One sentence at the first form, from Liwen or the narration, tying the two: this fog has no voice yet; one day a mother will lend it hers. Or name the first form differently from Ngoymalchefe.']]);
 F_('MAJOR','After the ending the kuku is in the crown and in the lof',[
  ['What','At the crown the kuku says "Eymi amuaymi. Iñche mülekayan faw" (I am staying here) and the closing note says the game stays on the crown (kuyfinale.js:477-495). After ky_done the kuku also stands in the present-day lof and talks ("Allküfiñ, kuku. When you want to go, ask me. I will tell you where", kuyfinale.js:497), in the Santiago plaza (kuyfinale.js:400), and between the towers to take you home.'],
  ['Effect','Three kukus at once, and a promise ("ask me, I will tell you where") that leads nowhere yet. The round-2 playtest noted the same.'],
@@ -64,9 +64,9 @@ F_('MINOR','"Kuyfi kuyfi" names two different times',[
  ['What','The lof of Kallfüray by the river is the map "Kuyfi kuyfi" with its own quest-log line (kuyoath.js:36); in the finale Liwen calls the grey plain before Kallfüray\'s birth "Kuyfi kuyfi" too (kuyfinale.js:43).'],
  ['Effect','A player can take the finale\'s plain for the lof they already visited, which deepens finding 3.'],
  ['Fix','A different word for one of them; Brandon\'s choice.']]);
-F_('MINOR','The Kewün boss has two names, and its link to Ngoymatulfe is not said',[
- ['What','The opening narration says "since Fütra Ngoyman fell" (kuyworld.js, four times); everywhere else, in both games, it is Fütra Ngoymatulfe. Kuyfi\'s enemy is "Ngoymatulfe" and the tower "Fütra Langümkewünfe". On the metro platform the narration says you have seen it before, over the island (kuymetro.js:87), which implies it is the same being.'],
- ['Fix','Use Fütra Ngoymatulfe in the opening; decide whether Kuyfi\'s Ngoymatulfe is the one Kewün defeated (then one line at the first meeting would help).']]);
+F_('MINOR','The Kewün boss has two names, and its link to Ngoymalchefe is not said',[
+ ['What','The opening narration says "since Fütra Ngoyman fell" (kuyworld.js, four times); everywhere else, in both games, it is Fütra Ngoymalchefe. Kuyfi\'s enemy is "Ngoymalchefe" and the tower "Fütra Langümkewünfe". On the metro platform the narration says you have seen it before, over the island (kuymetro.js:87), which implies it is the same being.'],
+ ['Fix','Use Fütra Ngoymalchefe in the opening; decide whether Kuyfi\'s Ngoymalchefe is the one Kewün defeated (then one line at the first meeting would help).']]);
 F_('MINOR','Guides inside dungeons point outside',[
  ['What','In the cave of forgetting (kp_fd1 to kp_heart) the guide keeps pointing to its entrance, kp_ngoyman; inside the eddy it points to Weda Awkiñ\'s den, outside the eddy. [played]'],
  ['Fix','Guide entries for the inside of each, or none while inside.']]);

@@ -204,7 +204,7 @@ function kyTurnHUD(c,px,py,pw,ph){if(!B||!B.turnOf||!(S.flags&&S.flags.ky_open)|
   const col=t==='en'?'#ff9a8a':'#ffe890',w=Math.min(LW-px-20,lab.length*6+16),x=Math.max(6,Math.round((px-w)/2));
   R(c,x-1,5,w+2,15,'#000');ctWin(c,x,6,w,13);OV.push(()=>txt(lab,x+w/2,16,col,11,'center'))}
 
-/* ---------- the instruments: each servant of Ngoymatulfe holds a sound spirit prisoner; freed, it gives the pair an instrument,
+/* ---------- the instruments: each servant of Ngoymalchefe holds a sound spirit prisoner; freed, it gives the pair an instrument,
    and Liwen's song grows with each one. With all eight, the full song (the end of Kuyfi Mapu, at the fall into the future). ---------- */
 const KY_PULLU={es:'awkiñ püllü',en:'awkiñ püllü'};   // the sound spirits (Brandon, Dec 10); one constant so it can change
 const KY_INST=[{k:'kultrun',boss:'Ifünche',es:'el kultrun',en:'the kultrun',fx:['el kultrun marca el pulso: sanan más, y se van la escarcha y el silencio','the kultrun keeps the beat: you heal more, and the frost and the silence go']},

@@ -1,7 +1,7 @@
 /* ============================================================
    KUYFI MAPU: Pukem, the second arc (upriver)
    After the Ifünche falls, the words of habit (-ke-) are still fading in the lof upriver, Wente lof, where the hearths
-   go out by themselves: Trufken, the Ash, Ngoymatulfe's second servant of the winter, lives under a burnt ruka there.
+   go out by themselves: Trufken, the Ash, Ngoymalchefe's second servant of the winter, lives under a burnt ruka there.
    - four new overworld maps east of the frozen wetland: the winter road, the pass, the dark forest, Wente lof
    - the Ash's cave: two floors and the den
    - two new regulars (trufken wekufü, ayliñ wekufü) mixed with Game 1's old wekufü (pire, kura, mewlen, ko, ngürüfilu, kurü trewa,
@@ -24,7 +24,7 @@ Object.assign(KY_ART,{trufkenw:{src:'mawek',hue:0,sat:.05,br:.7,k:.9},ayling:{sr
 for(const t of ['trufkenw','ayling','trufken','ftromu']){const a=KY_ART[t];
   if(typeof SPR2!=='undefined'&&SPR2[a.src]){SPR2[t]=SPR2[a.src];if(SPR2[a.src+'@b'])SPR2[t+'@b']=SPR2[a.src+'@b']}
   if(typeof GEMD!=='undefined'&&GEMD.sz&&GEMD.sz[a.src]&&!GEMD.sz[t]){const z=GEMD.sz[a.src];GEMD.sz[t]={cw:Math.round(z.cw*a.k),ch:Math.round(z.ch*a.k),bw:Math.round(z.bw*a.k),bh:Math.round(z.bh*a.k)}}}
-/* the old wekufü of the land walk the second arc beside the new ones (Dec 10): Ngoymatulfe's servants wake what was always here */
+/* the old wekufü of the land walk the second arc beside the new ones (Dec 10): Ngoymalchefe's servants wake what was always here */
 Object.assign(KY_HABIT,{pire:{r:'küpa',pre:'Pukem mew ',es:'En invierno suele venir.',en:'In winter it usually comes.'},kura:{r:'trana',pre:'Winkul mew ',es:'Del cerro suele caerse.',en:'It usually tumbles down the hill.'},
   kowek:{r:'tripa',pre:'Leufü mew ',es:'Del río suele salir.',en:'It usually comes out of the river.'},nguruvilu:{r:'tripa',pre:'Ko mew ',es:'Del agua suele salir.',en:'It usually comes out of the water.'},
   mewlen:{r:'ñam',pre:'',es:'Suele desaparecer.',en:'It usually vanishes.'},kurutrewa:{r:'lef',pre:'Pun mew ',es:'De noche suele correr.',en:'At night it usually runs.'},

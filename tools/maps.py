@@ -1224,7 +1224,7 @@ g[2][3]='Z';g[2][12]='V';g[5][11]='U';g[1][7]='F'
 carve0(g,7,8,2,1)
 carve0(g,7,9,2,1)
 E_['s_centro']=[''.join(r) for r in g]
-# ---- the Santiago act: feria + radio (ngoyngoyün), Metro (ngamleftripael), blocks (fillantü)
+# ---- the Santiago act: feria + radio (ngoyngoyün), Metro (ngamkülen), blocks (fillantü)
 # s_feria: the big street market, west of the plaza; the radio station is on the top row
 c=U(40,14)
 blocks(c,0,3,[(0,6),(7,7),(15,5),(21,8),(30,4),(35,5)])

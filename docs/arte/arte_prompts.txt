@@ -1,4 +1,4 @@
-##### PART 1 of 15: Final battle
+##### PART 1 of 16: Final battle
 
 This document asks for 11 separate pictures, numbered 001 to 011. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 001. When a picture is finished, write its number, its file name and how many are left, for example: "001 done, def_gz_witranalwe.png, 10 left". Then stop and wait until I write "next".
@@ -160,7 +160,7 @@ FOUR FRAMES, one single action:
 Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
 LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
 
-##### PART 2 of 15: Final battle
+##### PART 2 of 16: Final battle
 
 This document asks for 10 separate pictures, numbered 012 to 021. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 012. When a picture is finished, write its number, its file name and how many are left, for example: "012 done, nhtra.png, 9 left". Then stop and wait until I write "next".
@@ -313,7 +313,7 @@ The FORMAT picture is another character's walking sheet: use only its first thre
 ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
 LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
 
-##### PART 3 of 15: Enemies
+##### PART 3 of 16: Enemies
 
 This document asks for 11 separate pictures, numbered 022 to 032. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 022. When a picture is finished, write its number, its file name and how many are left, for example: "022 done, n3mal.png, 10 left". Then stop and wait until I write "next".
@@ -448,7 +448,7 @@ ROW 2, its end, one single action, facing LEFT:
 4 an open slate with a small gold light on it, leaves around.
 LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The same creature, the same size and the same ground line in every cell. Everything fits inside its cell. No bright green inside the figure.
 
-##### PART 4 of 15: Enemies
+##### PART 4 of 16: Enemies
 
 This document asks for 11 separate pictures, numbered 033 to 043. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 033. When a picture is finished, write its number, its file name and how many are left, for example: "033 done, n6pol.png, 10 left". Then stop and wait until I write "next".
@@ -579,7 +579,7 @@ ROW 1, in battle, facing LEFT: 1, 2 and 3 a slow idle loop with only small chang
 ROWS 2, 3 and 4, on the map: it swims in slow beats: the bell opens and closes. It must clearly MOVE from frame to frame. Row 2 seen from the FRONT, coming toward us; row 3 seen from the BACK; row 4 SIDE view facing LEFT. In each of these rows, a loop of four frames. Keep a simple, strong silhouette: it is shown small.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF MAGENTA background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells. The same creature, the same size and the same ground line in every cell of a row. Everything fits inside its cell. No magenta or pink inside the figure.
 
-##### PART 5 of 15: Enemies
+##### PART 5 of 16: Enemies
 
 This document asks for 11 separate pictures, numbered 044 to 054. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 044. When a picture is finished, write its number, its file name and how many are left, for example: "044 done, nvcra.png, 10 left". Then stop and wait until I write "next".
@@ -712,7 +712,7 @@ Row 3: 9 sniffing, nose to the ground. 10 defending: legs wide, head low, flame 
 Row 4: 13 howling, sitting, nose to the sky. 14 struck, twisting back to the right, eyes shut. 15 lying on its side, flame out, only a thin blue thread at the tail; asleep, not hurt, no blood. 16 victory: sitting up straight, tongue out, tail high.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 4 x 4 grid of sixteen equal cells, the dog at the same size in every cell, standing on the same baseline. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 6 of 15: People: the school, the quiet house, Puel mapu, Pire lof
+##### PART 6 of 16: People: the school, the quiet house, Puel mapu, Pire lof
 
 This document asks for 13 separate pictures, numbered 055 to 067. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 055. When a picture is finished, write its number, its file name and how many are left, for example: "055 done, p_fermina.png, 12 left". Then stop and wait until I write "next".
@@ -837,7 +837,7 @@ ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from th
 In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 7 of 15: People: the school, the quiet house, Puel mapu, Pire lof
+##### PART 7 of 16: People: the school, the quiet house, Puel mapu, Pire lof
 
 This document asks for 12 separate pictures, numbered 068 to 079. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 068. When a picture is finished, write its number, its file name and how many are left, for example: "068 done, tk_chuchu.png, 11 left". Then stop and wait until I write "next".
@@ -953,7 +953,7 @@ ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from th
 In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 8 of 15: People: San Pedro, Viña, Concepción of the future, Candelaria
+##### PART 8 of 16: People: San Pedro, Viña, Concepción of the future, Candelaria
 
 This document asks for 11 separate pictures, numbered 080 to 090. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 080. When a picture is finished, write its number, its file name and how many are left, for example: "080 done, sp_vecino.png, 10 left". Then stop and wait until I write "next".
@@ -1060,7 +1060,7 @@ ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from th
 In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 9 of 15: People: San Pedro, Viña, Concepción of the future, Candelaria
+##### PART 9 of 16: People: San Pedro, Viña, Concepción of the future, Candelaria
 
 This document asks for 11 separate pictures, numbered 091 to 101. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 091. When a picture is finished, write its number, its file name and how many are left, for example: "091 done, vi_rel.png, 10 left". Then stop and wait until I write "next".
@@ -1173,7 +1173,7 @@ Row 3, seen from the front, with the gifts: 1 receiving something with both hand
 Row 4: 1 and 2, seen from the BACK, opening a door that is NOT drawn, one arm forward. 3 seen from the back, looking over her shoulder with a smile. 4 seen from the back, walking.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the woman at the same size in every cell, feet on the same baseline of each row. Clothes, hair, glasses and silver are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 10 of 15: The other peoples
+##### PART 10 of 16: The other peoples
 
 This document asks for 11 separate pictures, numbered 102 to 112. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 102. When a picture is finished, write its number, its file name and how many are left, for example: "102 done, ka_kaw_m.png, 10 left". Then stop and wait until I write "next".
@@ -1280,7 +1280,7 @@ ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from th
 In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 11 of 15: The other peoples
+##### PART 11 of 16: The other peoples
 
 This document asks for 10 separate pictures, numbered 113 to 122. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 113. When a picture is finished, write its number, its file name and how many are left, for example: "113 done, ka_que_m.png, 9 left". Then stop and wait until I write "next".
@@ -1392,7 +1392,7 @@ WHAT TO DRAW: the four things in the WHAT TO DRAW picture, in the same places. T
 4 (bottom right) Three small blue waves breaking on a strip of sand.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book, one thing in the middle of each cell. No people. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 12 of 15: Things
+##### PART 12 of 16: Things
 
 This document asks for 11 separate pictures, numbered 123 to 133. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 123. When a picture is finished, write its number, its file name and how many are left, for example: "123 done, nc_things.png, 10 left". Then stop and wait until I write "next".
@@ -1503,7 +1503,7 @@ WHAT TO DRAW: the six things in the WHAT TO DRAW picture, in the same places. Th
 From left to right, top to bottom: 1 a school desk for two with its bench, ivory ceramic on bronze legs, a pale green glass top. 2 a wide dark blue board in a bronze frame, only lines of green and gold light on it, ivy over one corner; no letters. 3 a window full of roots and leaves pressing against the glass from outside. 4 a glass case with three small old PONCHOS hanging in it: one striped red, black and cream, one cream, one blue. 5 a round bronze platform with a tall ivory back, where a robot recharges, a little moss on top. 6 a small pile of old ivory tablets.
 LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 13 of 15: Things
+##### PART 13 of 16: Things
 
 This document asks for 10 separate pictures, numbered 134 to 143. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 134. When a picture is finished, write its number, its file name and how many are left, for example: "134 done, fu_things3.png, 9 left". Then stop and wait until I write "next".
@@ -1591,7 +1591,7 @@ The same view as in the STYLE picture: from the front and a little from above.
 WHAT TO DRAW: the tree in the WHAT TO DRAW picture (a rough computer model: copy what it is, NOT the smooth 3D look). A very old FOYE (Drimys winteri, the canelo of southern Chile): a thick straight trunk with smooth warm grey-brown bark and strong roots, a broad, dense, dark green crown of long leathery leaves that are pale silvery underneath, and small white flowers in clusters. A strip of RED WOOL is tied round the trunk, with a small old wooden board hanging from it (blank). It is a respected tree: draw it with care, with nothing hanging in it or leaning on it, and no people.
 LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. The tree alone, centred, almost as high as the picture. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
 
-##### PART 14 of 15: Backgrounds, pictures and grounds
+##### PART 14 of 16: Backgrounds, pictures and grounds
 
 This document asks for 12 separate pictures, numbered 144 to 155. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 144. When a picture is finished, write its number, its file name and how many are left, for example: "144 done, n1_fondo_hielo.png, 11 left". Then stop and wait until I write "next".
@@ -1719,7 +1719,7 @@ THROUGH THE WINDOW: snow-covered mountains, very far away, at dusk. IN THE STEAM
 No text, no letters, no notes of music. The people are drawn with dignity and joy, not as caricatures.
 LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
 
-##### PART 15 of 15: Backgrounds, pictures and grounds
+##### PART 15 of 16: Backgrounds, pictures and grounds
 
 This document asks for 12 separate pictures, numbered 156 to 167. Make ALL of them. Do not skip, merge, shorten or choose between them.
 Work in order, ONE picture per answer. Start now with 156. When a picture is finished, write its number, its file name and how many are left, for example: "156 done, vi_fiesta.png, 11 left". Then stop and wait until I write "next".
@@ -1850,4 +1850,26 @@ LEFT SQUARE, a floor seen straight from above: very dark blue polished glass eng
 RIGHT SQUARE, a wall seen straight from the front: very dark blue panels crossed by thin cyan diagonal lines, with a few small golden arrow-shaped signs (blank) all pointing to the right.
 Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no furniture, no people, no letters.
 LAYOUT: one image, 2048 x 1024. The two squares fill it, with a straight vertical band of flat #FF00FF magenta, 64 pixels wide, between them. No frame, no text.
+
+##### PART 16 of 16: Companions of the road
+
+This document asks for ONE picture, number 168. Make it complete, with all its poses.
+Work in order, ONE picture per answer. Start now with 168. When a picture is finished, write its number, its file name and how many are left, for example: "168 done, aukan_battle.png, 0 left". Then stop and wait until I write "next".
+Each number is a complete order of its own, with its own size, grid and background colour. Reread that number's full text before you draw it. Nothing from one creature or person may pass to the next, except where a text says that it belongs with the picture before it.
+In the texts, "the attached picture" always means the pictures directly under that same number in this document. The word under each picture (STYLE, FORMAT, WHO...) is the name that the text uses for it. They are references: do not send them back to me.
+If you cannot make one of them, say which number and why, and wait. Never go past it in silence.
+
+=== 168 · Aukan, battle sheet  ->  aukan_battle.png
+Pictures: CHARACTER = auk_sheet.png, FORMAT = personajes__format_battle16.png
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG, matching the attached CHARACTER picture exactly: the same man, the same chunky pixel size, dark one-pixel outlines, cel shading with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering.
+THE CHARACTER: Aukan, a Mapuche farmer of about forty-five from the steppe of Neuquén. Do not redesign him: warm brown skin, short stubble, black hair to the shoulders, a black and white woven headband tied behind, an open green jacket over a dark grey hooded jumper, sand-coloured work trousers, brown boots. The same head-to-body proportions as in the CHARACTER picture.
+His tools are the ones he works with every day, not weapons: a small SICKLE with a wooden handle, and a coiled leather ROPE. He is calm and practical. Drawn with dignity, not as a caricature; no feathers, no face paint, no ceremonial objects.
+The FORMAT picture is another character's battle sheet: use it only for the layout.
+SIXTEEN POSES, all in side view facing LEFT:
+Row 1: 1 standing ready, knees a little bent, the sickle low in one hand. 2 the same, breathing in. 3 running, left foot forward. 4 running, right foot forward.
+Row 2, cutting ONE: 5 the arm with the sickle drawn back. 6 the cut, body turned, arm across. 7 the end of the cut, low. 8 straightening up again.
+Row 3: 9 a wide, low sweep, start, leaning to the right. 10 the same sweep, end, leaning to the left. 11 swinging the loop of the rope over his head. 12 throwing the rope, arm stretched to the left, the loop open in the air and wholly inside the cell.
+Row 4: 13 kneeling, gathering green leaves. 14 standing, offering a bunch of green leaves with both hands. 15 struck, bent backward, eyes shut. 16 sitting on the ground, tired, one hand on his knee; no blood.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 4 x 4 grid of sixteen equal cells, the man at the same size in every cell, feet on the same baseline of each row. Leave magenta all around him; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure.
 

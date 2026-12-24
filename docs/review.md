@@ -621,3 +621,14 @@ Story decisions taken by Claude here:
 - Gone from the game: «Pikun püle amulay.», «Willi püle amulay.» as directions.
 - Enemies still computer models, waiting for painted sheets: docs/enemigos_prompts.txt (31). Deaths and redesigns for the end: docs/muertes_prompts.txt (21).
 - People that are still computer models: the school (Likan, Lemu, two children, the teacher, Llankiray), the quiet house (Suyai, Küyenray, Elisa, Segundo, Ñekul, the old ones), Nahuel in Puel mapu. Their prompts are in escuela_candelaria, casa_callada and puel_mapu.
+
+
+## Dec 24: Aukan comes along (src/namguest.js) · all forms ⚑
+
+| Mapudungun | gloss | where |
+|---|---|---|
+| Katrükachunge! | cut grass! (the whole job: hits all) | order to Aukan; katrükachuken is approved, the -nge form is Claude's |
+| Katrüfinge tüfachi kachu! | cut this grass! (one) | order to Aukan |
+| Trarifinge! | tie it up! | order to Aukan |
+| Kintulawennge! | look for lawen! | order to Aukan (noun inside; n + ng at the seam) |
+| Amuaiñ! | let us go! | Aukan, when he joins (there are three of you) |

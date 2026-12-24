@@ -641,7 +641,9 @@ Story decisions taken by Claude here:
 - 53 painted sheets: 31 enemies, the 5 of the chase, 11 deaths of his summons, Fermina (tools/nam_dec24.py → src/namd24data.js).
 - Stand-ins recoloured from other painted people until their sheets come (tools/nam_standins.py): the five of the lof (175), the old man (176) and the girl (177) at home.
 - Music: the Dunguaiñ scene and the song after the rain, sampled instruments (tools/nam_end_music.py → src/namendmus.js).
-- Prompts: docs/arte, parts 17 (the rings, 169 to 174) and 18 (people of the last levels, 175 to 177). Received: 001 to 052, 055 to 079, 168.
+- Prompts: docs/arte, parts 17 (the rings, 169 to 174) and 18 (people of the last levels, 175 to 177). Received: 001 to 052, 055 to 079, 091 to 101, 168.
 
-- Painted people, parts 06 and 07 (tools/nam_people3.py): 23 in the game. **pu_aukan.png (075) is kept but not used**: a man with a blue beret and a moustache, while Aukan's battle sheet (168) and his walking sheet are the man with the headband and the green jacket.
+- Painted people, parts 06 and 07 (tools/nam_people3.py): 23 in the game. The man of pu_aukan.png (075: blue beret, moustache) is now **Evaristo**, the neighbour in the yard of Puel mapu (Brandon: "Make the beret man a neighbor"). ⚑ his name; his one word is the approved Kintuwakaken.
 - art/nam/sheets/otras: a second set of ten summon deaths, kept; the first set is in the game.
+- Part 09 (tools/nam_people4.py → src/namppldata.js): the eight of the flying city, Lafkenpan, the creator, and Carmen's sixteen poses, used in her scene. The close-up with the wink keeps the first, larger drawing.
+- Nampulkafe_final_assets_v2_1.docx: its 18 pictures were already here; nz0 to nz4 and def_nz4 in it are the older forms with props, replaced on Dec 23.

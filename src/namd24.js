@@ -11,13 +11,13 @@ Object.assign(NMWHO,{Kuku:'fn_kuku',Pewenray:'pewenray',Zoila:'zoila','Papay Zoi
   'Fücha wentru':()=>CUR==='fn_lof'?'lofabu':M&&M.region==='nmf'||/^co_/.test(CUR)?'co_vec':/^nc_/.test(CUR)?'fucha':null});
 /* the painted people of the school, the quiet house, Puel mapu and Pire lof (parts 06 and 07): nobody stands in for them any more; Aukan keeps his headband and jacket, the same man as in his battle sheet */
 for(const k of ['tkman','tksuy','tkkol','tkseg','tkmch','tkeli','puail','punah','putit'])delete TKSUB[k];for(const k of ['tkkuy','tkchu'])delete TKTINT[k];
-for(const [k,f] of [['kichaw','walker'],['tknek','fisher'],['tkbuy','seller'],['tksegh','tkseg'],['tkelih','tkeli'],['rayenp','childf']])LOOKS[k]=Object.assign({},LOOKS[f]);
-Object.assign(NMPFB,{kimadre:'gatherer',kilikan:'childf',kilemu:'child',kinino:'child',kinina:'childf',kiprofe:'walker',kichaw:'walker',tkkuy:'kuku',tkman:'h_man',tksuy:'childf',tknek:'fisher',tkbuy:'seller',tkchu:'kuku',tkkol:'lonko3',tkseg:'seba',tksegh:'seba',tkeli:'fisherw',tkelih:'fisherw',tkmch:'child',puail:'gatherer',punah:'child',putit:'seller',rayenp:'childf'});
+for(const [k,f] of [['kichaw','walker'],['tknek','fisher'],['tkbuy','seller'],['tksegh','tkseg'],['tkelih','tkeli'],['rayenp','childf'],['puvec','walker']])LOOKS[k]=Object.assign({},LOOKS[f]);
+Object.assign(NMPFB,{kimadre:'gatherer',kilikan:'childf',kilemu:'child',kinino:'child',kinina:'childf',kiprofe:'walker',kichaw:'walker',tkkuy:'kuku',tkman:'h_man',tksuy:'childf',tknek:'fisher',tkbuy:'seller',tkchu:'kuku',tkkol:'lonko3',tkseg:'seba',tksegh:'seba',tkeli:'fisherw',tkelih:'fisherw',tkmch:'child',puail:'gatherer',punah:'child',putit:'seller',rayenp:'childf',puvec:'walker'});for(let i=0;i<16;i++){LOOKS['clp'+i]=Object.assign({},LOOKS.carmen);NMPFB['clp'+i]='carmen'}
 {const _m=nmMood;nmMood=function(k){if(M&&M.region==='nmf')return _m.apply(this,arguments);const F=S.flags||{};
   if(/^ki(madre|likan|lemu|nino|nina|profe|chaw)$/.test(k))return nmHas('kim',1)?3:k==='kimadre'?1:k==='kichaw'?(F.ki_poncho?3:1):0;
   if(/^tk(chu|kol|seg|mch|eli)$/.test(k))return 3;if(k==='tkkuy')return tkDone()?3:1;if(k==='tknek')return F.tk_fish===3||tkDone()?3:1;if(k==='tkbuy')return 0;if(/^tk(man|suy|segh|elih)$/.test(k))return tkDone()?3:0;
-  if(/^pu(ail|nah|tit)$/.test(k))return puFin()?3:0;if(k==='rayenp')return F.nm_c1_rayen||F.nm_c1_done?3:0;return _m.apply(this,arguments)}}
-Object.assign(NMWHO,{Likan:'kilikan',Lemu:'kilemu','Kiñe chaw':'kichaw',Profesor:'kiprofe',Suyai:'tksuy',Nekul:'tknek','La chuchu':'tkchu','Kolüñir':'tkkol','Ailén':'puail',Rayen:'rayenp',Nahuel:'punah',Tito:'putit',
+  if(/^pu(ail|nah|tit|vec)$/.test(k))return puFin()?3:0;if(k==='rayenp')return F.nm_c1_rayen||F.nm_c1_done?3:0;return _m.apply(this,arguments)}}
+Object.assign(NMWHO,{Likan:'kilikan',Lemu:'kilemu','Kiñe chaw':'kichaw',Profesor:'kiprofe',Suyai:'tksuy',Nekul:'tknek','La chuchu':'tkchu','Kolüñir':'tkkol','Ailén':'puail',Rayen:'rayenp',Nahuel:'punah',Tito:'putit',Evaristo:'puvec','Carmen Lienkura':'clp0',Dewmaawkantunfe:'dewma',
   Manke:()=>CUR==='tk_mem'?'tkmch':'tkman',Segundo:()=>CUR==='tk_mem'?'tkseg':'tksegh',Elisa:()=>CUR==='tk_mem'?'tkeli':'tkelih'});
 
 /* ---------- the dog's name ----------

@@ -101,7 +101,7 @@ function nmRing(i){const O=NM_OATHS[i],st=nmRingState(i),F=S.flags;
     for(let i=0;i<5;i++)if(tx===NM_RING[i][0]&&ty===NM_RING[i][1])return nmRing(i)}return _it.apply(this,arguments)}}
 {const _tm=tryMove;tryMove=function(d){if(mode==='map'&&!active&&CUR==='nm_rupu'&&DV[d]){const [dx,dy]=DV[d],tx=P.x+dx,ty=P.y+dy;
     for(let i=0;i<5;i++)if(tx===NM_RING[i][0]&&ty===NM_RING[i][1]){P.dir=d;return nmRing(i)}}return _tm.apply(this,arguments)}}
-function nmDrawRing(c,X,Y,i){const st=nmRingState(i),t=frame/18+i,pulse=.5+.5*Math.sin(t);
+function nmDrawRing(c,X,Y,i){const st=nmRingState(i),t=frame/18+i,pulse=.5+.5*Math.sin(t);if(typeof nmRingArt==='function'&&nmRingArt(c,X,Y,i,st))return;
   const col=st.h1&&st.h2?'255,230,140':st.h1?'200,170,255':st.open?'255,214,120':'150,130,190';
   c.save();c.globalCompositeOperation='lighter';const g=c.createRadialGradient(X,Y,2,X,Y,22);g.addColorStop(0,'rgba('+col+','+(.45+.2*pulse).toFixed(2)+')');g.addColorStop(1,'rgba('+col+',0)');c.fillStyle=g;c.fillRect(X-22,Y-22,44,44);c.restore();
   c.save();c.strokeStyle='rgba('+col+','+(st.open||st.h1?1:.6)+')';c.lineWidth=2;

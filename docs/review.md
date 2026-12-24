@@ -639,11 +639,17 @@ Story decisions taken by Claude here:
 - **The name of the game is Ñampulkafe** (Brandon, Dec 24): the word is ñampulkafe. A longer spelling was in the game for one hour and is gone, in the title and in the dialogue.
 - **The dog's name** is chosen when he joins and can be changed in the menu (S.dogName, src/namd24.js). People who say his name in Mapudungun still say Kallfütrewa. Suggested names (approved by Brandon, Dec 24): Pun (night), Kütral (fire), Küyen (moon), Wangülen (star).
 - 53 painted sheets: 31 enemies, the 5 of the chase, 11 deaths of his summons, Fermina (tools/nam_dec24.py → src/namd24data.js).
-- Stand-ins recoloured from other painted people until their sheets come (tools/nam_standins.py): the five of the lof (175), the old man (176) and the girl (177) at home.
 - Music: the Dunguaiñ scene and the song after the rain, sampled instruments (tools/nam_end_music.py → src/namendmus.js).
-- Prompts: docs/arte, parts 17 (the rings, 169 to 174) and 18 (people of the last levels, 175 to 177). Received: 001 to 052, 055 to 079, 091 to 101, 168.
 
 - Painted people, parts 06 and 07 (tools/nam_people3.py): 23 in the game. The man of pu_aukan.png (075: blue beret, moustache) is now **Evaristo**, the neighbour in the yard of Puel mapu (Brandon: "Make the beret man a neighbor"). ⚑ his name; his one word is the approved Kintuwakaken.
 - art/nam/sheets/otras: a second set of ten summon deaths, kept; the first set is in the game.
 - Part 09 (tools/nam_people4.py → src/namppldata.js): the eight of the flying city, Lafkenpan, the creator, and Carmen's sixteen poses, used in her scene. The close-up with the wink keeps the first, larger drawing.
 - Nampulkafe_final_assets_v2_1.docx: its 18 pictures were already here; nz0 to nz4 and def_nz4 in it are the older forms with props, replaced on Dec 23.
+
+## Dec 24, parts 10 to 15, 17 and 18: 75 painted sheets (tools/nam_things24.py → src/namthingsdata.js, src/namthings.js)
+
+- The seven visits: the fourteen people walk, turn and have a face when they speak; the Quechua house, llama and water are their own now, no longer the Aymara ones. One and two mussels are the painted stone of three with the others covered.
+- Every thing of Concepción, San Pedro, the school, the quiet house, Puel mapu, the school of the machines, Viña and the flying city; nine floors and walls; ten battle backgrounds (San Pedro's is used in San Pedro, in Concepción and in the countryside round them).
+- Pictures at the end of a chapter: the table of six, the kitchen, the feast, the landing. The yellow house in the evening closes the scene with Carmen, and Candelaria stays in evening light until you leave.
+- The rings: on the road asleep, awake, half found, whole or stopped up, with the place seen through them; tied in the last place, and they let go one after another; each oath has its own in the battles and in Dunguaiñ; whoever comes to help steps out of one. The lof passes buckets.
+- Still computer models or drafts: 053 (Adkintufe walking), 054 (Kallfütrewa in battle) and 080 to 090 (part 08). docs/arte has only those.

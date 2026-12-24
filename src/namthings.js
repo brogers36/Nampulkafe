@@ -53,3 +53,9 @@ for(const id of KAK){const m=MAPS['ka_'+id],K=KA[id],V={que:{casa:'casa2',llama:
 let CLDUSK=0;{const _n=nmShot;nmShot=function(k,done){if(k==='noche')CLDUSK=1;return _n.apply(this,arguments)}}
 {const _lm=loadMap;loadMap=function(id){if(id!=='sp_cand')CLDUSK=0;return _lm.apply(this,arguments)}}
 {const _et=kyEraTint;kyEraTint=function(c){const r=_et.apply(this,arguments);if(CLDUSK&&CUR==='sp_cand'&&mode==='map'){c.save();c.globalCompositeOperation='multiply';c.fillStyle='#8088c8';c.fillRect(0,0,LW,LH);c.restore();const X=(CLX+7.5)*T-CAM.x,Y=(CLY+5)*T-CAM.y+VY;c.save();c.globalCompositeOperation='lighter';for(const [dx,dy,q] of [[-52,-4,24],[44,-4,20],[0,62,30]]){const g=c.createRadialGradient(X+dx,Y+dy,1,X+dx,Y+dy,q);g.addColorStop(0,'rgba(255,190,90,.34)');g.addColorStop(1,'rgba(255,170,70,0)');c.fillStyle=g;c.fillRect(X+dx-q,Y+dy-q,q*2,q*2)}c.restore()}return r}}
+
+/* ---------- the four of San Pedro (080 to 083) ---------- */
+for(const [k,f] of [['sp_vecino','seller'],['sp_humedal','kuku'],['sp_pescadora','fisherw'],['sp_nino','child']]){LOOKS[k]=Object.assign({},LOOKS[f]);NMPFB[k]=f}
+for(const m in MAPS)if(/^sp_/.test(m))for(const e of MAPS[m].ents||[]){const k={sp_vec:'sp_vecino',sp_p4:'sp_humedal',sp_w_cha:'sp_pescadora',sp_w_awk:'sp_nino'}[e.id];if(k){e.look=k;if(k==='sp_humedal')e.fem=1}}
+{const at=k=>()=>M&&M.region==='nm3'?k:null;Object.assign(NMWHO,{'El vecino':at('sp_vecino'),'The neighbour':at('sp_vecino'),'Una pescadora':at('sp_pescadora'),'A fisherwoman':at('sp_pescadora'),'Un niño con una pelota':at('sp_nino'),'A boy with a ball':at('sp_nino')})}
+{const _m=nmMood;nmMood=function(k){return /^sp_(vecino|humedal|pescadora|nino)$/.test(k)?(S.flags.sp_run?3:0):_m.apply(this,arguments)}}

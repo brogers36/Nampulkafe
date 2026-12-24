@@ -9,9 +9,9 @@
      Wirarnge!    howl       heals you both · 1 ✦ · from the third half on
    There are two of you now, so the wekufü stand a little longer (ordinary ones +15 %, minibosses and oaths +35 %).
    He has life of his own (three quarters of yours). If he falls, his flame goes out and he comes back by himself after two rounds.
-   Art: his walk and his tunnel sheets (NMDOGB); a battle sheet of his own is asked for in docs/Nampulkafe_personajes_Gemini.docx.
+   Art: his battle sheet, sixteen poses (Brandon, Dec 24; src/namlastdata.js): 0 1 standing, 2 crouching, 3 leaping, 4 biting, 5 landing, 6 7 barking, 8 sniffing, 9 defending, 10 11 blue fire, 12 howling, 13 struck, 14 asleep, 15 when it is over.
    ============================================================ */
-const NMDB=NMDOGB.map(u=>{const o={im:null},i=new Image();i.onload=()=>{o.im=i;const [a,c]=mk(Math.ceil(i.width/2),Math.ceil(i.height/2));c.imageSmoothingEnabled=true;c.drawImage(i,0,0,i.width/2,i.height/2);a._hd2=()=>i;o.cv=a};i.src=u;return o});
+const NMDB=NMDGF.map(u=>{const o={im:null},i=new Image();i.onload=()=>{o.im=i;const [a,c]=mk(Math.ceil(i.width/2),Math.ceil(i.height/2));c.imageSmoothingEnabled=true;c.drawImage(i,0,0,i.width/2,i.height/2);a._hd2=()=>i;o.cv=a};i.src=u;return o});
 const dgOn=()=>!!(B&&B.dg&&B.dg.hp>0);
 {const _st=kyStart;kyStart=function(){_st.apply(this,arguments);if(B&&nmOn()&&S.flags.nm_dog&&!B.pt){const mx=Math.max(10,Math.round(maxHP()*.75))+(S.flags.nc_feria?4:0);B.dg={max:mx,hp:mx,hit:0,down:0,bk:0,p:null,pt:0};
     for(const e of B.en){const k=ET[e.t].boss||ET[e.t].mini?1.35:1.15;e.max=Math.round(e.max*k);e.hp=Math.round(e.hp*k)}}else if(B)B.dg=null}}
@@ -54,14 +54,14 @@ function dgHowl(){try{const c=AU.c;if(!c||AU.muted)return;const t=c.currentTime;
 const DGSP=[];
 function dgDraw(c){const d=B&&B.dg;if(!d)return;if(d.pt>0&&d.pt<9999)d.pt--;if(d.pt===0){d.p=null;d.pt=-1}if(d.hit>0)d.hit--;if(!d.guard&&d.p==='guard')d.p=null;
   const X0=LW-132,Y0=141,k=d.p0?1-Math.max(0,d.pt)/d.p0:1;let x=X0,y=Y0,i=Math.floor(frame/34)%4===1?1:0,sy=1+.012*Math.sin(frame/14);
-  if(d.hp<=0)i=12;else if(d.hit>0)i=12;
-  else if(d.p==='run'){const q=Math.min(1,k*1.25);x=X0+(d.tx+26-X0)*q;y=Y0+(Math.min(142,d.ty+2)-Y0)*q-Math.sin(q*Math.PI)*16;i=4+Math.floor(frame/4)%4;sy=1}
-  else if(d.p==='bite'){const q=k;x=d.tx+26+(X0-d.tx-26)*Math.max(0,(q-.35)/.65);y=Math.min(142,d.ty+2)+(Y0-Math.min(142,d.ty+2))*q;i=q<.35?8:4+Math.floor(frame/4)%4}
-  else if(d.p==='bark'){i=10;x+=-3*Math.abs(Math.sin(k*9))}else if(d.p==='sniff'){i=11;x-=14*Math.sin(k*Math.PI)}else if(d.p==='guard'){i=9;x-=14}
-  else if(d.p==='fire'){i=9}else if(d.p==='howl')i=10;
+  const won=B.en.every(e=>e.dead||e.hp<=0);if(d.hp<=0)i=14;else if(d.hit>0)i=13;else if(won&&!d.p)i=15;
+  else if(d.p==='run'){const q=Math.min(1,k*1.25);x=X0+(d.tx+26-X0)*q;y=Y0+(Math.min(142,d.ty+2)-Y0)*q-Math.sin(q*Math.PI)*16;i=q<.22?2:3;sy=1}
+  else if(d.p==='bite'){const q=k;x=d.tx+26+(X0-d.tx-26)*Math.max(0,(q-.35)/.65);y=Math.min(142,d.ty+2)+(Y0-Math.min(142,d.ty+2))*q;i=q<.35?4:q<.6?5:0}
+  else if(d.p==='bark'){i=6+Math.floor(k*4)%2;x+=-3*Math.abs(Math.sin(k*9))}else if(d.p==='sniff'){i=8;x-=14*Math.sin(k*Math.PI)}else if(d.p==='guard'){i=9;x-=14}
+  else if(d.p==='fire'){i=k<.35?10:11}else if(d.p==='howl')i=12;
   if(B.intro>0)x+=Math.round(B.intro*1.3);const o=NMDB[i];if(!o||!o.cv)return;const cv0=o.cv,w=cv0.width,h=cv0.height;
   c.save();ell(c,x,Y0,w*.36,3,'rgba(0,4,20,.36)');if(d.hp>0){c.globalCompositeOperation='lighter';const r=d.guard?34:24,g=c.createRadialGradient(x,y-h/2,2,x,y-h/2,r);g.addColorStop(0,'rgba(80,160,255,'+(.16+.05*Math.sin(frame/9)+(d.guard?.14:0))+')');g.addColorStop(1,'rgba(60,120,255,0)');c.fillStyle=g;c.fillRect(x-r,y-h/2-r,r*2,r*2);c.globalCompositeOperation='source-over'}
-  c.imageSmoothingEnabled=false;if(d.hp<=0){c.globalAlpha=.55;c.translate(x,Y0);c.rotate(1.45);c.drawImage(cv0,-w/2,-h*.7)}else{if(d.hit>0&&frame%6<3)c.globalAlpha=.4;if(B.actor==='dg'&&!d.p&&frame%40<20)c.filter='brightness(1.18)';c.drawImage(cv0,Math.round(x-w/2),Math.round(y-h*sy),w,h*sy);c.filter='none'}c.restore();
+  c.imageSmoothingEnabled=false;{if(d.hit>0&&frame%6<3)c.globalAlpha=.4;if(B.actor==='dg'&&!d.p&&frame%40<20)c.filter='brightness(1.18)';c.drawImage(cv0,Math.round(x-w/2),Math.round(y-h*sy),w,h*sy);c.filter='none'}c.restore();
   if(d.p==='bark')for(let q=0;q<3;q++){const t=(k*2.4+q/3)%1;c.strokeStyle='rgba(170,225,255,'+(.8*(1-t))+')';c.lineWidth=1.6;c.beginPath();c.arc(x-20,y-26,8+t*70,Math.PI*.78,Math.PI*1.22);c.stroke()}
   if(d.p==='sniff'&&frame%5===0)DGSP.push({x:x-26,y:y-8,vx:-.9-Math.random(),vy:(Math.random()-.5)*.6,l:26,t:0});
   if(d.p==='howl'&&frame%3===0)DGSP.push({x:x-14+Math.random()*30,y:y-20,vx:(Math.random()-.5)*.6,vy:-1.1,l:40,t:0,w:1});

@@ -1,6 +1,6 @@
 """Fütra Ngoymalchefe in the five oaths of the final battle, from HIS OWN painted figure (Kuyfi Mapu's opening film, art/nam/sheets/ngoy/base.png):
 the black-violet ragged mantle, the thick ringed curled horns, the bony claws and the tail of smoke never change; each oath only puts something on him.
-  python3 tools/nam_ngoy.py      -> src/namfoe.js (nz0 to nz4), art/nam/foes/nz*.png   (run it after any run of nam_foes.py)"""
+  python3 tools/nam_ngoy.py      -> src/namfoe.js (nz5, the last form; nz0 to nz4 were its first five, painted since), art/nam/foes/nz*.png   (run it after any run of nam_foes.py)"""
 import os,json,numpy as np,cv2,math,sys
 sys.argv=sys.argv[:1]+['none']   # nam_foes is only imported for its helpers, by text
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));S=R+'/art/nam/sheets/'
@@ -117,6 +117,26 @@ def make(k,f):
             a=i/34*2*math.pi;x=cx+math.cos(a)*(124+rng.uniform(-8,8));y=OY+420+math.sin(a)*28+d*math.sin(a*3);ell(o,x,y,14,7,(20,104,100));
             if i%2:ell(o,x-2,y-4,9,3,(206,240,228));ell(o,x-3,y-5,5,2,(250,255,252))
         for i,(x,y,s,a) in enumerate(((-184,120,62,12),(184,126,62,-12),(-206,262,54,-9),(206,268,54,9))):put(o,frame(s,a),cx+x,OY+y+(d if i%2 else -d))
+    if k==5:   # KOM: everything he ever wore, at once (the last form; it is not one of the five oaths)
+        o=np.zeros((N,N,4),np.float32);b=fig();w=cell('tem/tm_things2.png',3,3,2,1);w=w[:int(w.shape[0]*.62)]
+        for x,y,a,h in((-128,190,62,120),(128,190,-62,120),(-104,140,38,126),(104,140,-38,126)):put(o,rot(scale(w,h),a+d*.6),cx+x,OY+y)
+        for x,L,wd,a in((-74,150,11,-.7),(74,150,11,.7),(-96,120,10,-1.0),(96,120,10,1.0),(-50,150,10,-.42),(50,150,10,.42)):icicle(o,cx+x,OY+176,L,wd,a+d*.004)
+        wheel(o,cx,OY+118,128,d*.05)
+        for x,y,a,c,fl in((-186,250,8,(60,170,166),1),(186,250,-8,(226,176,60),0),(-196,330,-6,(206,70,60),1),(196,330,6,(80,118,204),0)):
+            q=arrow(118,46,c);q=q[:,::-1] if fl else q;put(o,rot(q,a),cx+x,OY+y+d*(1 if fl else -1))
+        ramp(b,HORN,ICE,.7);ax_=np.abs(XX-256);ramp(b,(YY>=70)&(YY<158)&(ax_>50+(YY-70)*.32),ICE,.75,True);jag=350+10*np.sin(XX*.13)+6*np.sin(XX*.31);ramp(b,YY>jag,SHEET,.52,True)
+        m=b[...,3]>0;o[m]=b[m];rng=np.random.default_rng(4)
+        for i in range(6):
+            if i in(2,3):continue
+            put(o,rot(page(40,52,rng),(i-2.5)*-10+d),cx+(i-2.5)*40,OY+262+abs(i-2.5)*-6)
+        wound(o,True)
+        for y in(94,150):
+            pass
+        for sx in(-1,1):   # it was never one pair of eyes: every house gave it one
+            for x,y in((30,300),(44,336),(26,372)):
+                ell(o,cx+sx*x,OY+y,8,5,(20,6,14));ell(o,cx+sx*x,OY+y,5,3,(236,44,40));ell(o,cx+sx*x,OY+y,2,1,(255,220,180))
+        for i,(x,y,s,a) in enumerate(((-196,96,54,12),(196,96,54,-12),(-222,176,44,-9),(222,176,44,9))):put(o,frame(s,a),cx+x,OY+y+(d if i%2 else -d))
+        for i,(x,y,s) in enumerate(((-150,420,38),(150,420,38),(-212,410,30),(212,410,30))):put(o,screen(s),cx+x,OY+y+(d if i%2 else -d))
     # the breath: the tail and the rags drift, the head stays
     if f:
         q=o.copy()
@@ -157,8 +177,8 @@ def guitar(o,x,y):
     for dx,L in((-5,22),(5,28)):icicle(q,X+dx,Y-52,L,5,math.pi,False)
     put(o,rot(q[Y-150:Y+90,X-60:X+60],38),x,y)
 if __name__=='__main__':
-    P=R+'/src/namfoe.js';js=open(P,encoding='utf-8').read();DC=json.JSONDecoder();i=js.index('NMFOE=')+6;J,n=DC.raw_decode(js[i:]);i2=js.index('NMFOE2=')+7;K,n2=DC.raw_decode(js[i2:]);bs=132
-    for k in range(5):
+    P=R+'/src/namfoe.js';js=open(P,encoding='utf-8').read();DC=json.JSONDecoder();i=js.index('NMFOE=')+6;J,n=DC.raw_decode(js[i:]);i2=js.index('NMFOE2=')+7;K,n2=DC.raw_decode(js[i2:]);bs=168
+    for k in (5,):   # the five are painted now (tools/nam_fin_sheets.py)
         fr=[make(k,f) for f in range(3)];u=np.any([x[...,3]>0 for x in fr],axis=0);ys,xs=np.where(u);c=OX+256;hw=max(c-xs.min(),xs.max()+1-c);fr=[x[ys.min():ys.max()+1,c-hw:c+hw] for x in fr];H0=512*.955
         def sm(x,kk,n):y=np.dstack([x[...,2],x[...,1],x[...,0],x[...,3]*255]);return G['finish'](*G['shrink'](y,kk),n)[...,[2,1,0,3]]
         def cvt(x,kk,n):   # finish() takes BGR in and gives BGR out for uri()

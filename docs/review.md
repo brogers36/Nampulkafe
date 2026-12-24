@@ -549,3 +549,30 @@ Story decisions that were open in the bible (section 10), taken by Claude so tha
 5. Kallfüray does not return: "she stayed singing" (question 8). The kuku comes home through Kallfüray's own ring.
 6. Carmen and the creator do not appear at the end: they left the game for good, as you ruled.
 7. The credits name only you, the ten who answered and the eight peoples. The text is in `FNCR` in `src/namfin.js`.
+
+## The last battle, through time (Dec 23)
+
+Drafts by Claude. ⚑ least sure.
+
+| Form | Gloss | Where |
+|---|---|---|
+| Ülkantupe · Nütramkape · Kimpe · Wiñope · Tukulpape | let them ... | the falls, first word (your forms) |
+| Ülkantukey · Nütramkakey · Kimkey · Wiñokey · Tukulpakey | they keep on singing, talking ... | the falls, second word: -ke- with no plural (engün) ⚑ |
+| Ülkantuaiñ · Nütramkayaiñ · Kimaiñ · Wiñoaiñ · Tukulpayaiñ | we will sing ... | the falls, third word: -a-, and -ya- after a, as in your oaths ⚑ |
+| -layay · -kilpe | his own · "let them not" | the wrong pieces |
+| Küpange! · Küpamu! · Küpamün! | come! (one, two, more) | calling an ally |
+| Faw mülen! · Faw müleyu! · Faw müleiñ! | I am here · we two are here · we are here | the allies' answer |
+| Ka pewiyu! | we have seen each other again (two) | Liwen |
+| Fey ta iñche! | that is me! | the kuku, seeing herself as a girl, after "Fey ta eymi" in Kuyfi · ⚑ |
+| Kom. · Kom ngoymayaymün. | all of them · all of you will forget | Fütra Ngoymalchefe · ⚑ |
+| Kom pu ngen · Kom pu ñampulkafe · Kom lof · Mari che · Liwen ka Kuku · Pu ayekawe | names of the five groups, and the eight instruments | |
+| Kom tripantu mew küpaygün. | they came from every year | over the first picture |
+
+Story decisions taken by Claude here:
+
+1. **Who he calls back.** From Kewün ñi Newen: Witranalwe, Walichu, Cherufe, Kaleuche, Trelke-wekufü, and the first idol. From Kuyfi Mapu: Weda Awkiñ, Ifünche, Mangiñ, Kurü trapial, Fütra tromü. In the falls also chonchon, piwüchen, kilkil, kürüf wekufü and the Millalobo.
+2. **The Millalobo** crosses the last fall as a danger. In Kewün he was a trial, not a wekufü. If that is wrong for him, he is one line to change (`FZX` in `src/namepic.js`).
+3. **Who you call back.** The five ngen, the eight instruments, Liwen and Nawel, the other four heroes, and the lof. Nawel comes from his own time and goes back to it, so "he stays in the past" still holds. Carmen does not appear.
+4. **Liwen and the kuku in the same place**: the girl and the old woman are the same person, and both know it. The kuku remembers this fall as something that once happened to her.
+5. **A sixth form.** After the five pages are read he says that the oaths now belong to nobody, and puts on all of them.
+6. The ngen are drawn as they were in your first two games, and strike only once each.

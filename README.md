@@ -119,5 +119,14 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 ## The end (Dec 23)
 
 - `src/namfin.js`: the pewen of the three times, the road of the years with its ten people (`fn_rupu`, `fn_rupu2`), the writing on the book (`fnWrite`), the final battle in five forms (`nz0`-`nz4`, in the order the player wrote the oaths: `S.fnO`), the reading (`fnRead`), the last page (`S.fnOwn`), the way home, the credits (`FNCR`), and life after the end (`fn_lof`).
-- `tools/nam_fin.py` -> `src/namfindata.js` (the book, the fog, Ayün). Battle art: `python3 tools/nam_ngoy.py`, from his own painted figure (`art/nam/sheets/ngoy/base.png`), after any run of `nam_foes.py`; his painted sheets will come on green, not magenta. Models 268 to 270 of `tools/namfoes/foes.c`.
+- `tools/nam_fin_sheets.py` -> `src/namfindata.js` (the book, the fog, Ayün, the kuku, the pewen, the places). Battle art: `python3 tools/nam_ngoy.py`, from his own painted figure (`art/nam/sheets/ngoy/base.png`), after any run of `nam_foes.py`; his painted sheets will come on green, not magenta. Models 268 to 270 of `tools/namfoes/foes.c`.
 - Prompts: `docs/Nampulkafe_final_Gemini.docx`.
+
+## The last battle, through time (Dec 23, later)
+
+- `src/namepic.js`: the falls through the years before each page (`fzFall`: five storms, the pieces of the word, Kallfütrewa's bark, old wekufü crossing, a friend's hand), who comes when called (`FZG`, `FZA`, `fzCast`) and the scene of an arrival (`fzSplash`).
+- `src/namepicb.js`: the summons and the calls in battle (`fzSummon`, `fzAsk`), the last form `nz5` (`fzKom`, `fzRally`), `fzShout`, the painted places, and the three pictures (`fzPic`).
+- `src/namepmus.js`: strings, choir, piano and great drum for the synth; `nmEpS0`-`4` (falls), `nmEpB0`-`4` (pages, one more voice in each), `nmEpF` (the last form: it quotes `ngoyFinal` of game 1 and `kyBoss` of game 2, and ends in the kuku's tune in the major), `nmEpD`.
+- `tools/nam_fin_sheets.py`: Brandon's 18 painted sheets (`art/nam/sheets/fin/`). `tools/nam_ngoy.py` now only makes `nz5`.
+- Flags: `fn_fell` (falls done), `fz_k` (1 he has put on everything, 2 the last fall is over, 3 won). The place is kept after every fall and every page.
+- Master copy: checkpoints "La batalla · página 2" to "5", "Kom" and "la última forma".

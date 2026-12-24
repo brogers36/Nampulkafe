@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='d72912e-202612240034';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='98241b8-202612240035';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -28578,13 +28578,13 @@ function guDraw(c){const g=B&&B.gu;if(!g)return;const F=GUI[GUEST[g.k].im];if(!F
   if(g.hp<=0)i=15;else if(g.hit>0)i=14;
   if(B.intro>0)x+=Math.round(B.intro*1.3);const im=F[i],w=im.naturalWidth/2,h=im.naturalHeight/2;ell(c,x,y,20,3,'rgba(0,4,20,.36)');
   c.save();c.imageSmoothingEnabled=false;if(g.hp<=0)c.globalAlpha=.8;else if(g.hit>0&&frame%6<3)c.globalAlpha=.5;if(B.actor==='gu'&&!g.p&&frame%40<20)c.filter='brightness(1.16)';
-  if(i===11&&k>.45){c.beginPath();c.rect(x-im.ax+22,y-h-2,w,h+4);c.rect(x-im.ax-1,y-h*.66,w,h);c.clip()}   /* the loop has left his hand */
+  if(i===11&&k>.45){c.beginPath();c.rect(x-im.ax+25,y-h-2,w,h+4);c.rect(x-im.ax-1,y-h*.66,w,h);c.clip()}   /* the loop has left his hand */
   if(back){c.translate(Math.round(x*2)/2,0);c.scale(-1,1);c.drawImage(im,-im.ax,y-h*sy,w,h*sy)}else c.drawImage(im,Math.round((x-im.ax)*2)/2,Math.round((y-h*sy)*2)/2,w,h*sy);c.restore();
   if(g.hp<=0||g.hit>0)return;
   if(g.p==='sweep'&&k>.3&&k<.75){c.save();c.globalCompositeOperation='lighter';c.lineCap='round';const q=(k-.3)/.45;for(let j=0;j<3;j++){c.strokeStyle='rgba(235,250,215,'+(.65*(1-q)*(1-j*.28))+')';c.lineWidth=5-j*1.4;c.beginPath();c.ellipse(x-54,y-12-j*3,60+q*60,14,0,Math.PI*(.15+q*.3),Math.PI*(.85+q*.3));c.stroke()}c.restore();
     if(frame%2===0)DGSP.push({x:x-40-Math.random()*90,y:y-6-Math.random()*20,vx:-1-Math.random(),vy:-.6-Math.random()*.7,l:26,t:0,w:1})}
   if(arc!=null){c.save();c.globalCompositeOperation='lighter';c.lineCap='round';c.strokeStyle='rgba(245,255,225,'+(1-arc)+')';c.lineWidth=5*(1-arc)+1;c.beginPath();c.arc(g.tx+8,y-34,26,-.9-arc*.4,1.2+arc*.9);c.stroke();c.restore()}
-  if(g.p==='rope'&&k>.45){const hx=x-26,hy=y-38,q=Math.min(1,(k-.45)*3.2),tx=hx-14+(g.tx-hx+14)*q,t2=hy+(g.ty-g.th*.6-hy)*q-Math.sin(q*3.14)*22,z=Math.max(0,(k-.76)*4);for(const [col,lw] of [['#2a1a10',3.4],['#b8623a',1.8]]){c.strokeStyle=col;c.lineWidth=lw;c.beginPath();c.moveTo(hx,hy);c.quadraticCurveTo((hx+tx)/2,Math.min(hy,t2)-16+k*22,tx,t2);c.stroke();c.beginPath();c.ellipse(tx,t2,q<1?10:19-6*Math.min(1,z),q<1?5:7,Math.sin(frame/3)*(q<1?.4:0),0,6.3);c.stroke()}}
+  if(g.p==='rope'&&k>.45){const hx=x-15,hy=y-37,q=Math.min(1,(k-.45)*3.2),tx=hx-14+(g.tx-hx+14)*q,t2=hy+(g.ty-g.th*.6-hy)*q-Math.sin(q*3.14)*22,z=Math.max(0,(k-.76)*4);for(const [col,lw] of [['#2a1a10',3.4],['#b8623a',1.8]]){c.strokeStyle=col;c.lineWidth=lw;c.beginPath();c.moveTo(hx,hy);c.quadraticCurveTo((hx+tx)/2,Math.min(hy,t2)-16+k*22,tx,t2);c.stroke();c.beginPath();c.ellipse(tx,t2,q<1?10:19-6*Math.min(1,z),q<1?5:7,Math.sin(frame/3)*(q<1?.4:0),0,6.3);c.stroke()}}
   if(g.p==='heal'&&k>.55)for(let j=0;j<9;j++){const t=((k-.55)*2.2+j/9)%1,X=x-24-j*13,Y=y-8-t*48;c.save();c.globalAlpha=1-t;c.translate(X+Math.sin(t*6+j)*5,Y);c.rotate(t*4+j);c.fillStyle=j%3?'#6fbf5a':'#a8e07a';c.beginPath();c.ellipse(0,0,4,1.9,0,0,6.3);c.fill();c.restore()}}
 {const _dp=kyDrawPartner;kyDrawPartner=function(c){try{guDraw(c)}catch(e){console.error('guDraw',e)}return _dp.apply(this,arguments)}}
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · THE HOUSE IN PUEL MAPU: the second half of Ülkantulayay ("they will not sing"). (Dec 23, Brandon: "looks good")
+   ÑAMPULKAFE · THE HOUSE IN PUEL MAPU: the second half of Ülkantulayay ("they will not sing"). (Dec 23, Brandon: "looks good")
    «Ülkantulayay, ka ñi pu püñeñ ñi pu püñeñ»: nor my children's children. Pewenray said it in the snow (ch. 1). Her daughter Rayen, the one who sang
    a little off-key, grew up and crossed the mountains. One night, in a kitchen on this side, the second half of the sentence reached her.
    Her granddaughter Fermina is old now. The house works, every day, without a sound. Each task used to have its own line of one song.

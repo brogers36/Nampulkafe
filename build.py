@@ -51,7 +51,7 @@ js=once(js)
 head=src('head.html').replace('KEWUN_BUILD_ID',BUILD).replace("window.KEWUN_BUILD=","window.KY_FILM_V='"+FILMV+"';window.KEWUN_BUILD=",1)
 if MASTER:
     js='window.KEWUN_MASTER=1;window.KEWUN_BUILD="'+BUILD+'";\n'+js+'\n'+src('master.js')
-    head=head.replace('<title>Ñampülekafe','<title>MAESTRO · Ñampülekafe',1)
+    head=head.replace('<title>Ñampulkafe','<title>MAESTRO · Ñampulkafe',1)
     i0=head.find('<!--PWA-->');i1=head.find('<!--/PWA-->')
     if i0>=0 and i1>=0:head=head[:i0]+head[i1+len('<!--/PWA-->'):]
 out=os.path.join(ROOT,'master' if MASTER else 'www')

@@ -1,4 +1,4 @@
-"""The painted stone and things of Ñampülekafe's dungeons, the painted town, and the way the wekufü move on the map -> src/namdgart.js
+"""The painted stone and things of Ñampulkafe's dungeons, the painted town, and the way the wekufü move on the map -> src/namdgart.js
   skins   pire  the snow cave: the frozen stone of Kuyfi's caves recut in deep blue, with songs caught in the crystals
           term  the terminal of Concepción: worn terrazzo, tiled walls, concrete (made here), benches, cases, ticket machines (tools/namfoes)
   town    art/nam/sheets/town_houses.png, town_shops.png (Brandon's), cut at the widths the maps use

@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · KA KE KEWÜN, the other languages (Dec 22, Brandon: "tributes to other indigenous languages in Chile and Argentina to
+   ÑAMPULKAFE · KA KE KEWÜN, the other languages (Dec 22, Brandon: "tributes to other indigenous languages in Chile and Argentina to
    raise awareness too"). Seven visits, off the open map, outside the ten halves and never required by the story:
      past      Kawésqar, Yagan, Selk'nam (from the south coast) · Tehuelche (from the south of the pampa)
      present   Aymara, Quechua (from the north road) · Rapa Nui (from Viña, over the sea)

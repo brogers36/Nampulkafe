@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · THE SCHOOL, IN THE PAST: the first half of Kimlayay ("they will not know"). (Dec 22, Brandon: "yes, build it")
+   ÑAMPULKAFE · THE SCHOOL, IN THE PAST: the first half of Kimlayay ("they will not know"). (Dec 22, Brandon: "yes, build it")
    A boarding school in the years when children were punished for their language. What was done to them is told in a few words and is
    never shown. Llankiray cooks there: nobody in the building knows that two of the pupils, Likan and Lemu, are hers. One night she
    swore over them: «Kimlayay tañi pu püñeñ», if they do not know it, nobody will take it out of them by force. Since then the children
@@ -73,7 +73,7 @@ kyMap('ki_patio',{region:'nm4',floor:',',bg:'field',pal:'nagche',trees:'koyam',n
     {id:'ki_n2',kind:'npc',look:'kinina',fem:1,x:9,y:7,dir:'down',fixed:1,when:()=>!kiNight()&&!KIF('ki_boss'),talk:()=>say([N('«Buenos días, señor», dice la niña de memoria, mirando el suelo. Después levanta los ojos y ve a Kallfütrewa. Se le olvida mirar el suelo.','"Good morning, sir," the girl recites, looking at the ground. Then she raises her eyes and sees Kallfütrewa. She forgets to look at the ground.')]),bub:['...']},
     {id:'ki_g1',kind:'npc',look:'kilikan',fem:1,x:12,y:7,path:[[12,7],[20,7],[20,9],[12,9]],pause:8,spd:9,when:()=>nmHas('kim',1),talk:()=>say([L('Likan','Kimün! Petu kimün!','¡Sé! ¡Todavía sé!','I know! I still know!'),N('Corre, y grita, en el patio donde no se podía hablar.','She runs, and shouts, in the yard where you could not speak.')]),bub:['Kimün!','Petu kimün!']},
     {id:'ki_g2',kind:'npc',look:'kilemu',x:20,y:9,path:[[20,9],[12,9],[12,7],[20,7]],pause:8,spd:9,when:()=>nmHas('kim',1),talk:()=>say([N('Lemu te cuenta el epew del zorro, entero, sin respirar. El final es el mejor que has oído. Mañana, dice, tendrá otro.','Lemu tells you the epew of the fox, all of it, without taking a breath. It is the best ending you have ever heard. Tomorrow, he says, it will have another one.')]),bub:['Epewaiñ!']},
-    {id:'ki_chaw',kind:'npc',look:'walker',x:11,y:9,dir:'right',fixed:1,when:()=>!kiNight(),talk:()=>kiChaw(),bub:['Tañi fotüm...']},
+    {id:'ki_chaw',kind:'npc',look:'kichaw',x:11,y:9,dir:'right',fixed:1,when:()=>!kiNight(),talk:()=>kiChaw(),bub:['Tañi fotüm...']},
     kiPg(0,3,8)]});
 const KIR={region:'nm4',floor:'_',bg:'cave',pal:'rukain',interior:1,song:'nmKim'};
 kyMap('ki_sala',Object.assign({},KIR,{name:'Chillkatuwe',g:{es:'La sala de clases',en:'The classroom'},kc:kiKc('esc',7,8),edges:{down:{to:'ki_patio',x:13,y:4},right:{to:'ki_pas',x:1,y:12}},

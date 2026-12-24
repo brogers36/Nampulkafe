@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · THE LAST BATTLE, THROUGH TIME (Dec 23, Brandon: "This is the culminating battle of the trilogy. It needs to be epic. It should be a
+   ÑAMPULKAFE · THE LAST BATTLE, THROUGH TIME (Dec 23, Brandon: "This is the culminating battle of the trilogy. It needs to be epic. It should be a
    multistage battle through time, with dodge sequences in the time stream, appearances of old allies from previous games, old enemies summoned to
    try and hinder us, epic music etc. It has to top the tower climb from kuyfi.")
    What was there (src/namfin.js) stays: five pages, in the order the player wrote them; he falls only when the oath and its answer are read. Around it:

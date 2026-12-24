@@ -103,7 +103,7 @@ function kyTimeTravel(done){
   const lerp=(a,b,k)=>a+(b-a)*k,mix=(a,b,k)=>'rgb('+a.map((v,i)=>Math.round(lerp(v,b[i],k))).join(',')+')',ease=k=>k*k*(3-2*k);
   const grab=()=>{const [g,gc]=mk(LW,LH);gc.imageSmoothingEnabled=false;try{gc.drawImage(cvG,0,0,LW,LH)}catch(e){}return g};
   /* the present, frozen: where the hero and the whirl are on screen */
-  const DOG=typeof nmJump==='function'?nmJump():null;   // Ñampülekafe: Kallfütrewa travels too (src/namjump.js)
+  const DOG=typeof nmJump==='function'?nmJump():null;   // Ñampulkafe: Kallfütrewa travels too (src/namjump.js)
   const now=DOG?DOG.clean(grab):grab();
   const hx0=Math.round(P.fx*T-CAM.x),hy0=Math.round(P.fy*T-CAM.y+VY);
   let wx=LW/2,wy=LH/2;{let px=-1,py=-1;for(let y=0;y<M.h;y++)for(let x=0;x<M.w;x++)if(grid[y][x]==='@'){px=x;py=y}if(px>=0){wx=px*T-CAM.x+8;wy=py*T-CAM.y+VY+9}}

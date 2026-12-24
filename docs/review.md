@@ -1,4 +1,4 @@
-# Ñampülekafe · Prologue + Chapter 1 · Mapudungun to review
+# Ñampulkafe · Prologue + Chapter 1 · Mapudungun to review
 
 Everything below is new in this game (not inherited from Kewün Newen or Kuyfi Mapu) and none of it has been checked by a speaker. Lines marked **⚑** are the ones I am least sure of.
 
@@ -6,7 +6,7 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 
 | Form | Used as | Note |
 |---|---|---|
-| Ñampülekafe | game title | from the trilogy bible |
+| Ñampulkafe | game title | from the trilogy bible |
 | Tripantu rüpü | the hub, "the road of the years" | |
 | Pire winkul | the snowy hill where ring 1 lands | |
 | Pire lof | Pewenray's community | |
@@ -72,7 +72,7 @@ Everything below is new in this game (not inherited from Kewün Newen or Kuyfi M
 
 ## Chapter card
 
-| Ñampülekafe · Kiñe | Chapter 1 |
+| Ñampulkafe · Kiñe | Chapter 1 |
 
 ## Habit lines for the new enemies (Kimün, -ke-)
 
@@ -525,7 +525,7 @@ All lines are Claude's drafts, except the oaths and their answers. ⚑ least sur
 | Ayün dewmay. Iñche elfiñ faw. | Ayün made it. I left it here. | ⚑ elfiñ |
 | Tañi chuchu. | my grandmother (Ayün, for Liwen) | |
 | Nülape! | let it open! | ⚑ nüla- without an object |
-| Wirintukunge, ñampülekafe. | write, wanderer | |
+| Wirintukunge, ñampulkafe. | write, wanderer | |
 | Kimün chillka | the book of knowledge | |
 | Dungulnge ti chillka! | make the book speak (read it aloud) | ⚑ |
 | Chem piley? | what does it say? (which oath is he wearing) | ⚑ |
@@ -567,7 +567,7 @@ Drafts by Claude. ⚑ least sure.
 | Ka pewiyu! | we have seen each other again (two) | Liwen |
 | Fey ta iñche! | that is me! | the kuku, seeing herself as a girl, after "Fey ta eymi" in Kuyfi · ⚑ |
 | Kom. · Kom ngoymayaymün. | all of them · all of you will forget | Fütra Ngoymalchefe · ⚑ |
-| Kom pu ngen · Kom pu ñampülekafe · Kom lof · Mari che · Liwen ka Kuku · Pu ayekawe | names of the five groups, and the eight instruments | |
+| Kom pu ngen · Kom pu ñampulkafe · Kom lof · Mari che · Liwen ka Kuku · Pu ayekawe | names of the five groups, and the eight instruments | |
 | Kom tripantu mew küpaygün. | they came from every year | over the first picture |
 
 Story decisions taken by Claude here:
@@ -634,11 +634,14 @@ Story decisions taken by Claude here:
 | Amuaiñ! | let us go! | Aukan, when he joins (there are three of you) |
 
 
-## Dec 24, later: Ñampülekafe; the painted enemies; the end
+## Dec 24, later: the painted enemies; the end
 
-- **The name of the game is Ñampülekafe** (Brandon). Changed everywhere it is shown, and in the common noun too: ñampülekafe, "wanderer" (Kom pu ñampülekafe; Wirintukunge, ñampülekafe; Aukan's "para eso es ñampülekafe"). ⚑ the noun was changed by analogy with the title. The repository, the save keys and the addresses keep the old spelling, so that nothing breaks.
-- **The dog's name** is chosen when he joins and can be changed in the menu (S.dogName, src/namd24.js). People who say his name in Mapudungun still say Kallfütrewa. Suggested names, ⚑: Pun (night), Kütral (fire), Küyen (moon), Wangülen (star).
+- **The name of the game is Ñampulkafe** (Brandon, Dec 24): the word is ñampulkafe. A longer spelling was in the game for one hour and is gone, in the title and in the dialogue.
+- **The dog's name** is chosen when he joins and can be changed in the menu (S.dogName, src/namd24.js). People who say his name in Mapudungun still say Kallfütrewa. Suggested names (approved by Brandon, Dec 24): Pun (night), Kütral (fire), Küyen (moon), Wangülen (star).
 - 53 painted sheets: 31 enemies, the 5 of the chase, 11 deaths of his summons, Fermina (tools/nam_dec24.py → src/namd24data.js).
-- Stand-ins recoloured from other painted people until their sheets come (tools/nam_standins.py): Llankiray (056), Küyenray (063), the five of the lof (175), the old man (176) and the girl (177) at home.
+- Stand-ins recoloured from other painted people until their sheets come (tools/nam_standins.py): the five of the lof (175), the old man (176) and the girl (177) at home.
 - Music: the Dunguaiñ scene and the song after the rain, sampled instruments (tools/nam_end_music.py → src/namendmus.js).
-- Prompts: docs/arte, parts 17 (the rings, 169 to 174) and 18 (people of the last levels, 175 to 177). Received: 001 to 052 and 055.
+- Prompts: docs/arte, parts 17 (the rings, 169 to 174) and 18 (people of the last levels, 175 to 177). Received: 001 to 052, 055 to 079, 168.
+
+- Painted people, parts 06 and 07 (tools/nam_people3.py): 23 in the game. **pu_aukan.png (075) is kept but not used**: a man with a blue beret and a moustache, while Aukan's battle sheet (168) and his walking sheet are the man with the headband and the green jacket.
+- art/nam/sheets/otras: a second set of ten summon deaths, kept; the first set is in the game.

@@ -1,4 +1,4 @@
-"""The title logo of Ñampülekafe, in the style of Kewün's and Kuyfi's: stepped letters in a gold-to-ember gradient with a dark outline
+"""The title logo of Ñampulkafe, in the style of Kewün's and Kuyfi's: stepped letters in a gold-to-ember gradient with a dark outline
 and shadow, a ñimin band of red and white diamonds under them, and a wünelfe star at each end. Writes the PNG into src/boot.js."""
 from PIL import Image,ImageDraw
 import base64,io,re,sys
@@ -15,7 +15,7 @@ F={'K':["X...X","X..X.","X.X..","XX...","X.X..","X..X.","X...X"],
    'E':["XXXXX","X....","X....","XXXX.","X....","X....","XXXXX"],
    ' ':["..","..","..","..","..","..",".."]}
 F['Ñ']=F['N'];F['Ü']=F['U']
-S=3;TXT='ÑAMPÜLEKAFE'
+S=3;TXT='ÑAMPULKAFE'
 W=sum((len(F[c][0])*S+S) for c in TXT)-S;H=7*S
 PAD=22;IW=W+PAD*2+4;IH=50
 im=Image.new('RGBA',(IW,IH),(0,0,0,0));px=im.load()
@@ -77,6 +77,6 @@ im=im.crop(im.getbbox())
 buf=io.BytesIO();im.save(buf,'PNG');b64=base64.b64encode(buf.getvalue()).decode()
 p='src/boot.js';s=open(p,encoding='utf-8').read()
 s=re.sub(r"im\.src='data:image/png;base64,[^']+'","im.src='data:image/png;base64,"+b64+"'",s,count=1)
-s=s.replace("cv.setAttribute('aria-label','Kewün Newen')","cv.setAttribute('aria-label','Ñampülekafe')")
+s=s.replace("cv.setAttribute('aria-label','Kewün Newen')","cv.setAttribute('aria-label','Ñampulkafe')")
 open(p,'w',encoding='utf-8').write(s)
 im.save('art/nam/logo.png');print(im.size)

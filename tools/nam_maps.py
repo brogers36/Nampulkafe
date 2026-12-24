@@ -1,4 +1,4 @@
-"""Ñampülekafe's maps, chapter 1 (Dec 22): the first half of Ülkantulayay, a lof in the snow -> src/namrows.js
+"""Ñampulkafe's maps, chapter 1 (Dec 22): the first half of Ülkantulayay, a lof in the snow -> src/namrows.js
 Legend (the engine's): T tree, R ruka (3x2, door at x+1,y+1), F kütral, Z loom, C chest, S stairs, B block, O plate, G gate,
 E stone door, % cave wall, _ cave floor, = path, " flowers, # rock, ~ water.
 Run: python3 tools/nam_maps.py"""
@@ -110,5 +110,5 @@ M['n1_ruka2'] = [r.replace('Z', '_') for r in RUKA]
 M['n1_ruka3'] = [r.replace('C', '_').replace('U', '_') for r in RUKA]
 for k, r in M.items():
     w = len(r[0]); assert all(len(x) == w for x in r), (k, [len(x) for x in r])
-open(OUT, 'w', encoding='utf-8').write('/* built by tools/nam_maps.py: Ñampülekafe\'s maps, chapter 1 */\nObject.assign(KYROWS,' + json.dumps(M, ensure_ascii=False, separators=(',', ':')) + ');\n')
+open(OUT, 'w', encoding='utf-8').write('/* built by tools/nam_maps.py: Ñampulkafe\'s maps, chapter 1 */\nObject.assign(KYROWS,' + json.dumps(M, ensure_ascii=False, separators=(',', ':')) + ');\n')
 for k, r in M.items(): print(k, len(r[0]), 'x', len(r)); print('\n'.join(r))

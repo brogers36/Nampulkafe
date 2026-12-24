@@ -252,7 +252,7 @@ function drawGuide(c,cx,cy){const g=guideStep();if(!g)return;let X,Y,dx=0,dy=0;
    ============================================================ */
 const FB_EMAIL='';   // the beta inbox, when Brandon gives one
 function fbInfo(){const P=questPending(),en=enL();
-  return ['Ñampülekafe · '+(window.KEWUN_BUILD||'')+(window.KEWUN_MASTER?' · MAESTRO':''),
+  return ['Ñampulkafe · '+(window.KEWUN_BUILD||'')+(window.KEWUN_MASTER?' · MAESTRO':''),
     (en?'Place: ':'Lugar: ')+CUR+' ('+P_x()+','+P_y()+') · '+(M&&M.name?M.name:''),
     (en?'Hero: ':'Héroe: ')+(S.hero||'')+' · kimün '+S.lvl+' · newen '+S.hp+'/'+maxHP()+' · piwke '+(S.piwke||0),
     (en?'Task: ':'Küdaw: ')+(P[0]?P[0].t:'—'),
@@ -274,7 +274,7 @@ function openFeedback(back){const en=enL();let p=$('fbp');if(!p){p=document.crea
   p.querySelector('.fc').onclick=e=>{e.stopPropagation();keep();const ok=()=>{st.textContent=en?'Copied. Paste it in a message to the team.':'Copiado. Pégalo en un mensaje al equipo.'};
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(body()).then(ok,()=>{ta.value=body();ta.select();try{document.execCommand('copy');ok()}catch(_){st.textContent=en?'Select the text and copy it.':'Selecciona el texto y cópialo.'}});
     else{ta.value=body();ta.select();try{document.execCommand('copy');ok()}catch(_){}}};
-  p.querySelector('.fm').onclick=e=>{e.stopPropagation();keep();const u='mailto:'+FB_EMAIL+'?subject='+encodeURIComponent('Ñampülekafe beta')+'&body='+encodeURIComponent(body());
+  p.querySelector('.fm').onclick=e=>{e.stopPropagation();keep();const u='mailto:'+FB_EMAIL+'?subject='+encodeURIComponent('Ñampulkafe beta')+'&body='+encodeURIComponent(body());
     let w=null;try{w=window.open(u,'_blank')}catch(_){}if(!w)try{location.href=u}catch(_){}
     st.textContent=en?'If no e-mail opened, use Copy.':'Si no se abrió el correo, usa Copiar.'};
   active={kind:'fb',a(){},b(){close()}}}

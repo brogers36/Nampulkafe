@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · KUTAMA (Dec 23): the traveller's bag. Brandon's 25 keepsakes (art: tools/nam_kutama.py)
+   ÑAMPULKAFE · KUTAMA (Dec 23): the traveller's bag. Brandon's 25 keepsakes (art: tools/nam_kutama.py)
      Every story the player finishes leaves one thing in the bag, and the thing keeps a sentence that was said there. The sentences are the
      ones already in the chapters: nothing here is new Mapudungun, except the name of the bag (from kutama wekufü).
      Touch a thing: it says its sentence. Say what it means, and it shines. Every five that shine are a piece of piwke.

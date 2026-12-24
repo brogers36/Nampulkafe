@@ -1,4 +1,4 @@
-"""The caves and dungeons of Ñampülekafe (Dec 22, Brandon: "The dungeon graphics should be of the quality of the first two games"):
+"""The caves and dungeons of Ñampulkafe (Dec 22, Brandon: "The dungeon graphics should be of the quality of the first two games"):
 bigger floors, each with its own plan and its own painted stone, built by the cave engine of Kuyfi Mapu (src/kuycaves.js).
 Legend and checks: tools/kuyfi_caves.py (no traps, every door closes something, the miniboss cannot be walked around).
 Output: src/namcavedata.js.   Usage: python3 tools/nam_floors.py"""

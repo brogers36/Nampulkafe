@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · KALLFÜTREWA CROSSES TIME (Dec 22, Brandon: "we need... time travel animation for the dog")
+   ÑAMPULKAFE · KALLFÜTREWA CROSSES TIME (Dec 22, Brandon: "we need... time travel animation for the dog")
    The hero's journey (src/kuytime.js) calls this at each moment, so the two of them travel together:
      pull     he digs his paws in and is dragged backwards; when the hero leaves the ground he turns and leaps in after them
      tunnel   first he tumbles, far from the hero; then his paws catch fire on the wall of the tunnel and he runs along it, right round

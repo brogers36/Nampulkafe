@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE (Kewün Newen III) · the frame of the game and the prologue (Dec 22)
+   ÑAMPULKAFE (Kewün Newen III) · the frame of the game and the prologue (Dec 22)
    Brandon's structure (Dec 20): five oaths, each split in two halves that lie in different places and times (possibly in
    different mapus); gather all ten, find the kimün chillka and write the oaths down so they are kept for good, then read them
    one by one in a final battle of several stages.

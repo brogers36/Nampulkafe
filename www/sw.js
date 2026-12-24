@@ -1,4 +1,4 @@
-/* Ñampülekafe · service worker: offline play + fresh updates when online. */
+/* Ñampulkafe · service worker: offline play + fresh updates when online. */
 const CACHE = 'nampulkafe-v8';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · THE SCHOOL OF THE MACHINES: the second half of Kimlayay ("they will not know"). (Dec 23, Brandon: "do the far-future school")
+   ÑAMPULKAFE · THE SCHOOL OF THE MACHINES: the second half of Kimlayay ("they will not know"). (Dec 23, Brandon: "do the far-future school")
    The same building as in the past, very far ahead. A forest has grown over the yard; the school is spotless. An old teaching machine gives its lesson to
    empty benches and calls a register nobody has answered for centuries: Likan, Lemu... It knows everything, and its everything stopped long ago: for it there
    is no forest, no birds, no water, no stories and no children, so the door stays shut to the ones playing outside.

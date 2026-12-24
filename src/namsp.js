@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · SAN PEDRO DE LA PAZ, now (Dec 22, Brandon: "for concepcion, add... San Pedro de la paz and its comunas"), across the
+   ÑAMPULKAFE · SAN PEDRO DE LA PAZ, now (Dec 22, Brandon: "for concepcion, add... San Pedro de la paz and its comunas"), across the
    bridge from Concepción. Four maps laid out after the map of the commune (BCN), with its sectors where they are:
      sp_hist   San Pedro Histórico, Villa San Pedro, Huertos Familiares (north, by the river)
      sp_lag    Laguna Grande, Idahue, Andalué, Laguna Chica (east, among the hills)

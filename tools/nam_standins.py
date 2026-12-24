@@ -1,4 +1,4 @@
-"""People of the last levels who were still drawn in the old style, until their painted sheets come (prompts 056, 063, 170, 171):
+"""People of the last levels who were still drawn in the old style, until their painted sheets come (prompts 175 to 177):
 recoloured from painted sheets of the game, so that they walk, have a face for talking and a picture in the dialogue box.   python3 tools/nam_standins.py"""
 import json,os,cv2,numpy as np,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
@@ -16,9 +16,7 @@ def one(name,sheet,ht,rules):
     p=S+sheet+'.png';r=NP.cut(p,4 if cv2.imread(p).shape[0]>=1000 else 3,ht);d,u,l=r[:3];Q={'down':d,'up':u,'left':l};
     if len(r)>3:Q['em']=r[3]
     J[name]={k:[uri(rec(x,rules)) for x in v] for k,v in Q.items()};return [rec(x,rules) for x in d[:2]+u[:1]+l[:1]+(r[3] if len(r)>3 else [])]
-sh=[one('kimadre','p_h_fer',62,[((170,6,150,255,60,255,0,.34),(20,.18,1.15,40)),((40,95,60,255,30,255,.2,1),(18,.28,1.5,60)),((14,34,10,105,150,255,.3,.62),(106,1.7,.58,0))]),
-    one('tkkuy','p_zoila',60,[((40,95,50,255,20,255,0,1),(158,.9,1.05,6)),((88,110,25,255,60,255,.4,1),(112,1.15,.62,0))]),
-    one('lofabu','p_fucha',62,[((95,125,45,255,15,255,.25,1),(48,.75,1.1,8))]),
+sh=[one('lofabu','p_fucha',62,[((95,125,45,255,15,255,.25,1),(48,.75,1.1,8))]),
     one('lofmal','p_v_col',54,[((100,130,60,255,20,255,.28,1),(176,1.05,1.25,16))])]
 p=R+'/src/nampeople.js';s=open(p,encoding='utf-8').read();i=s.index('NMPEO=')+6;K,n=json.JSONDecoder().raw_decode(s[i:]);K.update(J);open(p,'w',encoding='utf-8').write(s[:i]+json.dumps(K)+s[i+n:])
 # the five of the lof when they come to help (fzCast('lof')): larger, one picture each, facing left (prompt 171)

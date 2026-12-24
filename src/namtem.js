@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · THE TOWER OF TEMUKO: the second half of Nütramkalayay ("they will not talk together"). (Dec 23, Brandon: "I like the temuco proposal")
+   ÑAMPULKAFE · THE TOWER OF TEMUKO: the second half of Nütramkalayay ("they will not talk together"). (Dec 23, Brandon: "I like the temuco proposal")
    A city of neon, not far off. Nobody argues, because nobody talks: everyone wears a device that answers for them, always kindly. The oath has become a service.
    A different kind of story: you carry messages between four flats of one tower. You hear what was said; the device has already delivered something else;
    you find what it changed, put the original back, and report it. In every message the machine does it another way:

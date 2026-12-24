@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPÜLEKAFE · CANDELARIA, its own area, and CARMEN LIENKURA'S HOUSE (Dec 22, Brandon). She wanted three maki in Kewün, sent him a letter
+   ÑAMPULKAFE · CANDELARIA, its own area, and CARMEN LIENKURA'S HOUSE (Dec 22, Brandon). She wanted three maki in Kewün, sent him a letter
    in Kuyfi, and here she finally meets the one who made the game. Her lines and his are Brandon's own words, letter by letter, and are
    shown without a translation on purpose; this time the player writes them down and can take them to any machi or lonko.
      1  she is outside her house: her speech; one last quest: maki (kuyfi), kofke (fantepu), a star (küpakalechi antü)

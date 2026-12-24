@@ -513,7 +513,7 @@ Things you touch say their own name. The cook asks for five of them by name only
 
 ## Kutama, the bag of keepsakes (Dec 23)
 
-25 things, one for each story finished; each keeps a sentence already used in its chapter, so the only new form is the name. ⚑ **Kutama** for the traveller's bag (taken from the enemy *kutama wekufü*).
+25 things, one for each story finished; each keeps a sentence already used in its chapter, so the only new form is the name. **Kutama** for the traveller's bag (approved, **B**, Dec 24) (taken from the enemy *kutama wekufü*).
 
 ## The end: the kimün chillka, the five readings, the way home (Dec 23)
 
@@ -558,8 +558,7 @@ Drafts by Claude. ⚑ least sure.
 |---|---|---|
 | Ülkantupe · Nütramkape · Kimpe · Wiñope · Tukulpape | let them ... | the falls, first word (your forms) |
 | Ülkantumekey | they are still singing (-meke-) | the falls, second word · Brandon, Dec 23 |
-| Nütramkamekey | they are still talking | the falls, second word: changed to match Ülkantumekey ⚑ |
-| Kimkey · Wiñokey · Tukulpakey | they still know · they always come back · they always remember | the falls, second word: -ke- with no plural (engün) ⚑ |
+| Petu ülkantumekey · Nütramkamekey petu · Petu kimmekey · Wiñomekey petu · Petu tukulpamekey | they keep on singing, talking, knowing, coming back, remembering | the falls, second word: -meke- in all five, with petu before or after (**B**, Dec 24) |
 | Ülkantuaiñ · Nütramkayaiñ · Kimaiñ · Wiñoaiñ · Tukulpayaiñ | we will sing ... | the falls, third word: -a-, and -ya- after a, as in your oaths ⚑ |
 | -layay · -kilpe | his own · "let them not" | the wrong pieces |
 | Küpange! · Küpamu! · Küpamün! | come! (one, two, more) | calling an ally |
@@ -585,9 +584,9 @@ Drafts by Claude. ⚑ least sure.
 
 | Form | Gloss | Where |
 |---|---|---|
-| Trangliñ mapu | the frozen land | page 1, the frozen night |
-| Wüdan lelfün | the divided field (wüda-, to separate) | page 2 · ⚑ |
-| Trufken chillkatuwe | the school of ash | page 3 |
+| Trangliñ mapu | the frozen land | page 1, the frozen night · **B** |
+| Wüdan lelfün | the divided field (wüda-, to separate) | page 2 · **B** |
+| Trufken chillkatuwe | the school of ash | page 3 · **B** |
 | Kuyfi mew | long ago | page 4, the crown at the end of Kuyfi |
 | Pewma mapu | the land of dreams | page 5 |
 | Rangiñ tripantu | between the years | the last form · ⚑ |
@@ -623,7 +622,7 @@ Story decisions taken by Claude here:
 - People that are still computer models: the school (Likan, Lemu, two children, the teacher, Llankiray), the quiet house (Suyai, Küyenray, Elisa, Segundo, Ñekul, the old ones), Nahuel in Puel mapu. Their prompts are in escuela_candelaria, casa_callada and puel_mapu.
 
 
-## Dec 24: Aukan comes along (src/namguest.js) · all forms ⚑
+## Dec 24: Aukan comes along (src/namguest.js) · the orders approved (**B**, Dec 24)
 
 | Mapudungun | gloss | where |
 |---|---|---|

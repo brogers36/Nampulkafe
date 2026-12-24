@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='a35df54-202612231937';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='b4d1efa-202612231948';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -26734,7 +26734,7 @@ const FNX={ulk:8,nut:13,kim:18,win:23,tuk:28};
 KYROWS.fn_rupu=KYROWS.nm_rupu.map((r,y)=>y===9?r.replace('F','.'):r);KYROWS.fn_rupu2=KYROWS.fn_rupu.map(r=>r.replace(/\./g,','));
 const fnFolk=free=>NM_OATHS.flatMap(O=>FNH[O.k].map(([lk,n,fem],j)=>({id:'fn_'+O.k+j,kind:'npc',look:lk,fem,x:FNX[O.k]+(j?1:-1),y:4,dir:'down',fixed:1,talk:()=>fnFolkTalk(O,j,free),when:()=>!(free&&FNF('nm_end')),bub:free?[O.a+'!','...']:['...']})));
 const FNMAP={region:'nmf',floor:'.',bg:'field',trees:'koyam',era:'stream',noDog:0,edges:{},doors:{},signs:{},chests:{}};
-kyMap('fn_rupu',Object.assign({},FNMAP,{fog:1,pal:'ash',wxk:'deep',song:'nmFin0',name:'Tripantu rüpü',g:{es:'El camino de los años, lleno de gente',en:'The road of the years, full of people'},
+kyMap('fn_rupu',Object.assign({},FNMAP,{fog:1,pal:'ash',song:'nmFin0',name:'Tripantu rüpü',g:{es:'El camino de los años, lleno de gente',en:'The road of the years, full of people'},
   ents:[...fnFolk(0),{id:'fn_fire',kind:'npc',obj:'cz:fuego',x:18,y:9,fixed:1,talk:()=>say([N('Alguien prendió fuego en medio de ningún año. La leña es de diez casas distintas, y arde pareja.','Someone has lit a fire in the middle of no year. The wood is from ten different houses, and it burns evenly.')],()=>{S.hp=maxHP();S.sp=Math.max(S.sp||0,SPMAX);persist();sfx('heal')})},
     fnTh('fn_desk',16,8,{id:'fn_desk',when:()=>!fnOpen(),talk:()=>fnDesk()}),{id:'fn_ngo',kind:'npc',obj:'nm:fn_ngo',x:16,y:6,fixed:1,when:()=>fnOpen(),talk:()=>fnFight()},
     ...[[14,10,'banqueta'],[20,10,'piso'],[21,8,'piso'],[12,8,'banqueta']].map(([x,y,k])=>({id:'fn_s'+x,kind:'npc',obj:'cz:'+k,x,y,fixed:1,talk:()=>say([N('Alguien trajo su propio asiento. Se nota que piensa quedarse a escuchar.','Someone has brought their own seat. They clearly mean to stay and listen.')])}))]}));
@@ -26746,7 +26746,7 @@ Object.defineProperty(KCAI.o,'fn_desk',{configurable:true,enumerable:true,get(){
   if(M&&M.region==='nmf'){ents=ents.filter(e=>!e.when||e.when());if(id==='fn_rupu'&&FNF('fn_free')&&!FNF('nm_end'))setTimeout(()=>{if(CUR==='fn_rupu'&&!active)loadMap('fn_rupu2',16,11)},50);
    if(id==='fn_rupu2'&&FNF('fn_free')&&!FNF('nm_end'))setTimeout(fnAfterRain,1400)}
   if(/^nw_/.test(id)){ents=ents.filter(e=>!e.when||e.when());if(fnReady()&&!FNF('fn_tell'))setTimeout(fnTell,1500)}return r}}
-{const _t=nmTint;nmTint=function(){_t();const c0=typeof cv!=='undefined'&&cv;if(!c0)return;const on=mode==='map'&&CUR==='fn_rupu',f=fnOpen()?'sepia(.55) hue-rotate(195deg) saturate(1.5) brightness(.72)':'sepia(.35) hue-rotate(215deg) saturate(1.35) brightness(1.02)';if(on){if(c0.style.filter!==f)c0.style.filter=f}else if(/hue-rotate\((195|215)deg\) saturate\(1\.(5|35)\)/.test(c0.style.filter))c0.style.filter=''}}
+/* no tint over this map: a second colour filter here fought with the hub's and made everybody flash blue and green (Dec 23) */
 /* what is left of him has no edges */
 {const _do=drawObj;drawObj=function(c,o,sx,sy,e){if(o!=='nm:fn_niebla')return _do.apply(this,arguments);const q=KCAI.o.fn_niebla;if(!q)return;const t=performance.now()/1000,y=sy+15-q.h+Math.sin(t*1.3)*2;c.save();const g=c.createRadialGradient(sx+8,y+q.h*.6,2,sx+8,y+q.h*.6,26);g.addColorStop(0,'rgba(225,240,248,.5)');g.addColorStop(1,'rgba(225,240,248,0)');c.fillStyle=g;c.fillRect(sx-20,y-14,56,56);c.globalAlpha=.62+.1*Math.sin(t*2);c.drawImage(q.im,Math.round(sx+8-q.w/2),Math.round(y),q.w,q.h);c.restore()}}
 /* the rings, and the way back through them */

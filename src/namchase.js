@@ -217,6 +217,8 @@ Object.assign(NMRATE,{nhtra:7,nhwud:8,nhluf:5,nhwem:6,nhang:10});Object.assign(N
  kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const a=e&&A[e.t];if(!a)return _ea.apply(this,arguments);e.nk=(e.nk||0)+1;const r=e.nk%5;if(r===4){fx.push(e.label+' '+a[2][0]);fxe.push(e.label+' '+a[2][1]);return true}
   if(r===2){const h=(S.sp||0)>0&&(e.t==='nhtra'||e.t==='nhang');if(h)S.sp--;hitP(e,1.25,{es:' '+a[1][0]+(h?' (−✦)':''),en:' '+a[1][1]+(h?' (−✦)':'')});return true}hitP(e,.95,{es:' '+a[0][0],en:' '+a[0][1]});return true}}
 
+/* ---------- one music for each place: the fights do not change it ---------- */
+{const _sb=startBattle;startBattle=function(p,o){o=o||{};if(nmOn()&&CHK())o.song=M.song;return _sb.call(this,p,o)}}
 /* ---------- no fanfare until the end ---------- */
 const chQuiet=()=>nmOn()&&FNF('fn_open')&&!FNF('fn_free')&&M&&M.region==='nmf';
 {const _ps=playSong;playSong=function(n){if((n==='win'||n==='winS')&&chQuiet())return;return _ps.apply(this,arguments)}}

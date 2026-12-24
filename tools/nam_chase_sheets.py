@@ -1,6 +1,7 @@
 """Brandon's 44 painted sheets for the chase and the last battle (Gemini, Dec 23, night) -> src/namfoe.js (nz0 to nz5), src/namchdata.js (defeats, the
 five new creatures and how they walk), src/namchart.js (what he throws, the impacts, the things, the ground, the abyss and the backdrops of the six places)
-  art/nam/sheets/chase/*.png     all on green; he faces right, as he stands in the battle, so nothing is mirrored
+  art/nam/sheets/chase/*.png     all on green. He faces right in the sheets; the battle mirrors every enemy it draws, so the fighting figures are stored mirrored
+                                 (the defeats are drawn as they are)
 Usage: python3 tools/nam_chase_sheets.py      (tools/nam_ngoy.py and tools/nam_chase.py made the stand-ins; they are not needed any more)"""
 import sys,os,json,base64;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,cv2
@@ -15,6 +16,7 @@ def key(p):
     o[...,1]=np.where(sea,g,np.minimum(g,mx*1.0));return np.clip(o,0,255),m
 NS.key=key
 def sm(cm,bx,k):return NS.small(*NS.crop(*cm,*[int(round(v)) for v in bx]),k)
+def mir(a):return a[:,::-1].copy()
 def cellsrel(p):   # each figure with its box inside its own cell: the four drawings share one place
     cl=NS.cells(S+p+'.png',2,2);H,W=cl[0][1].shape;return cl,W/2,H/2
 def forms(J,K,D):
@@ -29,7 +31,7 @@ def forms(J,K,D):
         ax.append((rel[3][0]+rel[3][2])/2);by=[q[3] for q in rel];hw=max(max(ax[f]-rel[f][0],rel[f][2]-ax[f]) for f in range(3));U=max(by[f]-rel[f][1] for f in range(3))
         bx=lambda f,hw_,U_:((f%2)*cw+ax[f]-hw_,(f//2)*ch+by[f]-U_,(f%2)*cw+ax[f]+hw_,(f//2)*ch+by[f])
         h4=max(ax[3]-rel[3][0],rel[3][2]-ax[3]);U4=max(U,by[3]-rel[3][1]);B=[bx(f,hw,U) for f in range(3)]+[bx(3,h4,U4)]
-        o1=[sm(cl[f],B[f],k) for f in range(4)];o2=[sm(cl[f],B[f],2*k) for f in range(4)];J['en'][t]=uri(o1[0]);J['idl'][t]=[uri(x) for x in o1];K['en'][t]=uri(o2[0]);K['idl'][t]=[uri(x) for x in o2]
+        o1=[mir(sm(cl[f],B[f],k)) for f in range(4)];o2=[mir(sm(cl[f],B[f],2*k)) for f in range(4)];J['en'][t]=uri(o1[0]);J['idl'][t]=[uri(x) for x in o1];K['en'][t]=uri(o2[0]);K['idl'][t]=[uri(x) for x in o2]
         J['mp'][t]=uri(sm(cl[0],b[0],82/(b[0][3]-b[0][1])));H,W=o1[0].shape[:2];J['sz'][t]={'cw':W+6,'ch':H+4,'bw':W,'bh':H};SHOW.append(o1);print(t,W,H)
         # how he comes undone: same size, same place; the lowest thing of each drawing stands on the floor
         dl,cw,ch=cellsrel('def_'+t);db=[NS.box(m) for _,m in dl]
@@ -45,7 +47,7 @@ def foes(E):
     for t,bs,fly in(('nhtra',80,0),('nhwud',86,0),('nhluf',72,1),('nhwem',90,0),('nhang',84,1)):
         cl,cw,ch=cellsrel(t);b=[NS.box(m) for _,m in cl];k=bs/(b[0][3]-b[0][1]);ax=[(q[0]+q[2])/2 for q in b];ay=[(q[1]+q[3])/2 if fly else q[3] for q in b]
         hw=max(ax[f]-b[f][0] for f in range(3));U=max(ay[f]-b[f][1] for f in range(3));Dn=max(b[f][3]-ay[f] for f in range(3))+.01;bx=[(ax[f]-hw,ay[f]-U,ax[f]+hw,ay[f]+Dn) for f in range(3)];h4=ax[3]-b[3][0];bx.append((ax[3]-h4,ay[3]-max(U,ay[3]-b[3][1]),ax[3]+h4,ay[3]+max(Dn,b[3][3]-ay[3])))
-        o1=[sm(cl[f],bx[f],k) for f in range(4)];o2=[sm(cl[f],bx[f],2*k) for f in range(4)];E['en'][t]=uri(o1[0]);E['idl'][t]=[uri(x) for x in o1];E['en2'][t]=uri(o2[0]);E['idl2'][t]=[uri(x) for x in o2];E['mp'][t]=uri(sm(cl[0],b[0],82/(b[0][3]-b[0][1])));H,W=o1[0].shape[:2];E['sz'][t]={'cw':W+6,'ch':H+4,'bw':W,'bh':H}
+        o1=[mir(sm(cl[f],bx[f],k)) for f in range(4)];o2=[mir(sm(cl[f],bx[f],2*k)) for f in range(4)];E['en'][t]=uri(o1[0]);E['idl'][t]=[uri(x) for x in o1];E['en2'][t]=uri(o2[0]);E['idl2'][t]=[uri(x) for x in o2];E['mp'][t]=uri(sm(cl[0],b[0],82/(b[0][3]-b[0][1])));H,W=o1[0].shape[:2];E['sz'][t]={'cw':W+6,'ch':H+4,'bw':W,'bh':H}
         d,u,l=NP.cut(S+'walk_'+t+'.png',3,{'nhtra':64,'nhwud':76,'nhluf':56,'nhwem':80,'nhang':76}[t]);E['wk'][t]={'d':[uri(x) for x in d],'u':[uri(x) for x in u],'l':[uri(x) for x in l]};SHOW.append(o1+d[:2]+u[:1]+l[:2]);print(t,W,H)
 def lossy(a,q):ok,b=cv2.imencode('.webp',a,[cv2.IMWRITE_WEBP_QUALITY,q]);return 'data:image/webp;base64,'+base64.b64encode(b).decode()
 def thing(cm,ht):bx=NS.box(cm[1]);return sm(cm,bx,ht/(bx[3]-bx[1]))

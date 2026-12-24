@@ -12,7 +12,7 @@
 const PUO=()=>NM_OATHS.find(O=>O.k==='ulk'),PUF=f=>!!(S&&S.flags&&S.flags[f]),puFin=()=>nmHas('ulk',2);
 Object.defineProperty(REGLV,'nm6',{enumerable:true,configurable:true,get:NWLV.get});SONGSET.nm6={battle:'nmBattle',boss:'nmOathU'};
 Object.assign(LOOKS,{pufer:{t:'F',elder:1,c:'#2a4a4a',C:'#1c3434',r:'#c86a3a',b:'#c86a3a',h:'#d8d4d8',H:'#b0acb0'},puauk:Object.assign({},LOOKS.walker),puail:Object.assign({},LOOKS.gatherer),punah:Object.assign({},LOOKS.child),putit:Object.assign({},LOOKS.seller)});
-Object.assign(TKSUB,{puauk:'h_auk',puail:'h_ail',punah:'child',putit:'anselmo'});TKTINT.pufer=[.62,1.0,.86,.45];
+Object.assign(TKSUB,{puauk:'h_auk',puail:'h_ail',punah:'child',putit:'anselmo'});NMPFB.pufer='elder';   /* Fermina has her own painted sheet since Dec 23, night (tools/nam_fix_dec23.py) */
 /* the six tasks. f: the line, the task as a habit (-ke-; Brandon, Dec 23: kintuwakaken, since an unmarked action verb is past);
    o: once, already done (kintuwakan), p its gloss; s: with something particular; e, k: noun + person, noun + -ke- + person */
 const PUT=[

@@ -557,7 +557,9 @@ Drafts by Claude. ⚑ least sure.
 | Form | Gloss | Where |
 |---|---|---|
 | Ülkantupe · Nütramkape · Kimpe · Wiñope · Tukulpape | let them ... | the falls, first word (your forms) |
-| Ülkantukey · Nütramkakey · Kimkey · Wiñokey · Tukulpakey | they keep on singing, talking ... | the falls, second word: -ke- with no plural (engün) ⚑ |
+| Ülkantumekey | they are still singing (-meke-) | the falls, second word · Brandon, Dec 23 |
+| Nütramkamekey | they are still talking | the falls, second word: changed to match Ülkantumekey ⚑ |
+| Kimkey · Wiñokey · Tukulpakey | they still know · they always come back · they always remember | the falls, second word: -ke- with no plural (engün) ⚑ |
 | Ülkantuaiñ · Nütramkayaiñ · Kimaiñ · Wiñoaiñ · Tukulpayaiñ | we will sing ... | the falls, third word: -a-, and -ya- after a, as in your oaths ⚑ |
 | -layay · -kilpe | his own · "let them not" | the wrong pieces |
 | Küpange! · Küpamu! · Küpamün! | come! (one, two, more) | calling an ally |

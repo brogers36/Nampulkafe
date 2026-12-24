@@ -935,7 +935,7 @@ function nFisherTalk(){
 }
 function goTitle(){
   persist();active=null;menu.style.display='none';dlg.style.display='none';banner.style.display='none';B=null;
-  mode='title';$('title').style.display='';$('bCont').style.display='';AU.name=null;playSong('intro');
+  mode='title';$('title').style.display='';$('bCont').style.display='';AU.name=null;playSong('intro');if(typeof kyTitlePic==='function')kyTitlePic();
 }
 
 /* ================= PEWENCHE ================= */

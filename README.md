@@ -114,3 +114,4 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 
 - `art/nam/sheets/cosas/`: Brandon's two sheets, 60 things. `python3 tools/nam_cosas.py` -> `src/namcosasdata.js`. `src/namcosas.js` places them (`cz(map, thing, x, y, es, en)`) and holds the errand of the cook in Pire lof.
 - Kept for the kimün chillka and the ending: `atril`, `libro`, `tintero`, `papeles`, `rollo`.
+- `art/nam/sheets/cosas/kutama.png`: Brandon's 25 keepsakes. `python3 tools/nam_kutama.py` -> `src/namkutdata.js`; `src/namkutama.js` is the bag (menu, Kutama): the table `KUT` ties each thing to a flag, a place and a sentence.

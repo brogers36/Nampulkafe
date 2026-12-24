@@ -510,3 +510,7 @@ Things you touch say their own name. The cook asks for five of them by name only
 | Külko · Pontro · Ngefün | basket, blanket, hazelnuts | ⚑ spelling |
 | Pewen | said of a cone of the pewen | ⚑ is there a word for the cone itself? |
 | Ngulu püle: lafken. Puel püle: winkul. | to the west, the sea; to the east, the hills | signpost |
+
+## Kutama, the bag of keepsakes (Dec 23)
+
+25 things, one for each story finished; each keeps a sentence already used in its chapter, so the only new form is the name. ⚑ **Kutama** for the traveller's bag (taken from the enemy *kutama wekufü*).

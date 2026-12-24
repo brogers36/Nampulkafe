@@ -576,3 +576,37 @@ Story decisions taken by Claude here:
 4. **Liwen and the kuku in the same place**: the girl and the old woman are the same person, and both know it. The kuku remembers this fall as something that once happened to her.
 5. **A sixth form.** After the five pages are read he says that the oaths now belong to nobody, and puts on all of them.
 6. The ngen are drawn as they were in your first two games, and strike only once each.
+
+## The chase: the last battle as a place of its own (Dec 23)
+
+Drafts by Claude. ⚑ least sure.
+
+| Form | Gloss | Where |
+|---|---|---|
+| Trangliñ mapu | the frozen land | page 1, the frozen night |
+| Wüdan lelfün | the divided field (wüda-, to separate) | page 2 · ⚑ |
+| Trufken chillkatuwe | the school of ash | page 3 |
+| Kuyfi mew | long ago | page 4, the crown at the end of Kuyfi |
+| Pewma mapu | the land of dreams | page 5 |
+| Rangiñ tripantu | between the years | the last form · ⚑ |
+| Ngulu püle amuy. | he went toward the west | Fermina |
+| Pikun püle amulay. · Willi püle amulay. | he did not go toward the north · the south | Ñuke, Kinturay |
+| Pikun püle amurkey. | they say he went toward the north (-rke-) | Kimelfe |
+| Faw mülelay. | he is not here | the wrong bridges |
+| Faw müleyiñ kuyfi. | we were here, before | the kuku, at the crown (unmarked verb with kuyfi) · ⚑ |
+| Wewlayaymün. | you (all) will not win | Fütra Ngoymalchefe |
+| Wewfiyiñ. (Wewafiyiñ. · Wewlafiyiñ.) | we defeated him (we will · we did not) | your answer |
+| Chem am tüfa? · Pewma tüfa. · Ruka tüfa. · Lafken tüfa. | what is this? · this is a dream, a house, the sea | the dream · ⚑ |
+| Pewma mew ka kimngekey. | in dreams, too, things are known | the kuku · ⚑ |
+| Mülekayan faw. · Amuan. | I will go on being here · I will go | the way out |
+| Trangliñ wün · Wüdan kura · Lüfchi papel · Wemüfe · Ngoyman ange | mouth of ice · split stone · burnt paper · the one who drives people out · forgotten face | the five new enemies · Wemüfe and Ngoyman ange ⚑ |
+
+Story decisions taken by Claude here:
+
+1. **Nothing hangs on him any more.** Each oath happens to his body: frozen from the throat, torn in two, ink and burnt wings, eight arms that push, drowned. The sixth form has all five.
+2. **He runs, and you chase him.** After each fall you land inside the oath itself. He flees three times in each place and leaves enemies behind; only then does the page's battle start.
+3. **Page 4 happens during the last battle of Kuyfi.** You see your past self fighting Fütra Langümkewünfe over the edge, and behind the villain in the battle. When you say "Wewfiyiñ", your past self hears it and gets up; the kuku says she has wondered for sixty years who that was. This is a closed loop: nothing in Kuyfi changes.
+4. **In the last place the ten who answered are standing**, each pair on a piece of their oath's land.
+5. The Kuyfi enemies of the tower (kura llaliñ, pañilwe filu, kallfü kütral, pichi dungu) come back only in that place. In the dream, enemies of the three games are mixed on purpose.
+6. No victory music and no "Wewfimi pu wekufü!" in the whole final area, until Dunguaiñ.
+

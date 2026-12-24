@@ -1,19 +1,27 @@
 /* ============================================================
-   ÑAMPULKAFE · THE MUSIC OF THE LAST BATTLE (Dec 23, Brandon: "It needs to be epic ... epic music")
-   New voices for the little synth: strings, a choir, a piano, a great drum, a crash. New songs:
-     nmEpS0-4  the falls through time: strings in flight, the kuku's tune in the horns. Each fall is a step higher than the one before
-     nmEpB0-4  the five pages. The same battle every time, but every page brings in a voice that was silent before, as each house gets its own back:
-               0 strings and drums · 1 the violin answers · 2 the piano · 3 the trutruka · 4 the choir
-     nmEpR     he puts on everything: one held breath
-     nmEpF     the last form: his riff; the battle of Kewün ñi Newen (ngoyFinal); the boss of Kuyfi Mapu; and then the kuku's tune, in the major, by everybody
+   ÑAMPULKAFE · THE MUSIC OF THE LAST BATTLE (Dec 23, Brandon: "the music needs to be more intense and gloomy")
+   Voices added to the little synth: strings, a choir, a piano, a great drum, a crash; an organ, a bell, a low growling brass; and a dark hall for them to
+   sound in (one reverb, shared). Songs:
+     nmEpG     the road, once he is standing on it: a bell, a heart, two notes a half step apart
+     nmEpS0-5  the falls: a machine that does not stop, a siren in the strings. Each one a half step higher; 5 is the last fall
+     nmEpB0-4  the pages. C phrygian: the riff turns around the flat second and the tritone. Each page puts another weight on it:
+               0 riff, brass, choir · 1 bell and low piano · 2 organ · 3 the choir in two voices · 4 the riff doubled at the tritone, strings screaming
+     nmEpR     he puts on everything
+     nmEpF     the last form: his riff in D; ngoyFinal (Game 1); kyBoss (Game 2); and the kuku's tune as a funeral march. It never resolves
+     nmEpW     only after Liwen and the kuku have struck him: the same tune, in the major, by everybody. The first light in the whole battle
      nmEpD     Dunguaiñ
    ============================================================ */
+/* one dark hall, made once: noise that dies away in two and a half seconds, with the top taken off */
+let EPH=null;function epHall(){if(!AU.c||!AU.mus)return null;if(EPH&&EPH.c===AU.c&&EPH.m===AU.mus)return EPH.i;try{const c=AU.c,n=Math.floor(c.sampleRate*2.4),b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);let y=0;for(let i=0;i<n;i++){const k=i/n;y+=((Math.random()*2-1)-y)*(.5-.38*k);d[i]=y*Math.pow(1-k,2.6)*(i<400?i/400:1)}const v=c.createConvolver();v.buffer=b;const i=c.createGain(),o=c.createGain();i.gain.value=1;o.gain.value=.55;i.connect(v);v.connect(o);o.connect(AU.mus);EPH={c,m:AU.mus,i};return i}catch(e){return null}}
 {const _pn=playNote;playNote=function(ch,e,t,sd){const w=ch.w;
   if(ch.d&&(e.n==='T'||e.n==='Y')){const c=AU.c;
     if(e.n==='T'){const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(92,t);o.frequency.exponentialRampToValueAtTime(34,t+.34);g.gain.setValueAtTime(ch.v*1.5,t);g.gain.exponentialRampToValueAtTime(.001,t+.62);o.connect(g);g.connect(AU.mus);o.start(t);o.stop(t+.64)}
     const s=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain(),y=e.n==='Y',D=y?1.5:.09;s.buffer=AU.noise;s.loop=y;f.type=y?'highpass':'lowpass';f.frequency.value=y?3600:900;g.gain.setValueAtTime(ch.v*(y?.5:.9),t);g.gain.exponentialRampToValueAtTime(.001,t+D);s.connect(f);f.connect(g);g.connect(AU.mus);s.start(t,Math.random()*.4);s.stop(t+D+.02);return}
-  if(w!=='str'&&w!=='cho'&&w!=='pno')return _pn.apply(this,arguments);
-  const c=AU.c,dur=Math.max(.05,e.len*sd),fq=nf(e.n),g=c.createGain(),lp=c.createBiquadFilter();lp.type='lowpass';g.connect(AU.mus);lp.connect(g);
+  if(!/^(str|cho|pno|org|bel|brs)$/.test(w))return _pn.apply(this,arguments);
+  const c=AU.c,dur=Math.max(.05,e.len*sd),fq=nf(e.n),g=c.createGain(),lp=c.createBiquadFilter();lp.type='lowpass';g.connect(AU.mus);lp.connect(g);if(w!=='pno'){const h=epHall();if(h)g.connect(h)}
+  if(w==='bel'){const D=3.4;for(const [m,v,d] of [[.5,.5,1],[1,1,.8],[1.19,.6,.6],[1.5,.35,.5],[2,.5,.45],[2.74,.3,.25],[3.76,.16,.16]]){const o=c.createOscillator(),q=c.createGain();o.type='sine';o.frequency.value=fq*m;q.gain.setValueAtTime(0,t);q.gain.linearRampToValueAtTime(ch.v*v,t+.004);q.gain.exponentialRampToValueAtTime(.0006,t+D*d);o.connect(q);q.connect(g);o.start(t);o.stop(t+D*d+.02)}return}
+  if(w==='org'){const E=dur+.06;lp.frequency.value=2400;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(ch.v,t+.03);g.gain.setValueAtTime(ch.v,t+dur*.92);g.gain.linearRampToValueAtTime(0,t+E);for(const [m,v,ty] of [[.5,.6,'sine'],[1,.7,'square'],[2,.34,'triangle'],[3,.2,'sine'],[4,.16,'sine']]){const o=c.createOscillator(),q=c.createGain();o.type=ty;o.frequency.value=fq*m;o.detune.value=(m*3)%5-2;q.gain.value=v;o.connect(q);q.connect(lp);o.start(t);o.stop(t+E)}return}
+  if(w==='brs'){const E=dur+.05;lp.Q.value=2.5;lp.frequency.setValueAtTime(220,t);lp.frequency.linearRampToValueAtTime(Math.min(2600,700+fq*4),t+Math.min(.16,dur*.4));lp.frequency.linearRampToValueAtTime(420,t+E);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(ch.v,t+Math.min(.05,dur*.3));g.gain.setValueAtTime(ch.v*.8,t+dur*.75);g.gain.linearRampToValueAtTime(0,t+E);for(const [m,d] of [[1,-11],[1,9],[.5,0]]){const o=c.createOscillator();o.type='sawtooth';o.frequency.setValueAtTime(fq*m*.965,t);o.frequency.exponentialRampToValueAtTime(fq*m,t+.07);o.detune.value=d;o.connect(lp);o.start(t);o.stop(t+E)}return}
   const osc=(ty,f,det,v,end)=>{const o=c.createOscillator();o.type=ty;o.frequency.value=f;o.detune.value=det;if(v===1)o.connect(lp);else{const q=c.createGain();q.gain.value=v;o.connect(q);q.connect(lp)}o.start(t);o.stop(t+end);return o};
   if(w==='pno'){const D=Math.min(1.6,dur+.5);lp.frequency.setValueAtTime(4200,t);lp.frequency.exponentialRampToValueAtTime(700,t+D);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(ch.v,t+.004);g.gain.exponentialRampToValueAtTime(ch.v*.35,t+.16);g.gain.exponentialRampToValueAtTime(.0008,t+D);osc('triangle',fq,0,1,D);osc('sine',fq*2,3,.35,D);osc('square',fq,-4,.06,D);return}
   if(w==='str'){const at=Math.min(.09,dur*.3);lp.frequency.value=Math.min(5200,900+fq*3.2);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(ch.v,t+at);g.gain.setValueAtTime(ch.v*.85,t+dur*.8);g.gain.linearRampToValueAtTime(0,t+dur+.05);const E=dur+.07,a=osc('sawtooth',fq,-7,1,E),b=osc('sawtooth',fq,8,1,E);
@@ -22,49 +30,46 @@
   lp.frequency.value=2600;const at=Math.min(.16,dur*.35),E=dur+.14;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(ch.v,t+at);g.gain.setValueAtTime(ch.v*.9,t+dur*.85);g.gain.linearRampToValueAtTime(0,t+E);
   const src=c.createGain();for(const [det,ty] of [[-9,'sawtooth'],[10,'sawtooth']]){const o=c.createOscillator();o.type=ty;o.frequency.value=fq;o.detune.value=det;o.connect(src);o.start(t);o.stop(t+E)}
   for(const [f,q,v] of [[760,6,1.5],[1180,7,.9],[2500,8,.3]]){const b=c.createBiquadFilter(),k=c.createGain();b.type='bandpass';b.frequency.value=f;b.Q.value=q;k.gain.value=v;src.connect(b);b.connect(k);k.connect(lp)}}}
-(function(){const j=a=>a.join(' | '),rep=(s,n)=>Array(n).fill(s).join(' | '),NN=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],FL={Db:1,Eb:3,Gb:6,Ab:8,Bb:10,Cb:-1};
-  const up=(s,k)=>k?s.replace(/([A-G][#b]?)(\d)/g,(m,n,o)=>{let v=(n in FL?FL[n]:NN.indexOf(n))+k+12*(+o);return NN[((v%12)+12)%12]+Math.floor(v/12)}):s;
-  const R=(s,n)=>up(s,12*n);                                   // the same, n octaves up
-  /* chords: root, fifth, third, for the strings */
-  const C={c:['C3','G3','Eb4'],A:['Ab2','Eb3','C4'],F:['F2','C3','Ab3'],G:['G2','D3','B3'],g:['G2','D3','Bb3'],E:['Eb3','Bb3','G4'],B:['Bb2','F3','D4'],D:['Db3','Ab3','F4'],M:['C3','G3','E4'],f:['F2','C3','A3'],a:['A2','E3','C4'],d:['D3','A3','F4']};
-  const run=k=>{const [r,f,t]=C[k],o=R(r,1);return [r,f,o,f,t,f,o,f].join(' ')},pad=(k,i)=>C[k][i]+' - - - - - - -',bass=k=>{const r=R(C[k][0],-1);return r+' . '+r+' '+r+' . '+r+' '+R(r,1)+' '+r};
-  /* the kuku's tune, in the minor, spread out for horns */
-  const tune=['G4 - C5 - D5 - Eb5 -','D5 - C5 - Ab4 - - -','G4 - Ab4 - C5 - D5 -','Eb5 - - - D5 - - -','G5 - Eb5 - C5 - D5 -','Eb5 - D5 - C5 - Ab4 -','G4 - C5 - D5 - B4 -','C5 - - - - - - .'],th=['c','A','F','G','c','A','G','c'];
-  const cnt=['Eb5 - G5 - Bb5 - C6 -','Bb5 - Ab5 - F5 - Eb5 -','F5 - Ab5 - G5 - F5 -','G5 - F5 - D5 - B4 -','C6 - Bb5 - Ab5 - G5 -','Ab5 - G5 - F5 - Eb5 -','D5 - Eb5 - F5 - G5 -','G5 - - - Eb5 - - .'];
-  const rise=['C5 - Eb5 - G5 - - -','Ab5 - G5 - F5 - Eb5 -','F5 - Ab5 - C6 - - -','B5 - - - G5 - - -','C6 - - - Bb5 - Ab5 -','G5 - - - Eb5 - - -','F5 - G5 - Ab5 - B5 -','D6 - - - B5 - - -'],rh=['c','A','F','G','E','c','F','G'];
-  /* the falls */
-  const S=k=>{const T=s=>up(s,k),h=[...th,...rh];return mkSong({bpm:330+k*6,loop:1,ch:[{w:'str',v:.05,t:T(j(h.map(run)))},{w:'trut',v:.075,t:T(j([...tune,...rise.map(()=>'. . . . . . . .')]))},{w:'str',v:.05,t:T(j([...tune.map((x,i)=>i<4?'. . . . . . . .':cnt[i]),...rise]))},{w:'cho',v:.05,t:T(j(h.map((q,i)=>i<8?'. . . . . . . .':pad(q,2))))},{w:'triangle',v:.4,t:T(j(h.map(bass)))},{d:1,v:.5,t:j([rep('T . . K . . T .',7),'T . T . K K K K',rep('T . K . T . K .',7),'K K K K T T T Y'])},{d:1,v:.2,t:'h . h h h . h h'}]})};
-  /* the pages: his riff (eight), the tune trying to get out (eight), the climb (eight) */
-  const riff=['C4 . C4 Eb4 . D4 C4 .','F#4 - F4 - Eb4 - C4 .','C4 . C4 Eb4 . F4 G4 .','Ab4 - G4 - F#4 - - .'],rf=['c','D','c','G'],rs=[...riff,...riff];
-  const Bt=k=>{const n=k,ky=[0,1,2,3,5][k],T=s=>up(s,ky),h=[...rf,...rf,...th,...rh],q='. . . . . . . .',L=[
-      {w:'sawtooth',v:.075,dist:1,t:T(j([...rs.map(x=>R(x,-1)),...th.map(z=>R(C[z][0],-1)+' - - - '+R(C[z][1],-1)+' - - -'),...rh.map(z=>R(C[z][0],-1)+' - - - '+R(C[z][1],-1)+' - - -')]))},
-      {w:'str',v:.05,t:T(j([...rs.map((x,i)=>i<4?q:R(x,1)),...th.map(run),...rh.map(run)]))},
-      {w:'square',v:.065,t:T(j([...rs.map(()=>q),...tune,...rise]))},
-      {w:'triangle',v:.46,t:T(j(h.map(bass)))},
-      {d:1,v:.62,t:j([rep('T . . T . . K .',3),'T . T . K K K K',rep('T . K . T K . K',3),'K K K K T . T .',rep('T . K . T . K K',7),'K K K K K K K K',rep('T K . K T K . K',7),'T T T T Y . . .'])},
-      {d:1,v:.42,t:'. . s . . . s .'},{d:1,v:.17,t:'h h h h h h h h'}];
-    if(n>=1)L.push({w:'str',v:.055,t:T(j([...rs.map((x,i)=>i<4?q:(i%2?'Ab5 - - - G5 - - -':'G5 - - - F#5 - - -')),...cnt,...rise.map(x=>R(x,0))]))});
-    if(n>=2)L.push({w:'pno',v:.1,t:T(j(h.map(z=>{const [r,f,t]=C[z];return [R(r,1),t,R(f,1),t,R(r,2),R(f,1),R(t,1),R(f,1)].join(' ')})))});
-    if(n>=3)L.push({w:'trut',v:.07,t:T(j([...rs.map((x,i)=>i%4===3?'G4 - - - - - - -':q),...tune.map(x=>R(x,-1)),...rh.map(z=>R(C[z][0],1)+' - - - '+R(C[z][1],1)+' - - -')]))});
-    if(n>=4)L.push({w:'cho',v:.075,t:T(j([...rf.map(()=>q),...rf.map(z=>pad(z,2)),...tune,...rh.map(z=>R(C[z][2],0)+' - - - '+R(C[z][1],1)+' - - -')]))});
-    return mkSong({bpm:296+k*6,loop:1,ch:L})};
-  for(let k=0;k<5;k++){SONGS['nmEpS'+k]=S([0,1,2,3,5][k]);SONGS['nmEpB'+k]=Bt(k)}
-  SONGS.nmEpR=mkSong({bpm:150,loop:1,ch:[{w:'cho',v:.09,t:'C4 - - - - - - - | Db4 - - - - - - - | C4 - - - - - - - | F#4 - - - - - - -'},{w:'cho',v:.07,t:'G3 - - - - - - - | Ab3 - - - - - - - | G3 - - - - - - - | C4 - - - - - - -'},{w:'str',v:.05,t:'C2 - - - - - - - | C2 - - - - - - - | C2 - - - - - - - | C2 - - - - - - -'},{w:'triangle',v:.4,t:'C2 - - - - - - - | Db2 - - - - - - -'},{d:1,v:.7,t:'T . . . . . . . | T . . . T . . . | T . . . T . . . | T . T . T T T T'}]});
-  /* the last form. A: his riff in D. B: the lead of ngoyFinal (Game 1). C: the lead of kyBoss (Game 2). D: the kuku's tune, D major, everybody */
-  const q='. . . . . . . .',A1=rs.map(x=>up(x,2)),Ah=[...rf,...rf].map(z=>C[z].map(x=>up(x,2)));
-  const g1=['B4 - E5 - G5 - F#5 E5','D5 - - C5 B4 - - -','A4 - C5 - E5 - G5 F#5','F#5 - - - B4 - - -','G5 - - - F#5 - - -','E5 - - - D5 - - -','C5 - B4 - A4 - B4 -','B4 - - - - - - -'],g1h=[['E3','B3','G4'],['D3','A3','F#4'],['A2','E3','C4'],['B2','F#3','D#4'],['E3','B3','G4'],['C3','G3','E4'],['A2','E3','C4'],['B2','F#3','D#4']];
-  const kb=SONGS.kyBoss&&SONGS.kyBoss.ch[0]&&SONGS.kyBoss.ch[0].t?SONGS.kyBoss.ch[0].t.split('|').map(x=>x.trim()).filter(Boolean):[],kq=kb.length>=8&&kb.slice(0,8).every(x=>x.split(/\s+/).length===8)?kb.slice(0,8):null;
-  const g2=kq||['D5 . D5 F5 - E5 D5 .','A4 - D5 - F5 - G5 -','A5 - G5 F5 E5 - D5 -','C#5 - E5 - A5 - - -','D5 . D5 F5 - G5 A5 .','Bb5 - A5 - G5 - F5 -','E5 - G5 - Bb5 - A5 -','A5 - - - C#5 - E5 -'],g2h=kq?[['E3','B3','G4'],['E3','B3','G4'],['A2','E3','C4'],['D3','A3','F4'],['E3','B3','G4'],['G2','D3','B3'],['C3','G3','E4'],['B2','F#3','D4']]:[['D3','A3','F4'],['D3','A3','F4'],['Bb2','F3','D4'],['A2','E3','C#4'],['D3','A3','F4'],['G2','D3','Bb3'],['E3','Bb3','G4'],['A2','E3','C#4']];
+(function(){const j=a=>a.join(' | '),NN=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],FL={Db:1,Eb:3,Gb:6,Ab:8,Bb:10,Cb:-1};
+  const up=(s,k)=>k?s.replace(/([A-G][#b]?)(\d)/g,(m,n,o)=>{let v=(n in FL?FL[n]:NN.indexOf(n))+k+12*(+o);return NN[((v%12)+12)%12]+Math.floor(v/12)}):s,R=(s,n)=>up(s,12*n),q='. . . . . . . .',n8=(x,n)=>Array(n).fill(x),hold=x=>x+' - - - - - - -',half=(a,b)=>a+' - - - '+b+' - - -';
+  /* ---- the road ---- */
+  SONGS.nmEpG=mkSong({bpm:132,loop:1,ch:[{w:'bel',v:.16,t:j([hold('C3'),q,q,q,hold('C3'),q,hold('F#2'),q])},{w:'cho',v:.075,t:j(['C3','C3','Db3','Db3','C3','C3','B2','B2'].map(hold))},{w:'cho',v:.055,t:j(['G3','G3','G3','Ab3','G3','G3','F#3','F3'].map(hold))},{w:'str',v:.022,t:j([hold('G5'),hold('Ab5'),hold('G5'),hold('Gb5'),hold('G5'),hold('Ab5'),hold('A5'),hold('Ab5')])},{w:'brs',v:.05,t:j([q,q,q,'C2 - - - Db2 - - -',q,q,q,'F#2 - - - C2 - - -'])},{w:'triangle',v:.34,t:j(['C2','C2','Db2','Db2','C2','C2','F#2','F#2'].map(hold))},{d:1,v:.5,t:'T . T . . . . .'}]});
+  /* ---- the falls ---- */
+  const fr=['C2','C2','Db2','Db2','C2','C2','F#2','F2','Ab2','Ab2','G2','G2','Gb2','Gb2','F2','F#2'],eng=r=>[r,r,R(r,1),r,r,up(R(r,1),1),r,R(r,1)].join(' ');
+  const siren=['G5 Ab5 G5 Ab5 G5 Ab5 G5 Ab5','G5 Ab5 G5 Ab5 A5 Ab5 G5 Gb5','Ab5 A5 Ab5 A5 Ab5 A5 Ab5 A5','Ab5 A5 Ab5 G5 F5 E5 F5 Gb5'],lam=['C4 - - - - - Db4 -','C4 - - - G3 - - -','F4 - - - - - E4 -','Db4 - - - - - - -','C4 - - - - - Eb4 -','D4 - - - Ab3 - - -','F#4 - - - F4 - E4 -','Db4 - - - B3 - - -'];
+  for(let k=0;k<6;k++){const T=s=>up(s,k),L=[
+      {w:'sawtooth',v:.062,dist:1,t:T(j(fr.map(eng)))},{w:'brs',v:.095,t:T(j([...lam,...lam.map(x=>up(x,-4))]))},{w:'str',v:.026,t:T(j([...n8(q,4),...siren,...siren,...siren.map(x=>up(x,1))]))},
+      {w:'cho',v:.075,t:T(j(fr.map((r,i)=>i%2?q:R(r,1)+' - - - - - - -')))},{w:'cho',v:.06,t:T(j(fr.map((r,i)=>i%4===3?up(R(r,2),6)+' - - - '+up(R(r,2),5)+' - - -':q)))},{w:'triangle',v:.42,t:T(j(fr.map(r=>r+' . '+r+' '+r+' . '+r+' '+r+' .')))},
+      {d:1,v:.62,t:j([...n8('T . K T . K T .',7),'T T T T K K K K',...n8('T K T K T K T K',7),'T T T T T T Y .'])},{d:1,v:.42,t:'. . . . s . . .'},{d:1,v:.17,t:'h h h h h h h h'}];if(k>=2)L.push({w:'bel',v:.07,t:T(j(fr.map((r,i)=>i%4?q:hold('C4'))))});if(k>=4)L.push({w:'org',v:.035,t:T(j(fr.map(r=>hold(R(r,2)))))});SONGS['nmEpS'+k]=mkSong({bpm:344+k*7,loop:1,ch:L})}
+  /* ---- the pages ---- */
+  const rif=['C2 C2 . C2 Db2 . C2 .','C2 C2 . Eb2 - D2 Db2 .','C2 C2 . C2 Db2 . C2 .','F#2 - F2 - Eb2 - Db2 -'],A=[...rif,...rif];
+  const dr=['C2','B1','Bb1','A1','Ab1','G1','F#1','G1'],drn=r=>[r,r,'.',r,r,'.',R(r,1),r].join(' '),wail=['Eb4 - - - - - D4 -','D4 - - - F4 - - -','Db4 - - - - - F4 -','E4 - - - Eb4 - - -','C4 - - - - - Eb4 -','D4 - - - B3 - - -','C4 - - - A3 - - -','B3 - - - D4 - F4 -'];
+  const dm=['C2','C2','Db2','Db2','C2','C2','F#2','F#2'],slow=r=>r+' - - - '+r+' . '+up(r,1)+' -';
+  for(let k=0;k<5;k++){const ky=[0,0,1,2,3][k],T=s=>up(s,ky),L=[
+      {w:'sawtooth',v:.09,dist:1,t:T(j([...A,...dr.map(drn),...dm.map(slow)]))},{w:'sawtooth',v:.05,dist:1,t:T(j([...A.map(x=>up(x,7)),...dr.map(r=>drn(up(r,7))),...dm.map(r=>slow(up(r,7)))]))},
+      {w:'brs',v:.1,t:T(j([...A.map((x,i)=>i<4?q:['C3 - - - - - Db3 -','C3 - - - G2 - - -','C3 - - - - - Eb3 -','F#3 - - - F3 - - -'][i-4]),...wail.map(x=>up(x,-12)),...dm.map((r,i)=>i%2?half(R(r,1),up(R(r,1),1)):q)]))},
+      {w:'cho',v:.09,t:T(j([...['C3','C3','Db3','F#3','C3','C3','Db3','F#3'].map(hold),...wail,...['G3','Ab3','Ab3','A3','G3','Ab3','A3','C4'].map(hold)]))},{w:'triangle',v:.44,t:T(j([...A,...dr.map(drn).map(x=>R(x,1)),...dm.map(slow)]))},
+      {w:'str',v:.03,t:T(j([...n8(q,4),...['G5 Ab5 G5 Ab5 G5 Ab5 G5 Ab5','G5 Ab5 G5 Ab5 G5 Gb5 F5 Gb5','G5 Ab5 G5 Ab5 G5 Ab5 G5 Ab5','C6 B5 C6 B5 Bb5 A5 Ab5 Gb5'],...wail.map(x=>R(x,1)),...n8(q,4),...['C5 Db5 C5 Db5 C5 Db5 C5 Db5','Eb5 E5 Eb5 E5 Eb5 E5 Eb5 E5','F#5 G5 F#5 G5 F#5 G5 F#5 G5','A5 Bb5 A5 Bb5 B5 C6 B5 C6']]))},
+      {d:1,v:.7,t:j([...n8('T T . T K . T .',3),'T . T . K K K K',...n8('T T . T K . T T',3),'K K T T K K Y .',...n8('T T T T K T T T',7),'K K K K K K K K',...n8('T . . . K . . .',4),...n8('T . T . K . T .',2),'T T T T K K K K','K K K K T T Y .'])},{d:1,v:.5,t:'. . . . s . . .'},{d:1,v:.16,t:j([...n8('h h h h h h h h',16),...n8('h . . . h . . .',8)])}];
+    if(k>=1){L.push({w:'bel',v:.12,t:T(j([hold('C3'),q,q,hold('F#3'),hold('C3'),q,q,hold('F#3'),...n8(q,8),...dm.map((r,i)=>i%2?q:hold('C3'))]))});L.push({w:'pno',v:.13,t:T(j([...A.map(x=>R(x,1)),...dr.map(r=>[R(r,2),'.',up(R(r,2),3),'.',up(R(r,2),6),'.',up(R(r,2),3),'.'].join(' ')),...dm.map(r=>half(R(r,2),up(R(r,2),1)))]))})}
+    if(k>=2)L.push({w:'org',v:.042,t:T(j([...['C4','C4','Db4','C4','C4','C4','Db4','C4'].map(hold),...dr.map(r=>hold(R(r,2))),...['Eb4','F4','F4','E4','Eb4','F4','Eb4','F#4'].map(hold)]))});
+    if(k>=3)L.push({w:'cho',v:.07,t:T(j([...['Eb4','D4','F4','C4','Eb4','D4','F4','C4'].map(hold),...wail.map(x=>up(x,-5)),...['Eb4','F4','F4','Eb4','Eb4','F4','Eb4','F#4'].map(hold)]))});
+    if(k>=4)L.push({w:'sawtooth',v:.045,dist:1,t:T(j([...A.map(x=>up(x,6)),...dr.map(r=>drn(up(r,6))),...dm.map(r=>slow(up(r,6)))]))});
+    SONGS['nmEpB'+k]=mkSong({bpm:300+k*9,loop:1,ch:L})}
+  /* ---- he puts on everything ---- */
+  SONGS.nmEpR=mkSong({bpm:168,loop:1,ch:[{w:'cho',v:.11,t:j(['C3','Db3','D3','Eb3','E3','F3','F#3','F#3'].map(hold))},{w:'cho',v:.09,t:j(['G3','Ab3','A3','Bb3','B3','C4','C4','C4'].map(hold))},{w:'org',v:.05,t:j(['C3','Db3','D3','Eb3','E3','F3','F#3','F#3'].map(hold))},{w:'brs',v:.12,t:j([q,'C2 - - - - - - -',q,'Eb2 - - - - - - -',q,'F2 - - - - - - -','F#2 - - - - - - -','F#2 - - - C2 - - -'])},{w:'str',v:.03,t:j(['C5 Db5 C5 Db5 C5 Db5 C5 Db5','Db5 D5 Db5 D5 Db5 D5 Db5 D5','D5 Eb5 D5 Eb5 D5 Eb5 D5 Eb5','Eb5 E5 Eb5 E5 Eb5 E5 Eb5 E5','E5 F5 E5 F5 E5 F5 E5 F5','F5 F#5 F5 F#5 F5 F#5 F5 F#5','F#5 G5 F#5 G5 F#5 G5 F#5 G5','C6 C6 C6 C6 C6 C6 C6 C6'])},{w:'bel',v:.16,t:j(n8(hold('C3'),8))},{d:1,v:.75,t:j(['T . . . . . . .','T . . . T . . .','T . . . T . . .','T . T . T . T .','T . T . T . T .','T T T T T T T T','T T T T T T T T','K K K K K K K Y'])}]});
+  /* ---- the last form ---- */
+  const D1=A.map(x=>up(x,2)),g1=['B4 - E5 - G5 - F#5 E5','D5 - - C5 B4 - - -','A4 - C5 - E5 - G5 F#5','F#5 - - - B4 - - -','G5 - - - F#5 - - -','E5 - - - D5 - - -','C5 - B4 - A4 - B4 -','B4 - - - - - - -'],h1=['E2','D2','A1','B1','E2','C2','A1','B1'];
+  const kb=SONGS.kyBoss&&SONGS.kyBoss.ch[0]&&SONGS.kyBoss.ch[0].t?SONGS.kyBoss.ch[0].t.split('|').map(x=>x.trim()).filter(Boolean):[],kq=kb.length>=8&&kb.slice(0,8).every(x=>x.split(/\s+/).length===8)?kb.slice(0,8):n8(q,8),h2=['E2','E2','A1','D2','E2','G1','C2','B1'];
+  const fun=['A3 - D4 - E4 - F4 -','E4 - D4 - Bb3 - - -','A3 - Bb3 - D4 - E4 -','F4 - - - E4 - - -','A4 - F4 - D4 - E4 -','F4 - E4 - D4 - Bb3 -','A3 - D4 - E4 - C#4 -','D4 - - - Eb4 - - -'],h3=['D2','Bb1','G1','A1','D2','Bb1','A1','D2'],pw=r=>[r,r,'.',r,r,'.',r,up(r,1)].join(' '),H4=[...h1,...h2];
+  SONGS.nmEpF=mkSong({bpm:344,loop:1,ch:[
+    {w:'sawtooth',v:.09,dist:1,t:j([...D1,...H4.map(pw),...h3.map(slow)])},{w:'sawtooth',v:.05,dist:1,t:j([...D1.map(x=>up(x,7)),...H4.map(r=>pw(up(r,7))),...h3.map(r=>slow(up(r,7)))])},
+    {w:'str',v:.05,t:j([...n8(q,4),...['A5 Bb5 A5 Bb5 A5 Bb5 A5 Bb5','A5 Bb5 A5 Bb5 A5 Ab5 G5 Ab5','A5 Bb5 A5 Bb5 A5 Bb5 A5 Bb5','D6 C#6 D6 C#6 C6 B5 Bb5 Ab5'],...g1,...kq,...fun.map(x=>R(x,1))])},{w:'brs',v:.105,t:j([...['D3 - - - - - Eb3 -','D3 - - - A2 - - -','D3 - - - - - F3 -','Ab3 - - - G3 - - -','D3 - - - - - Eb3 -','D3 - - - A2 - - -','D3 - - - - - F3 -','Ab3 - - - G3 - - -'],...H4.map(r=>half(R(r,1),up(R(r,1),7))),...fun])},
+    {w:'cho',v:.1,t:j([...['D3','D3','Eb3','Ab3','D3','D3','Eb3','Ab3'].map(hold),...g1.map(x=>R(x,-1)),...H4.slice(8).map(r=>hold(R(r,2))),...fun])},{w:'cho',v:.07,t:j([...['A3','A3','Bb3','D4','A3','A3','Bb3','D4'].map(hold),...H4.map(r=>hold(up(R(r,2),7))),...fun.map(x=>up(x,-5))])},
+    {w:'org',v:.045,t:j([...n8(hold('D4'),8),...H4.map(r=>hold(R(r,2))),...h3.map(r=>hold(R(r,2)))])},{w:'bel',v:.12,t:j([hold('D3'),q,q,hold('Ab3'),hold('D3'),q,q,hold('Ab3'),...n8(q,16),...h3.map(r=>hold('D3'))])},{w:'triangle',v:.44,t:j([...D1,...H4.map(pw),...h3.map(slow)])},
+    {d:1,v:.72,t:j([...n8('T T . T K . T T',3),'K K T T K K K K',...n8('T T . T K . T T',3),'K K K K T T Y .',...n8('T T T T K T T T',7),'K K K K K K K K',...n8('T K T K K T T K',7),'T T T T T T Y .',...n8('T . . T K . . .',4),...n8('T . T T K . T .',3),'K K K K K K K Y'])},{d:1,v:.5,t:'. . . . s . . .'},{d:1,v:.16,t:'h h h h h h h h'}]});
+  /* ---- the light, at last: D major ---- */
   const M=['A4 - D5 - E5 - F#5 -','E5 - D5 - B4 - - -','A4 - B4 - D5 - E5 -','F#5 - - - E5 - - -','A5 - F#5 - D5 - E5 -','F#5 - E5 - D5 - B4 -','A4 - D5 - E5 - C#5 -','D5 - - - - - - -','B4 - D5 - G5 - F#5 -','E5 - D5 - B4 - D5 -','A4 - D5 - F#5 - A5 -','E5 - - - - - - -','B5 - A5 - F#5 - D5 -','G5 - F#5 - E5 - B4 -','A4 - D5 - E5 - C#5 -','D5 - - - - - - -'],Mc=['F#5 - F#5 - A5 - A5 -','B5 - B5 - G5 - - -','F#5 - F#5 - B5 - B5 -','D6 - - - C#6 - - -','F#6 - D6 - A5 - A5 -','D6 - B5 - B5 - G5 -','E5 - A5 - C#6 - A5 -','F#5 - - - A5 - - -','G5 - B5 - D6 - D6 -','B5 - B5 - G5 - B5 -','F#5 - A5 - D6 - F#6 -','C#6 - - - A5 - - -','D6 - D6 - D6 - B5 -','B5 - D6 - B5 - G5 -','E5 - A5 - C#6 - A5 -','A5 - - - F#5 - - -'];
-  const X={D:['D3','A3','F#4'],G:['G2','D3','B3'],b:['B2','F#3','D4'],A:['A2','E3','C#4'],e:['E3','B3','G4']},Mh=['D','G','b','A','D','G','A','D','G','e','D','A','b','G','A','D'].map(z=>X[z]);
-  const H=[...Ah,...g1h,...g2h,...Mh],rn=([r,f,t])=>[r,f,R(r,1),f,t,f,R(r,1),f].join(' '),bs=([r])=>{const o=R(r,-1);return o+' . '+o+' '+o+' . '+o+' '+r+' '+o},pn=([r,f,t])=>[R(r,1),t,R(f,1),t,R(r,2),R(f,1),R(t,1),R(f,1)].join(' '),n8=(s,n)=>Array(n).fill(s);
-  SONGS.nmEpF=mkSong({bpm:330,loop:1,ch:[
-    {w:'sawtooth',v:.075,dist:1,t:j([...A1.map(x=>R(x,-1)),...g1h.map(([r,f])=>r+' '+r+' . '+r+' '+f+' . '+r+' .'),...g2h.map(([r,f])=>r+' '+r+' . '+r+' '+f+' . '+r+' .'),...Mh.map(([r,f])=>r+' - - - '+f+' - - -')])},
-    {w:'str',v:.06,t:j([...A1.map((x,i)=>i<4?q:R(x,1)),...g1,...g2,...M])},{w:'str',v:.048,t:j([...A1.map(()=>q),...g1h.map(rn),...g2h.map(rn),...Mc])},
-    {w:'square',v:.05,t:j([...A1.map(()=>q),...g1.map(x=>R(x,0)),...g2,...M])},
-    {w:'trut',v:.075,t:j([...A1.map((x,i)=>i%4===3?'A4 - - - - - - -':q),...n8(q,8),...g2.map(x=>R(x,-1)),...M.map(x=>R(x,-1))])},
-    {w:'cho',v:.085,t:j([...Ah.map(z=>z[2]+' - - - - - - -'),...g1h.map(z=>z[2]+' - - - - - - -'),...g2h.map(z=>z[2]+' - - - - - - -'),...M])},
-    {w:'pno',v:.1,t:j(H.map(pn))},{w:'triangle',v:.46,t:j(H.map(bs))},
-    {d:1,v:.66,t:j([...n8('T . . T . . K .',3),'T . T . K K K K',...n8('T . K . T K . K',3),'K K K K T T Y .',...n8('T . K . T . K K',7),'K K K K K K K K',...n8('T K . K T K . K',7),'T T T T T T Y .',...n8('T . K K T . K K',7),'T . T . K K Y .',...n8('T K K K T K K K',7),'T . . . Y . . .'])},
-    {d:1,v:.42,t:'. . s . . . s .'},{d:1,v:.17,t:'h h h h h h h h'}]});
+  const X={D:['D3','A3','F#4'],G:['G2','D3','B3'],b:['B2','F#3','D4'],A:['A2','E3','C#4'],e:['E3','B3','G4']},Mh=['D','G','b','A','D','G','A','D','G','e','D','A','b','G','A','D'].map(z=>X[z]),pn=([r,f,t])=>[R(r,1),t,R(f,1),t,R(r,2),R(f,1),R(t,1),R(f,1)].join(' ');
+  SONGS.nmEpW=mkSong({bpm:330,loop:1,ch:[{w:'sawtooth',v:.07,dist:1,t:j(Mh.map(([r,f])=>half(R(r,-1),R(f,-1))))},{w:'str',v:.06,t:j(M)},{w:'str',v:.05,t:j(Mc)},{w:'brs',v:.09,t:j(M.map(x=>R(x,-1)))},{w:'cho',v:.1,t:j(M)},{w:'org',v:.035,t:j(Mh.map(z=>hold(R(z[0],1))))},{w:'pno',v:.1,t:j(Mh.map(pn))},{w:'triangle',v:.44,t:j(Mh.map(([r])=>{const o=R(r,-1);return o+' . '+o+' '+o+' . '+o+' '+r+' '+o}))},{d:1,v:.66,t:j([...n8('T K K K T K K K',7),'T . T . K K Y .',...n8('T K K K T K K K',7),'T . . . Y . . .'])},{d:1,v:.4,t:'. . s . . . s .'},{d:1,v:.17,t:'h h h h h h h h'}]});
   SONGS.nmEpD=mkSong({bpm:264,loop:1,ch:[{w:'cho',v:.11,t:j(M)},{w:'str',v:.055,t:j(Mc)},{w:'trut',v:.07,t:j(M.map(x=>R(x,-1)))},{w:'pno',v:.11,t:j(Mh.map(pn))},{w:'triangle',v:.44,t:j(Mh.map(([r,f])=>R(r,-1)+' - - - '+r+' - '+f+' -'))},{d:1,v:.5,t:j([...n8('T . . K T . K .',7),'T . T . K K Y .'])},{d:1,v:.26,t:'. . j . . . j .'}]})})();

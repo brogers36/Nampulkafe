@@ -22,9 +22,10 @@ def jpg(p,w,h,q):
     a=cv2.resize(cv2.imread(S+p+'.png'),(w,h),interpolation=cv2.INTER_AREA);ok,b=cv2.imencode('.webp',a,[cv2.IMWRITE_WEBP_QUALITY,q]);import base64;return 'data:image/webp;base64,'+base64.b64encode(b).decode()
 def main():
     p=R+'/src/namfoe.js';s=open(p,encoding='utf-8').read();i=s.index('NMFOE=')+6;dec=json.JSONDecoder();J,_=dec.raw_decode(s[i:]);j=s.index('NMFOE2=')+7;K,e2=dec.raw_decode(s[j:]);tail=s[j+e2:];DEF={};show=[]
-    B={'nz%d'%k:h for k,h in enumerate((142,134,142,146,140))};TS.battle(J,K,B,set(B),S,{'nz4':'def_nz4'},DEF,show);DEF={'nz5':DEF['nz4']}
+    import copy   # Dec 23, later: the first five sheets carried a guitar, screens, a wheel... he is redrawn without them (tools/nam_ngoy.py). His defeat stays
+    J2,K2=copy.deepcopy(J),copy.deepcopy(K);B={'nz4':150};TS.battle(J2,K2,B,set(B),S,{'nz4':'def_nz4'},DEF,show);DEF={'nz5':DEF['nz4']}
     # the defeat is played in the place of the last form, which is wider: moved to its middle and floor
-    a,b=J['sz']['nz4'],J['sz']['nz5'];DEF['nz5']=[[u,dx+round((b['cw']-a['cw'])/2),dy+b['ch']-a['ch'],u2] for u,dx,dy,u2 in DEF['nz5']]
+    a,b=J2['sz']['nz4'],J['sz']['nz5'];DEF['nz5']=[[u,dx+round((b['cw']-a['cw'])/2),dy+b['ch']-a['ch'],u2] for u,dx,dy,u2 in DEF['nz5']]
     open(p,'w',encoding='utf-8').write(s[:i]+json.dumps(J)+',NMFOE2='+json.dumps(K)+tail)
     Q={'o':{},'p':{},'b':{},'x':DEF}
     for k,f,h in(('fn_ayu','fn_ayu',64),('fn_kuku','fn_kuku',62)):

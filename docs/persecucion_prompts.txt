@@ -1,0 +1,523 @@
+=== 1 · Ülkantulayay: frozen from the throat  ->  nz0.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz0.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: his throat has FROZEN. Thick crooked blue-white icicles come out of the place of his mouth like teeth that will not let him open it. The ice has gone through him and burst out of his back as a wide, irregular crown of long black-blue ice spears, all of different lengths, some of them broken. His horns are half ice; ice has grown over his sleeves and hands, and small icicles hang from the points of his cloth. The rest of him is still black-violet cloth.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest, floating, breathing with difficulty.
+2 (top right) The spears spread a little, as if his back were opening; a thread of cold breath escapes between the icicles.
+3 (bottom left) The spears close a little; the red crack burns brighter under the ice.
+4 (bottom right) Attack: he throws his head forward to the right and the ice of his mouth splits open in a scream with no sound; the spears of his back all point at the enemy.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 2 · Nütramkalayay: torn in two  ->  nz1.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz1.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: the red wound has opened from top to bottom and he is TORN IN TWO. There are two whole hooded figures side by side, each a little narrower than he was, each with its own hood, horns and one good arm, leaning and looking AWAY from each other. The only thing that still joins them is the wound: five or six strands of glowing red, stretched tight between the two torn edges. The torn edges glow.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest: both halves float, each looking to its own side.
+2 (top right) The halves pull apart; the red strands stretch thin.
+3 (bottom left) The strands pull them back together with a jerk; both hoods bow.
+4 (bottom right) Attack: both halves lash out to the right at once with their claws, still without looking at each other, the strands whipping behind them.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 3 · Kimlayay: ink and ashes  ->  nz2.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz2.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: his red eyes have GONE OUT. Out of the two dark sockets run two streams of thick blue-black INK, down his hood and his chest. Behind his shoulders two huge WINGS have opened, made of hundreds of long, burnt, curled PAGES, dark brown and black, with thin edges of live orange ember (blank pages, no letters). The wings spread out to the SIDES and downward like those of a vulture, never upward behind the head like a headdress. Flakes of ash fall from them.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest, the wings half open, the ink running.
+2 (top right) The wings open a little further; the ember edges brighten.
+3 (bottom left) The wings close a little; two pages come loose; the red crack burns brighter.
+4 (bottom right) Attack: he leans to the right and beats both wings forward, sending a storm of burning pages and ash at the enemy.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 4 · Wiñolayay: eight arms that push  ->  nz3.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz3.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: ARMS have grown out of him: eight long, bony, black-violet arms coming from under the ragged mantle, each with its own torn sleeve and clawed hand, each a different length and bent in a different way, ALL OF THEM with the PALM TURNED OUTWARD, pushing the world away. Behind him floats a big, broken, black IRON RING with short spikes on its outer edge, cracked in three pieces that no longer meet, like a gate that has been forced shut. Two of the hands are gripping it.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest, the arms moving slowly, like something under water.
+2 (top right) The upper arms rise, the lower arms sink; the iron ring turns a little.
+3 (bottom left) The upper arms sink, the lower arms rise; the red crack burns brighter.
+4 (bottom right) Attack: he leans to the right and all eight palms push at once toward the enemy, sleeves and cloth blown backward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 5 · Tukulpalayay: the drowned one  ->  nz4.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz4.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: ALL HIS CLOTH HAS GONE WHITE, like something that has been under water for years: the same ragged layers, points and folds, now heavy, soaked, grey-white, dripping. Where the darkness of the hood was, the wet cloth has been SUCKED IN against a face that is not there: two deep hollows for eyes and one long hollow for a mouth, nothing else. Thick BLACK-GREEN WATER runs from under the cloth, from his sleeves and from his fingers. Horns and bony hands stay dark. His tail of smoke is black water.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest, dripping, the head a little to one side.
+2 (top right) The cloth over the hollow mouth is sucked in, as in a breath.
+3 (bottom left) The cloth blows out; the red crack glows through the wet white.
+4 (bottom right) Attack: he reaches to the right with both long dripping hands, the mouth hollow wide open, black water pouring out of it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 6 · Kom: all five at once (the last form)  ->  nz5.png
+Attach: him.png (HIM), him_wound.png (THE WOUND), new_nz5.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+The MY DRAFT picture shows what has happened to him this time. It was put together by a computer out of cut pieces: copy WHAT it shows, where each part is and the silhouette, but paint all of it again by hand so that it grows out of him as one single living thing, with nothing repeated, mirrored or pasted on.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture).
+THIS TIME: he has put on ALL FIVE at once and has become enormous. Behind his head stands a BLACK SUN with a ragged rim of dull red fire, and around it the broken black iron ring. In the middle his own hood and horns, the horns half ice, long ice spears coming out of his back; pressed against it on each side a smaller hooded head that looks away. Two great wings of burnt pages spread to the sides. Six or eight long bony arms with open palms. Across his chest the wound is wide open, crossed by tight red strands. From the waist down his cloth goes white and drowned, and ends in one curling white tail dripping black water. One single, dense, symmetrical, terrible figure: a king of everything that was ever silenced. He must look heavier and more important than any other sheet.
+He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is his attack:
+1 (top left) At rest: only the wings, the arms and the fire of the black sun move.
+2 (top right) The wings open, the upper arms rise, the rim of the sun flares.
+3 (bottom left) The wings close, the three heads bow, the wound shines white-hot.
+4 (bottom right) Attack: he leans to the right and everything comes at once: palms forward, wings beating, ice spears pointing, the three hoods open and dark.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure.
+
+=== 7 · The ice breaks  ->  def_nz0.png
+Attach: him.png (HIM), new_nz0.png (THE FORM), def_nz0_design.png (MY DRAFT), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: frozen from the throat, ice spears out of his back. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The MY DRAFT picture is my rough version of the four frames, put together by a computer: copy what happens in each one, and paint it by hand.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and he escapes as fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) The first crack: thin white lines of light run through all the ice, and through the ice of his mouth.
+2 (top right) It bursts: spears and icicles fly off to every side in pieces.
+3 (bottom left) He stands there bare, bent over, black-violet again, his chest burning, a heap of broken ice at the bottom.
+4 (bottom right) He tears away to the left as ragged black-violet fog, hood and horns last, looking back; the broken ice stays on the ground.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 8 · The two halves meet  ->  def_nz1.png
+Attach: him.png (HIM), new_nz1.png (THE FORM), def_nz1_design.png (MY DRAFT), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: torn into two figures joined by red strands. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The MY DRAFT picture is my rough version of the four frames, put together by a computer: copy what happens in each one, and paint it by hand.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and he escapes as fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) The two halves turn their heads, slowly, and SEE each other for the first time.
+2 (top right) They are pulled together, the red strands shortening, hands reaching for each other.
+3 (bottom left) They close into one single figure, with a blinding white-hot line down the middle of his chest.
+4 (bottom right) He tears away to the left as ragged black-violet fog, hood and horns last; a few red threads fall to the ground and go out.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 9 · The wings lose their pages  ->  def_nz2.png
+Attach: him.png (HIM), new_nz2.png (THE FORM), def_nz2_design.png (MY DRAFT), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: the burnt wings, ink running from his eyes. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The MY DRAFT picture is my rough version of the four frames, put together by a computer: copy what happens in each one, and paint it by hand.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and he escapes as fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) The first crack: lines of golden light run through both wings.
+2 (top right) The wings come apart: burning pages fly off in every direction.
+3 (bottom left) He stands there bare, bent over; the ink has stopped; two red eyes blink; ash and scorched pages lie at the bottom.
+4 (bottom right) He tears away to the left as ragged black-violet fog, hood and horns last; one clean white page is left on top of the ashes.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 10 · The arms let go  ->  def_nz3.png
+Attach: him.png (HIM), new_nz3.png (THE FORM), def_nz3_design.png (MY DRAFT), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: eight arms and the broken iron ring. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The MY DRAFT picture is my rough version of the four frames, put together by a computer: copy what happens in each one, and paint it by hand.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and he escapes as fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) The first crack: lines of golden light run through the iron ring and along the arms.
+2 (top right) The ring falls to pieces; the extra arms come loose and break up.
+3 (bottom left) He stands there with only his own two arms, bent over, looking at his open palms; pieces of iron at the bottom.
+4 (bottom right) He tears away to the left as ragged black-violet fog, hood and horns last; one single dark hand lies on the ground, palm UP.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 11 · The wet cloth comes off  ->  def_nz4.png
+Attach: him.png (HIM), new_nz4.png (THE FORM), def_nz4_design.png (MY DRAFT), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: white, drowned, dripping black water. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The MY DRAFT picture is my rough version of the four frames, put together by a computer: copy what happens in each one, and paint it by hand.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and he escapes as fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) The cloth over the missing face tears down the middle; two red eyes shine behind it.
+2 (top right) The white peels off him from the head downward, heavy with water; the hood and shoulders are black-violet again.
+3 (bottom left) The wet white cloth lies in a heap at his feet in black water; he stands over it, bare, bent, very tired.
+4 (bottom right) He tears away to the left as ragged black-violet fog, hood and horns last; the white cloth stays behind, empty.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 12 · Kom comes undone (the end of the battle)  ->  def_nz5.png
+Attach: him.png (HIM), new_nz5.png (THE FORM), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CHARACTER: He is the villain of two earlier games and HE ALREADY EXISTS: the HIM picture is his real, finished design. Do not redesign or modernise him. A tall pointed hood with nothing inside but blackness and two narrow burning red eyes; two THICK, RINGED, CURLED HORNS, dark grey-violet, that curve out, up and in; a layered, ragged, feathery mantle and robe of BLACK-VIOLET and dark plum cloth, torn into points, with thin bright violet light along some torn edges; long wide sleeves with thin BONY CLAWED HANDS; no legs: his robe ends in ONE CURLING TAIL OF SMOKE. Down the middle of his chest runs a jagged, glowing RED CRACK, an old wound (see THE WOUND picture). In THE FORM picture you can see what he looks like at the beginning of this scene: wearing all five oaths at once: black sun, iron ring, page wings, ice, arms, white tail. If you already have my finished sheet of this form, use that one instead of THE FORM.
+The FORMAT picture is the defeat of another creature: use it only for the layout and for how the frames progress.
+He is not killed here, he loses what he had on, and at the end there is nothing left of him but a little fog. He is terrifying and completely serious. He carries NO objects of any kind: no instruments, no books in his hands, no signs, no furniture, no jewellery. Whatever has changed, has changed in HIS BODY. No feather headdress, no human face, no blood, no gore, no letters.
+FOUR FRAMES of one single movement, very dramatic:
+1 (top left) Struck: he leans back, his arms open; FIVE colours of light break out through him: ice blue, wheat gold, warm white, orange and sea green.
+2 (top right) Everything he had on bursts at once in a great ring: ice, pages, iron, white cloth, pieces of the black sun.
+3 (bottom left) In the middle there is only his old hood and horns, much smaller, on its knees, coming apart like ash in the wind; the wound in his chest has closed.
+4 (bottom right) What is left: a small, soft, pale blue-grey little FOG, the size of a child, with two plain dark eyes, curious, not evil. Nothing else.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). His body is turned a little toward the RIGHT of the picture. He is the same size in every cell, floating at the same height, centred on the same spot. Everything that belongs to him, spikes, wings and hands included, fits inside his cell with green all around it. No bright green inside the figure. The pieces that fly off also stay inside their own cell. In frame 4 the broken things lie at the bottom of the cell.
+
+=== 13 · Projectiles 1: what breaks off him  ->  fz_tiros1.png
+Attach: him.png (HIM), throws_a.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHAT TO DRAW: six things that he throws, made of the same stuff as the figure in the HIM picture: they are pieces of HIM. The MY DRAFT picture is my rough computer version of some of them: copy what they are and paint them properly.
+They fly fast at the player in a scene of falling through time, so each one must be readable at a glance: a strong, simple silhouette, a dark body and ONE bright edge.
+From left to right, top to bottom:
+1 a long SPEAR OF ICE pointing straight UP, black-blue at the heart, white along one edge, chipped.
+2 a heavy square SLAB OF BLACK STONE seen from the front, split by glowing red cracks, its edges broken.
+3 a burning PAGE, scorched brown, one side eaten by a live orange ember edge, faint grey lines instead of writing.
+4 another burning PAGE, more curled and almost all burnt.
+5 a curved piece of BROKEN BLACK IRON RING, with three short spikes on the outside, torn at both ends.
+6 a drowned MASK of wet grey-white cloth: two deep eye hollows, one long mouth hollow, black-green water dripping from below.
+No faces except where one is asked for, no letters, no blood.
+LAYOUT: one 1536 x 1024 image, a grid of 3 columns x 2 rows, on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. Each thing alone and centred in its own equal cell, filling most of it, green all around it.
+
+=== 14 · Projectiles 2: his hands, his water, his nothing  ->  fz_tiros2.png
+Attach: him.png (HIM), throws_b.png (MY DRAFT), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHAT TO DRAW: six things that he attacks with, made of the same stuff as the figure in the HIM picture: they are pieces of HIM. The MY DRAFT picture is my rough computer version of some of them: copy what they are and paint them properly.
+They fly fast at the player in a scene of falling through time, so each one must be readable at a glance: a strong, simple silhouette, a dark body and ONE bright edge.
+From left to right, top to bottom:
+1 one very long, thin BONY ARM reaching straight DOWN from a torn black-violet sleeve at the top of the cell, fingers spread.
+2 his giant HAND, seen from the front, OPEN, about to close: palm toward us, long clawed fingers, torn sleeve at the wrist.
+3 the same giant HAND, CLOSED in a fist.
+4 a BLADE OF INK, a long thin horizontal crescent of shining blue-black ink with drops flying off its back edge.
+5 the crest of a WAVE of black-green water, curling toward the left, with grey foam like fingers.
+6 a ball of NOTHING: a perfectly black sphere with a thin, ragged, dull red rim, bits of light being sucked into it.
+No faces except where one is asked for, no letters, no blood.
+LAYOUT: one 1536 x 1024 image, a grid of 3 columns x 2 rows, on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. Each thing alone and centred in its own equal cell, filling most of it, green all around it.
+
+=== 15 · Impacts: when each thing hits  ->  fz_golpes.png
+Attach: throws_a.png (THE THINGS), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHAT TO DRAW: five short explosions, one per ROW, four frames each, read from left to right: 1 the moment it hits, small and bright. 2 the burst, the biggest frame. 3 the pieces flying apart. 4 the last pieces, almost gone. THE THINGS picture shows what is hitting the ground.
+ROW 1: a spear of ice shattering into blue-white splinters.
+ROW 2: a slab of black stone breaking, red light from its cracks.
+ROW 3: a burning page bursting into orange sparks and ash.
+ROW 4: a piece of black iron striking white and orange sparks.
+ROW 5: a drowned mask bursting into black-green water and drops.
+Solid pixels only, no soft glow, no smoke clouds.
+LAYOUT: one 1024 x 1280 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 5 rows, twenty equal cells, every burst centred on the same spot of its cell.
+
+=== 16 · Trangliñ wün, the mouth of ice  ->  nhtra.png
+Attach: design_nhtra.png (MY DRAFT), him.png (HIM), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a creature that is nothing but a MOUTH: a low half-dome of jagged black-blue and white ICE SPEARS bristling backward, like a sea urchin; in the middle, a wide dark mouth sewn shut by thick crooked icicles; above it two tiny orange eyes, wide apart, full of rage. It stands on four thin bony hands of ice, like a crab. It is a piece of the villain in the HIM picture that has come loose and lives by itself. It must look frightening and serious, not cute, and belong to the same family as him: the same black-violet, the same bony hands, the same red light. The MY DRAFT picture was put together by a computer out of cut pieces: copy what it shows, but paint it by hand as one single living thing, with nothing repeated or pasted on.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack, thrown toward the RIGHT of the picture:
+1 (top left) At rest.
+2 (top right) It breathes in, a little taller.
+3 (bottom left) It breathes out, a little lower.
+4 (bottom right) Attack.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells. The creature is turned a little toward the RIGHT, at the same size in every cell, on the same spot. Leave green all around it. No bright green inside the figure.
+
+=== 17 · Trangliñ wün, moving on the map  ->  walk_nhtra.png
+Attach: design_nhtra.png (THE CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a creature that is nothing but a MOUTH: a low half-dome of jagged black-blue and white ICE SPEARS bristling backward, like a sea urchin; in the middle, a wide dark mouth sewn shut by thick crooked icicles; above it two tiny orange eyes, wide apart, full of rage. It stands on four thin bony hands of ice, like a crab. If you already have my finished sheet of it, use that one instead of THE CREATURE.
+It SCUTTLES on its four hands, low, like a crab. It must clearly MOVE from frame to frame, never slide.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, the layout and how the views change. The figure will be shown very small: keep its silhouette simple.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell and centred. Leave green all around it. No bright green inside the figure.
+
+=== 18 · Wüdan kura, the split stone  ->  nhwud.png
+Attach: design_nhwud.png (MY DRAFT), him.png (HIM), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a big square SLAB of black-grey stone, split down the middle into two halves that lean AWAY from each other, joined only by five thin strands of glowing red. Red cracks run over it. ONE orange eye on the left half looks left; ONE orange eye on the right half looks right. It has two thin bony black-violet arms at the sides and two bony hands for feet. It is a piece of the villain in the HIM picture that has come loose and lives by itself. It must look frightening and serious, not cute, and belong to the same family as him: the same black-violet, the same bony hands, the same red light. The MY DRAFT picture was put together by a computer out of cut pieces: copy what it shows, but paint it by hand as one single living thing, with nothing repeated or pasted on.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack, thrown toward the RIGHT of the picture:
+1 (top left) At rest.
+2 (top right) It breathes in, a little taller.
+3 (bottom left) It breathes out, a little lower.
+4 (bottom right) Attack.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells. The creature is turned a little toward the RIGHT, at the same size in every cell, on the same spot. Leave green all around it. No bright green inside the figure.
+
+=== 19 · Wüdan kura, moving on the map  ->  walk_nhwud.png
+Attach: design_nhwud.png (THE CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a big square SLAB of black-grey stone, split down the middle into two halves that lean AWAY from each other, joined only by five thin strands of glowing red. Red cracks run over it. ONE orange eye on the left half looks left; ONE orange eye on the right half looks right. It has two thin bony black-violet arms at the sides and two bony hands for feet. If you already have my finished sheet of it, use that one instead of THE CREATURE.
+It WALKS badly, rocking, because each half wants to go its own way: one foot, then the other. It must clearly MOVE from frame to frame, never slide.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, the layout and how the views change. The figure will be shown very small: keep its silhouette simple.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell and centred. Leave green all around it. No bright green inside the figure.
+
+=== 20 · Lüfchi papel, the burning page  ->  nhluf.png
+Attach: design_nhluf.png (MY DRAFT), him.png (HIM), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a flying creature made of torn, scorched, brown PAGES: a square, curled body with one side burnt away in a live ember edge and two round glowing amber eyes that weep blue-black ink; two wide ragged wings of long burnt pages that spread to the SIDES, never upward like a headdress; a short tail of three pages. Blank pages, no letters. It is a piece of the villain in the HIM picture that has come loose and lives by itself. It must look frightening and serious, not cute, and belong to the same family as him: the same black-violet, the same bony hands, the same red light. The MY DRAFT picture was put together by a computer out of cut pieces: copy what it shows, but paint it by hand as one single living thing, with nothing repeated or pasted on.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack, thrown toward the RIGHT of the picture:
+1 (top left) At rest.
+2 (top right) It breathes in, a little taller.
+3 (bottom left) It breathes out, a little lower.
+4 (bottom right) Attack.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells. The creature is turned a little toward the RIGHT, at the same size in every cell, on the same spot. Leave green all around it. No bright green inside the figure.
+
+=== 21 · Lüfchi papel, moving on the map  ->  walk_nhluf.png
+Attach: design_nhluf.png (THE CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a flying creature made of torn, scorched, brown PAGES: a square, curled body with one side burnt away in a live ember edge and two round glowing amber eyes that weep blue-black ink; two wide ragged wings of long burnt pages that spread to the SIDES, never upward like a headdress; a short tail of three pages. Blank pages, no letters. If you already have my finished sheet of it, use that one instead of THE CREATURE.
+It FLAPS, up and down, shedding sparks. It must clearly MOVE from frame to frame, never slide.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, the layout and how the views change. The figure will be shown very small: keep its silhouette simple.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell and centred. Leave green all around it. No bright green inside the figure.
+
+=== 22 · Wemüfe, the one that pushes  ->  nhwem.png
+Attach: design_nhwem.png (MY DRAFT), him.png (HIM), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a wheel of ARMS: in the middle a small broken ring of black iron with short spikes, and inside it ONE red eye with a pale centre; out of it, all around, grow seven or eight long bony black-violet arms with torn sleeves, every PALM turned outward. It is a piece of the villain in the HIM picture that has come loose and lives by itself. It must look frightening and serious, not cute, and belong to the same family as him: the same black-violet, the same bony hands, the same red light. The MY DRAFT picture was put together by a computer out of cut pieces: copy what it shows, but paint it by hand as one single living thing, with nothing repeated or pasted on.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack, thrown toward the RIGHT of the picture:
+1 (top left) At rest.
+2 (top right) It breathes in, a little taller.
+3 (bottom left) It breathes out, a little lower.
+4 (bottom right) Attack.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells. The creature is turned a little toward the RIGHT, at the same size in every cell, on the same spot. Leave green all around it. No bright green inside the figure.
+
+=== 23 · Wemüfe, moving on the map  ->  walk_nhwem.png
+Attach: design_nhwem.png (THE CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a wheel of ARMS: in the middle a small broken ring of black iron with short spikes, and inside it ONE red eye with a pale centre; out of it, all around, grow seven or eight long bony black-violet arms with torn sleeves, every PALM turned outward. If you already have my finished sheet of it, use that one instead of THE CREATURE.
+It ROLLS like a wheel, walking on its hands, one after another. It must clearly MOVE from frame to frame, never slide.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, the layout and how the views change. The figure will be shown very small: keep its silhouette simple.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell and centred. Leave green all around it. No bright green inside the figure.
+
+=== 24 · Ngoyman ange, the forgotten face  ->  nhang.png
+Attach: design_nhang.png (MY DRAFT), him.png (HIM), sheet_n1kam.png (GAME STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached GAME STYLE picture (a finished sheet of this same game) and the attached HIM picture: the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a FACE that has forgotten whose it was: an oval of wet grey-white cloth sucked in at two deep dark eye hollows and one long mouth hollow, nothing else; under it a ragged wet veil hanging down like a jellyfish, dripping black-green water; two thin grey bony hands floating at its sides. It is a piece of the villain in the HIM picture that has come loose and lives by itself. It must look frightening and serious, not cute, and belong to the same family as him: the same black-violet, the same bony hands, the same red light. The MY DRAFT picture was put together by a computer out of cut pieces: copy what it shows, but paint it by hand as one single living thing, with nothing repeated or pasted on.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack, thrown toward the RIGHT of the picture:
+1 (top left) At rest.
+2 (top right) It breathes in, a little taller.
+3 (bottom left) It breathes out, a little lower.
+4 (bottom right) Attack.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells. The creature is turned a little toward the RIGHT, at the same size in every cell, on the same spot. Leave green all around it. No bright green inside the figure.
+
+=== 25 · Ngoyman ange, moving on the map  ->  walk_nhang.png
+Attach: design_nhang.png (THE CREATURE), people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark outlines, two to four tones per colour, rough brush-like shading in the cloth. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a FACE that has forgotten whose it was: an oval of wet grey-white cloth sucked in at two deep dark eye hollows and one long mouth hollow, nothing else; under it a ragged wet veil hanging down like a jellyfish, dripping black-green water; two thin grey bony hands floating at its sides. If you already have my finished sheet of it, use that one instead of THE CREATURE.
+It FLOATS, rising and sinking, the veil opening and closing like a jellyfish. It must clearly MOVE from frame to frame, never slide.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the drawing style, the layout and how the views change. The figure will be shown very small: keep its silhouette simple.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK, going away. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the creature at the same size in every cell and centred. Leave green all around it. No bright green inside the figure.
+
+=== 26 · Trangliñ mapu, the frozen night: ground, edge and abyss  ->  ch_sup_ulk.png
+Attach: surf_ulk.png (SURFACES), place_ulk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: trodden snow frozen hard, blue-grey, with thin cracks of pale ice and, here and there, a dark shape under the ice that could be an open mouth or only a stone.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: black-blue rock covered by curtains of icicles.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: a black-blue night with faint green-blue ribbons of cold light and a few small stars.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 27 · Trangliñ mapu: six things  ->  ch_cosas_ulk.png
+Attach: place_ulk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 a woman-high column of ice with a dark, blurred human shape standing inside it, singing. 2 a small frozen campfire: blue logs, the flames turned to ice. 3 a snowed-in wooden post with a frozen kerchief tied to it. 4 a cluster of tall black-blue ice spears. 5 a low heap of snow with a wooden ladle sticking out. 6 a frozen fountain of musical notes, small golden notes caught in a block of ice.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 28 · Wüdan lelfün, the torn field: ground, edge and abyss  ->  ch_sup_nut.png
+Attach: surf_nut.png (SURFACES), place_nut.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: dry brown earth with rows of trampled wheat stubble, crossed by thin cracks that glow dull red.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: torn earth, with broken roots and straw hanging out of it, red light deep in the cracks.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: a black-brown emptiness crossed by thin, jagged, dull red lines, like a wound.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 29 · Wüdan lelfün: six things  ->  ch_cosas_nut.png
+Attach: place_nut.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 a clump of tall ripe wheat, bent all to the LEFT. 2 a clump of tall ripe wheat, bent all to the RIGHT. 3 a wooden table for two, split down the middle, two chairs with their backs to each other. 4 a wooden fence post with torn wire. 5 an old scarecrow turned away from us, seen from the back. 6 a boulder split into two halves that lean apart, dull red light between them.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 30 · Trufken chillkatuwe, the school of ash: ground, edge and abyss  ->  ch_sup_kim.png
+Attach: surf_kim.png (SURFACES), place_kim.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: scorched school floorboards, dark brown and black, half covered by drifts of grey ash, a few blank burnt pages.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: a burnt bookcase seen from the front: charred shelves, black books, thin edges of live ember.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: a black-brown darkness with slow drifts of grey ash and a few orange sparks.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 31 · Trufken chillkatuwe: six things  ->  ch_cosas_kim.png
+Attach: place_kim.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 a burnt school bench, half eaten by an ember edge. 2 a cracked blackboard on legs, blank, with an ember along one side. 3 a tall heap of burnt books, smoking a little. 4 a window frame standing alone, its glass broken, orange light behind it. 5 a school bell lying on its side in the ash. 6 a small intact exercise book, closed, clean and white, glowing softly.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 32 · Kuyfi mew, the crown on the last night of Kuyfi: ground, edge and abyss  ->  ch_sup_win.png
+Attach: surf_win.png (SURFACES), place_win.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: big dark slabs of violet-grey stone, carved with worn concentric rings, wet with rain, thin violet light in some joints.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: the edge of that stone, with twisted bronze bands and small violet crystals hanging from it.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: violet-black storm clouds turning in a slow whirl, thin violet lightning.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 33 · Kuyfi mew: six things  ->  ch_cosas_win.png
+Attach: place_win.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 a tall violet crystal growing out of a cracked slab. 2 a broken pillar of dark stone wound with a bronze band. 3 a big bronze ring standing upright, broken at the top, violet light on its inner edge. 4 four long bony black-violet ARMS growing up out of the ground, crossed, palms outward, barring the way. 5 a small stone brazier with violet fire. 6 a fallen piece of bronze band, bent.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 34 · Pewma mapu, the dream: ground, edge and abyss  ->  ch_sup_tuk.png
+Attach: surf_tuk.png (SURFACES), place_tuk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: a floor that cannot make up its mind: old floorboards of a house that turn, without any line between them, into wet sand with ripples, a few blurred squares of moonlight.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: house wallpaper with a faded pattern, peeling, and behind it dark green sea water.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: a deep blue-green darkness, like looking up from the bottom of the sea, with big faint bubbles.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 35 · Pewma mapu: six things  ->  ch_cosas_tuk.png
+Attach: place_tuk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 an old iron bed with a woven red, black and white blanket and somebody asleep under it, turned away. 2 a wardrobe standing open, full of sea water with one small fish. 3 a door standing alone in its frame, with stars on the other side. 4 a street lamp whose light is a full moon. 5 a grandfather clock with no hands, melting a little. 6 a small train carriage made of paper, the size of a chair.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 36 · Rangiñ tripantu, between the years: ground, edge and abyss  ->  ch_sup_kom.png
+Attach: surf_kom.png (SURFACES), place_kom.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: three square SURFACES side by side. The SURFACES picture is what the game uses now for the first two (borrowed from other chapters): keep the scale of its details. THE PLACE is a screen of the game, seen from above: it shows how they are used. The ground is broken into big pieces that float over an abyss.
+LEFT SQUARE, the ground seen straight from above: polished black stone inlaid with five thin lines of light, ice blue, wheat gold, warm white, orange and sea green, that curl toward one point like a whirlpool.
+MIDDLE SQUARE, the broken edge of that ground seen straight from the front, hanging over the abyss: the edge of that black stone, broken like glass, with the five thin colours showing in the break.
+RIGHT SQUARE, the abyss itself, seen from above, very dark and with little contrast, so that the ground stands out against it: a black emptiness with a slow spiral made of hundreds of small grains of five colours.
+Each square must repeat without a visible seam: its left edge continues on its right edge, its top edge on its bottom edge. Even light: no shadows of objects, no perspective, no objects, no people, no letters.
+LAYOUT: one 1536 x 544 image: three 512 x 512 squares filled to their edges, separated and surrounded by a flat, solid #00FF00 green line 16 pixels wide or a little less.
+
+=== 37 · Rangiñ tripantu: six things  ->  ch_cosas_kom.png
+Attach: place_kom.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: six things that stand in one place of the game. THE PLACE picture is a screen of it, seen from above: use it for the mood and the light, not for the drawing.
+From left to right, top to bottom: 1 a floating piece of snowy ground with one icicle under it. 2 a floating piece of wheat field. 3 a floating piece of school floor with one burnt bench. 4 a floating piece of violet stone with a crystal. 5 a floating piece of a bedroom floor with a lamp. 6 a tall empty oval ring of pale light.
+Dark and serious, no letters, no ceremonial objects.
+LAYOUT: one 1536 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 3 columns x 2 rows, six equal cells, each thing centred in its cell and standing on the same line as its neighbours. Leave green all around each one. No bright green inside the things.
+
+=== 38 · Page 1: the frozen night  ->  ch_fondo_ulk.png
+Attach: place_ulk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. THE PLACE picture is a screen of the game just before this fight, seen from above; now we are standing in it.
+UPPER HALF: a black-blue night with ribbons of cold green light. Standing in the snow in the distance, a whole community of people, as tall as a finger, frozen solid in clear ice in the middle of a song, their mouths open, some of them holding hands. Broken pieces of snowy ground float in the sky behind them.
+LOWER HALF: hard blue snow and cracked ice.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 39 · Page 2: the torn field  ->  ch_fondo_nut.png
+Attach: place_nut.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. THE PLACE picture is a screen of the game just before this fight, seen from above; now we are standing in it.
+UPPER HALF: a wheat field at dusk under a brown-red sky, torn down the middle by a deep crack that glows red. On each side stands a small house with one lit window, turned AWAY from the other; all the wheat on the left bends left, all the wheat on the right bends right.
+LOWER HALF: dry earth and trampled stubble, with thin red cracks.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 40 · Page 3: the school of ash  ->  ch_fondo_kim.png
+Attach: place_kim.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. THE PLACE picture is a screen of the game just before this fight, seen from above; now we are standing in it.
+UPPER HALF: an enormous old wooden classroom after a fire, with no roof: rows and rows of black benches going back into the dark, charred beams, tall broken windows full of dull orange light, burnt pages (blank) and ash hanging in the air without falling.
+LOWER HALF: scorched floorboards under grey ash.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 41 · Page 4: Fütra Langümkewünfe, that other night  ->  ch_fondo_win.png
+Attach: fondo_win.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. The WHAT TO DRAW picture is what the game shows now, made from my own painting of the last game: the bronze crown at the top of the tower, with the giant white face of the last enemy, Fütra Langümkewünfe, inside a ring of violet fire, over a city at night.
+KEEP that design exactly (the white face with its dark open mouth, the ring of violet fire, the twisted bronze bands, the violet storm, the far mountains and city lights), and paint it again as one single picture: the FACE goes in the middle of the upper half, a little to the right, whole, about a third of the picture high. Paint the left side as real crown and storm, not as a mirror image.
+Leave the bronze ledge in front of the face EMPTY: the game draws the heroes of that other night there, fighting.
+LOWER HALF: big dark slabs of violet-grey stone, wet, violet light in the joints.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 42 · The same picture, when he strikes  ->  ch_fondo_win_ataque.png
+Attach: fondo_win.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. Attach also my finished picture of “Page 4: Fütra Langümkewünfe, that other night” and make EXACTLY the same picture again, the same size, with everything in the same place. Only this changes: the white face is SHOUTING, its mouth much wider, its eyes burning violet-white; the ring of fire flares up; violet lightning comes down over the ledge; the stone is lit from above.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 43 · Page 5: the dream  ->  ch_fondo_tuk.png
+Attach: fondo_tuk.png (WHAT TO DRAW), place_tuk.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. The WHAT TO DRAW picture is what the game shows now.
+UPPER HALF: a calm dark green sea under a very big full moon, but the sea is standing UPRIGHT like a wall, and in it float, slowly turning, things from a whole life: a house upside down, a train, a wardrobe, a bed with a woven blanket, a monkey puzzle tree with its roots in the air, a door with light behind it. Their sizes are wrong. A window with a curtain hangs in the sky.
+LOWER HALF: old floorboards that turn into wet sand.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+
+=== 44 · The last form: between the years  ->  ch_fondo_kom.png
+Attach: fondo_kom.png (WHAT TO DRAW), place_kom.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game, dark, huge and gloomy. The WHAT TO DRAW picture is what the game shows now.
+UPPER HALF: no place at all. An immense dark whirlpool of violet and dull red turns in the sky, with a black centre a little to the LEFT of the middle. Being dragged round it, five torn pieces of world: a snowy valley, a wheat field, a classroom, a violet tower with a bronze crown, a bedroom over the sea, each with its own light. Thousands of small grains of light are being pulled in. In the far distance, along the horizon, a thin line of tiny standing people, all of them, holding hands.
+LOWER HALF: polished black stone with five thin lines of coloured light that curl toward the middle.
+It is a stage: the lower 40 per cent is an empty floor in perspective where the fighters will stand, and a dark blue menu will cover the lowest part. The villain will stand on the LEFT, very tall, and the hero on the RIGHT: whatever matters most goes in the MIDDLE of the upper half. No heroes or villain in the foreground, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta, no green screen.
+

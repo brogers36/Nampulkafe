@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='de71270-202612241341';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='1548517-202612241405';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -58,7 +58,7 @@ window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='de71270-202612241341';
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(chk,400)});
 })();
 addEventListener('load',()=>{const iOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);const inst=navigator.standalone||matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches;const h=document.getElementById('ioshint');if(h&&iOS&&!inst)h.style.display='block'})</script><!--/PWA-->
-<title>Ñampulkafe · Prototipo</title>
+<title>Ñampulkafe · Beta</title>
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;background:#0d0b10;color:#f4ecd8;font-family:ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none}
@@ -195,7 +195,7 @@ body.boot::after{content:'Ñampulkafe';position:fixed;inset:0;display:flex;align
       <button id="fsbtn" title="Pantalla completa (F)" data-tes="Pantalla completa (F)" data-ten="Fullscreen (F)">⛶</button>
       <div id="title">
         <h1>Ñampulkafe</h1>
-        <div class="sub" data-es="Kewün Newen III · Prototipo · Cinco juramentos, partidos en dos por el tiempo" data-en="Kewün Newen III · Prototype · Five oaths, split in two across time">Kewün Newen III · Prototipo · Cinco juramentos, partidos en dos por el tiempo</div>
+        <div class="sub" data-es="Kewün Newen III · Beta · Cinco juramentos, partidos en dos por el tiempo" data-en="Kewün Newen III · Beta · Five oaths, split in two across time">Kewün Newen III · Beta · Cinco juramentos, partidos en dos por el tiempo</div>
         <div class="row">
           <button class="hero on" id="hM"><canvas width="32" height="48"></canvas><span>Millaray</span></button>
           <button class="hero" id="hA"><canvas width="32" height="48"></canvas><span>Ayelen</span></button>

@@ -612,3 +612,12 @@ Story decisions taken by Claude here:
 5. The Kuyfi enemies of the tower (kura llaliñ, pañilwe filu, kallfü kütral, pichi dungu) come back only in that place. In the dream, enemies of the three games are mixed on purpose.
 6. No victory music and no "Wewfimi pu wekufü!" in the whole final area, until Dunguaiñ.
 
+
+
+## Dec 24: the final battle, second round (Brandon's notes)
+
+- «Faw mülepan!» / «Faw mülepayu!» / «Faw mülepaiñ!» (Brandon): what those who come say when they arrive. The kuku's «Faw müleyiñ kuyfi» ('aquí estuvimos, antes') was left as it was: it is not an arrival. To confirm.
+- The chase no longer repeats: Trangliñ mapu (he runs on sight, one fight, the split, Fermina) · Wüdan lelfün (he is two halves, any order; then Ñuke and Kinturay turn round and say the oath's answer) · Trufken chillkatuwe (three unburnt pages, «Pikun / püle / amurkey»; the question is what -rke- means) · Kuyfi mew (a race in the storm, no fights before him) · Pewma mapu (the loop, the bed, Weñepewmafe on guard).
+- Gone from the game: «Pikun püle amulay.», «Willi püle amulay.» as directions.
+- Enemies still computer models, waiting for painted sheets: docs/enemigos_prompts.txt (31). Deaths and redesigns for the end: docs/muertes_prompts.txt (21).
+- People that are still computer models: the school (Likan, Lemu, two children, the teacher, Llankiray), the quiet house (Suyai, Küyenray, Elisa, Segundo, Ñekul, the old ones), Nahuel in Puel mapu. Their prompts are in escuela_candelaria, casa_callada and puel_mapu.

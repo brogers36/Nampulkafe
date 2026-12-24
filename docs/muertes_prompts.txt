@@ -1,0 +1,299 @@
+=== 1 · Witranalwe: the coat is empty  ->  def_gz_witranalwe.png
+Attach: who_witranalwe.png (WHO), old_witranalwe.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a tall, pale, thin rider with a wide black hat and a long black coat, no horse. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: he is thrown back, the coat flying open; the red threads in his shoulders pull tight; under the coat there is only darkness.
+2 (top right) The threads snap one after another. His white face cracks like old porcelain; his long hands reach for reins that are not there.
+3 (bottom left) The coat falls in on itself with nobody inside; the hat hangs in the air; grey dust runs out of the sleeves.
+4 (bottom right) Only the black coat, folded on the ground, and the hat on top of it, one broken red thread, a last breath of cold mist.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 2 · Weda Awkiñ: the echo ends  ->  def_gz_awkin.png
+Attach: who_awkin.png (WHO), old_awkin.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a hooded dark-violet spectre with bare branches like antlers and an empty hood, breathing pale mist. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: rings of pale sound burst out of its chest; the red threads across its hood pull tight.
+2 (top right) It opens the hood wide to repeat the blow, and nothing comes out: the inside of the hood is empty and the cloth tears from the edge.
+3 (bottom left) The branches break and its whole body turns into rings of mist, each wider and thinner than the last.
+4 (bottom right) Two broken branches on the ground, a scrap of dark cloth, and one last faint ring going out.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 3 · Walichu: the wind takes the skull  ->  def_gz_walichu.png
+Attach: who_walichu.png (WHO), old_walichu.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a cattle skull with long horns over a brown-red blanket, black hands of shadow. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: the skull is knocked sideways on the blanket; red threads show between the skull and the cloth.
+2 (top right) A crack runs from horn to horn; the shadow hands claw at the threads as if to keep them.
+3 (bottom left) The threads break: the blanket bursts open and dust and dry grass of the plains blow out to the left; the skull falls.
+4 (bottom right) The skull, split in two, half buried in the empty blanket; a little dry grass still moving.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 4 · Ifünche: he can go home  ->  def_gz_ifunche.png
+Attach: who_ifunche.png (WHO), old_ifunche.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a bent, twisted old man, grey-green skin, one leg folded up his back, tied up in red and blue cords, a stick. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: he folds over the stick; the cords and the glowing threads bite into him.
+2 (top right) The cords burst, one, two, three; his twisted leg comes slowly down from his back.
+3 (bottom left) He stands on BOTH feet, straight for the first time, tall, his arms hanging, his eyes white and calm, and he is becoming transparent from the feet up.
+4 (bottom right) The stick and a heap of cut cords on the ground. Nobody.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF MAGENTA background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No magenta or pink inside the figure.
+
+=== 5 · Cherufe: the fire goes out  ->  def_gz_cherrufe.png
+Attach: who_cherrufe.png (WHO), old_cherrufe.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a giant of black lava rock with glowing orange cracks, a burning head and a ball of fire in one hand. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: the fire of his hand goes out and he staggers; the red threads in his chest burn white.
+2 (top right) The light in his cracks runs up his body and leaves through his mouth in one roar of sparks.
+3 (bottom left) He is grey, cold stone; he tries to take a step and his legs break under him, blocks sliding down.
+4 (bottom right) A pile of cold black rocks, one with the shape of half a face; a thin thread of smoke; one last dim ember.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 6 · Mangiñ: the flood goes down  ->  def_gz_mangin.png
+Attach: who_mangin.png (WHO), old_mangin.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a rearing horse made of brown flood water, foam for a mane, carrying mud and broken wood. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: it rears higher, a hole of light through its chest; the red threads run through the water like veins.
+2 (top right) Its front half loses its shape: the head becomes a wave, still with one wild eye.
+3 (bottom left) The whole body falls in one heavy wall of brown water, fence posts and branches turning inside it.
+4 (bottom right) A wide, still puddle with a few stakes and a horseshoe shape in the mud; small ripples.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 7 · Kaleuche: nobody at the helm  ->  def_gz_kaleuche.png
+Attach: who_kaleuche.png (WHO), old_kaleuche.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a ghost sailing ship, pale sea-green, torn sails, waves at its hull. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: the ship tilts; red threads are stretched between its masts like rigging.
+2 (top right) The middle mast breaks; the sails tear away; along the rail a row of small faceless shadows lets go of the ropes, all at the same time.
+3 (bottom left) It breaks in two and stands on end, going down into black water, its lights going out one by one.
+4 (bottom right) Black water closing in a circle, one floating plank and one small lamp, just going out.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF MAGENTA background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No magenta or pink inside the figure.
+
+=== 8 · Kurü trapial: the night lies down  ->  def_gz_ktrapial.png
+Attach: who_ktrapial.png (WHO), old_ktrapial.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a black puma with small stars in its coat and cold pale eyes. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck in mid leap: it twists in the air, claws out, the red threads round its neck like a leash.
+2 (top right) It lands badly and roars at the threads, not at us; the stars in its coat go out in lines.
+3 (bottom left) The leash breaks. Its outline dissolves into night: the head still solid, the back already a sky with stars.
+4 (bottom right) A piece of night sky shaped like a sleeping puma lies on the ground, almost gone, one star still lit.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 9 · Trelke-wekufü: the hide dries  ->  def_gz_trelke.png
+Attach: who_trelke.png (WHO), old_trelke.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a huge living brown hide, spread like a ray, with eyes and claws along its edge. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: the hide folds round the blow like a hand closing; every eye along its edge opens.
+2 (top right) The red threads that sew its edge tear out, stitch after stitch; the edge curls.
+3 (bottom left) It dries before our eyes: cracked, stiff, the eyes closing one after another, water running off it.
+4 (bottom right) An old, dry, empty hide on the ground in a last film of water; the claws are only thorns.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 10 · Fütra tromü: it rains at last  ->  def_gz_ftromu.png
+Attach: who_ftromu.png (WHO), old_ftromu.png (OLD DEATH), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: a great white cloud with a face, two pale burning eyes, tentacles of mist. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it. The OLD DEATH picture is how it fell in its own game: use it only to understand the figure, and do NOT copy its poses.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: a hole opens right through the face; the red threads cross the hole like a web.
+2 (top right) The cloud turns black from the inside; its eyes go wide; lightning runs along the threads and burns them.
+3 (bottom left) It comes down as rain, the whole face pouring away downward, the mouth last of all.
+4 (bottom right) A little low mist on wet ground, and in the puddle the faint reflection of two eyes closing.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 11 · The first fog: the idol of Kewün  ->  def_gz_ngoyman1.png
+Attach: who_ngoyman1.png (WHO), sheet_def_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+WHO: exactly the figure in the WHO picture: the villain as he was in the first game: a dark violet-black cloud with two huge smoky arms and glowing pale eyes. Same design, colours, proportions and direction (turned toward the RIGHT). Draw it with finer, richer detail than the small picture, but do not redesign it.
+WHAT HAPPENS: this is only a MEMORY that the villain pulled back by force. Thin glowing RED THREADS, like the ones of his wound, are sewn into its body and hold it like a puppet. The hero's friends have arrived and struck it. Its death is the moment the threads break.
+FOUR FRAMES, one single action:
+1 (top left) Struck: the blow passes through him, and for the first time it leaves a hole. His arms close over it.
+2 (top right) He tears at himself: a red crack opens where the wound of his later form will be, and light of FIVE colours shows through it: green, yellow, white, blue and red.
+3 (bottom left) He is pulled inside out through the crack, arms last, like smoke through a keyhole.
+4 (bottom right) A thin smear of dark mist on the ground, with one narrow red line in it, still glowing.
+Serious, heavy and sad, a little frightening; no blood, no gore, no letters.
+LAYOUT: one 1024 x 1024 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book. The same size and the same ground line in every cell (what is left at the end lies on that line). Everything, pieces and smoke included, fits inside its cell with empty background all around. No bright green inside the figure.
+
+=== 12 · Trangliñ wün, the mouth of ice  ->  nhtra.png
+Attach: design_nhtra.png (IDEA), him.png (HIM), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a starving BEAST OF BLACK ICE, taller than a person, crouched on four long, thin, too-many-jointed arms of ice. It has NO HEAD: from its throat to its belly its whole body is one VERTICAL MOUTH, half open, lined with rows of long crooked icicle teeth. Deep inside the mouth there is a dim cold blue light, and in it the frozen shapes of open mouths, as if it had swallowed every song. Broken ice spears stand along its hunched back. Black-blue and dirty white, frost dripping.
+The IDEA picture is the version the game had: keep its IDEA, but NOT its design: it is not frightening. This is a complete redesign. It is a piece of the villain in the HIM picture that has come loose and lives by itself: the same world, the same darkness, the same red light. It must look FRIGHTENING and completely serious, like the boss of a dark fairy tale. NO big round white cartoon eyes, no worried or funny expression, no smile, no cute proportions, no red shoes, gloves, bow ties or caps. Its eyes are small, deep-set and glowing, or missing. It is bigger than a person, and leans over whoever is looking. Fear comes from its shape, its silence and its size: no blood, no gore, no wounds, no guts. No letters or numbers anywhere on it. No ceremonial or sacred objects, no feather headdress.
+ROW 1, in battle, turned toward the RIGHT. The first three are a slow idle loop with only small changes:
+1 still, the mouth almost shut, breathing cold.
+2 the mouth opens a hand wider; the light inside grows.
+3 it lowers itself, one long hand lifted.
+4 attack: it lunges, the whole body splitting open into teeth, two hands reaching.
+ROW 2, its death, one single action, also turned toward the RIGHT:
+1 a white crack runs from the mouth to its back.
+2 the teeth break and fall; pale notes of light escape from inside.
+3 it closes its arms round itself, and shatters from the middle.
+4 a heap of ordinary, clean ice, melting; a wisp of warm breath above it.
+LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The creature is the same size in every cell, on the same ground line. Everything fits inside its cell. No bright green inside the figure.
+
+=== 13 · Trangliñ wün, moving on the map  ->  walk_nhtra.png
+Attach: people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+Do this one in the SAME CHAT as the picture before it, and attach that finished picture too, as THE CREATURE.
+THE CREATURE: a starving BEAST OF BLACK ICE, taller than a person, crouched on four long, thin, too-many-jointed arms of ice. It has NO HEAD: from its throat to its belly its whole body is one VERTICAL MOUTH, half open, lined with rows of long crooked icicle teeth. Deep inside the mouth there is a dim cold blue light, and in it the frozen shapes of open mouths, as if it had swallowed every song. Broken ice spears stand along its hunched back. Black-blue and dirty white, frost dripping. Exactly the design of THE CREATURE picture.
+It stalks on its long hands, low, slow and silent, like a spider. It must clearly MOVE from frame to frame. The figure will be shown very small: keep a simple, strong silhouette.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the layout and for how the views change.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
+
+=== 14 · Wüdan kura, the split stone  ->  nhwud.png
+Attach: design_nhwud.png (IDEA), him.png (HIM), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a GIANT OF BLACK VOLCANIC STONE, split from the crown of its head to its hips. The two halves lean away from each other and hate each other: each has HALF A FACE, half a brow, one narrow burning orange eye, half of a clenched stone jaw. Between them stretch thick burning red threads, like stitches in a wound. One huge heavy arm on each side, hanging to the ground, the fists like boulders; short massive legs.
+The IDEA picture is the version the game had: keep its IDEA, but NOT its design: it is not frightening. This is a complete redesign. It is a piece of the villain in the HIM picture that has come loose and lives by itself: the same world, the same darkness, the same red light. It must look FRIGHTENING and completely serious, like the boss of a dark fairy tale. NO big round white cartoon eyes, no worried or funny expression, no smile, no cute proportions, no red shoes, gloves, bow ties or caps. Its eyes are small, deep-set and glowing, or missing. It is bigger than a person, and leans over whoever is looking. Fear comes from its shape, its silence and its size: no blood, no gore, no wounds, no guts. No letters or numbers anywhere on it. No ceremonial or sacred objects, no feather headdress.
+ROW 1, in battle, turned toward the RIGHT. The first three are a slow idle loop with only small changes:
+1 still, the halves pulled apart, the threads tight.
+2 the halves grind together; sparks between them; one eye glares at the other.
+3 they lean apart again; dust falls.
+4 attack: the two halves open like a trap, one fist swinging down.
+ROW 2, its death, one single action, also turned toward the RIGHT:
+1 the red threads snap from top to bottom.
+2 the two halves fall away from each other, and the two eyes meet.
+3 each half breaks on the ground, the hands stretched toward one another.
+4 two heaps of black stone, and between them one small green shoot.
+LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The creature is the same size in every cell, on the same ground line. Everything fits inside its cell. No bright green inside the figure.
+
+=== 15 · Wüdan kura, moving on the map  ->  walk_nhwud.png
+Attach: people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+Do this one in the SAME CHAT as the picture before it, and attach that finished picture too, as THE CREATURE.
+THE CREATURE: a GIANT OF BLACK VOLCANIC STONE, split from the crown of its head to its hips. The two halves lean away from each other and hate each other: each has HALF A FACE, half a brow, one narrow burning orange eye, half of a clenched stone jaw. Between them stretch thick burning red threads, like stitches in a wound. One huge heavy arm on each side, hanging to the ground, the fists like boulders; short massive legs. Exactly the design of THE CREATURE picture.
+It walks by dragging one half after the other, heavy as a wall falling. It must clearly MOVE from frame to frame. The figure will be shown very small: keep a simple, strong silhouette.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the layout and for how the views change.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
+
+=== 16 · Lüfchi papel, the burning page  ->  nhluf.png
+Attach: design_nhluf.png (IDEA), him.png (HIM), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a VULTURE made of burnt books: a hunched body of charred, curled pages, a long bare neck of twisted binding cord, and a head like a BIRD SKULL folded out of scorched paper, with a hooked beak and two deep sockets with a live ember in each. Two pairs of ragged black page-wings, edges glowing orange, dropping ash; long talons of blackened wire. Blue-black ink runs from its beak.
+The IDEA picture is the version the game had: keep its IDEA, but NOT its design: it is not frightening. This is a complete redesign. It is a piece of the villain in the HIM picture that has come loose and lives by itself: the same world, the same darkness, the same red light. It must look FRIGHTENING and completely serious, like the boss of a dark fairy tale. NO big round white cartoon eyes, no worried or funny expression, no smile, no cute proportions, no red shoes, gloves, bow ties or caps. Its eyes are small, deep-set and glowing, or missing. It is bigger than a person, and leans over whoever is looking. Fear comes from its shape, its silence and its size: no blood, no gore, no wounds, no guts. No letters or numbers anywhere on it. No ceremonial or sacred objects, no feather headdress.
+ROW 1, in battle, turned toward the RIGHT. The first three are a slow idle loop with only small changes:
+1 wings half folded, the head low, watching.
+2 the wings rise to the sides; the edges glow.
+3 the wings sweep down; a rain of ash.
+4 attack: diving forward, talons and beak open, the wings swept back, trailing fire.
+ROW 2, its death, one single action, also turned toward the RIGHT:
+1 struck, it rears; fire runs along all its edges.
+2 the wings burn away into flying ash; the skull turns toward us.
+3 the body unfolds into loose pages, going out one by one.
+4 a mound of grey ash with one white, unburnt page on top (blank).
+LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The creature is the same size in every cell, on the same ground line. Everything fits inside its cell. No bright green inside the figure.
+
+=== 17 · Lüfchi papel, moving on the map  ->  walk_nhluf.png
+Attach: people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+Do this one in the SAME CHAT as the picture before it, and attach that finished picture too, as THE CREATURE.
+THE CREATURE: a VULTURE made of burnt books: a hunched body of charred, curled pages, a long bare neck of twisted binding cord, and a head like a BIRD SKULL folded out of scorched paper, with a hooked beak and two deep sockets with a live ember in each. Two pairs of ragged black page-wings, edges glowing orange, dropping ash; long talons of blackened wire. Blue-black ink runs from its beak. Exactly the design of THE CREATURE picture.
+It beats its four wings slowly, hanging its head, never still; the wings spread to the SIDES. It must clearly MOVE from frame to frame. The figure will be shown very small: keep a simple, strong silhouette.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the layout and for how the views change.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
+
+=== 18 · Wemüfe, the one that drives you out  ->  nhwem.png
+Attach: design_nhwem.png (IDEA), him.png (HIM), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a towering LONG BLACK COAT with nobody in it, three metres tall and thin, the high collar empty. Out of the front of the coat, between the lapels, come SEVEN long bony grey-violet ARMS of different lengths, every palm turned outward, pushing. Deep in the empty collar burns ONE large red eye. The hem of the coat drags like smoke; a broken ring of black spiked iron hangs round its shoulders like a yoke.
+The IDEA picture is the version the game had: keep its IDEA, but NOT its design: it is not frightening. This is a complete redesign. It is a piece of the villain in the HIM picture that has come loose and lives by itself: the same world, the same darkness, the same red light. It must look FRIGHTENING and completely serious, like the boss of a dark fairy tale. NO big round white cartoon eyes, no worried or funny expression, no smile, no cute proportions, no red shoes, gloves, bow ties or caps. Its eyes are small, deep-set and glowing, or missing. It is bigger than a person, and leans over whoever is looking. Fear comes from its shape, its silence and its size: no blood, no gore, no wounds, no guts. No letters or numbers anywhere on it. No ceremonial or sacred objects, no feather headdress.
+ROW 1, in battle, turned toward the RIGHT. The first three are a slow idle loop with only small changes:
+1 still, the palms slowly opening and closing.
+2 it grows taller; the eye narrows.
+3 it bends forward over us; two arms spread wide.
+4 attack: all seven arms thrust forward at once, the coat flying open on darkness.
+ROW 2, its death, one single action, also turned toward the RIGHT:
+1 the iron yoke cracks; the eye goes wide.
+2 the arms let go and fall limp, one after another; some turn palm up, as if asking for something.
+3 the coat is sucked into its own collar.
+4 an empty black coat on the ground and an iron ring broken in three; in one sleeve a small dull house key.
+LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The creature is the same size in every cell, on the same ground line. Everything fits inside its cell. No bright green inside the figure.
+
+=== 19 · Wemüfe, moving on the map  ->  walk_nhwem.png
+Attach: people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+Do this one in the SAME CHAT as the picture before it, and attach that finished picture too, as THE CREATURE.
+THE CREATURE: a towering LONG BLACK COAT with nobody in it, three metres tall and thin, the high collar empty. Out of the front of the coat, between the lapels, come SEVEN long bony grey-violet ARMS of different lengths, every palm turned outward, pushing. Deep in the empty collar burns ONE large red eye. The hem of the coat drags like smoke; a broken ring of black spiked iron hangs round its shoulders like a yoke. Exactly the design of THE CREATURE picture.
+It glides upright while its lowest arms walk on the ground in front of it, like a spider's legs. It must clearly MOVE from frame to frame. The figure will be shown very small: keep a simple, strong silhouette.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the layout and for how the views change.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
+
+=== 20 · Ngoyman ange, the forgotten face  ->  nhang.png
+Attach: design_nhang.png (IDEA), him.png (HIM), sheet_n1kam.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached STYLE picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+THE CREATURE: a long, starved, HUNCHED body wrapped in soaking black-grey cloth and long wet dark hair that reaches the ground, with arms so long that the knuckles drag. Where the face should be there is a smooth, pale, wet MASK OF SKIN-COLOURED CLAY with no features, only two thumb-deep hollows and a long hollow for a mouth, black water running out of all three. Behind that one, slipping to the side under the hair, another blank face, and another: it changes them and none is its own.
+The IDEA picture is the version the game had: keep its IDEA, but NOT its design: it is not frightening. This is a complete redesign. It is a piece of the villain in the HIM picture that has come loose and lives by itself: the same world, the same darkness, the same red light. It must look FRIGHTENING and completely serious, like the boss of a dark fairy tale. NO big round white cartoon eyes, no worried or funny expression, no smile, no cute proportions, no red shoes, gloves, bow ties or caps. Its eyes are small, deep-set and glowing, or missing. It is bigger than a person, and leans over whoever is looking. Fear comes from its shape, its silence and its size: no blood, no gore, no wounds, no guts. No letters or numbers anywhere on it. No ceremonial or sacred objects, no feather headdress.
+ROW 1, in battle, turned toward the RIGHT. The first three are a slow idle loop with only small changes:
+1 its head hangs to one side; water drips.
+2 the head slowly turns upright; the first face starts to slip.
+3 the next face shows from behind it, exactly as empty.
+4 attack: suddenly very close and tall, both long hands reaching to take OUR face, the hollow mouth stretched open.
+ROW 2, its death, one single action, also turned toward the RIGHT:
+1 the face cracks across the middle.
+2 the blank faces fall one after another, like plates, and break.
+3 under the last there is only dark water; it holds its head in both hands and pours away.
+4 a puddle, wet cloth, and one small clay face that now has a calm, sleeping expression.
+LAYOUT: one 1536 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 2 rows, eight equal square cells. The creature is the same size in every cell, on the same ground line. Everything fits inside its cell. No bright green inside the figure.
+
+=== 21 · Ngoyman ange, moving on the map  ->  walk_nhang.png
+Attach: people_a.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: hand-made pixel art, exactly like the attached FORMAT picture (a finished sheet of this same game): the same pixel size, dark one-pixel outlines, two to four tones per colour, rough brush-like shading, light from the top left. No 3D rendering, no smooth gradients, no blur, no airbrushed glow, no photo texture, no cartoon look.
+Do this one in the SAME CHAT as the picture before it, and attach that finished picture too, as THE CREATURE.
+THE CREATURE: a long, starved, HUNCHED body wrapped in soaking black-grey cloth and long wet dark hair that reaches the ground, with arms so long that the knuckles drag. Where the face should be there is a smooth, pale, wet MASK OF SKIN-COLOURED CLAY with no features, only two thumb-deep hollows and a long hollow for a mouth, black water running out of all three. Behind that one, slipping to the side under the hair, another blank face, and another: it changes them and none is its own. Exactly the design of THE CREATURE picture.
+It crawls and stops, crawls and stops, its head always turned toward us, hair and water trailing. It must clearly MOVE from frame to frame. The figure will be shown very small: keep a simple, strong silhouette.
+The FORMAT picture is another character's walking sheet: use only its first three rows, for the layout and for how the views change.
+ROW 1, seen from the FRONT, coming toward us. ROW 2, seen from the BACK. ROW 3, SIDE view facing LEFT. In each row, a loop of four frames.
+LAYOUT: one 1024 x 768 image on a flat, solid #00FF00 GREEN background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 3 rows, twelve equal cells, the same size in every cell and centred. No bright green inside the figure.
+

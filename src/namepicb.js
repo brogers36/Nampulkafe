@@ -3,25 +3,34 @@
    ============================================================ */
 /* the ones he remembers: the same pictures and names as in their own games, thinner, and with no tricks but his */
 {const al=(o,k,f)=>{if(o)Object.defineProperty(o,k,{configurable:true,enumerable:false,get:f,set(){}})};
- for(const t of [...new Set(Object.values(FZG).flat().map(q=>q.t).concat(['ngoyman1']))]){const z='gz'+t;ET[z]={name:ET[t].name,hp:28,atk:6,xp:12,gold:[10,10],bs:Math.min(104,ET[t].bs||100),spres:1};
+ for(const t of [...new Set(Object.values(FZG).flat().map(q=>q.t).concat(['ngoyman1','wenepewmafe']))]){const z='gz'+t;ET[z]={name:ET[t].name,hp:28,atk:6,xp:12,gold:[10,10],bs:Math.min(104,ET[t].bs||100),spres:1};
    al(GEMI.en,z,()=>GEMI.en[t]);al(GEMI.idl,z,()=>GEMI.idl[t]);if(GEMI.mp)al(GEMI.mp,z,()=>GEMI.mp[t]);if(GEMI.mm)al(GEMI.mm,z,()=>GEMI.mm[t]);if(typeof GEMI2!=='undefined'){al(GEMI2.en,z,()=>GEMI2.en[t]);al(GEMI2.idl,z,()=>GEMI2.idl[t])}
    if(typeof GEMD!=='undefined'&&GEMD.sz)al(GEMD.sz,z,()=>GEMD.sz[t]);if(typeof KY_HABIT!=='undefined')KY_HABIT[z]={r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'};if(typeof KY_WP!=='undefined')KY_WP[z]=KY_WP[t]||KY_WP.n3oat;if(typeof KY_BLV!=='undefined')KY_BLV[z]=5}}
 ET.nz5={name:'Fütra Ngoymalchefe',hp:170,atk:9,xp:400,gold:[100,100],boss:true,bs:168,spres:1};if(typeof KY_WP!=='undefined')KY_WP.nz5=KY_WP.nz4;if(typeof KY_BLV!=='undefined')KY_BLV.nz5=9;if(typeof KY_HABIT!=='undefined')KY_HABIT.nz5=KY_HABIT.nz0;
 
 const fzB=()=>B&&B.en.find(x=>/^nz[0-5]$/.test(x.t)),fzK=e=>Object.keys(FNN).find(k=>FNN[k]===+e.t[2]);
 const fzHeal=q=>{const h=Math.min(maxHP()-S.hp,Math.ceil(maxHP()*q));if(h>0){S.hp+=h;B.shownHP=S.hp;pop(60,30,'+'+h,'#a0f0a0')}S.sp=Math.min(SPMAX,(S.sp||0)+1)};
+/* when he calls them, as a part of his health: not the same in every place (Dec 24). In the torn field he does not come alone */
+const FZWH={ulk:[.72,.36],nut:[1,.4],kim:[.6,.5],win:[.88,.22],tuk:[.5,.42]};
+/* he keeps to the left and the one he called stands beside him, between the two of you, never on top (Dec 24) */
+{const _kf=kyFit;kyFit=function(cx,w,boss){if(!nmOn()||!B||B.kyIsl||!fzB()||!B.en.some(e=>/^gz/.test(e.t)&&(!e.dead||e.fadeT>0)))return _kf.apply(this,arguments);const wide=LW>330;if(boss)return Math.round(w*(wide?.35:.2));const right=LW-kyPXw();return Math.round(Math.max(wide?w/2+92:w/2+44,Math.min(right-w/2,LW*.47)))}}
+const kyPXw=()=>Math.round(118-kyPX());
+/* and when it falls to your own words, it falls the way it fell in its own game */
+{const C={};const pose=(t,k)=>{const b=t.slice(2),F=DSEQ[b]&&DSEQ[b][k];if(!F||!F.im)return null;const cv=C[t]||(C[t]={}),q=F.im._hd2&&F.im._hd2();if(cv[k]&&(cv[k]._hd2||!q))return cv[k];const base=_e0(t,ET[t].bs,0),W=Math.max(base.width,F.im.width),H=Math.max(base.height,F.im.height),mkf=(im,z)=>{const [o,c]=mk(W*z,H*z);c.imageSmoothingEnabled=false;c.translate(W*z,0);c.scale(-1,1);c.drawImage(im,(W-F.im.width)/2*z,(H-F.im.height)*z,F.im.width*z,F.im.height*z);return o};const o=mkf(F.im,1);if(q){const o2=mkf(q,2);o._hd2=()=>o2}return cv[k]=o};
+ const _e0=enemyCanvas;enemyCanvas=function(t){if(B&&mode==='battle'&&/^gz/.test(t)){const e=B.en.find(x=>x.t===t&&x.dead&&x.gzd&&x.fadeT>0);if(e&&dseqOK(t.slice(2))){const s=100-e.fadeT,p=pose(t,s<20?0:s<42?1:s<62?2:3);if(p)return p}}return _e0.apply(this,arguments)};
+ const _rb=renderBattle;renderBattle=function(){if(B&&nmOn())for(const e of B.en)if(e.dead&&!e.gzd&&/^gz/.test(e.t)){e.gzd=1;if(e.fadeT>0&&dseqOK(e.t.slice(2))){e.fadeT=100;e.hit=0;sfx('shatter')}}return _rb.apply(this,arguments)}}
 /* he calls one back */
-function fzSummon(e,then){const k=fzK(e),i=e.fzS||0,q=FZG[k][i];e.fzS=i+1;const w=fzWho(q.a);sfx('enc');B.flash=10;B.shake=14;
+function fzSummon(e,then){try{nmCueLoad()}catch(x){}const k=fzK(e),i=e.fzS||0,q=FZG[k][i];e.fzS=i+1;const w=fzWho(q.a);sfx('enc');B.flash=10;B.shake=14;
   say([N('«'+q.es,'"'+q.en)],()=>{if(!B)return;const ne=mkEnemy('gz'+q.t);B.en.push(ne);relabel();sfx('swirl');B.fzCall={g:ne,q,w,k,at:B.turn};
     say([N('Y entonces, detrás de ti, golpean el anillo. '+w.es,'And then, behind you, there is a knock on the ring. '+w.en)],()=>{if(B)fzAsk(then)})})}
 /* and you call: the number is the lesson */
 function fzAsk(then){const C=B&&B.fzCall;if(!C)return then();if(C.g.dead||C.g.hp<=0){}const n=C.w.n,ok=n===1?'nge':n===2?'mu':'mün',nn=n>2?(FZE()?'more than two':'más de dos'):n===2?(FZE()?'two':'dos'):(FZE()?'one':'uno'),en=FZE();
   choose({m:'Küpa___!',es:'«¡Ven!», «¡vengan!». Llama a '+C.w.nm+' ('+nn+').',en:'"Come!" Call '+C.w.nm+' ('+nn+').'},kyShuf([['Küpange!','nge'],['Küpamu!','mu'],['Küpamün!','mün']]).map(([m,v])=>({m,v})),v=>{if(!B)return;const g=v===ok;try{track('küpa-',g,{m:'Küpa'+ok+'!',es:'¡Ven! / ¡vengan! ('+nn+')',en:'Come! ('+nn+')'},['Küpange!','Küpamu!','Küpamün!'],'Küpa'+ok+'!')}catch(x){}
     if(!g){sfx('bad');B.fzWait=B.turn+1;return say([N('El anillo se queda cerrado. '+(v==='nge'?'-nge llama a uno solo.':v==='mu'?'-mu llama a dos.':'-mün llama a más de dos.')+' Son '+(n===1?'uno: -nge.':n===2?'dos: -mu.':'más de dos: -mün.')+' Van a volver a golpear.','The ring stays shut. '+(v==='nge'?'-nge calls just one.':v==='mu'?'-mu calls two.':'-mün calls more than two.')+' There '+(n===1?'is one: -nge.':n===2?'are two: -mu.':'are more than two: -mün.')+' They will knock again.')],()=>then())}
-    B.fzCall=null;const foe=GEMI.en[C.q.t];fzSplash(C.q.a,{nm:C.w.nm,m:n===1?'Faw mülen!':n===2?'Faw müleyu!':'Faw müleiñ!',g:n===1?(en?'I am here!':'¡Aquí estoy!'):n===2?(en?'We two are here!':'¡Aquí estamos los dos!'):(en?'We are all here!':'¡Aquí estamos todos!'),col:FZCOL[C.k],foe},()=>{if(!B)return;const e=fzB();C.g.hp=0;C.g.dead=true;C.g.fadeT=20;B.shake=18;B.flash=12;const d=e&&e.hp>0?Math.min(e.hp-1,Math.max(4,Math.round(e.max*.16))):0;if(d>0){e.hp-=d;e.hit=14;const p=epos(e);pop(p.x,p.y-20,'-'+d,'#ffe080')}fzHeal(.3);sfx('heal');
+    B.fzCall=null;const foe=GEMI.en[C.q.t];fzSplash(C.q.a,{nm:C.w.nm,t:C.q.t,m:n===1?'Faw mülepan!':n===2?'Faw mülepayu!':'Faw mülepaiñ!',g:n===1?(en?'I am here!':'¡Aquí estoy!'):n===2?(en?'We two are here!':'¡Aquí estamos los dos!'):(en?'We are all here!':'¡Aquí estamos todos!'),col:FZCOL[C.k],foe},()=>{if(!B)return;const e=fzB();C.g.hp=0;C.g.dead=true;C.g.fadeT=0;C.g.gzd=1;B.shake=18;B.flash=12;const d=e&&e.hp>0?Math.min(e.hp-1,Math.max(4,Math.round(e.max*.16))):0;if(d>0){e.hp-=d;e.hit=14;const p=epos(e);pop(p.x,p.y-20,'-'+d,'#ffe080')}fzHeal(.3);sfx('heal');
       say([N(C.w.do[0]+(d>0?' Y de paso le llega a Fütra Ngoymalchefe (−'+d+').':''),C.w.do[1]+(d>0?' And Fütra Ngoymalchefe gets some of it too (−'+d+').':''))],()=>then())})},false,true)}
 {const _ep=enemyPhase;enemyPhase=function(){const e=nmOn()&&fzB(),run=()=>B&&_ep.call(this);if(!e||e.hp<=0||B.fnRd||(B.defA&&!B.defA.done))return _ep.apply(this,arguments);
-  if(e.t==='nz5')return fzKomTurn(e,run);if((e.fzS||0)<2&&!B.fzCall&&e.hp<=e.max*((e.fzS||0)?.42:.78))return fzSummon(e,run);return _ep.apply(this,arguments)}}
+  if(e.t==='nz5')return fzKomTurn(e,run);if((e.fzS||0)<2&&!B.fzCall&&e.hp<=e.max*FZWH[fzK(e)][e.fzS||0])return fzSummon(e,run);return _ep.apply(this,arguments)}}
 {const _bm=battleMenu;battleMenu=function(){if(nmOn()&&B&&B.fzCall&&!active&&(B.fzWait||0)<=B.turn&&!(B.defA&&!B.defA.done)){const a=arguments;return fzAsk(()=>{if(B)_bm.apply(this,a)})}return _bm.apply(this,arguments)}}
 /* he does not fall before he has called them both */
 {const _v=victory;victory=function(){const e=nmOn()&&fzB();if(e&&!B.kyQok&&!B.fnRd&&e.hp<=0){if(e.t==='nz5'){if((e.fzR||0)<5){e.dead=false;e.fadeT=0;e.hit=0;e.hp=1;return fzRally(e,()=>{if(B)battleMenu()})}B.kyQok=1;B.qok=1;S.flags.fz_k=3;persist();for(const g of B.en)if(g!==e){g.hp=0;g.dead=true}}

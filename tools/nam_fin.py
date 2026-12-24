@@ -1,5 +1,5 @@
 """The finale (Dec 23): the book, the last fog, the villain on the map, and Ayün -> src/namfindata.js
-Battle art: python3 tools/nam_foes.py nz (then nam_tem_sheets.py and nam_fu_sheets.py again), then python3 tools/nam_fin.py"""
+Battle art: python3 tools/nam_ngoy.py, then python3 tools/nam_fin.py"""
 import os,json,subprocess,tempfile
 import nam_dgart as D
 import nam_tem as NT

@@ -119,5 +119,5 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 ## The end (Dec 23)
 
 - `src/namfin.js`: the pewen of the three times, the road of the years with its ten people (`fn_rupu`, `fn_rupu2`), the writing on the book (`fnWrite`), the final battle in five forms (`nz0`-`nz4`, in the order the player wrote the oaths: `S.fnO`), the reading (`fnRead`), the last page (`S.fnOwn`), the way home, the credits (`FNCR`), and life after the end (`fn_lof`).
-- `tools/nam_fin.py` -> `src/namfindata.js` (the book, the fog, Ayün). Battle art: `python3 tools/nam_foes.py nz`, then `nam_tem_sheets.py` and `nam_fu_sheets.py` again. Models 263 to 270 of `tools/namfoes/foes.c`.
+- `tools/nam_fin.py` -> `src/namfindata.js` (the book, the fog, Ayün). Battle art: `python3 tools/nam_ngoy.py`, from his own painted figure (`art/nam/sheets/ngoy/base.png`), after any run of `nam_foes.py`; his painted sheets will come on green, not magenta. Models 268 to 270 of `tools/namfoes/foes.c`.
 - Prompts: `docs/Nampulkafe_final_Gemini.docx`.

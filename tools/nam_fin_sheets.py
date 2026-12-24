@@ -25,7 +25,7 @@ def main():
     import copy   # Dec 23, later: the first five sheets carried a guitar, screens, a wheel... he is redrawn without them (tools/nam_ngoy.py). His defeat stays
     J2,K2=copy.deepcopy(J),copy.deepcopy(K);B={'nz4':150};TS.battle(J2,K2,B,set(B),S,{'nz4':'def_nz4'},DEF,show);DEF={'nz5':DEF['nz4']}
     # the defeat is played in the place of the last form, which is wider: moved to its middle and floor
-    a,b=J2['sz']['nz4'],J['sz']['nz5'];DEF['nz5']=[[u,dx+round((b['cw']-a['cw'])/2),dy+b['ch']-a['ch'],u2] for u,dx,dy,u2 in DEF['nz5']]
+    a,b=J2['sz']['nz4'],J['sz']['nz5'];DEF={'nz5':[[u,dx+round((b['cw']-a['cw'])/2),dy+b['ch']-a['ch'],u2] for u,dx,dy,u2 in DEF['nz5']]};DEF={}   # all six defeats are in src/namchdata.js now (tools/nam_chase_sheets.py)
     open(p,'w',encoding='utf-8').write(s[:i]+json.dumps(J)+',NMFOE2='+json.dumps(K)+tail)
     Q={'o':{},'p':{},'b':{},'x':DEF}
     for k,f,h in(('fn_ayu','fn_ayu',64),('fn_kuku','fn_kuku',62)):

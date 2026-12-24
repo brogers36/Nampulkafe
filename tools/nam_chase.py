@@ -1,4 +1,5 @@
-"""The chase of the final battle (Dec 23, Brandon: "we also need defeat animations"; "fight new and old enemies"), from Fütra Ngoymalchefe's own painted figure:
+"""STAND-INS ONLY (Dec 23): the game uses Brandon's painted sheets now, tools/nam_chase_sheets.py. Running this overwrites them.
+The chase of the final battle (Dec 23, Brandon: "we also need defeat animations"; "fight new and old enemies"), from Fütra Ngoymalchefe's own painted figure:
   1. how each of his first five forms comes undone: four frames, played by src/defseq.js when its page has been read
   2. five new creatures, each a piece of an oath that came loose from him
   python3 tools/nam_chase.py   -> src/namchdata.js, art/nam/foes/nz{0-4}_def.png and nh*.png      (after tools/nam_ngoy.py)"""

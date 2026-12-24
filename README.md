@@ -134,7 +134,7 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 ## The chase (Dec 23, night)
 
 - `src/namchase.js`: the final area, six places (`ch_ulk`, `ch_nut`, `ch_kim`, `ch_win`, `ch_tuk`, `ch_kom`), the three flights in each, what he throws on the map, the five new enemies, the moving backdrops (the last battle of Kuyfi behind page 4, the dream behind page 5), and the silence of the victory fanfare.
-- `tools/nam_ngoy.py` (his six forms and the projectiles, `src/namfoe.js`, `src/namepart.js`), then `tools/nam_chase.py` (his defeats and the new enemies, `src/namchdata.js`). Both are stand-ins.
+- Art: Brandon's 44 painted sheets (`art/nam/sheets/chase/`), cut by `tools/nam_chase_sheets.py` into `src/namfoe.js` (his six forms), `src/namchdata.js` (six defeats, five creatures) and `src/namchart.js` (projectiles, impacts, things, grounds, abysses, backdrops). `tools/nam_ngoy.py` and `tools/nam_chase.py` made the stand-ins and are kept only as the source of the reference pictures: do not run them again, they would overwrite his forms.
 - Prompts: `docs/Nampulkafe_persecucion_Gemini.docx` (44), which replaces the pages about his forms in `Nampulkafe_final_Gemini.docx`.
 - Master copy: checkpoints "La persecución · ..." (each place) and "La batalla · forma 1 to 5" (straight to each fight).
 

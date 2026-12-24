@@ -1,3 +1,4 @@
+# STAND-INS ONLY (Dec 23): the game uses Brandon's painted sheets now, tools/nam_chase_sheets.py. Running this overwrites them.
 """Fütra Ngoymalchefe in the five oaths of the final battle, from HIS OWN painted figure (Kuyfi Mapu's opening film, art/nam/sheets/ngoy/base.png):
 the black-violet ragged mantle, the thick ringed curled horns, the bony claws and the tail of smoke never change; each oath only puts something on him.
   python3 tools/nam_ngoy.py      -> src/namfoe.js (nz5, the last form; nz0 to nz4 were its first five, painted since), art/nam/foes/nz*.png   (run it after any run of nam_foes.py)"""

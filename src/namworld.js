@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE OPEN WORLD (Dec 22, Brandon: "To avoid repetition, let's make this an open world game, open map game like
+   ÑAMPÜLEKAFE · THE OPEN WORLD (Dec 22, Brandon: "To avoid repetition, let's make this an open world game, open map game like
    Petu Mongeleiñ"). One Wallmapu, walked in three times: kuyfi (the past), fantepu (now) and the future. The ten halves of the
    oaths lie on it and can be looked for in any order. The land is the same; the time changes the way: snow in the passes, bridges
    that are not built yet, a river that has dried up, a forest that has been cut. To get past something, change the time.

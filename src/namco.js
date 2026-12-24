@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · CONCEPCIÓN IN THE AIR: the second half of Wiñolayay ("they will not come back"). (Dec 23, Brandon: "Proceed")
+   ÑAMPÜLEKAFE · CONCEPCIÓN IN THE AIR: the second half of Wiñolayay ("they will not come back"). (Dec 23, Brandon: "Proceed")
    Concepción, very far ahead. The forest came back: Pamela's list of trees that are not pines grew until it covered the valley. And the middle of the city,
    which had sworn to itself that nobody goes back, came loose from the ground (the towers by the harbour are still down there, on the open map). It has been going round and round above the forest for centuries. People
    can go down in a basket and come up again, but the city itself cannot land: every time it comes near, the wheel turns by itself.

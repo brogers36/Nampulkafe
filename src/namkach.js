@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · KACHILLA LELFÜN: the first half of Nütramkalayay ("they will not talk together"), in the past. (Dec 22)
+   ÑAMPÜLEKAFE · KACHILLA LELFÜN: the first half of Nütramkalayay ("they will not talk together"), in the past. (Dec 22)
    No cave and no boss, on purpose: every half is a different kind of story. Here a mother and her two sons have not spoken since
    the sowing. You carry their words from one to another across the land, and report them with
    reportative pi: the other person's words, then pi, and who said them. At the end the four of you sit down and the talk has to be

@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE CHASE (Dec 23, Brandon: "make the final battle an entire area of its own as we chase him down, fight new and old enemies, go
+   ÑAMPÜLEKAFE · THE CHASE (Dec 23, Brandon: "make the final battle an entire area of its own as we chase him down, fight new and old enemies, go
    through time (one of the battle backgrounds should be us fighting Fütra Langümkewünfe at the end of Kuyfi as we currently fight Ngoymalchefe),
    different dimensions (including a dream dimension)")
    Each page is now: the fall (namepic) · a place, where he runs and throws what he remembers at you · the battle (namfin, namepicb).

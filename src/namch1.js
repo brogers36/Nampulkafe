@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · CHAPTER 1 · Kiñe lof, pire mew (Dec 22)
+   ÑAMPÜLEKAFE · CHAPTER 1 · Kiñe lof, pire mew (Dec 22)
    The first half of Ülkantulayay: «Ülkantulayay tañi pu püñeñ.» A Pewenche lof in the snow, in the years of the mission
    schools. Pewenray's son came home from the school punished for singing in Mapudungun; that night she swore over her
    children that they would not sing, so they would never be punished again. Since then nobody sings in the lof, and now the
@@ -79,7 +79,7 @@ function n1Door(){say([N('Una puerta de piedra con una boca tallada. Cuando te a
     ()=>{setTileFlag(10,5);sfx('door');persist();say([L(S.name,'Ülkantuan.','Cantaré.','I will sing.'),N('La boca de piedra se cierra, y la puerta se hunde en el suelo.','The stone mouth closes, and the door sinks into the ground.')])}))}
 
 /* ---------- the wekufü of the chapter, all new (Dec 22, Brandon: "we need new enemies... and new bosses"). Art: src/namfoe.js.
-   Four ordinary ones, two minibosses, and the oath itself as the boss: in Ñampulkafe each oath has a body of its own.
+   Four ordinary ones, two minibosses, and the oath itself as the boss: in Ñampülekafe each oath has a body of its own.
      n1nuk  Ñüküf wekufü      a mask of frost asking for silence: takes newen
      n1ul   Trangliñ ül       a stolen song caught in ice: it cries out and hurts; broken, it gives the song back
      n1chi  Chillka üñüm      a school copybook folded into a bird: pecks harder if you repeat your last word

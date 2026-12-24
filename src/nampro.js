@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE (Kewün Newen III) · the frame of the game and the prologue (Dec 22)
+   ÑAMPÜLEKAFE (Kewün Newen III) · the frame of the game and the prologue (Dec 22)
    Brandon's structure (Dec 20): five oaths, each split in two halves that lie in different places and times (possibly in
    different mapus); gather all ten, find the kimün chillka and write the oaths down so they are kept for good, then read them
    one by one in a final battle of several stages.
@@ -82,8 +82,8 @@ function nmDogMeet(){const F=S.flags;if(F.nm_dog)return;
     N('«Kallfütrewa», canta tu kuku desde lejos, como quien saluda a alguien conocido. «Camina entre los tiempos como tú caminas entre las rukas. Huele lo que el olvido esconde. Él va a encontrar las mitades.»','"Kallfütrewa," your kuku sings from far off, as one greets someone known. "He walks between the times as you walk between the rukas. He smells what the forgetting hides. He will find the halves."'),
     N('El perro da una vuelta alrededor de ti y se sienta a tu lado, mirando los anillos. Ya no se va a ir.','The dog circles you once and sits at your side, looking at the rings. He is not going to leave now.')],
     ()=>{F.nm_dog=1;const i=ents.findIndex(e=>e.id==='nm_dog0');if(i>=0)ents.splice(i,1);persist();sfx('lvl');
-      say([L('','Kallfütrewa','Kallfütrewa camina contigo. Cuando haya una mitad de juramento cerca, la va a oler. Puedes hablarle (A) para que te muestre por dónde.','Kallfütrewa walks with you. When a half of an oath is near, he will smell it. You can talk to him (A) to have him show you the way.'),
-        N('Kallfütrewa pasea frente a los cinco anillos y vuelve: todos huelen a algo. Cruza el que quieras; el orden lo pones tú.','Kallfütrewa walks past the five rings and comes back: they all smell of something. Go through whichever you like; the order is yours.')])})}
+      dogName(()=>say([L('','Kallfütrewa','Kallfütrewa camina contigo. Cuando haya una mitad de juramento cerca, la va a oler. Puedes hablarle (A) para que te muestre por dónde.','Kallfütrewa walks with you. When a half of an oath is near, he will smell it. You can talk to him (A) to have him show you the way.'),
+        N('Kallfütrewa pasea frente a los cinco anillos y vuelve: todos huelen a algo. Cruza el que quieras; el orden lo pones tú.','Kallfütrewa walks past the five rings and comes back: they all smell of something. Go through whichever you like; the order is yours.')]))})}
 /* the rings: walking into one asks whether to go through */
 function nmRingState(i){const O=NM_OATHS[i];return {h1:nmHas(O.k,1),h2:nmHas(O.k,2),open:i===0&&S.flags.nm_dog}}
 function nmRing(i){const O=NM_OATHS[i],st=nmRingState(i),F=S.flags;

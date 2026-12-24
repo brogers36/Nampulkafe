@@ -26,7 +26,7 @@ for q,f in enumerate(files):
     t='__D.push(\n'+',\n'.join('"'+v+'"' for v in f)+'\n);\n';name='a-'+hashlib.md5(t.encode()).hexdigest()[:6]+'.js';open(out+'/'+name,'w').write(t)
     tags+=f'<script src="{name}"></script><script>document.getElementById("artload").textContent="Cargando… {round(100*(q+1)/len(files))} %"</script>'
 if '<meta name="claude:search"' not in head:
-    head=head.replace('</title>','</title>\n<meta name="claude:search" content="Ñampulkafe, a pixel-art role-playing game that teaches Mapudungun, third in the Kewün Newen series. The player walks a snowy village and an ice cave, talks to people, builds words and fights in turn-based battles. Text in Mapudungun and Spanish, with an English option.">',1)
+    head=head.replace('</title>','</title>\n<meta name="claude:search" content="Ñampülekafe, a pixel-art role-playing game that teaches Mapudungun, third in the Kewün Newen series. The player walks a snowy village and an ice cave, talks to people, builds words and fights in turn-based battles. Text in Mapudungun and Spanish, with an English option.">',1)
 head=head.replace(',viewport-fit=cover','').replace('</head>','<script>window.KEWUN_BUILD="'+bid+'"</script><style>#instRow{display:none!important}</style>\n</head>',1)   # no install buttons inside claude.ai
 s=head+note+tags+'<script>document.getElementById("artload").remove();</script><script>'+code
 open(out+'/index.html','w',encoding='utf-8').write(s)

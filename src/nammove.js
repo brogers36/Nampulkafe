@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · WHAT MOVES AND WHAT IS BUILT (Dec 22, Brandon: "enemies need to look like they are walking on the map, or flying, but not
+   ÑAMPÜLEKAFE · WHAT MOVES AND WHAT IS BUILT (Dec 22, Brandon: "enemies need to look like they are walking on the map, or flying, but not
    gliding"; "The dungeon graphics should be of the quality of the first two games"; the painted houses in the cities)
      map     walkers step (n1wem, n2tim, n2pan, n3mal), the scarecrow hops on its pole, the ice hops in its snow, the paper bird and the
              ticket moth beat their wings, the fog fish swims, the frost mask sways in the air. Art: tools/nam_dgart.py (NMWALK)

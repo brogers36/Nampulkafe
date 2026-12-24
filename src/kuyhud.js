@@ -24,7 +24,7 @@ function kyPartyPanel(c){if(!B||!(S.flags&&S.flags.ky_open))return false;const e
   const rows=[{k:'hero',name:S.name,hp:Math.max(0,S.hp),max:maxHP()}];
   if(B.pt)rows.push({k:'pt',name:B.pt.name,hp:Math.max(0,B.pt.hp),max:B.pt.max,song:!!B.kuku});
   if(B.nw&&kyNw())rows.push({k:'nw',name:'Nawel',hp:Math.max(0,B.nw.hp),max:B.nw.max});
-  if(B.dg)rows.push({k:'dg',name:'Kallfütrewa',hp:Math.max(0,B.dg.hp),max:B.dg.max});if(B.gu)rows.push({k:'gu',name:B.gu.n,hp:Math.max(0,B.gu.hp),max:B.gu.max});   // Ñampulkafe (src/namdog.js)
+  if(B.dg)rows.push({k:'dg',name:'Kallfütrewa',hp:Math.max(0,B.dg.hp),max:B.dg.max});if(B.gu)rows.push({k:'gu',name:B.gu.n,hp:Math.max(0,B.gu.hp),max:B.gu.max});   // Ñampülekafe (src/namdog.js)
   let tags=[];if(B.pt&&typeof kyDrawPanel==='function'){B._wantTags=1;try{kyDrawPanel(c,0,0,0)}catch(e){}B._wantTags=0;tags=B._tags||[]}
   const BW=l=>Math.max(26,Math.min(64,Math.round(18+l*.3)));   // the bar is as long as the life it holds
   const pw=154,rh=11,ph=5+rows.length*rh+10+(tags.length?tags.length*8+2:0),px=LW-pw-4,py=4;

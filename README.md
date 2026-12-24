@@ -1,4 +1,4 @@
-# Ñampulkafe
+# Ñampülekafe
 
 Kewün Newen III. Five oaths, each split in two across time; collect the halves, write them in the kimün chillka, read them back in the final battle.
 
@@ -27,7 +27,7 @@ New source files for this game: `src/namart.js` (Kallfütrewa sprites, from `too
 
 ## GitHub
 
-https://github.com/brogers36/Nampulkafe (public). The trilogy bible (story and ending) is kept out of it: `.gitignore`.
+https://github.com/brogers36/Nampulkafe (public; the address keeps the first spelling). The trilogy bible (story and ending) is kept out of it: `.gitignore`.
 
 ## Artifacts (private, claude.ai)
 

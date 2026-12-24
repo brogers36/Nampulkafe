@@ -1,4 +1,4 @@
-"""The open world of Ñampulkafe: one Wallmapu, three times (Dec 22, Brandon: "let's make this an open world... like Petu Mongeleiñ").
+"""The open world of Ñampülekafe: one Wallmapu, three times (Dec 22, Brandon: "let's make this an open world... like Petu Mongeleiñ").
 The same land is written three times: k = kuyfi (the past), f = fantepu (now), z = the future. What changes with the time is what
 opens and closes the way: bridges, fords, snow in the passes, forests, dry rivers. Output: src/namworldrows.js (NWROWS, NWPTS, NWZONE).
   python3 tools/nam_world.py"""

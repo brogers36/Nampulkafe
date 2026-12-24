@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · MUSIC (Dec 22, Brandon: "we need... new music"). All original.
+   ÑAMPÜLEKAFE · MUSIC (Dec 22, Brandon: "we need... new music"). All original.
    One tune runs through the chapter, the papay's song (nmUl). You hear it broken first and whole at the end:
      nmHub     the road of the years: the tune far off, in slow fives, over a turning arpeggio
      nmPire    the snow outside: walking music in B minor, trutruka far away, kultrun step

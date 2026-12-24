@@ -1,4 +1,4 @@
-"""Kallfütrewa's walk sheet (Brandon's art, made for Kewün on Dec 21, given to Ñampulkafe as the wanderer's helper) -> src/namart.js
+"""Kallfütrewa's walk sheet (Brandon's art, made for Kewün on Dec 21, given to Ñampülekafe as the wanderer's helper) -> src/namart.js
 Input: art/nam/walk_kallfutrewa.png, 4 columns x 4 rows on magenta: row 1 walk LEFT, row 2 toward (D), row 3 away (U), row 4 run LEFT.
 Each row is cut to the union of its four frames (the paws stay on one ground line) and scaled so the side view stands HSIDE map
 pixels tall; every frame is stored at 2x (the 2x overworld draws it at full detail) and the game makes the 1x copy itself.

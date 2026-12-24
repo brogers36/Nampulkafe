@@ -201,7 +201,7 @@ const MPERF={t0:performance.now(),ev:[],busy:[],rec:[]};function mMem(){return p
   let last=0;const tick=t=>{if(last&&!document.hidden&&t-last>250){const a=performance.now()-(t-last)-5,R=MPERF.rec.filter(r=>r[0]>=a);push({t:now(),k:'frame',ms:Math.round(t-last),map:typeof CUR!=='undefined'?CUR:'',mode:typeof mode!=='undefined'?mode:'',mem:mMem(),js:Math.round(R.reduce((x,r)=>x+r[1],0)),calls:R.length})}last=document.hidden?0:t;requestAnimationFrame(tick)};requestAnimationFrame(tick);
   document.addEventListener('visibilitychange',()=>{last=0})}
 function mPerfText(){const nav=navigator,mem=performance.memory?Math.round(performance.memory.usedJSHeapSize/1048576)+'/'+Math.round(performance.memory.jsHeapSizeLimit/1048576)+' MB':'?';
-  const head=['Ñampulkafe '+(window.KEWUN_BUILD||'')+' · pause report',
+  const head=['Ñampülekafe '+(window.KEWUN_BUILD||'')+' · pause report',
     'device: '+nav.userAgent,'screen '+screen.width+'x'+screen.height+' dpr '+(window.devicePixelRatio||1)+' · canvas '+cv.width+'x'+cv.height+' · memory '+(nav.deviceMemory||'?')+' GB · JS heap '+mem,
     'tower: '+(typeof KXLITE!=='undefined'?(KXLITE?'light':'sharp'):'?')+' · speed test '+(typeof KXSPD!=='undefined'&&KXSPD!=null?Math.round(KXSPD)+' ms':'not run')+(typeof KXNOPRE!=='undefined'&&KXNOPRE?' · building ahead off':'')+' · kept '+(typeof KXC!=='undefined'?Object.keys(KXC).join(','):'')+' · now '+(typeof CUR!=='undefined'?CUR:''),
     'time(s) kind ms what'];

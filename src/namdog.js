@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · KALLFÜTREWA FIGHTS (Dec 22, Brandon: "The dog should be able to fight in battle too with his own abilities")
+   ÑAMPÜLEKAFE · KALLFÜTREWA FIGHTS (Dec 22, Brandon: "The dog should be able to fight in battle too with his own abilities")
    A round is: the hero, then Kallfütrewa, then the wekufü. He does not speak; you tell him what to do, one dog, one -nge:
      Ünatunge!    bite       a blow to one wekufü (it reaches the ones that fly)
      Wangkünge!   bark       stops whatever is about to charge, and may make the others lose their turn; he needs two rounds of breath

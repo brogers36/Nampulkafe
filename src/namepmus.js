@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE MUSIC OF THE LAST BATTLE (Dec 23, Brandon: "the music needs to be more intense and gloomy")
+   ÑAMPÜLEKAFE · THE MUSIC OF THE LAST BATTLE (Dec 23, Brandon: "the music needs to be more intense and gloomy")
    Voices added to the little synth: strings, a choir, a piano, a great drum, a crash; an organ, a bell, a low growling brass; and a dark hall for them to
    sound in (one reverb, shared). Songs:
      nmEpG     the road, once he is standing on it: a bell, a heart, two notes a half step apart

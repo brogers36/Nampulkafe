@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE QUIET HOUSE: the first half of Tukulpalayay ("they will not remember"). (Dec 22, Brandon: "Let's proceed with the story")
+   ÑAMPÜLEKAFE · THE QUIET HOUSE: the first half of Tukulpalayay ("they will not remember"). (Dec 22, Brandon: "Let's proceed with the story")
    A green wooden house by a lake in the south, today. Küyenray lives there, with sheets over everything and six chairs round the table.
    Her son Manke has come to sell it: he grew up there, he says, an only child. His daughter Suyai has counted the chairs.
    Küyenray swore, the winter her husband died: «Tukulpalayay tañi pu püñeñ». If they did not remember what they had lost, they would not

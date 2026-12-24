@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THINGS (Dec 23): Brandon's two sheets, the old classroom and the country (art: tools/nam_cosas.py)
+   ÑAMPÜLEKAFE · THINGS (Dec 23): Brandon's two sheets, the old classroom and the country (art: tools/nam_cosas.py)
      placed  the school of the past, the dormitory lesson, the winter lof and its rukas, Kallfüray's ruka, the house in Puel mapu, the
              bakery and Zoila's house, the machine's room, the wheelhouse and the clearing of Concepción, and the open world
      words   the things you touch say their own name

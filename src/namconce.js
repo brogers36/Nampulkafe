@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · CONCEPCIÓN, NOW: the first half of Wiñolayay ("they will not come back"). (Dec 22, Brandon: "Let's build concepcion")
+   ÑAMPÜLEKAFE · CONCEPCIÓN, NOW: the first half of Wiñolayay ("they will not come back"). (Dec 22, Brandon: "Let's build concepcion")
    Papay Zoila came to the city at sixteen, to work in other people's houses. She raised a baker, Anselmo, and a granddaughter,
    Pamela. This autumn she went back to see her lof for the first time in fifty years and found a pine plantation where the house had
    stood. That night, in Concepción, she swore over her family: «Wiñolayay tañi pu püñeñ». Since then nobody who leaves the city

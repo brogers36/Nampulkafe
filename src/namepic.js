@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE LAST BATTLE, THROUGH TIME (Dec 23, Brandon: "This is the culminating battle of the trilogy. It needs to be epic. It should be a
+   ÑAMPÜLEKAFE · THE LAST BATTLE, THROUGH TIME (Dec 23, Brandon: "This is the culminating battle of the trilogy. It needs to be epic. It should be a
    multistage battle through time, with dodge sequences in the time stream, appearances of old allies from previous games, old enemies summoned to
    try and hinder us, epic music etc. It has to top the tower climb from kuyfi.")
    What was there (src/namfin.js) stays: five pages, in the order the player wrote them; he falls only when the oath and its answer are read. Around it:
@@ -51,7 +51,7 @@ function fzCast(a){const E=GEMI.en,out=[],p=(im,h,o)=>{if(FZIM(im))out.push(Obje
   if(FZNG[a])ng(a);else if(a==='ngen')Object.keys(FZNG).forEach(ng);
   else if(a==='inst')for(const k of ['kultrun','pifilka','trutruka','kaskawilla','trompe','kullkull','wada','nolkin'])p(E['pullu_'+k],46,{glow:1});
   else if(a==='liwnaw'){her('liwen');naw()}else if(a==='her1'){her(hs[0]);her(hs[1])}else if(a==='her2'){her(hs[2]);her(hs[3])}
-  else if(a==='heroes'){hs.forEach(h=>her(h));naw()}else if(a==='lof'){g(['lonko','weaver','cook','fisher','fisherw'],84)}
+  else if(a==='heroes'){hs.forEach(h=>her(h));naw()}else if(a==='lof'){NMLOF.forEach(im=>p(im,82))}
   else if(a==='ten'){for(const O of NM_OATHS)for(const [lk] of FNH[O.k]){const q=NMPEO[lk],i=q&&q.left&&q.left[0];p(fzImg(i)||ctCharSprite(lk,'left',0),62)}}
   else if(a==='two'){p(hb('liwen',2),104);p(hb('kuku',2),104)}return out}
 const FZIC={};function fzImg(u){if(!u)return null;if(typeof u!=='string')return u;if(!FZIC[u]){const i=new Image();i.src=u;FZIC[u]=i}return FZIC[u].complete&&FZIC[u].naturalWidth?FZIC[u]:null}

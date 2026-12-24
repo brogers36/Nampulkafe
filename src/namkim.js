@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE SCHOOL, IN THE PAST: the first half of Kimlayay ("they will not know"). (Dec 22, Brandon: "yes, build it")
+   ÑAMPÜLEKAFE · THE SCHOOL, IN THE PAST: the first half of Kimlayay ("they will not know"). (Dec 22, Brandon: "yes, build it")
    A boarding school in the years when children were punished for their language. What was done to them is told in a few words and is
    never shown. Llankiray cooks there: nobody in the building knows that two of the pupils, Likan and Lemu, are hers. One night she
    swore over them: «Kimlayay tañi pu püñeñ», if they do not know it, nobody will take it out of them by force. Since then the children

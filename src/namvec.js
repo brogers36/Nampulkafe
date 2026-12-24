@@ -1,5 +1,5 @@
 /* ============================================================
-   ÑAMPULKAFE · THE NEIGHBOURS: nineteen people Brandon painted for San Pedro de la Paz and Concepción (Dec 23), with something to say.
+   ÑAMPÜLEKAFE · THE NEIGHBOURS: nineteen people Brandon painted for San Pedro de la Paz and Concepción (Dec 23), with something to say.
    Sheets art/nam/sheets/p_v_*.png -> tools/nam_people.py -> src/nampeople.js. Lines: Claude's drafts, docs/review.md.
    ============================================================ */
 const VEC=[
@@ -40,6 +40,7 @@ function vecTalk(v){const F=S.flags,ls=[L(v.n[S.gloss==='en'?1:0],...v.l),N(...v
   say(ls,()=>{if(g){F['vg_'+v.id]=1;S.items[v.gift[0]]=(S.items[v.gift[0]]||0)+v.gift[1];sfx('pick')}if(v.heal&&S.hp<maxHP()){S.hp=maxHP();sfx('heal')}persist()})}
 
 /* whoever has a painted sheet has a painted portrait: head and shoulders of their own front view, or of the face for speaking if there is one */
+const NMWHO={};
 {const WHO={Fermina:'pufer',Ayinray:'co_ayi',Millapan:'co_mil','Kolüpan':'co_kol',Wenuleo:'co_wen',Rupayan:'co_rup',Ankalaf:'co_ank','Küpalaf':'co_vec2','Pichi Suyai':'vi_suy',Rayimilla:'vi_pan',Lafkenray:'vi_rad',Nawelpan:'vi_ara',Marilaf:'vi_mus',Pangilef:'vi_nin',Rayenko:'vi_pes',Lafkenpan:'vi_rel',Manke:'h_man',Aukan:'h_auk','Ailén':'h_ail',Kimelfe:'fu_bot',Millantu:'fu_mil',Kinturay:'tm_abu0',Sayen:'tm_say0',Linkoyan:'tm_lin0',Payllal:'tm_pay0',Lefitray:'tm_v10',Rayenka:'tm_v20','Doña Wangülen':'tm_v30'},PC={};for(const v of VEC)for(const n of v.n)WHO[n]=v.look||v.id;
- const _pf=portraitFor;portraitFor=function(l){const k=l&&nmOn()&&WHO[l.who];if(!k||(l.who==='Manke'&&CUR==='tk_mem'))return _pf.apply(this,arguments);if(PC[k])return PC[k];const Q=NMPI[k],im=Q&&(Q.em?Q.em[0]:Q.down[0]);if(!nmIok(im))return _pf.apply(this,arguments);
+ const _pf=portraitFor;portraitFor=function(l){let k=l&&nmOn()&&(NMWHO[l.who]||WHO[l.who]);if(typeof k==='function')k=k();if(!k||(l.who==='Manke'&&CUR==='tk_mem'))return _pf.apply(this,arguments);if(PC[k])return PC[k];const Q=NMPI[k],im=Q&&(Q.em?Q.em[0]:Q.down[0]);if(!nmIok(im))return _pf.apply(this,arguments);
   const [cv0,c]=mk(44,40),g=c.createLinearGradient(0,0,0,40);g.addColorStop(0,'#2c4488');g.addColorStop(1,'#182858');c.fillStyle=g;c.fillRect(0,0,44,40);c.imageSmoothingEnabled=false;const f=Q.down[0],w=f.naturalWidth;c.drawImage(f,0,0,w,40,Math.round(22-w/2),2,w,40);return PC[k]=cv0}}

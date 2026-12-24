@@ -514,3 +514,38 @@ Things you touch say their own name. The cook asks for five of them by name only
 ## Kutama, the bag of keepsakes (Dec 23)
 
 25 things, one for each story finished; each keeps a sentence already used in its chapter, so the only new form is the name. ⚑ **Kutama** for the traveller's bag (taken from the enemy *kutama wekufü*).
+
+## The end: the kimün chillka, the five readings, the way home (Dec 23)
+
+All lines are Claude's drafts, except the oaths and their answers. ⚑ least sure.
+
+| Form | Gloss | Note |
+|---|---|---|
+| Wirintukuaiñ. · Wirintukuan. · Eymi wirintukuaymi. | we will write · I will write it · you will write it | wirintuku- as in your "wirintukungechi" |
+| Ayün dewmay. Iñche elfiñ faw. | Ayün made it. I left it here. | ⚑ elfiñ |
+| Tañi chuchu. | my grandmother (Ayün, for Liwen) | |
+| Nülape! | let it open! | ⚑ nüla- without an object |
+| Wirintukunge, ñampulkafe. | write, wanderer | |
+| Kimün chillka | the book of knowledge | |
+| Dungulnge ti chillka! | make the book speak (read it aloud) | ⚑ |
+| Chem piley? | what does it say? (which oath is he wearing) | ⚑ |
+| Ülkantulayay tañi pu püñeñ, ka ñi pu püñeñ ñi pu püñeñ. | the whole oath, both halves in one line | the same for the five |
+| Dunguaiñ! | we will speak! | the last word of the battle |
+| Tromü müten. | it is only a cloud | ⚑ müten |
+| Ka pewiyu. | we have seen each other again (two) | answers Kuyfi's "Ka pewayu" · ⚑ |
+| Dungupe, Kallfüray. Dungupe tami pu püñeñ. | from Kuyfi | the kuku writes it on the first page |
+| Eymi kay? | and you? | |
+| Amutuayu. · Akutuiyu. · Akutuymi. | let's go home (two) · we have got home (two) · you have come home | |
+| Chem küdaw nieymi wüle? | what do you have to do tomorrow? | |
+| Petu mongeleiñ. · Dunguan. · Kimlan, welu kimuan. | suggestions for the player's own page | |
+| Pichi malen · Fücha wentru · Kom pu che | little girl · old man · everybody | |
+
+Story decisions that were open in the bible (section 10), taken by Claude so that the ending could be built. Any of them can change:
+
+1. The halves are where Kallfüray said, and the second ones where the villain threw them (question 1); a half is only taken when its house answers it (question 2).
+2. In the battle the player reads **both**: the oath, to know which one he is wearing, and the answer, to take it off him (question 3).
+3. The kimün chillka is made by three women's hands of one house in three times, at one pewen: Ayün weaves the cover, Liwen sews the pages, the hero writes (question 4).
+4. He is not killed: what is left is forgetting as it was before the first oath, a cloud. He can only be beaten because the book gathers all the oaths in one place that belongs to no year.
+5. Kallfüray does not return: "she stayed singing" (question 8). The kuku comes home through Kallfüray's own ring.
+6. Carmen and the creator do not appear at the end: they left the game for good, as you ruled.
+7. The credits name only you, the ten who answered and the eight peoples. The text is in `FNCR` in `src/namfin.js`.

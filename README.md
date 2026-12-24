@@ -115,3 +115,9 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 - `art/nam/sheets/cosas/`: Brandon's two sheets, 60 things. `python3 tools/nam_cosas.py` -> `src/namcosasdata.js`. `src/namcosas.js` places them (`cz(map, thing, x, y, es, en)`) and holds the errand of the cook in Pire lof.
 - Kept for the kimün chillka and the ending: `atril`, `libro`, `tintero`, `papeles`, `rollo`.
 - `art/nam/sheets/cosas/kutama.png`: Brandon's 25 keepsakes. `python3 tools/nam_kutama.py` -> `src/namkutdata.js`; `src/namkutama.js` is the bag (menu, Kutama): the table `KUT` ties each thing to a flag, a place and a sentence.
+
+## The end (Dec 23)
+
+- `src/namfin.js`: the pewen of the three times, the road of the years with its ten people (`fn_rupu`, `fn_rupu2`), the writing on the book (`fnWrite`), the final battle in five forms (`nz0`-`nz4`, in the order the player wrote the oaths: `S.fnO`), the reading (`fnRead`), the last page (`S.fnOwn`), the way home, the credits (`FNCR`), and life after the end (`fn_lof`).
+- `tools/nam_fin.py` -> `src/namfindata.js` (the book, the fog, Ayün). Battle art: `python3 tools/nam_foes.py nz`, then `nam_tem_sheets.py` and `nam_fu_sheets.py` again. Models 263 to 270 of `tools/namfoes/foes.c`.
+- Prompts: `docs/Nampulkafe_final_Gemini.docx`.

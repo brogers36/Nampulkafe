@@ -1,0 +1,192 @@
+=== 1 · Ayün, who does not speak  ->  fn_ayu.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about forty, long ago. Brown skin, black hair in two long plaits under a plain dark headscarf, a calm, attentive face with very alive eyes. A black wool dress held by a plain woven belt, a dark red shawl. On her left wrist an OLD CORD, wound twice and knotted. In her lap or hands she carries her weaving: a small RED, BLACK AND WHITE woollen cloth. Her mouth is always closed. In row 4: 1 holding out the woollen cloth, open, like a question. 2 looking at the cord on her wrist. 3 surprised. 4 smiling with her eyes, her mouth closed. No metal costume, no face paint. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 2 · The kuku comes home  ->  fn_kuku.png
+Attach: people_c.png (STYLE AND FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE AND FORMAT picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. Same head-to-body proportions, same size of figure, same number of colours. Use that picture only for the style and the layout: draw a DIFFERENT person.
+THE PERSON: a Mapuche woman of about seventy-eight, small and warm. Brown skin, deep laughing wrinkles, white hair in two thin plaits, a pale pink HEADSCARF knocked crooked by the wind. A plum-coloured dress, a cream apron, a grey shawl, FLOUR on one sleeve, a QUILL tucked behind one ear. She must NOT look like the woman in the picture. In row 4: 1 holding out a quill to you. 2 her eyes full of tears, smiling. 3 surprised. 4 laughing, both hands on her cheeks. An ordinary person of today or of the past, drawn with dignity and warmth: not a caricature, no feathers, no face paint, no weapons, no ceremonial objects.
+ROW 1, walking toward us, seen from the FRONT. ROW 2, walking away, seen from the BACK. ROW 3, walking in SIDE view facing LEFT. ROW 4, still poses: 1 standing and talking, one hand raised. 2 looking down, sad. 3 surprised. 4 smiling.
+In rows 1 to 3, a loop of four: 1 standing, 2 left foot forward, 3 standing, 4 right foot forward.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A grid of 4 columns x 4 rows, sixteen equal cells, the person at the same size in every cell, feet on the same baseline of each row. The clothes, hair and objects are the same in all sixteen cells. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 3 · Ülkantulayay  ->  nz0.png
+Attach: design_nz0.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain wearing the oath "they will not sing". Under everything he is always the same: a tall hooded figure in ragged dark blue cloth that frays into points, floating, with no legs; two long pale curved HORNS; narrow red eyes in a black hood; and down the middle of his chest a jagged RED glowing crack, an old wound. Frightening and sad at the same time; no weapon, no blood, no letters. This time his horns, shoulders and arms are made of blue ICE, icicles stand up behind his shoulders, his mouth is sewn shut with three pale stitches, and a brown GUITAR hangs across his body, frozen, its strings covered by icicles.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) He sways a little to the left; his icy hand closing, as if catching a song in the air.
+3 (bottom left) He sways a little to the right; the red crack brighter.
+4 (bottom right) Attack: he puts one long finger of ice forward, toward the left, as if touching somebody’s lips; frost spreads from it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 4 · Nütramkalayay  ->  nz1.png
+Attach: design_nz1.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain wearing the oath "they will not talk together". Under everything he is always the same: a tall hooded figure in ragged dark blue cloth that frays into points, floating, with no legs; two long pale curved HORNS; narrow red eyes in a black hood; and down the middle of his chest a jagged RED glowing crack, an old wound. Frightening and sad at the same time; no weapon, no blood, no letters. This time he has TWO hooded heads, back to back, each looking away from the other, with one horn each; a fan of golden WHEAT EARS stands up behind them; six small white SCREENS float around him, each with the same simple face, two dots and a straight line.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) He sways a little to the left; the two heads lean a little further away from each other.
+3 (bottom left) He sways a little to the right; the red crack brighter.
+4 (bottom right) Attack: both heads lash out to the left at once, still not looking at each other, the screens flying ahead.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 5 · Kimlayay  ->  nz2.png
+Attach: design_nz2.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain wearing the oath "they will not know". Under everything he is always the same: a tall hooded figure in ragged dark blue cloth that frays into points, floating, with no legs; two long pale curved HORNS; narrow red eyes in a black hood; and down the middle of his chest a jagged RED glowing crack, an old wound. Frightening and sad at the same time; no weapon, no blood, no letters. This time his body is wrapped in three rows of torn-out PAGES (with small blue strokes that are not letters), his shoulders are brown leather, and instead of a face he has a closed brown BOOK with a bronze strap and a golden LOCK, two red eyes above it; in one hand a long yellow wooden RULER.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) He sways a little to the left; the pages lift a little, as in a breath.
+3 (bottom left) He sways a little to the right; the red crack brighter.
+4 (bottom right) Attack: the book of his face snaps shut with a clap and he swings the ruler toward the left.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 6 · Wiñolayay  ->  nz3.png
+Attach: design_nz3.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain wearing the oath "they will not come back". Under everything he is always the same: a tall hooded figure in ragged dark blue cloth that frays into points, floating, with no legs; two long pale curved HORNS; narrow red eyes in a black hood; and down the middle of his chest a jagged RED glowing crack, an old wound. Frightening and sad at the same time; no weapon, no blood, no letters. This time a big wooden ship’s WHEEL with a golden rim and one red spoke turns behind his head like a halo, four arrow-shaped road SIGNS (teal, yellow, red, blue, all blank) stick out from his sides pointing AWAY, and three brown leather SUITCASES hang at his waist.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) He sways a little to the left; the wheel turned by half a spoke.
+3 (bottom left) He sways a little to the right; the red crack brighter.
+4 (bottom right) Attack: the wheel spins fast (solid curved streaks) and he throws his whole body toward the left, the suitcases swinging.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 7 · Tukulpalayay  ->  nz4.png
+Attach: design_nz4.png (DESIGN), sheet_n1oat.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain wearing the oath "they will not remember". Under everything he is always the same: a tall hooded figure in ragged dark blue cloth that frays into points, floating, with no legs; two long pale curved HORNS; narrow red eyes in a black hood; and down the middle of his chest a jagged RED glowing crack, an old wound. Frightening and sad at the same time; no weapon, no blood, no letters. This time he is covered from head to foot by a white SHEET, the horns come out through it, his face is a smooth white oval with NOTHING on it; four old PICTURE FRAMES float around him, each with only a grey silhouette; at his feet a ring of dark green SEA with white foam.
+FOUR FRAMES. The first three are a slow idle loop with only small changes; the fourth is its attack:
+1 (top left) At rest, the pose of the DESIGN picture.
+2 (top right) He sways a little to the left; the sheet moves, the frames drift.
+3 (bottom left) He sways a little to the right; the red crack brighter.
+4 (bottom right) Attack: the sheet billows up and reaches toward the left like a wave, the sea rising with it.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 8 · He has nothing left to wear  ->  def_nz4.png
+Attach: design_nz4.png (DESIGN), sheet_n1kam.png (STYLE), sheet_def_n1kam.png (FORMAT)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark one-pixel outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering, no painterly rendering. Lights, sparks and dust are small clusters of solid pixels, not glows. DESIGN: exactly the creature in the attached DESIGN picture. That picture is a computer 3D model: copy its shape, parts, colours and pose, but NOT its smooth 3D look; redraw it by hand as pixel art in the style of the STYLE picture.
+THE CREATURE: the villain under the white sheet, exactly as in the DESIGN picture. The FORMAT picture is another creature's defeat sheet: use it only for the layout and for how the frames progress.
+FOUR FRAMES of its defeat:
+1 (top left) Struck by a voice: leaning back to the right, the sheet lifting off him, warm light in the empty frames.
+2 (top right) Coming undone: hood, horns and rags fall away like ash; the red crack closing.
+3 (bottom left) Only mist, in the shape of a person, looking at its own hands.
+4 (bottom right) What is left: a small, soft, pale blue-grey little FOG, the size of a child, with two plain dark eyes, curious, not evil; on the ground around it the first blades of green grass.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of four equal cells, read like a book (top left, top right, bottom left, bottom right). It faces the LEFT side of the picture in every cell, at the same size, floating at the same height above the same line and centred on the same spot in every cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights. The pieces in frames 3 and 4 also stay inside their own cell.
+
+=== 9 · Final battle, page 1: they will not sing  ->  fn_fondo_ulk.png
+Attach: fondo_ulk.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a deep night sky full of stars that belongs to no year. In a row in the distance hang five tall oval RINGS of light. One of them stands close, very big, a little left of the centre, like an open window, and through it you see a snowy valley with sharp white mountains, falling snow, cold blue light. Of the rings behind it, no ring is gold yet; the other four are dim violet.
+LOWER HALF: a wide, empty plain of violet-grey ash and flat stone, in perspective, with low mist along the horizon, lit by the light of the big ring. It must stay empty: the fighters stand there.
+The right third is calm, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 10 · Final battle, page 2: they will not talk together  ->  fn_fondo_nut.png
+Attach: fondo_nut.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a deep night sky full of stars that belongs to no year. In a row in the distance hang five tall oval RINGS of light. One of them stands close, very big, a little left of the centre, like an open window, and through it you see a field of ripe wheat at sunset, golden light. Of the rings behind it, one of the small rings is bright gold; three are dim violet.
+LOWER HALF: a wide, empty plain of violet-grey ash and flat stone, in perspective, with low mist along the horizon, lit by the light of the big ring. It must stay empty: the fighters stand there.
+The right third is calm, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 11 · Final battle, page 3: they will not know  ->  fn_fondo_kim.png
+Attach: fondo_kim.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a deep night sky full of stars that belongs to no year. In a row in the distance hang five tall oval RINGS of light. One of them stands close, very big, a little left of the centre, like an open window, and through it you see an old wooden classroom, warm lamplight, loose pages flying through the air (blank). Of the rings behind it, two of the small rings are bright gold; two are dim violet.
+LOWER HALF: a wide, empty plain of violet-grey ash and flat stone, in perspective, with low mist along the horizon, lit by the light of the big ring. It must stay empty: the fighters stand there.
+The right third is calm, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 12 · Final battle, page 4: they will not come back  ->  fn_fondo_win.png
+Attach: fondo_win.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a deep night sky full of stars that belongs to no year. In a row in the distance hang five tall oval RINGS of light. One of them stands close, very big, a little left of the centre, like an open window, and through it you see a city of towers with lit windows against an orange sunset. Of the rings behind it, three of the small rings are bright gold; one is dim violet.
+LOWER HALF: a wide, empty plain of violet-grey ash and flat stone, in perspective, with low mist along the horizon, lit by the light of the big ring. It must stay empty: the fighters stand there.
+The right third is calm, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 13 · Final battle, page 5: they will not remember  ->  fn_fondo_tuk.png
+Attach: fondo_tuk.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the background of one stage of the final battle of the game. The WHAT TO DRAW picture is my rough version: keep its framing, and draw it much better.
+UPPER HALF: a deep night sky full of stars that belongs to no year. In a row in the distance hang five tall oval RINGS of light. One of them stands close, very big, a little left of the centre, like an open window, and through it you see a calm, dark green sea under a full moon. Of the rings behind it, all four small rings are bright gold.
+LOWER HALF: a wide, empty plain of violet-grey ash and flat stone, in perspective, with low mist along the horizon, lit by the light of the big ring. It must stay empty: the fighters stand there.
+The right third is calm, so that figures stand out. No people, no creatures, no letters, no frame.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 14 · The road of the years, full of people (a picture)  ->  fn_reunion.png
+Attach: gathering.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one wide illustration. THE PLACE picture is a screen of the game, seen from above: use it to know who is there.
+Night, on a grey plain that belongs to no year. Five tall oval rings of golden light stand in a row in the background, and people have come through them two by two, one from a different century each time. In the middle burns a friendly campfire, and beside it stands a wooden LECTERN with a big open book, its cover striped in red, black and white wool.
+TEN PEOPLE sit and stand around the fire, all of them ordinary, warm and curious about each other's clothes: a woman with snow on her shoulders shaking hands with an old weaver; a farm mother in a pink shawl talking to a lady of a future city; a cook in a grey dress next to a small round friendly robot teacher with a green leaf on its head, one hand raised to ask a question; an old woman with earth on her hands looking at a girl in a teal jacket with earth on hers; an old woman with a teapot next to a woman with a little radio.
+AT THE LECTERN, seen from behind, a young traveller with long black hair and a wine-red cloak dips a quill in ink. A large dog with a blue flame on his back lies by the fire.
+All the people are Mapuche, drawn with dignity and joy, not as caricatures. No feathers, no face paint. No text, no letters.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 15 · After the rain (a picture)  ->  fn_lluvia.png
+Attach: gathering.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: the same place as in THE PLACE picture, a few minutes after the end of the final battle. It is RAINING softly, in golden light, and wherever the rain falls the grey plain is turning into bright green grass with small flowers. The five golden rings stand open.
+In the middle a sixth ring has appeared, smaller, RED. An old woman, small, with a crooked pale pink headscarf and flour on her sleeve, has just stepped out of it, and a young traveller with long black hair and a wine-red cloak, seen from behind, is running into her arms. A large dog with a blue flame on his back jumps around them.
+Ten ordinary people of different centuries stand around, wet and laughing; a small round robot holds up its hands to feel the rain. In a corner, low on the grass, a very small soft blue-grey fog with two dark eyes watches, harmless.
+All the people are Mapuche, drawn with dignity and joy. No feathers, no face paint. No text, no letters.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta.
+
+=== 16 · Home (the last picture of the game)  ->  fn_casa.png
+Attach: home.png (THE PLACE), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+WHAT TO DRAW: one wide illustration, the last of the game. THE PLACE picture is a screen of the game, seen from above.
+A Mapuche community on the coast of southern Chile, today, at sunrise: thatched rukas with smoke, green hills, the Pacific Ocean behind, the sky going from deep blue to gold.
+In front, on a low wooden bench by the open door of a ruka, an old woman with a pale pink headscarf has a big book open on her knees, its cover striped in red, black and white wool. Beside her sits a young traveller with long black hair and a wine-red cloak, seen from behind or in profile with the face hidden, reading to her with one finger on the page. A little girl leans over the old woman's shoulder to look.
+A large dog with a blue flame on his back is asleep across the threshold, half inside and half outside. A kettle steams on the fire indoors.
+Quiet, tender, not sentimental. All the people are Mapuche, in ordinary modern clothes with one or two traditional woven pieces. No feathers, no face paint, no carved poles. No text, no letters.
+LAYOUT: one wide picture, 16:9, 2048 x 1152, filled to the edges, no magenta. Leave calm sky in the upper half: the credits will pass over it.
+
+=== 17 · The kimün chillka: four things  ->  fn_cosas.png
+Attach: things_book.png (WHAT TO DRAW), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering. The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the four things in the WHAT TO DRAW picture, in the same places. That picture is a rough computer model: copy what each thing is, NOT its smooth 3D look.
+From left to right, top to bottom: 1 an old thick hand-made BOOK, closed: a cover of woven wool with red, black and white stripes, cream pages sewn by hand, an old red cord wound twice round it with a simple knot. 2 the same book lying OPEN, cream pages with a few blue strokes that are not letters. 3 a small soft blue-grey FOG the size of a child, rounded, with a little curl on top and two plain dark eyes, curious. 4 the same little fog with its eyes closed, a little flatter.
+LAYOUT: one 1024 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. A 2 x 2 grid of equal cells, each thing centred in its cell. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+
+=== 18 · The pewen of the three times  ->  fn_pewen.png
+Attach: pewen.png (WHERE IT STANDS), style_houses.png (STYLE)
+
+Create 16-bit, SNES-era pixel art for a Chrono Trigger-style RPG. DRAWING STYLE: exactly the style of the attached STYLE picture: the same chunky pixel size, dark outlines, cel shading lit from the top left with two or three tones per colour. No anti-aliasing, no gradients, no blur, no 3D rendering.
+The same view as in the STYLE picture: from the front and a little from above.
+WHAT TO DRAW: the same PEWEN tree (Araucaria araucana, the monkey puzzle tree of the Andes) at three ages, side by side, standing on the same baseline: a very straight trunk with rough plated bark, and an umbrella-shaped crown of long, scaly dark green branches at the top. The WHERE IT STANDS picture is a screen of the game: it only shows the place.
+1 (left) YOUNG, a third of the height of the third one: the crown still like a cone, a thin old cord tied to its lowest branch.
+2 (middle) GROWN, two thirds of the height: in the trunk, at the height of a person’s chest, a dark oval HOLLOW big enough for a book.
+3 (right) ANCIENT, the full height of the picture: a huge trunk with thick roots; where the hollow was there is a closed vertical SCAR in the bark, like a mouth pressing its lips together; strands of red wool tied round the trunk, old and new.
+Respected trees: nothing leaning on them, no people, no carving.
+LAYOUT: one 1536 x 1024 image on a flat, solid #FF00FF magenta background and nothing else: no ground, no shadow, no text, no letters, no numbers, no frame, no lines between the cells. Three equal columns, one tree in each. Lights are warm gold or pale cyan. Leave magenta all around each figure; nothing may touch the edge of its cell. No magenta, pink or purple inside the figure or its lights.
+

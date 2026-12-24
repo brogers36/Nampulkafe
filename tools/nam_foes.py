@@ -19,6 +19,7 @@ A.update({'n9ask':(180,0,0,0,2.7,52),'n9pst':(181,0,0,-.05,2.6,58),'n9cnt':(182,
 A.update({'nvjel':(177,0,0,-.1,2.7,58),'nvcra':(179,0,0,.05,2.8,54),'nvpul':(207,0,0,.15,3.4,94),'nvfar':(208,0,0,.3,3.8,98),'nvtuk':(209,0,0,.0,4.7,130),'nvtuk2':(209,10,0,.1,4.8,130)})   # Tukulpalayay, second half: Viña del Mar
 A.update({'nxwel':(239,0,0,0,2.9,62),'nxchi':(240,0,0,.1,2.6,52),'nxcho':(241,0,0,.05,3.6,98),'nxwit':(242,0,0,.15,3.7,98),'nxrue':(243,0,0,.0,4.5,130),'nxrue2':(243,10,0,.0,4.5,130)})   # Wiñolayay, second half: Concepción in the air
 import sys
+A.update({'nz%d'%i:(263+i,0,0,.15,5.4,132) for i in range(5)})   # the final battle: Fütra Ngoymalchefe in its five oaths
 if len(sys.argv)>1:A={k:v for k,v in A.items() if k.startswith(sys.argv[1])}   # only these; the others keep what they have
 # walking or flying on the map: phases 20 to 23 of each model
 WALKS=()   # Dec 22: all ten have painted walking sheets now (tools/nam_people.py)

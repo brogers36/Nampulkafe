@@ -595,7 +595,7 @@ Drafts by Claude. ⚑ least sure.
 | Pikun püle amulay. · Willi püle amulay. | he did not go toward the north · the south | Ñuke, Kinturay |
 | Pikun püle amurkey. | they say he went toward the north (-rke-) | Kimelfe |
 | Faw mülelay. | he is not here | the wrong bridges |
-| Faw müleyiñ kuyfi. | we were here, before | the kuku, at the crown (unmarked verb with kuyfi) · ⚑ |
+| Faw mülepafuiñ dewma. | we have been here before | the kuku, at the crown (Brandon, Dec 23) |
 | Wewlayaymün. | you (all) will not win | Fütra Ngoymalchefe |
 | Wewfiyiñ. (Wewafiyiñ. · Wewlafiyiñ.) | we defeated him (we will · we did not) | your answer |
 | Chem am tüfa? · Pewma tüfa. · Ruka tüfa. · Lafken tüfa. | what is this? · this is a dream, a house, the sea | the dream · ⚑ |
@@ -616,7 +616,7 @@ Story decisions taken by Claude here:
 
 ## Dec 24: the final battle, second round (Brandon's notes)
 
-- «Faw mülepan!» / «Faw mülepayu!» / «Faw mülepaiñ!» (Brandon): what those who come say when they arrive. The kuku's «Faw müleyiñ kuyfi» ('aquí estuvimos, antes') was left as it was: it is not an arrival. To confirm.
+- «Faw mülepan!» / «Faw mülepayu!» / «Faw mülepaiñ!» (Brandon): what those who come say when they arrive. The kuku at the crown: «Faw mülepafuiñ dewma.» (Brandon).
 - The chase no longer repeats: Trangliñ mapu (he runs on sight, one fight, the split, Fermina) · Wüdan lelfün (he is two halves, any order; then Ñuke and Kinturay turn round and say the oath's answer) · Trufken chillkatuwe (three unburnt pages, «Pikun / püle / amurkey»; the question is what -rke- means) · Kuyfi mew (a race in the storm, no fights before him) · Pewma mapu (the loop, the bed, Weñepewmafe on guard).
 - Gone from the game: «Pikun püle amulay.», «Willi püle amulay.» as directions.
 - Enemies still computer models, waiting for painted sheets: docs/enemigos_prompts.txt (31). Deaths and redesigns for the end: docs/muertes_prompts.txt (21).

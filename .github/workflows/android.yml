@@ -6,7 +6,7 @@ name: Android beta
 on:
   push:
     branches: [main]
-    paths: ['www/index.html', 'assets/**', 'android-test/**', 'tools/artifact.py', '.github/workflows/android.yml']
+    paths: ['www/**', 'assets/**', 'android-test/**', '.github/workflows/android.yml']
   workflow_dispatch:
 concurrency:
   group: android
@@ -25,9 +25,16 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - name: Put the game in the app, in small files
+      - name: Put the game in the app
         run: |
-          python3 tools/artifact.py www/index.html app
+          cp -r www app && rm app/sw.js
+          python3 - <<'P'
+          import re
+          s = open('app/index.html', encoding='utf-8').read(); bid = open('app/version.txt').read().strip()
+          i, j = s.index('<!--PWA-->'), s.index('<!--/PWA-->')   # what only the web page needs: installing, updating itself
+          s = s[:i] + '<script>window.KEWUN_BUILD="' + bid + '"</script>' + s[j + len('<!--/PWA-->'):]
+          open('app/index.html', 'w', encoding='utf-8').write(s)
+          P
           echo '{"appId":"io.github.brogers36.nampulkafe.beta","appName":"Ñampulkafe Beta","webDir":"app","android":{"backgroundColor":"#0d0b10"}}' > capacitor.config.json
       - name: Create the Android project
         run: |

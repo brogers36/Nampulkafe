@@ -1,5 +1,5 @@
 """Build the game from src/.
-  python3 build.py           -> www/index.html  (the player version, Chrono Trigger-style)
+  python3 build.py           -> www/ (the player version, in small files) and build/player.html (the same in one page; not committed)
   python3 build.py --master  -> master/index.html (testing copy: start at any region; not committed)
 """
 import os,sys,subprocess,time
@@ -54,8 +54,13 @@ if MASTER:
     head=head.replace('<title>Ñampulkafe','<title>MAESTRO · Ñampulkafe',1)
     i0=head.find('<!--PWA-->');i1=head.find('<!--/PWA-->')
     if i0>=0 and i1>=0:head=head[:i0]+head[i1+len('<!--/PWA-->'):]
-out=os.path.join(ROOT,'master' if MASTER else 'www')
-os.makedirs(out,exist_ok=True)
-open(os.path.join(out,'index.html'),'w',encoding='utf-8').write(head+js+'\n</script>\n</body>\n</html>\n')
-if not MASTER:open(os.path.join(out,'version.txt'),'w',encoding='utf-8').write(BUILD+'\n')
-print('built',os.path.relpath(os.path.join(out,'index.html'),ROOT),BUILD)
+page=head+js+'\n</script>\n</body>\n</html>\n'
+if MASTER:
+    os.makedirs(os.path.join(ROOT,'master'),exist_ok=True);open(os.path.join(ROOT,'master','index.html'),'w',encoding='utf-8').write(page);print('built master/index.html',BUILD)
+else:
+    # Dec 25: the page had reached 88 MB and GitHub refuses files over 100, so www/ holds the game in small files: index.html (the code) and
+    # www/g/ (the pictures and sounds, named after their contents: an update changes only the files that changed). The whole page stays in build/, not committed.
+    os.makedirs(os.path.join(ROOT,'build'),exist_ok=True);open(os.path.join(ROOT,'build','player.html'),'w',encoding='utf-8').write(page)
+    sys.path.insert(0,os.path.join(ROOT,'tools'));import artifact
+    www=os.path.join(ROOT,'www');artifact.write(www,*artifact.pieces(page,www,'g','g-'))
+    open(os.path.join(www,'version.txt'),'w',encoding='utf-8').write(BUILD+'\n');print('built www/index.html + www/g/',BUILD)

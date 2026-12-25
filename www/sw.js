@@ -1,75 +1,45 @@
-/* Ñampulkafe · service worker: offline play + fresh updates when online. */
-const CACHE = 'nampulkafe-v8';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
-
-/* Dec 19 (Brandon: "still slow on a low connection… still trying to download the newest file"): installing a new service worker used to
-   download the whole 47 MB game again (CORE holds './'), and until that finished on a weak connection the old network-first worker
-   stayed in charge. Now a new worker fetches only the small files (and lets them fail) and takes over at once. The game already saved
-   by an older worker is kept and served, and copied into the new cache in the background; old caches go only once that copy is done. */
-const SMALL = CORE.filter(u => u !== './' && u !== 'index.html');
+/* Ñampulkafe · service worker: offline play, and updates when there is a connection.
+   Dec 25: the game is index.html (the code) plus the files in g/ (pictures and sounds, named after their contents). The saved copy opens at once,
+   with or without a connection. A copy is always saved whole: every file in g/ first, index.html last, so a cut download never breaks the game.
+   An update downloads only the files that changed. */
+const CACHE = 'nampulkafe-v9';
+const SMALL = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 const HTML = { 'Content-Type': 'text/html; charset=utf-8' };
-const within = (p, ms) => Promise.race([p, new Promise(r => setTimeout(() => r(null), ms))]);
-function savedPage() {   // the saved game in this cache, or else in any older nampulkafe- cache (an entry still being written is not waited for long)
-  return within(caches.open(CACHE).then(c => c.match('./')), 1500).then(r => r || caches.keys().then(ks => {
-    const old = ks.filter(k => k.startsWith('nampulkafe-') && k !== CACHE).reverse();
-    const tryKey = i => i >= old.length ? Promise.resolve(null) : within(caches.open(old[i]).then(o => o.match('./').then(x => x || o.match('index.html'))), 2500).then(x => x || tryKey(i + 1));
-    return tryKey(0);
-  }));
+const saved = () => caches.open(CACHE).then(c => c.match('index.html'));
+let saving = null;
+function save() {   // download the newest game whole, then switch the saved copy to it
+  if (saving) return saving;
+  saving = fetch('index.html', { cache: 'no-store' }).then(r => { if (!r.ok) throw 0; return r.text(); }).then(async t => {
+    const c = await caches.open(CACHE), need = [...t.matchAll(/<script src="(g\/g-[0-9a-f]+\.js)">/g)].map(m => m[1]);
+    if (!need.length) throw 0;
+    let i = 0;
+    const one = async () => { while (i < need.length) { const u = need[i++]; if (await c.match(u)) continue; const r = await fetch(u); if (!r.ok) throw 0; await c.put(u, new Response(await r.blob(), { headers: { 'Content-Type': 'text/javascript; charset=utf-8' } })); } };
+    await Promise.all([one(), one(), one(), one()]);
+    const old = await c.match('index.html').then(r => r ? r.text() : '');
+    await c.put('index.html', new Response(t, { headers: HTML }));
+    /* the files of the copy before last are dropped; those of the copy that may be open right now stay until the next update */
+    for (const q of await c.keys()) { const m = /g\/g-[0-9a-f]+\.js$/.exec(new URL(q.url).pathname); if (m && !need.includes(m[0]) && old.indexOf(m[0]) < 0) await c.delete(q); }
+    for (const k of await caches.keys()) if (k.startsWith('nampulkafe-') && k !== CACHE) await caches.delete(k);
+  });
+  const done = () => { saving = null; };
+  saving.then(done, done);
+  return saving;
 }
-let carrying = null;
-function carry() {   // copy the older cache's game into this one, then drop the older caches
-  if (carrying) return carrying;
-  carrying = caches.open(CACHE).then(c => c.match('./').then(have => have ? true : caches.keys().then(ks => {
-    const old = ks.filter(k => k.startsWith('nampulkafe-') && k !== CACHE).reverse();
-    const tryKey = i => i >= old.length ? Promise.resolve(null) : caches.open(old[i]).then(o => o.match('./').then(x => x || o.match('index.html'))).then(x => x || tryKey(i + 1));
-    return tryKey(0).then(r => r ? r.blob().then(b => Promise.all([c.put('./', new Response(b, { headers: HTML })), c.put('index.html', new Response(b, { headers: HTML }))])).then(() => true) : false);
-  }))).then(ok => ok ? caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('nampulkafe-') && k !== CACHE).map(k => caches.delete(k)))) : null)
-    .catch(() => null).then(() => { carrying = null; });
-  return carrying;
-}
-self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SMALL)).catch(() => null).then(() => self.skipWaiting()));
-});
-self.addEventListener('activate', e => {
-  e.waitUntil(self.clients.claim());
-  carry();
-});
+self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SMALL)).catch(() => null).then(() => self.skipWaiting())); });
+self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()); saved().then(r => r || save()).catch(() => null); });
 self.addEventListener('fetch', e => {
   const req = e.request;
-  if (req.method !== 'GET') return;
-  if (req.url.indexOf('version.txt') >= 0) return; // always straight to the network
-  if (/\.mp4(\?|$)/.test(req.url)) return; // the credits film streams from the network (range requests), never cached
-  const nav = req.mode === 'navigate' || req.url.indexOf('/index.html') >= 0;
-  if (nav) {
-    /* Dec 19 (Brandon: "my app can't run without a connection… with low internet it doesn't load fast or doesn't load at all"):
-       the game is one 47 MB page, and it used to be fetched from the network first on every launch, falling back to the saved
-       copy only once the network gave up: on a weak connection that meant a long wait, or nothing. Now the saved copy opens at
-       once, with or without a connection. A new build is downloaded in the background only when the page asks for it
-       (it reads version.txt), and the page switches to it once the whole file is saved, so a cut download never breaks the game. */
-    e.respondWith(savedPage().then(r => r || fetch(req).then(f => {
-      if (f && f.ok) { const copy = f.clone(); caches.open(CACHE).then(c => { c.put('./', copy.clone()); c.put('index.html', copy); }); }
-      return f;
-    })));
-    e.waitUntil(carry());
-  } else {
-    e.respondWith(caches.match(req).then(r => r || fetch(req).then(f => {
-      const copy = f.clone();
-      caches.open(CACHE).then(c => c.put(req, copy));
-      return f;
-    })));
-  }
+  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  if (req.url.indexOf('version.txt') >= 0) return;   // always straight to the network
+  if (/\.mp4(\?|$)/.test(req.url)) return;           // films stream from the network
+  if (req.mode === 'navigate' || req.url.indexOf('/index.html') >= 0) {
+    e.respondWith(saved().then(r => r || fetch(req)));
+    e.waitUntil(saved().then(r => r || save()).catch(() => null));
+  } else e.respondWith(caches.match(req).then(r => r || fetch(req)));
 });
-
-/* the page found a newer build in version.txt: download it whole, save it, then tell the page it can switch */
+/* the page found a newer build in version.txt */
 self.addEventListener('message', e => {
-  const d = e.data || {};
+  const d = e.data || {}, src = e.source;
   if (d.t !== 'kyupd') return;
-  const src = e.source;
-  e.waitUntil(fetch('index.html', { cache: 'no-store' }).then(r => {
-    if (!r.ok) throw 0;
-    return r.blob().then(b => {   // read to the end first: a dropped connection fails here, before the saved copy is touched
-      const h = { 'Content-Type': 'text/html; charset=utf-8' };
-      return caches.open(CACHE).then(c => Promise.all([c.put('./', new Response(b, { headers: h })), c.put('index.html', new Response(b, { headers: h }))]));
-    });
-  }).then(() => { if (src) src.postMessage({ t: 'kyupd-ok', v: d.v }); }).catch(() => { if (src) src.postMessage({ t: 'kyupd-fail', v: d.v }); }));
+  e.waitUntil(save().then(() => { if (src) src.postMessage({ t: 'kyupd-ok', v: d.v }); }, () => { if (src) src.postMessage({ t: 'kyupd-fail', v: d.v }); }));
 });

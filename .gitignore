@@ -2,3 +2,6 @@ master/
 node_modules/
 # internal: the trilogy bible (story and ending), not for players
 docs/Kewun_Trilogy_Bible.docx
+# the whole page in one file, and Python leftovers
+build/
+__pycache__/

@@ -7,7 +7,7 @@ Built on the Kuyfi Mapu engine (same tools, same art pipeline). Free, no ads, no
 ## Build
 
 ```
-python3 build.py            # player build  -> www/index.html
+python3 build.py            # player build  -> www/ (index.html + g/), whole page in build/player.html
 python3 build.py --master   # master build  -> master/index.html (checkpoint menu)
 ```
 
@@ -108,7 +108,7 @@ The school's painted sheets (21 of 24, Dec 23) are in `art/nam/sheets/fut/`: `py
 
 ## The artifacts
 
-`python3 tools/artifact.py www/index.html out/player` splits a build into many small files, at most 190 pictures each, named after their contents: claude.ai cannot review a file with several hundred, and then nobody outside the organization can open the page. When updating, send `index.html` and only the `a-*.js` files that are new, and remove the ones that are gone. Do not go back to a few big files.
+`python3 tools/artifact.py build/player.html out/player` splits a build into many small files, at most 190 pictures each, named after their contents: claude.ai cannot review a file with several hundred, and then nobody outside the organization can open the page. When updating, send `index.html` and only the `a-*.js` files that are new, and remove the ones that are gone. Do not go back to a few big files.
 
 ## The painted things (Dec 23)
 

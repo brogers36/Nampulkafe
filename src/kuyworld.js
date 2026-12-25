@@ -15,8 +15,8 @@ const KYK3={q:L('Konew','Epu che amuayu, kiñe che amuchi, küla che amuaiñ. Ch
 STONES.ke={intro:[L('Kura','Kiñe wirintungechi kura pi: «Chem dungu rumel femkey?»','Una piedra tallada pregunta: «¿Qué es lo que pasa siempre?»','A carved stone asks: "What is it that always happens?"'),
     N('-ke- dice lo que pasa siempre, la costumbre: küpakey «suele venir».','-ke- says what always happens, the habit: küpakey "it usually comes".')],
   qs:[{q:N('Pukem mew ___ (en invierno suele nevar).','In winter ___ (it usually snows).'),o:['pirey','pirekey','pireken'],a:'pirekey'},
-      {q:N('Pun iñche umawtu___ (de noche suelo dormir).','At night I ___ sleep (I usually sleep).'),o:['umawtukey','umawtukeymi','umawtuken'],a:'umawtuken'},
-      {q:N('Eymi pukem mew wütre___ (en invierno sueles tener frío).','In winter you usually ___ cold.'),o:['wütreken','wütrekey','wütrekeymi'],a:'wütrekeymi'}]};
+      {q:N('Pun iñche umawtu___ (de noche suelo dormir).','At night I ___ sleep (I usually sleep).'),o:['umawtukey','umawtukeimi','umawtuken'],a:'umawtuken'},
+      {q:N('Eymi pukem mew wütre___ (en invierno sueles tener frío).','In winter you usually ___ cold.'),o:['wütreken','wütrekey','wütrekeimi'],a:'wütrekeimi'}]};
 STONES.yu={intro:[L('Kura','Kiñe wirintungechi kura pi: «Epu che ñi dungun.»','Una piedra tallada dice: «La palabra de dos personas.»','A carved stone says: "The word of two people."'),
     N('-ayu es «tú y yo, los dos». amuayu: «vamos, los dos».','-ayu is "you and I, the two of us". amuayu: "let\'s go, the two of us".')],
   qs:[{q:N('Liwen y tú quieren cantar juntos: ¡ülkantu___!','Liwen and you want to sing together: ülkantu___!'),o:['ülkantumu','ülkantunge','ülkantuayu'],a:'ülkantuayu'},
@@ -233,7 +233,7 @@ function kyLiwenMeet(){const n=nm();
     Object.assign(N('Ella se pone a tu lado.','She stands beside you.'),{fx:()=>{S.flags.liwen=1;persist()}})],
     ()=>startBattle(['piretrewa','piretrewa'],{kytut:1,ent:{post:()=>kyAfterMeet()}}))}
 function kyAfterMeet(){const n=nm();S.flags.ky_meet=1;persist();
-  say([L('Liwen','Chaltu may! Iney pingeymi?','¡Gracias! ¿Cómo te llamas?','Thank you! What is your name?'),
+  say([L('Liwen','Chaltu may! Iney pingeimi?','¡Gracias! ¿Cómo te llamas?','Thank you! What is your name?'),
     L(n,'Iñche '+n+' pingen.','Me llamo '+n+'.','My name is '+n+'.'),
     L('Liwen','Iñche Liwen pingen.','Yo me llamo Liwen.','My name is Liwen.'),
     N('Recoge su leña y vuelve a tararear. Es la canción de tu kuku, entera, con todas sus palabras.','She picks up her firewood and starts humming again. It is your kuku\'s song, whole, with all its words.'),

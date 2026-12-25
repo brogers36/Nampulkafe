@@ -32,7 +32,7 @@ Object.assign(KY_INST.find(I=>I.k==='ñolkiñ'),{es:'el ñolkiñ',en:'the ñolki
 /* ---------- the bosses ---------- */
 ET.koylatufe={name:'Koylatufe',hp:210,atk:12,xp:280,gold:[140,140],boss:true,bs:96,spres:1};
 ET.fkuruf={name:'Fütra kürüf',hp:220,atk:12,xp:220,gold:[110,110],boss:true,bs:96,secret:1,fly:1,spres:1};
-Object.assign(KY_WP,{koylatufe:{c:'Ngillaymi tañi dungu.',ce:['Compraste mis palabras.','You bought my words.'],a:'Ngillalan.',w:['Ngillan.','Ngillalaymi.'],g:{'Ngillalan.':['No compré.','I did not buy.'],'Ngillan.':['Compré.','I bought.'],'Ngillalaymi.':['No compraste.','You did not buy.']}}});
+Object.assign(KY_WP,{koylatufe:{c:'Ngillaimi tañi dungu.',ce:['Compraste mis palabras.','You bought my words.'],a:'Ngillalan.',w:['Ngillan.','Ngillalaimi.'],g:{'Ngillalan.':['No compré.','I did not buy.'],'Ngillan.':['Compré.','I bought.'],'Ngillalaimi.':['No compraste.','You did not buy.']}}});
 /* Koylatufe sells false words: every third turn he "trades" with you: a newen for some of his life; the right Wewpin answer gets it back */
 {const _act=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){
   if(e.t==='koylatufe'){e.kt=(e.kt||0)+1;
@@ -54,7 +54,7 @@ const kfGoods=()=>{const F=S.flags;return [F.kf_salt?'chadi':null,F.kf_wool?'kal
     return say([L('Rayen','Mari mari, '+nm()+'. Fün ka mansun mew, kellu mapu küme amuley.','Buenas, '+nm()+'. Con la semilla y el buey, el campo va bien.','Hello, '+nm()+'. With the seed and the ox, the field is going well.'),
       N('«Ahora viene el trafkintu: los lof de la costa, de la cordillera y del llano se juntan a cambiar lo que tienen. Este año sobró semilla. ¿Me ayudas?»','"Now comes the trafkintu: the lof of the coast, the mountains and the plain gather to exchange what they have. This year there is seed to spare. Will you help me?"'),
       L('Rayen','Küla wayaka fün eluaeyu.','','')],ask)}
-  if(F.ky_traf&&!F.ky_pewun2_done)return say([L('Rayen','Trafkintuwe mew amuaymi.','Vas a ir a Trafkintuwe.','You will go to Trafkintuwe.'),N('«Al oeste, por el camino. Que te vaya bien.»','"West, along the road. Go well."')]);
+  if(F.ky_traf&&!F.ky_pewun2_done)return say([L('Rayen','Trafkintuwe mew amuaimi.','Vas a ir a Trafkintuwe.','You will go to Trafkintuwe.'),N('«Al oeste, por el camino. Que te vaya bien.»','"West, along the road. Go well."')]);
   return _rt.apply(this,arguments)}}
 MAPS.kv_kellu.edges=Object.assign({},MAPS.kv_kellu.edges,{left:{to:'kf_traf',x:32,y:7,req:'ky_traf',reqMsg:[N('Un camino hacia el oeste, entre los árboles. Por ahí se va al lugar del trafkintu, pero todavía no hay a qué ir.','A road to the west, through the trees. That way lies the trafkintu ground, but there is nothing to go for yet.')]}});
 
@@ -99,7 +99,7 @@ function kfKnot(n){return()=>{const F=S.flags,k='kf_knot_'+n;if(!F[k]){F[k]=1;F.
   say([L('Trarin','Kürüf trarüngey.','El viento está amarrado.','The wind is tied up.'),N(F.kf_wind3?'Es el tercer nudo de viento. Sobre el acantilado, el aire se pone a dar vueltas.':'Un nudo de cuerda en un palo, apretado; el aire alrededor no se mueve. Nudo '+F.kf_knots+' de 3.',F.kf_wind3?'It is the third wind knot. Over the cliff, the air starts to turn.':'A knot of cord on a stick, pulled tight; the air around it does not move. Knot '+F.kf_knots+' of 3.')])}}
 const KYK10={q:L('Konew','Ko mew müley, antü mew tripakey, iyael mew konkey. Chem am ta tatey?','Está en el agua, sale con el sol, entra en la comida. ¿Qué será?','It is in the water, comes out with the sun, goes into food. What could it be?'),
   opts:[{m:'chadi',es:'sal',en:'salt',ok:1},{m:'kofke',es:'pan',en:'bread'},{m:'challwa',es:'pescado',en:'fish'},{m:'kura',es:'piedra',en:'stone'}]};
-STONES.a={intro:[L('Kura','Kiñe wirintungechi kura pi: «Chem eluaymi?»','Una piedra tallada pregunta: «¿Qué darás?»','A carved stone asks: "What will you give?"'),
+STONES.a={intro:[L('Kura','Kiñe wirintungechi kura pi: «Chem eluaimi?»','Una piedra tallada pregunta: «¿Qué darás?»','A carved stone asks: "What will you give?"'),
     N('-a- es lo que va a pasar: elun «di», eluan «daré». Con -eyu, de mí a ti; con -en, de ti a mí.','-a- is what is going to happen: elun "I gave", eluan "I will give". With -eyu, from me to you; with -en, from you to me.')],
   qs:[{q:N('A Liwen: «te ayudaré»','To Liwen: "I will help you"'),o:['kelluaeyu','kelluaen','kelluafiñ'],a:'kelluaeyu'},
       {q:N('Liwen te dice: «me ayudarás»','Liwen tells you: "you will help me"'),o:['kelluaen','kelluaeyu','kellufiñ'],a:'kelluaen'},
@@ -115,7 +115,7 @@ kyMap('kf_traf',Object.assign({},KYTF,{name:'Trafkintuwe',g:{es:'El lugar del tr
   ents:[{id:'kf_lonko',kind:'npc',look:'elder2',x:16,y:5,dir:'down',fixed:1,talk:()=>kfLonkoTalk(),bub:['Trafkintu...','Küla mapu.']},
     {id:'kf_nanku',kind:'npc',look:'weaver',fem:1,x:7,y:4,dir:'down',fixed:1,act:'weave',talk:()=>kfNankuTalk(),bub:['Kal!','Pire mapu.']},
     ...kfMixed.map((m,i)=>({id:'kf_mix'+i,kind:'npc',look:i?'elder':'child',fem:0,x:i?21:12,y:i?6:9,path:i?null:[[12,9],[15,9]],fixed:i?1:0,pause:110,talk:()=>say([L(m[0],m[1],m[2],m[3]),N(m[4],m[5])]),bub:['Chem am?','...']})),
-    {id:'kf_trader',kind:'npc',look:'walker',x:23,y:4,dir:'down',fixed:1,flag:'kf_open',talk:()=>say([L('Wentru','Kiñe dungu eluaeyu?','¿Te doy una palabra?','Shall I give you a word?'),N('Un hombre de manto largo, con bolsas colgadas. Sonríe sin mostrar los dientes. Liwen te tira de la manga: «No le compres nada.»','A man in a long cloak, hung with bags. He smiles without showing his teeth. Liwen tugs your sleeve: "Do not buy anything from him."')]),bub:['Dungu!','Ngillaymi?']}]}));
+    {id:'kf_trader',kind:'npc',look:'walker',x:23,y:4,dir:'down',fixed:1,flag:'kf_open',talk:()=>say([L('Wentru','Kiñe dungu eluaeyu?','¿Te doy una palabra?','Shall I give you a word?'),N('Un hombre de manto largo, con bolsas colgadas. Sonríe sin mostrar los dientes. Liwen te tira de la manga: «No le compres nada.»','A man in a long cloak, hung with bags. He smiles without showing his teeth. Liwen tugs your sleeve: "Do not buy anything from him."')]),bub:['Dungu!','Ngillaimi?']}]}));
 kyMap('kf_lafken',Object.assign({},KYTF,{name:'Lafken mapu',g:{es:'La costa de las pozas de sal',en:'The coast of the salt pans'},bg:'coast',pal:'williche',
   edges:{right:{to:'kf_traf',x:1,y:7}},chests:{'27,2':'piwke','31,11':'piwke'},konew:{'27,4':KYK10},
   signs:{'10,2':kfKnot(2),'18,11':kfKnot(3)},
@@ -129,7 +129,7 @@ kyMap('kf_den',Object.assign({},KYD,{name:'Koylatufe ñi ruka',g:{es:'Donde guar
   stairs:{to:'kf1',x:19,y:9},
   ents:[{id:'koylatufe',kind:'enemy',x:8,y:4,party:['koylatufe'],fixed:1,boss:1,flag:'ky_koyla',
     pre:[N('El hueco está lleno de bolsas colgadas del techo, como frutas. Cada una murmura una palabra distinta. En el medio, Koylatufe cuenta monedas que no hacen ruido.','The hollow is full of bags hanging from the roof like fruit. Each one murmurs a different word. In the middle, Koylatufe counts coins that make no sound.'),
-      L('Koylatufe','Ngillaymi tañi dungu. Fey mew, eluaen tami newen.','Compraste mis palabras. Por eso, me darás tu newen.','You bought my words. So you will give me your newen.'),
+      L('Koylatufe','Ngillaimi tañi dungu. Fey mew, eluaen tami newen.','Compraste mis palabras. Por eso, me darás tu newen.','You bought my words. So you will give me your newen.'),
       L('Liwen','Ngillalayu! Kewayayu!','¡No le compramos! ¡Pelearemos los dos!','We did not buy! The two of us will fight!')],
     post:()=>kyKoylaWon()}]}));
 RFLAG.trafkintu='ky_traf';WARPS.trafkintu=[{m:'Trafkintuwe',es:'El lugar del trafkintu',en:'The trafkintu ground',to:['kf_traf',16,8]},{m:'Lafken mapu',es:'La costa',en:'The coast',to:['kf_lafken',30,7]}];

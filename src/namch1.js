@@ -50,8 +50,8 @@ kyMap('n1_lolo1',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de niev
       pre:[N('Delante de la bajada cuelga una campana sin campanario. Es la de la escuela, la que tocaba para que los niños se callaran. Nadie la tira de la cuerda, y suena.','In front of the way down hangs a bell with no belfry. It is the one from the school, the one that rang for the children to be quiet. No one is pulling the rope, and it rings.')]}]}));
 kyMap('n1_lolo2',Object.assign({},NM1D,{name:'Pire lolo',g:{es:'La cueva de nieve: abajo',en:'The snow cave: lower floor'},
   edges:{left:{to:'n1_lolo1',x:13,y:15}},stairs:{to:'n1_den',x:8,y:10},
-  konew:{door:{q:L('Kura','Ülkantulayaymi.','Una puerta de piedra con una boca tallada habla con la voz de Pewenray: «No cantarás.» Contéstale lo contrario, de ti.','A stone door with a carved mouth speaks in Pewenray\'s voice: "You will not sing." Answer it with the opposite, about yourself.'),
-    opts:[{m:'Ülkantuan.',es:'Cantaré (yo).',en:'I will sing.',ok:1},{m:'Ülkantulayan.',es:'No cantaré (yo).',en:'I will not sing.'},{m:'Ülkantuaymi.',es:'Cantarás (tú).',en:'You will sing.'}]}},
+  konew:{door:{q:L('Kura','Ülkantulayaimi.','Una puerta de piedra con una boca tallada habla con la voz de Pewenray: «No cantarás.» Contéstale lo contrario, de ti.','A stone door with a carved mouth speaks in Pewenray\'s voice: "You will not sing." Answer it with the opposite, about yourself.'),
+    opts:[{m:'Ülkantuan.',es:'Cantaré (yo).',en:'I will sing.',ok:1},{m:'Ülkantulayan.',es:'No cantaré (yo).',en:'I will not sing.'},{m:'Ülkantuaimi.',es:'Cantarás (tú).',en:'You will sing.'}]}},
   ents:[{kind:'enemy',x:15,y:3,party:['n1wem','n1nuk']},{kind:'enemy',x:5,y:7,party:['n1chi','n1chi','n1ul']},
     {id:'n1_m2',kind:'enemy',x:2,y:8,party:['n1thi'],fixed:1,mini:1,song:'nmMini',flag:'nm_c1_m2',
       pre:[N('Alguien encorvado, cubierto de nieve, baja la escalera con un saco al hombro. En la mano lleva una jaula de hielo, y adentro de la jaula hay un canto encendido.','Someone hunched, caked in snow, is going down the stairs with a sack on one shoulder. In its hand it carries a cage of ice, and inside the cage a song is burning.')]}]}));
@@ -72,10 +72,10 @@ MAPS.n1_den.rows=MAPS.n1_den.rows.map((r,y)=>({2:'%%%%%✱____✱%%%%%%%',3:'%%%
     if(tx===10&&ty===5&&grid[5][10]==='E'){P.dir=d;if(!P.bump){P.bump=1;n1Door()}return}
     }
   return _tm.apply(this,arguments)}}
-function n1Door(){say([N('Una puerta de piedra con una boca tallada. Cuando te acercas, habla con la voz de Pewenray:','A stone door with a carved mouth. As you come near, it speaks with Pewenray\'s voice:'),L('Kura','Ülkantulayaymi.','No cantarás.','You will not sing.')],
-  ()=>kyAsk3({m:'Ülkantulayaymi.',es:'Contéstale lo contrario, de ti: «yo cantaré».',en:'Answer it with the opposite, about yourself: "I will sing".'},
-    [['ülkantuan','cantaré (yo)','I will sing'],['ülkantulayan','no cantaré (yo)','I will not sing'],['ülkantuaymi','cantarás (tú)','you will sing']],'ülkantuan',
-    {ülkantulayan:['-la- es «no»: así le das la razón a la puerta.','-la- is "not": that agrees with the door.'],ülkantuaymi:['-aymi es «tú». La puerta habla de ti: contéstale de ti mismo, con -an.','-aymi is "you". The door speaks about you: answer about yourself, with -an.'],_:['Piénsalo otra vez.','Think again.']},
+function n1Door(){say([N('Una puerta de piedra con una boca tallada. Cuando te acercas, habla con la voz de Pewenray:','A stone door with a carved mouth. As you come near, it speaks with Pewenray\'s voice:'),L('Kura','Ülkantulayaimi.','No cantarás.','You will not sing.')],
+  ()=>kyAsk3({m:'Ülkantulayaimi.',es:'Contéstale lo contrario, de ti: «yo cantaré».',en:'Answer it with the opposite, about yourself: "I will sing".'},
+    [['ülkantuan','cantaré (yo)','I will sing'],['ülkantulayan','no cantaré (yo)','I will not sing'],['ülkantuaimi','cantarás (tú)','you will sing']],'ülkantuan',
+    {ülkantulayan:['-la- es «no»: así le das la razón a la puerta.','-la- is "not": that agrees with the door.'],ülkantuaimi:['-aimi es «tú». La puerta habla de ti: contéstale de ti mismo, con -an.','-aimi is "you". The door speaks about you: answer about yourself, with -an.'],_:['Piénsalo otra vez.','Think again.']},
     ()=>{setTileFlag(10,5);sfx('door');persist();say([L(S.name,'Ülkantuan.','Cantaré.','I will sing.'),N('La boca de piedra se cierra, y la puerta se hunde en el suelo.','The stone mouth closes, and the door sinks into the ground.')])}))}
 
 /* ---------- the wekufü of the chapter, all new (Dec 22, Brandon: "we need new enemies... and new bosses"). Art: src/namfoe.js.
@@ -101,7 +101,7 @@ if(typeof KY_HABIT!=='undefined')Object.assign(KY_HABIT,{n1nuk:{r:'küpa',pre:'P
   n1ul:{r:'trafo',pre:'Antü mew ',es:'Con el sol suele quebrarse.',en:'In the sun it usually breaks.'},n1chi:{r:'nagtu',pre:'Kürüf mew ',es:'Con el viento suele bajar.',en:'With the wind it usually comes down.'},
   n1wem:{r:'lef',pre:'Pire mew ',es:'En la nieve suele correr.',en:'In the snow it usually runs.'},n1kam:{r:'trana',pre:'Kürüf mew ',es:'Con el viento suele caerse.',en:'In the wind it usually falls.'},
   n1thi:{r:'tripa',pre:'Pun ',es:'De noche suele salir.',en:'At night it usually goes out.'},n1oat:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'},n1oat2:{r:'ngoyma',pre:'',es:'Suele hacer olvidar.',en:'It usually makes people forget.'}});
-if(typeof KY_WP!=='undefined')KY_WP.n1oat=KY_WP.n1oat2=WP('Ülkantulayaymi.','No cantarás.','You will not sing.','Ülkantuan.','Cantaré.','I will sing.','Ülkantulayan.','No cantaré.','I will not sing.','Ülkantuy.','Cantó.','He/she sang.');
+if(typeof KY_WP!=='undefined')KY_WP.n1oat=KY_WP.n1oat2=WP('Ülkantulayaimi.','No cantarás.','You will not sing.','Ülkantuan.','Cantaré.','I will sing.','Ülkantulayan.','No cantaré.','I will not sing.','Ülkantuy.','Cantó.','He/she sang.');
 if(typeof KY_BLV!=='undefined')KY_BLV.n1oat=KY_BLV.n1oat2=5;
 /* what each one does in its turn */
 {const _ea=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const t=e&&e.t;if(!t||!/^n1(nuk|ul|chi|wem|kam|thi|oat2?)$/.test(t))return _ea.apply(this,arguments);
@@ -178,7 +178,7 @@ function n1Pewenray(){const F=S.flags;
   if(F.nm_c1_pew)return say([L('Pewenray',nmHalfLine(NMO1,1),'Mis hijos no cantarán.','My children will not sing.'),N('Lo dice otra vez, bajito, como quien se lo repite para no olvidarlo.','She says it again, quietly, as one repeats something so as not to forget it.')]);
   F.nm_c1_pew=1;persist();
   say([N('Una mujer joven teje junto al fuego, rápido, sin mirar el tejido. Cuando entras se pone de pie entre tú y su hija.','A young woman is weaving by the fire, fast, without looking at the cloth. When you come in she stands up between you and her daughter.'),
-    L('Pewenray','Chem am ayüymi?','¿Qué quieres?','What do you want?'),
+    L('Pewenray','Chem am ayüimi?','¿Qué quieres?','What do you want?'),
     N('Le cuentas que vienes a buscar los cantos del lof. Ella niega con la cabeza.','You tell her you have come for the songs of the lof. She shakes her head.'),
     N('«A mi hijo lo dejaron afuera, en la nieve, todo el día, por cantar. Volvió con las manos que no sentía. Esa noche lo dije, y lo dije en serio:»','"They left my son outside, in the snow, all day, for singing. He came back with hands he could not feel. That night I said it, and I meant it:"'),
     L('Pewenray',nmHalfLine(NMO1,1),'Mis hijos no cantarán.','My children will not sing.'),

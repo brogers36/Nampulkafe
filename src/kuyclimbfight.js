@@ -136,7 +136,7 @@ function kxfStoneEvent(go){const en=typeof enL==='function'&&enL();const o=KXF_O
 const KXG={t:0,next:900,on:0};   // Dec 16: gusts come about twice as often (more review)
 function kxwQs(){const pick=a=>a[Math.floor(Math.random()*a.length)],sh=a=>a.slice().sort(()=>Math.random()-.5);
   const V=[['amu','ir','go',['fui','fuiste','fue','fuimos los dos','fuimos'],['went','went','went','the two of us went','we went']],['küpa','venir','come',['vine','viniste','vino','vinimos los dos','vinimos'],['came','came','came','the two of us came','we came']]];
-  const PER=[['Iñche','n','yo','I'],['Eymi','ymi','tú','you'],['Fey','y','él, ella','he, she'],['Iñchiu','yu','nosotros dos','we two'],['Iñchiñ','iñ','nosotros','we']];
+  const PER=[['Iñche','n','yo','I'],['Eymi','imi','tú','you'],['Fey','y','él, ella','he, she'],['Iñchiu','yu','nosotros dos','we two'],['Iñchiñ','iñ','nosotros','we']];
   const person=()=>{const v=pick(V),i=Math.floor(Math.random()*5),p=PER[i],wrong=sh(PER.filter(q=>q!==p)).slice(0,2);
     return {q:{m:p[0]+' '+v[0]+'___',es:'«'+p[2][0].toUpperCase()+p[2].slice(1)+' '+v[3][i]+'.»',en:'"'+p[3][0].toUpperCase()+p[3].slice(1)+' '+v[4][i]+'."'},
       o:sh([p].concat(wrong)).map(q=>({m:'-'+q[1],v:q[1],g:S.hints?G({es:q[2],en:q[3]}):''})),a:p[1],why:['-'+p[1]+' es «'+p[2]+'».','-'+p[1]+' is "'+p[3]+'".']}};

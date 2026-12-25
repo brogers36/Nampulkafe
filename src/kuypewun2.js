@@ -44,7 +44,7 @@ const KV_SIGN=[
    o:[['ülkantukey','suelen cantar','usually sing'],['ülkantuy','cantó (una vez)','sang (once)'],['ülkantulay','no cantó','did not sing']]},
   {at:'7,11',k:'kv_sg2',v:'wiño',ok:'wiñokey',es:'Pewün mew, pillmaykeñ ___',a:['En primavera, las golondrinas vuelven (siempre).','In spring, the swallows come back (always).'],
    d:['En un poste viejo hay barro pegado: nidos de golondrina. Ya están de vuelta, como cada año.','There is mud stuck to an old post: swallows\' nests. They are back already, like every year.'],
-   o:[['wiñokey','suelen volver','usually come back'],['wiñoy','volvió (una vez)','came back (once)'],['wiñoaymi','volverás','you will come back']]},
+   o:[['wiñokey','suelen volver','usually come back'],['wiñoy','volvió (una vez)','came back (once)'],['wiñoaimi','volverás','you will come back']]},
   {at:'13,2',k:'kv_sg3',v:'tripa',ok:'tripakey',es:'Pewün mew, rayen ___',a:['En primavera, salen las flores (siempre).','In spring, the flowers come out (always).'],
    d:['En el islote de juncos se abrió la primera flor del año: chica, amarilla, sola.','On the reed islet the first flower of the year has opened: small, yellow, alone.'],
    o:[['tripakey','suelen salir','usually come out'],['tripay','salió (una vez)','came out (once)'],['tripalay','no salió','did not come out']]}];
@@ -109,13 +109,13 @@ function kfWenuTalk(){const F=S.flags;
   if(F.kf_msg_done)return say([L('Wenumañ','Ayllapan ka iñche, kiñe trafkintu dewmayu.','Ayllapan y yo hicimos un trafkintu.','Ayllapan and I made a trafkintu.'),N('Se ríe, avergonzado.','He laughs, embarrassed.')]);
   if(F.kf_msg2)return kfMsgAsk('Ayllapan','rayen','una flor','a flower',()=>{F.kf_msg_done=1;S.gold+=60;persist();sfx('lvl');
     say([L(S.name,'Ayllapan kiñe rayen eluaeymew.','Ayllapan te dará una flor.','Ayllapan will give you a flower.'),N('Wenumañ se queda callado mucho rato. «Doce años sin hablarnos por una red rota», dice al fin. «Iré yo.» Antes de irse te da sesenta ngülliw.','Wenumañ is silent for a long time. "Twelve years without speaking because of a torn net," he says at last. "I will go myself." Before he goes he gives you sixty ngülliw.')])});
-  if(F.kf_msg1)return say([L('Wenumañ','Ayllapan mew amuaymi?','¿Vas a ir donde Ayllapan?','Will you go to Ayllapan?'),N('«En el prado de las flores, al norte.»','"In the meadow of flowers, to the north."')]);
+  if(F.kf_msg1)return say([L('Wenumañ','Ayllapan mew amuaimi?','¿Vas a ir donde Ayllapan?','Will you go to Ayllapan?'),N('«En el prado de las flores, al norte.»','"In the meadow of flowers, to the north."')]);
   F.kf_msg1=1;persist();
   say([L('Wenumañ','Mari mari. Ayllapan mew, kiñe challwa eluafiñ.','Buenas. A Ayllapan le daré un pescado.','Hello. To Ayllapan I will give a fish.'),
     N('Un pescador de la costa, con la red al hombro. «Pero yo no le hablo. Ni él a mí. Díselo tú. Está en el prado de las flores, al norte de aquí.»','A fisherman from the coast, his net on his shoulder. "But I do not speak to him. Nor he to me. You tell him. He is in the meadow of flowers, north of here."')])}
 function kfAyllaTalk(){const F=S.flags;
   if(F.kf_msg_done)return say([L('Ayllapan','Wenumañ küpay. Kiñe challwa iyiñ.','Vino Wenumañ. Comimos un pescado.','Wenumañ came. We ate a fish.')]);
-  if(F.kf_msg2)return say([L('Ayllapan','Wenumañ mew amuaymi?','¿Vas a ir donde Wenumañ?','Will you go to Wenumañ?')]);
+  if(F.kf_msg2)return say([L('Ayllapan','Wenumañ mew amuaimi?','¿Vas a ir donde Wenumañ?','Will you go to Wenumañ?')]);
   if(!F.kf_msg1)return say([L('Ayllapan','Mari mari.','Buenas.','Hello.'),N('Un hombre de la cordillera, cuidando sus colmenas entre las flores. No parece querer conversar.','A man from the mountains, tending his hives among the flowers. He does not seem to want to talk.')]);
   say([N('Ayllapan te mira de reojo cuando nombras a Wenumañ.','Ayllapan glances at you sideways when you name Wenumañ.')],()=>kfMsgAsk('Wenumañ','challwa','un pescado','a fish',()=>{F.kf_msg2=1;persist();
     say([L(S.name,'Wenumañ kiñe challwa eluaeymew.','Wenumañ te dará un pescado.','Wenumañ will give you a fish.'),
@@ -132,7 +132,7 @@ MAPS.kf_traf.ents=(MAPS.kf_traf.ents||[]).concat([{id:'kf_wenu',kind:'npc',look:
 /* the mystery, second clue: the woman who does not speak */
 function kfSilentTalk(){const F=S.flags;if(F.mys2)return;F.mys2=1;persist();sfx('pick');
   say([N('Una anciana, sola en la orilla, mirando el mar. Cuando te acercas se da vuelta y te mira. Te mira mucho rato, como se mira a alguien que uno conoció hace muchísimo tiempo.','An old woman, alone on the shore, looking at the sea. When you come near she turns and looks at you. She looks at you for a long time, the way one looks at someone one knew a very long time ago.'),
-    L(S.name,'Mari mari, papay. Chumleymi?','Buenas, abuela. ¿Cómo está?','Hello, grandmother. How are you?'),
+    L(S.name,'Mari mari, papay. Chumleimi?','Buenas, abuela. ¿Cómo está?','Hello, grandmother. How are you?'),
     N('No contesta. Abre la boca, y la vuelve a cerrar. Después te toma la mano, te deja algo en la palma y te cierra los dedos encima.','She does not answer. She opens her mouth, and closes it again. Then she takes your hand, leaves something in your palm and closes your fingers over it.'),
     N('Un nudo de cordón, rojo y negro. Cuando levantas la vista, ella ya se va caminando por la arena, despacio, hacia el sur.','A knot of cord, red and black. When you look up, she is already walking away along the sand, slowly, toward the south.')],()=>loadMap(CUR,P.x,P.y,true))}
 MAPS.kf_lafken.ents=(MAPS.kf_lafken.ents||[]).concat([{id:'kf_silent',kind:'npc',look:'kuku',fem:1,x:8,y:5,dir:'left',fixed:1,req:'ky_koyla',flag:'mys2',talk:()=>kfSilentTalk(),bub:['...']}]);

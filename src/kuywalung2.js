@@ -116,7 +116,7 @@ function kwHerderTalk(){const F=S.flags;
         ()=>{sfx('ok');say([L(S.name,'Kurümañ pürawelay.','Kurümañ ya no sube.','Kurümañ no longer climbs.'),L('Nawel','Eymi ka?','¿Y tú?','And you?')],
           ()=>kyAsk3({m:'Iñche ___',es:'Dile que tú todavía subes.',en:'Tell him you still climb.'},[['petu püran','todavía subo','I still climb'],['pürawelan','ya no subo','I no longer climb'],['pürawelay','ya no sube','he no longer climbs']],'petu püran',
             {_:['-we-la- es «ya no». «Todavía» es petu, y el verbo sin -la-.','-we-la- is "no longer". "Still" is petu, and the verb without -la-.']},
-            ()=>{F.kw_herder2=1;persist();sfx('lvl');say([L(S.name,'Iñche petu püran.','Yo todavía subo.','I still climb.'),praise(),L('Kurümañ','Fey mew, mañke ñi kura mew amuaymi.','Entonces vas a ir a la roca del cóndor.','Then you will go to the condor\'s crag.')])}))}))}
+            ()=>{F.kw_herder2=1;persist();sfx('lvl');say([L(S.name,'Iñche petu püran.','Yo todavía subo.','I still climb.'),praise(),L('Kurümañ','Fey mew, mañke ñi kura mew amuaimi.','Entonces vas a ir a la roca del cóndor.','Then you will go to the condor\'s crag.')])}))}))}
 }
 MAPS.kw_pewen.ents=(MAPS.kw_pewen.ents||[]).concat([{id:'kw_herder',kind:'npc',look:'elder',x:22,y:7,dir:'down',fixed:1,talk:()=>kwHerderTalk(),bub:['Pürawelan.','Mañke...']}]);
 /* the mystery, clue 4: the empty shelter */

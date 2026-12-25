@@ -133,7 +133,7 @@ function ksPool(){const F=ksF();
   ksQuiz([N('Al borde de la poza helada, bajo el hielo claro, se ven tres figuras quietas, como dormidas.','At the edge of the frozen pool, under the clear ice, three still shapes can be seen, as if asleep.'),
       L('Liwen','Chem am tati?','¿Qué es eso?','What is that?'),
       N('-le- dice cómo está algo ahora: anüley «está sentado», witraley «está parado», kuduley «está acostado».','-le- says how something is right now: anüley "is sitting", witraley "is standing", kuduley "is lying down".')],
-    [{q:N('Un zorro, enroscado, con la cola sobre la nariz. Ngürü ___','A fox, curled up, its tail over its nose. Ngürü ___'),o:['kuduley','kudukey','kuduleymi'],a:'kuduley',no:{es:'Está así ahora, y es él: kuduley.',en:'It is like that now, and it is the fox: kuduley.'}},
+    [{q:N('Un zorro, enroscado, con la cola sobre la nariz. Ngürü ___','A fox, curled up, its tail over its nose. Ngürü ___'),o:['kuduley','kudukey','kuduleimi'],a:'kuduley',no:{es:'Está así ahora, y es él: kuduley.',en:'It is like that now, and it is the fox: kuduley.'}},
      {q:N('Un ave de patas largas sobre una pata, el cuello estirado. Kiñe üñüm ___','A long-legged bird on one leg, its neck stretched out. Kiñe üñüm ___'),o:['witraley','witrakey','witraleyu'],a:'witraley',no:{es:'Está parada ahora: witraley.',en:'It is standing now: witraley.'}},
      {q:N('Una lechuza en una rama hundida en el hielo. Kilkil ___','An owl on a branch sunk in the ice. Kilkil ___'),o:['anüley','anükey','anülen'],a:'anüley',no:{es:'Está posada ahora, y es ella: anüley.',en:'It is perched now, and it is the owl: anüley.'}}],
     ()=>{F.ks_6=1;persist();gainPiwke([N('Cuando nombras a la lechuza, el hielo cruje. El zorro abre un ojo, el ave baja la pata, la lechuza sacude las plumas. El hielo se abre y los tres se van: el zorro al monte, el ave y la lechuza al cielo.','When you name the owl, the ice creaks. The fox opens an eye, the bird lowers its leg, the owl shakes its feathers. The ice opens and the three leave: the fox to the forest, the bird and the owl into the sky.'),
@@ -144,10 +144,10 @@ function ksPool(){const F=ksF();
 function ksAsh(){const F=ksF();
   if(F.ks_7)return say([N('La ceniza del suelo está lisa. Lo que estaba escrito ya se dijo.','The ash on the floor is smooth. What was written has been said.')]);
   ksQuiz([N('En el suelo, la ceniza forma palabras que se mueven solas, a medio escribir. Son cosas que alguien iba a hacer, y que la Ceniza se está comiendo antes de que pasen.','On the floor the ash forms words that move by themselves, half written. They are things someone was going to do, and the Ash is eating them before they happen.'),
-      N('-a- dice lo que va a pasar: amuan «iré», amuaymi «irás», amuay «irá».','-a- says what will happen: amuan "I will go", amuaymi "you will go", amuay "he/she will go".')],
-    [{q:N('«Wüle Wente lof mew ___» (mañana iré a Wente lof)','"Wüle Wente lof mew ___" (tomorrow I will go to Wente lof)'),o:['amuan','amuaymi','amuay'],a:'amuan',no:{es:'Soy yo: amuan.',en:'It is me: amuan.'}},
-     {q:N('«Pun Liwen ___» (de noche Liwen cantará)','"Pun Liwen ___" (at night Liwen will sing)'),o:['ülkantuay','ülkantuan','ülkantuaymi'],a:'ülkantuay',no:{es:'Es ella: ülkantuay.',en:'It is her: ülkantuay.'}},
-     {q:N('«Eymi wüle ___» (tú volverás mañana)','"Eymi wüle ___" (you will come back tomorrow)'),o:['wiñotuaymi','wiñotuan','wiñotuay'],a:'wiñotuaymi',no:{es:'Eres tú: wiñotuaymi.',en:'It is you: wiñotuaymi.'}}],
+      N('-a- dice lo que va a pasar: amuan «iré», amuaimi «irás», amuay «irá».','-a- says what will happen: amuan "I will go", amuaimi "you will go", amuay "he/she will go".')],
+    [{q:N('«Wüle Wente lof mew ___» (mañana iré a Wente lof)','"Wüle Wente lof mew ___" (tomorrow I will go to Wente lof)'),o:['amuan','amuaimi','amuay'],a:'amuan',no:{es:'Soy yo: amuan.',en:'It is me: amuan.'}},
+     {q:N('«Pun Liwen ___» (de noche Liwen cantará)','"Pun Liwen ___" (at night Liwen will sing)'),o:['ülkantuay','ülkantuan','ülkantuaimi'],a:'ülkantuay',no:{es:'Es ella: ülkantuay.',en:'It is her: ülkantuay.'}},
+     {q:N('«Eymi wüle ___» (tú volverás mañana)','"Eymi wüle ___" (you will come back tomorrow)'),o:['wiñotuaimi','wiñotuan','wiñotuay'],a:'wiñotuaimi',no:{es:'Eres tú: wiñotuaimi.',en:'It is you: wiñotuaimi.'}}],
     ()=>{F.ks_7=1;persist();gainPiwke([N('Cada palabra que completas deja de moverse y se queda escrita, firme, en la ceniza. Lo que va a pasar, pasará.','Each word you complete stops moving and stays written, firm, in the ash. What will happen, will happen.'),
       N('Bajo la última palabra, la ceniza se aparta y deja ver un pedazo de piwke.','Under the last word the ash parts and shows a piwke piece.')])})}
 

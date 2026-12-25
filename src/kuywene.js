@@ -17,7 +17,7 @@
 Object.assign(ET,{wenepewmafe:{name:'Weñepewmafe',hp:270,atk:19,xp:360,gold:[150,150],boss:true,bs:112,secret:1,fly:1,spres:1}});
 KY_BLV.wenepewmafe=24;
 KY_HABIT.wenepewmafe={r:'küpa',pre:'Pun ',es:'De noche suele venir.',en:'It usually comes at night.'};
-KY_WP.wenepewmafe=WP('Pewmawelaymi.','Ya no sueñas.','You no longer dream.','Petu pewmaken.','Todavía sueño.','I still dream.','Pewmawelan.','Ya no sueño.','I no longer dream.','Petu pewmakey.','Todavía sueña.','He/she still dreams.');
+KY_WP.wenepewmafe=WP('Pewmawelaimi.','Ya no sueñas.','You no longer dream.','Petu pewmaken.','Todavía sueño.','I still dream.','Pewmawelan.','Ya no sueño.','I no longer dream.','Petu pewmakey.','Todavía sueña.','He/she still dreams.');
 ARENA.push({g:1,t:'wenepewmafe',f:'ky_sb15',bg:'forest',av:null,from:'kr_lof'});
 /* the art (src/kuywenedata.js): its battle frames share one canvas; which one shows depends on the fight:
    floating; stealing (then the lantern stays gold while it holds your words); breaking (then it hangs dark until it recovers) */
@@ -124,11 +124,11 @@ function wnSleep(){S.flags.wn_in=1;persist();sfx('cast');
   say([N('Cierras los ojos. Alguien acerca una luz fría a tu cara, y la aleja.','You close your eyes. Someone brings a cold light to your face, and takes it away.'),
     N('Despiertas en un lof que no tiene color. Estás '+kySolo()+'.','You wake in a lof that has no colour. You are alone.')],()=>loadMap('wn_pewma',16,12))}
 {const _fs=fireSave;fireSave=function(){const F=S.flags,self=this,a=arguments;
-  if(CUR==='wn_pewma')return choose(L('','Nepeaymi?','¿Vas a despertar? Lo que devolviste queda devuelto.','Will you wake up? What you gave back stays given back.'),
+  if(CUR==='wn_pewma')return choose(L('','Nepeaimi?','¿Vas a despertar? Lo que devolviste queda devuelto.','Will you wake up? What you gave back stays given back.'),
     [{m:'Petu mülean',g:S.gloss==='en'?'I will stay a while':'Me quedo todavía',v:'x'},{m:'Nepean',g:S.gloss==='en'?'I will wake up':'Voy a despertar',v:'w'}],v=>{if(v==='w'){const s=S.save;loadMap(s.map,s.x,s.y)}},true);
   if(F.ky_sb15||wnHeard()<3||!M||M.era!=='past'||M.region==='eddy')return _fs.apply(this,a);
   if(!F.wn_in){S.save={map:CUR,x:P.x,y:P.y};persist();return say([L('','Kütral mew...','Te echas junto al kütral, pero el descanso no llega.','You lie down by the fire, but rest does not come.')],wnSleep)}
-  choose(L('','Umawtuaymi?','¿Vas a dormir? Quien roba los sueños todavía te espera.','Will you sleep? The thief of dreams is still waiting for you.'),
+  choose(L('','Umawtuaimi?','¿Vas a dormir? Quien roba los sueños todavía te espera.','Will you sleep? The thief of dreams is still waiting for you.'),
     [{m:'Ürkütuan',g:S.gloss==='en'?'I will only rest':'Solo voy a descansar',v:'r'},{m:'Umawtuan',g:S.gloss==='en'?'I will sleep, and go into the dream':'Voy a dormir y entrar al sueño',v:'s'}],
     v=>{if(v==='s'){S.save={map:CUR,x:P.x,y:P.y};return wnSleep()}if(v==='r')_fs.apply(self,a)},true)}}
 function wnWon(){const F=S.flags;F.ky_sb15=1;F.wn_farol=1;S.items.lawen=(S.items.lawen||0)+2;S.gold+=100;S.hp=maxHP();S.sp=SPMAX;persist();

@@ -80,8 +80,8 @@ function kqWenteTalk(){const F=S.flags,lien=kqIsLien(),W='Papay Wentelao';
       N('«Cuando era joven grabé a los viejos del lof: sus nütram, sus ül. A mi ñuke la grabé en un casete, hablando. Ahora que el olvido se lleva hasta lo que se guardó, ese casete es lo único que me queda de su voz.»','"When I was young I recorded the old people of the lof: their nütram, their ül. I recorded my ñuke on a cassette, talking. Now that the forgetting takes even what was kept, that cassette is all I have left of her voice."'),
       N('«Lo llevé al mar, para escucharlo donde a ella le gustaba sentarse, y a la vuelta se me cayó. En el camino del mar, entre los árboles de abajo, al fondo.»','"I took it to the sea, to listen to it where she liked to sit, and on the way back I dropped it. On the sea road, among the trees at the bottom, at the far end."')]))}
   // the tape is back: it plays with the endings eaten, and you put them back
-  const G=[{m:'Kuyfi mew, ruka mew mapudungu___.',es:'«Antes, en la casa, (nosotros) hablábamos mapudungun.»',en:'"Long ago, at home, we used to speak Mapudungun."',o:['kefuiñ','kefun','kefuymi'],a:'kefuiñ',
-      bad:{kefun:['-n es «yo». La voz habla de toda la familia: nosotros, -aiñ.','-n is "I". The voice is speaking of the whole family: we, -aiñ.'],kefuymi:['-ymi es «tú». La voz habla de toda la familia: nosotros, -aiñ.','-ymi is "you". The voice is speaking of the whole family: we, -aiñ.']}},
+  const G=[{m:'Kuyfi mew, ruka mew mapudungu___.',es:'«Antes, en la casa, (nosotros) hablábamos mapudungun.»',en:'"Long ago, at home, we used to speak Mapudungun."',o:['kefuiñ','kefun','kefuimi'],a:'kefuiñ',
+      bad:{kefun:['-n es «yo». La voz habla de toda la familia: nosotros, -aiñ.','-n is "I". The voice is speaking of the whole family: we, -aiñ.'],kefuimi:['-imi es «tú». La voz habla de toda la familia: nosotros, -aiñ.','-imi is "you". The voice is speaking of the whole family: we, -aiñ.']}},
     {m:'Tañi pu püñeñ, mapudungu___!',es:'«¡Hijos míos, hablen mapudungun!» (a todos)',en:'"My children, speak Mapudungun!" (to all of them)',o:['mün','nge','mu'],a:'mün',
       bad:{nge:['-nge es a uno solo. Les habla a todos sus hijos: -mün.','-nge is to one. She is speaking to all her children: -mün.'],mu:['-mu es a dos. Les habla a todos sus hijos: -mün.','-mu is to two. She is speaking to all her children: -mün.']}},
     {m:'Mapudungun ñam___.',es:'«El mapudungun no se va a perder.»',en:'"Mapudungun will not be lost."',o:['layay','ay','küley'],a:'layay',
@@ -143,8 +143,8 @@ function kqCarmenTalk(){const F=S.flags,C='Carmen Lienkura';
   say([L(C,'Chumley? Chem pi?','¿Y? ¿Qué dijo?','Well? What did it say?'),N('Le cuentas lo que viste escrito en la escarcha: «Pewayu».','You tell her what you saw written in the frost: "Pewayu".'),
     N('«Pewayu... ¿Quiénes se van a ver? Dímelo bien, que el corazón no me deja pensar.»','"Pewayu... Who is going to see whom? Tell me properly, my heart won\'t let me think."')],()=>{
     const ask=()=>choose({m:'pe-w-a-yu',es:'¿Quiénes se van a ver?',en:'Who is going to see whom?'},kyShuf([
-        {m:'-ayu: los dos, él y tú',v:'yu'},{m:'-aiñ: todos nosotros',v:'in'},{m:'-ymi: solo tú',v:'ymi'}]),v=>{if(v===null)return;
-      if(v!=='yu'){sfx('bad');return say([N(v==='in'?'-aiñ es «nosotros», tres o más. Aquí la terminación es -ayu: nosotros dos.':'-ymi es «tú». Aquí la terminación es -ayu: nosotros dos.',v==='in'?'-aiñ is "we", three or more. Here the ending is -ayu: the two of us.':'-ymi is "you". Here the ending is -ayu: the two of us.')],ask)}
+        {m:'-ayu: los dos, él y tú',v:'yu'},{m:'-aiñ: todos nosotros',v:'in'},{m:'-imi: solo tú',v:'imi'}]),v=>{if(v===null)return;
+      if(v!=='yu'){sfx('bad');return say([N(v==='in'?'-aiñ es «nosotros», tres o más. Aquí la terminación es -ayu: nosotros dos.':'-imi es «tú». Aquí la terminación es -ayu: nosotros dos.',v==='in'?'-aiñ is "we", three or more. Here the ending is -ayu: the two of us.':'-imi is "you". Here the ending is -ayu: the two of us.')],ask)}
       sfx('lvl');F.kq_carm_done=1;S.gold+=30;S.items.lawen=(S.items.lawen||0)+1;persist();
       say([L(C,'Pewayu! Eymi iñchiu!','¡Nos vamos a ver! ¡Tú y yo!','We will see each other! You and me!'),
         N('Carmen se tapa la cara con las manos y se ríe. «Y abajo decía algo más chico, ¿no? "En el próximo juego". Entonces lo voy a esperar.»','Carmen covers her face with her hands and laughs. "And underneath it said something smaller, didn\'t it? \'In the next game.\' Then I will wait for him."'),
@@ -233,7 +233,7 @@ function kqGathTalk(){const F=S.flags;
   if(F.kq_dau_done)return say([L('Domo','Chaltu may!','¡Gracias!','Thank you!'),N('La mujer junta maki con sus dos hijas.','The woman gathers maki with her two daughters.')]);
   if(!F.kp_task)return say([L('Domo','Külon...','Külon...','Külon...')]);
   F.kq_dau_ask=1;persist();
-  say([L('Domo','Tañi epu ñawe... chew müleyngu?','Mis dos hijas... ¿dónde están?','My two daughters... where are they?'),
+  say([L('Domo','Tañi epu ñawe... chew müleingu?','Mis dos hijas... ¿dónde están?','My two daughters... where are they?'),
     N('«Se fueron a buscar maki monte adentro y las llamo y las llamo, pero no me sale la palabra para dos. Búscalas, por favor: andan al este.»','"They went into the forest for maki and I call and call, but the word for two will not come. Find them, please: they are off to the east."')])}
 function kqDauTalk(){const F=S.flags;
   if(F.kq_dau_done)return say([L('Pichi domo','Wüñomu!','¡Volvamos!','Let\'s go back!')]);
@@ -314,7 +314,7 @@ function kqGirlTalk(){const F=S.flags;
   if(F.kq_hid_done)return say([L('Pichi domo','Ellkawaiñ!','¡Escondámonos todos!','Let\'s all hide!'),N('La niña corre detrás de sus dos hermanos alrededor de las rukas.','The girl runs after her two brothers around the rukas.')]);
   if(!F.liwen)return say([L('Pichi domo','Iney eymi?','¿Quién eres?','Who are you?')]);
   F.kq_hid_ask=1;persist();
-  say([L('Pichi domo','Tañi epu wentru lamngen ellkawküleyngu.','Mis dos hermanos están escondidos.','My two brothers are hiding.'),N('«Jugamos a escondernos y ahora no salen. Están juntos, detrás de las rukas de arriba. Diles que salgan... a los dos.»','"We are playing hide-and-seek and now they will not come out. They are together, behind the upper rukas. Tell them to come out... both of them."')])}
+  say([L('Pichi domo','Tañi epu wentru lamngen ellkawküleingu.','Mis dos hermanos están escondidos.','My two brothers are hiding.'),N('«Jugamos a escondernos y ahora no salen. Están juntos, detrás de las rukas de arriba. Diles que salgan... a los dos.»','"We are playing hide-and-seek and now they will not come out. They are together, behind the upper rukas. Tell them to come out... both of them."')])}
 function kqHid2Talk(){const F=S.flags;
   if(F.kq_hid_done)return say([L('Pichi che','Tripamu!','¡Salgan!','Come out!')]);
   const opts=kyShuf(['tripamu','tripange','tripamün']).map(o=>({m:o,v:o}));

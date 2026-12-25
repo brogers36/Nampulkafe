@@ -248,7 +248,7 @@ function kfOverlay(kind,done){
   if(kind==='fin'){const fl=[];for(let i=0;i<90;i++)fl.push([Math.random()*W,Math.random()*H,.3+Math.random()*.7]);
     (function loop(){if(fin)return;t++;const v=Math.max(0,Math.min(1,(t-200)/70)),w0=Math.max(0,1-Math.max(0,t-110)/80);c.fillStyle='#10121e';c.fillRect(0,0,W,H);if(w0>0){c.fillStyle='rgba(240,246,255,'+w0+')';c.fillRect(0,0,W,H);}c.fillStyle='#fff';for(const f of fl){f[1]=(f[1]+f[2]*.6)%H;f[0]=(f[0]+f[2]*.2)%W;c.globalAlpha=.25+.4*f[2];c.fillRect(Math.round(f[0]),Math.round(f[1]),1,1)}c.globalAlpha=1;
       /* Dec 18 (Brandon): the waking is a subtitle, in Mapudungun, with its gloss under it */
-      if(t<200){c.save();c.globalAlpha=Math.min(1,t/30)*Math.min(1,(200-t)/30);cap('Neperkeymi. Pire...',en?'You open your eyes. Snow...':'Abres los ojos. Nieve...','#eaf4ff');c.restore()}
+      if(t<200){c.save();c.globalAlpha=Math.min(1,t/30)*Math.min(1,(200-t)/30);cap('Neperkeimi. Pire...',en?'You open your eyes. Snow...':'Abres los ojos. Nieve...','#eaf4ff');c.restore()}
       c.save();c.textAlign='center';c.globalAlpha=v;c.fillStyle='#f3ead2';c.font='bold 18px serif';c.fillText('KUYFI MAPU',W/2,H/2-14);c.font='bold 11px sans-serif';c.fillStyle='#ffe890';c.fillText(en?'The end':'Fin',W/2,H/2+6);
       c.font='10px sans-serif';c.fillStyle='#c8c0e0';c.fillText(en?'The story goes on.':'La historia sigue.',W/2,H/2+24);c.restore();
       if(t>=9*60)return end();requestAnimationFrame(loop)})();return}
@@ -493,7 +493,7 @@ function kfEnd(){const F=S.flags;try{playSong(SONGS.ending?'ending':'ngen')}catc
     N('Levanta una mano. Ya casi no se le ve. «Me queda poco. Me alcanza para abrir una puerta, una vez, para una sola persona.»','She raises a hand. You can hardly see it now. "I have little left. Enough to open one door, once, for one person."'),
     L('Kallfüray','Kiñe müten.','Solo una.','Only one.'),
     N('Tu kuku no lo piensa. Te toma la cara con las dos manos.','Your kuku does not stop to think. She takes your face in both hands.'),
-    L('Kuku','Eymi amuaymi. Iñche mülekayan faw.','Tú irás. Yo me quedo aquí.','You will go. I am staying here.'),
+    L('Kuku','Eymi amuaimi. Iñche mülekayan faw.','Tú irás. Yo me quedo aquí.','You will go. I am staying here.'),
     {...N('«Esta corona está hueca ahora. Desde aquí se oyen todos los años, como se oye un valle desde un cerro. Yo me siento en el centro y canto. Donde estés vas a oír el canto, y en el canto te voy a decir por dónde.»','"This crown is hollow now. From here every year can be heard, the way a valley is heard from a hill. I will sit at the centre and sing. Wherever you are you will hear the song, and in the song I will tell you which way."'),fx:()=>kzPan('ilu_finale_dawn')},
     L('Kuku','Ülkantuan. Allkütuaen.','Voy a cantar. Me vas a escuchar.','I will sing. You will listen to me.'),
     {...N('Kallfüray junta las manos y las abre. Entre ellas el aire se raja de arriba abajo, y del otro lado sopla un viento frío que huele a leña y a nieve.','Kallfüray brings her hands together and opens them. Between them the air splits from top to bottom, and from the other side blows a cold wind that smells of firewood and snow.'),fx:()=>{sfx('swirl');kzPan('ilu_door')}},

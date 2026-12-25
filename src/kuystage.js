@@ -158,7 +158,7 @@ function kpCookTalk(){const F=S.flags;
     choose({m:'kütraltu___',es:'¡Prende el fuego! (a uno):',en:'Light the fire! (to one):'},opts,v=>{
       if(v!=='kütraltunge'){sfx('bad');return say([N(v==='kütraltumu'?'-mu habla a dos. Tú eres uno solo.':'-mün habla a tres o más. Tú eres uno solo.',v==='kütraltumu'?'-mu speaks to two. You are just one.':'-mün speaks to three or more. You are just one.')],kpCookTalk)}
       F.kp_q_fire=1;S.items.kofke=(S.items.kofke||0)+2;persist();sfx('lvl');
-      say([L('Papay','Kütraltunge!','¡Prende el fuego!','Light the fire!'),N('También se puede pedir con -a-: kütraltuaymi, «vas a prender el fuego». Enciendes la leña y la papay sopla las brasas.','You can also ask with -a-: kütraltuaymi, "you will light the fire". You light the wood and the papay blows on the embers.'),
+      say([L('Papay','Kütraltunge!','¡Prende el fuego!','Light the fire!'),N('También se puede pedir con -a-: kütraltuaimi, «vas a prender el fuego». Enciendes la leña y la papay sopla las brasas.','You can also ask with -a-: kütraltuaimi, "you will light the fire". You light the wood and the papay blows on the embers.'),
         L('Papay','Kütraltupe!','¡Que se prenda el fuego!','Let the fire catch!'),N('La llama prende. «¡Eso era!», se ríe. Te da dos kofke calientes.','The flame catches. "That was it!" she laughs. She gives you two warm kofke.')])},true))}
 function kpKidsTalk(){const F=S.flags;
   if(F.kp_q_kids)return say([L('Pichikeche','Awkantuaiñ!','¡Juguemos todos!','Let\'s all play!'),N('Los niños corren alrededor de las rukas.','The children run around the rukas.')]);
@@ -200,10 +200,10 @@ function kpPagesDone(){if(S.flags.kp_pages>=5&&!S.flags.kp_pg_done){S.flags.kp_p
 function kyStoryTalk(){const F=S.flags,en=S.gloss==='en';
   if(F.ky_q_epew)return say([L('Epewtufe','Feymu...','Así fue...','So it was...'),N('El viejo sigue contando historias junto al fuego, para quien quiera oír.','The old man goes on telling stories by the fire, for whoever wants to listen.')]);
   if(!F.kimke)return say([L('Epewtufe','Küpange, anünge.','Ven, siéntate.','Come, sit down.'),N('Un viejo de ojos vivos cuenta epew junto al fuego. «Cuando sepas decir lo que las cosas hacen siempre, vuelve: te cuento uno.»','An old man with bright eyes tells epew by the fire. "When you can say what things always do, come back: I will tell you one."')]);
-  const Q=[{q:['Pukem mew ___. (En invierno suele nevar.)','In winter ___. (It usually snows.)'],o:['pirekey','pirey','pirekeymi'],a:'pirekey'},
-    {q:['Ifünche pun ___. (Suele salir de noche.)','The Ifünche ___ at night. (It usually comes out.)'],o:['tripakey','tripaken','tripakeymi'],a:'tripakey'},
-    {q:['Eymi, weche, ___! (¡Tú sueles tener miedo!)','You, young one, ___! (You usually get scared!)'],o:['llükakey','llükakeymi','llükaken'],a:'llükakeymi'}];
-  let i=0;const ask=()=>{if(i>=Q.length){F.ky_q_epew=1;persist();sfx('lvl');return gainPiwke([L('Epewtufe','Kümey! Kimnieymi.','¡Bien! Ya sabes.','Good! You know it.'),N('«El que sabe lo que el wekufü hace siempre, le gana antes de pelear», dice, y te pone algo rojo en la mano.','"Whoever knows what the wekufü always does has beaten it before the fight," he says, and puts something red in your hand.')])}
+  const Q=[{q:['Pukem mew ___. (En invierno suele nevar.)','In winter ___. (It usually snows.)'],o:['pirekey','pirey','pirekeimi'],a:'pirekey'},
+    {q:['Ifünche pun ___. (Suele salir de noche.)','The Ifünche ___ at night. (It usually comes out.)'],o:['tripakey','tripaken','tripakeimi'],a:'tripakey'},
+    {q:['Eymi, weche, ___! (¡Tú sueles tener miedo!)','You, young one, ___! (You usually get scared!)'],o:['llükakey','llükakeimi','llükaken'],a:'llükakeimi'}];
+  let i=0;const ask=()=>{if(i>=Q.length){F.ky_q_epew=1;persist();sfx('lvl');return gainPiwke([L('Epewtufe','Kümey! Kimnieimi.','¡Bien! Ya sabes.','Good! You know it.'),N('«El que sabe lo que el wekufü hace siempre, le gana antes de pelear», dice, y te pone algo rojo en la mano.','"Whoever knows what the wekufü always does has beaten it before the fight," he says, and puts something red in your hand.')])}
     const q=Q[i];choose({m:'-ke-',es:q.q[0],en:q.q[1]},kyShuf(q.o).map(o=>({m:o,v:o})),v=>{if(v===null)return;if(v!==q.a){sfx('bad');return say([N('El viejo niega con la cabeza, paciente. Otra vez.','The old man shakes his head, patiently. Again.')],ask)}i++;sfx('ok');ask()},true)};
   say([L('Epewtufe','Kiñe epew: Ifünche ñi epew.','Un epew: el epew del Ifünche.','An epew: the epew of the Ifünche.'),
     N('«Dicen que un kalku le cosió la boca a un niño robado y lo torció entero, y que desde entonces el Ifünche cuida la cueva del brujo y envidia a todo el que habla. De noche sale, y a los que duermen les roba el aliento y las palabras.»','"They say a kalku sewed a stolen child\'s mouth shut and twisted his whole body, and that ever since the Ifünche guards the sorcerer\'s cave and envies everyone who can speak. At night it comes out, and from those who sleep it steals their breath and their words."'),
@@ -218,7 +218,7 @@ function kyHerbTalk(){const F=S.flags,n=nm();
   say([L('Lawentuchefe','Foye! Chaltu may, '+n+'.','¡Foye! Gracias, '+n+'.','Foye! Thank you, '+n+'.'),
     N('Hierve las hojas y el niño respira mejor esa misma noche. Te da dos lawen y dos mürke. «Y a esa Fiura», dice, «alguien tendría que echarla del monte.»','She boils the leaves and the child breathes easier that same night. She gives you two lawen and two mürke. "And that Fiura," she says, "someone should drive her out of the forest."')])}
 function kyShepherdTalk(){const F=S.flags;
-  if(F.ky_q_sheep)return say([L('Kamañ','Kom ti ufisa müleyngün.','Están todas las ovejas.','All the sheep are here.'),N('El pastor cuenta las ovejas con los dedos, tranquilo.','The shepherd counts the sheep on his fingers, at ease.')]);
+  if(F.ky_q_sheep)return say([L('Kamañ','Kom ti ufisa müleingün.','Están todas las ovejas.','All the sheep are here.'),N('El pastor cuenta las ovejas con los dedos, tranquilo.','The shepherd counts the sheep on his fingers, at ease.')]);
   if(!F.liwen)return say([L('Kamañ','Wütreley!','¡Hace frío!','It is cold!')]);
   const n=F.ky_sheep||0;F.ky_sheep_ask=1;persist();
   if(n>=3){F.ky_q_sheep=1;S.gear.makun=1;persist();sfx('lvl');return say([L('Kamañ','Chaltu may! Küla ufisa!','¡Gracias! ¡Las tres ovejas!','Thank you! All three sheep!'),

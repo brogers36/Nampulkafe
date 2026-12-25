@@ -15,7 +15,7 @@
      the story's time: he is farther off each time. Those you freed come and stand behind you at the end.
    - the flung signs cost half a heart (never the last) and shove you a step back; they stop once that district's form has run
    - music: kfCyber on the streets, kfChase in the three fights
-   New Mapudungun here is mine and unverified (docs/review.md): Dunguan, Dungulayaymi, Amulayaymu, Amuayu, kellulayaeyu, tripange/konpange as wrong answers, Chaltu.
+   New Mapudungun here is mine and unverified (docs/review.md): Dunguan, Dungulayaimi, Amulayaimu, Amuayu, kellulayaeyu, tripange/konpange as wrong answers, Chaltu.
    ============================================================ */
 /* ---- music: sixteen steps to the bar; E minor, C, A minor, B ---- */
 {const j=a=>a.join(' | '),rep=(s,n)=>Array(n).fill(s).join(' '),CH=[['E2','E3',['E4','G4','B4','E5'],'B4'],['C2','C3',['C4','E4','G4','C5'],'G4'],['A1','A2',['A3','C4','E4','A4'],'E4'],['B1','B2',['B3','D#4','F#4','B4'],'F#4']];
@@ -73,16 +73,16 @@ MAPS.kf_stgo=Object.assign(MAPS.kf_stgo,{kuku:1,song:'kfCyber',edges:{right:{to:
 {const r=MAPS.s_calle.rows.map(x=>x.replace(/[@VI]/g,','));knWall(r,18,2,7,5);knPut(r,17,7,'w');knPut(r,19,7,'w');
   MAPS.kf_calle=knCity('s_calle',{name:'Santiago · rüpü',g:{es:'Santiago, en otro tiempo: la avenida',en:'Santiago, in another time: the avenue'},rows:r,holo:[],hz:{flag:'kn2',rows:[[5,-1,.085,0],[6,-1,.07,9],[2,-1,.1,4]]},
     edges:{left:{to:'kf_stgo',x:34,y:4},right:{to:'kf_feria',x:1,y:7,req:'kn2',reqMsg:KN_NO}},
-    konew:{'18,5':knGate('Dungulayaymi','Dunguan',['no hablarás','yo hablaré'],['you will not speak','I will speak'],['Dungulayan','no hablaré','I will not speak'],['Dunguy','habló','it spoke'])},
+    konew:{'18,5':knGate('Dungulayaimi','Dunguan',['no hablarás','yo hablaré'],['you will not speak','I will speak'],['Dungulayan','no hablaré','I will not speak'],['Dunguy','habló','it spoke'])},
     ents:[{id:'kn_boy',kind:'npc',look:'walker',x:26,y:6,dir:'down',fixed:1,bub:['...'],talk:()=>knFree(1,'Pichi wentru',{m:'kellu___',es:'Al niño: «Yo te voy a ayudar.»',en:'To the boy: "I will help you."'},[['kelluaeyu','yo te ayudaré','I will help you'],['kelluaen','tú me ayudarás','you will help me'],['kellulayaeyu','no te ayudaré','I will not help you']],'kelluaeyu',
         {kelluaen:['Eso le pide ayuda a él. Eres tú quien lo ayuda: -aeyu.','That asks him for help. You are the one helping him: -aeyu.'],_:['Ese dice que no. Sácale el -la-.','That one says no. Take the -la- out.']},['Chaltu.','Gracias.','Thank you.'])},
       knBoss('ng_ad2','kn2',36,5,[N('Ahora es un enjambre: cientos de lucecitas rosadas que suben y bajan juntas, como pájaros, con un zumbido que casi son palabras.','Now it is a swarm: hundreds of small pink lights rising and falling together, like birds, with a hum that is almost words.'),
-        L('Ngoymalchefe','Amulayaymu.','No irán, ustedes dos.','You two will not go.')],
+        L('Ngoymalchefe','Amulayaimu.','No irán, ustedes dos.','You two will not go.')],
         knRun('El enjambre se abre como una mano y se va por arriba de los techos, hacia la feria.','The swarm opens like a hand and goes off over the roofs, toward the market.',['Los letreros que tiraba se quedan donde cayeron, apagados.','The signs it was flinging lie where they fell, dark.']))]})}
 {const r=MAPS.s_feria.rows.map(x=>x.replace(/[@VI]/g,','));knWall(r,14,3,13,7);
   MAPS.kf_feria=knCity('s_feria',{name:'Santiago · feria',g:{es:'Santiago, en otro tiempo: la feria',en:'Santiago, in another time: the market'},rows:r,holo:[[16,3,1]],hz:{flag:'kn3',rows:[[7,-1,.09,3],[9,-1,.075,11],[12,-1,.1,6]]},
     edges:{left:{to:'kf_calle',x:38,y:5}},   // the towers are reached only through the metro, after the tower has risen out of it
-    konew:{'14,7':knGate('Amulayaymu','Amuayu',['no irán, ustedes dos','iremos, los dos'],['you two will not go','we two will go'],['Amuan','iré (yo, sin ella)','I will go (I, without her)'],['Amulayayu','no iremos, los dos','we two will not go'])},
+    konew:{'14,7':knGate('Amulayaimu','Amuayu',['no irán, ustedes dos','iremos, los dos'],['you two will not go','we two will go'],['Amuan','iré (yo, sin ella)','I will go (I, without her)'],['Amulayayu','no iremos, los dos','we two will not go'])},
     ents:[{id:'kn_domo',kind:'npc',look:'gatherer',fem:1,x:24,y:9,dir:'down',fixed:1,bub:['...'],talk:()=>knFree(2,'Domo',{m:'tripa___!',es:'A la mujer: «¡Sal, hacia acá!»',en:'To the woman: "Come out, this way!"'},[['tripapange','sal hacia acá','come out, this way'],['tripange','sal (para cualquier lado)','go out (any way)'],['konpange','entra hacia acá','come in, this way']],'tripapange',
         {tripange:['Sin -pa- sale para cualquier lado. Hacia ti: -pa-.','Without -pa- she goes out any way at all. Toward you: -pa-.'],_:['Ese la hace entrar. Tiene que salir: tripa-.','That one makes her come in. She has to come out: tripa-.']},['Chaltu.','Gracias.','Thank you.'])},
       Object.assign(knBoss('ng_ad3','kn3',36,8,[N('La tercera forma casi no se ve: un velo del color de la luz de los puestos, que se mueve cuando nadie lo mira.','The third form can hardly be seen: a veil the colour of the stalls\' light, that moves when no one is looking at it.'),

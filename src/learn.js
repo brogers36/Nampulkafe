@@ -25,6 +25,9 @@ function track(topic,ok,q,opts,ans){
   if(ok){const m=S.miss[k];if(m){m.n--;if(m.n<=0)delete S.miss[k]}}
   else{const m=S.miss[k]||{q:{m:q.m||'',es:q.es||'',en:q.en||'',who:q.who||''},o:opts.slice(),a:ans,n:0,t:topic};m.n=Math.min(5,m.n+2);m.last=Date.now();S.miss[k]=m;
     const ks=Object.keys(S.miss);if(ks.length>80){ks.sort((a,b)=>S.miss[a].last-S.miss[b].last);delete S.miss[ks[0]]}}}
+/* Dec 23: the endings are written with i now (amuimi, amuingu); questions saved for review before that are brought over when a game is opened */
+function kyMissI(){if(!S.miss)return;const c=t=>typeof t==='string'?t.replace(/(^|[^a-zñüáéíóú])([a-zñü]*)y(mi|mu|mün|ngu|ngün)(?![a-zñüáéíóú])/gi,(w,p,s,e)=>/^(e|fe)$/i.test(s)&&/^(mi|mu|mün)$/i.test(e)?w:p+s+'i'+e):t;
+  const o={};for(const k in S.miss){const m=S.miss[k];if(!m||!m.q)continue;m.q.m=c(m.q.m);m.q.es=c(m.q.es);m.q.en=c(m.q.en);m.o=(m.o||[]).map(c);m.a=c(m.a);o[c(k)]=m}S.miss=o}
 function missList(){return Object.values(S.miss||{}).sort((a,b)=>b.n-a.n||b.last-a.last)}
 
 /* ---------- 3. verb building: put a word together from its pieces ---------- */
@@ -49,12 +52,12 @@ function buildVerb(Bq,cb){   // Bq: {q:{es,en}, slots:[[ {m,v} ...]...], target,
 
 /* ---------- 4. Wiñochillkatun: a 10-question practice built from the player's own misses ---------- */
 const BUILDERS=[
-  {q:{es:'Arma «tú trabajaste».',en:'Build "you worked".'},slots:[[{m:'küdaw-',v:'küdaw'},{m:'amu-',v:'amu'},{m:'i-',v:'i'}],[{m:'-n',v:'n'},{m:'-ymi',v:'ymi'},{m:'-y',v:'y'}]],target:'küdawimi'},
-  {q:{es:'Arma «ellos dos fueron».',en:'Build "the two of them went".'},slots:[[{m:'amu-',v:'amu'},{m:'küdaw-',v:'küdaw'}],[{m:'-yu',v:'yu'},{m:'-iñ',v:'iñ'},{m:'-ymu',v:'ymu'},{m:'-yngu',v:'yngu'},{m:'-yngün',v:'yngün'}]],target:'amuyngu'},
-  {q:{es:'Arma «no iré».',en:'Build "I will not go".'},slots:[[{m:'amu-',v:'amu'}],[{m:'—',g:'nada',v:''},{m:'-la-',g:'no',v:'la'}],[{m:'—',g:'nada',v:''},{m:'-a-',g:'futuro',v:'a'}],[{m:'-n',v:'n'},{m:'-ymi',v:'ymi'},{m:'-y',v:'y'}]],target:'amulayan'},
-  {q:{es:'Arma «tú sueles ir».',en:'Build "you usually go".'},slots:[[{m:'amu-',v:'amu'},{m:'i-',v:'i'}],[{m:'—',g:'nada',v:''},{m:'-ke-',g:'costumbre',v:'ke'}],[{m:'-n',v:'n'},{m:'-ymi',v:'ymi'},{m:'-y',v:'y'}]],target:'amukeymi'},
-  {q:{es:'Arma «no comimos (muchos)».',en:'Build "we (many) did not eat".'},slots:[[{m:'i-',v:'i'},{m:'amu-',v:'amu'}],[{m:'—',g:'nada',v:''},{m:'-la-',g:'no',v:'la'}],[{m:'-iñ',v:'iñ'},{m:'-yu',v:'yu'},{m:'-ymün',v:'ymün'}]],target:'ilaiñ'},
-  {q:{es:'Arma la pregunta «¿cuándo vas a ir?».',en:'Build the question "when will you go?".'},words:1,slots:[[{m:'Chumül',v:'Chumül'},{m:'Chew',v:'Chew'},{m:'Iney',v:'Iney'}],[{m:'amuaymi?',v:'amuaymi?'},{m:'amuan?',v:'amuan?'},{m:'müleymi?',v:'müleymi?'}]],target:'Chumül amuaymi?'}];
+  {q:{es:'Arma «tú trabajaste».',en:'Build "you worked".'},slots:[[{m:'küdaw-',v:'küdaw'},{m:'amu-',v:'amu'},{m:'i-',v:'i'}],[{m:'-n',v:'n'},{m:'-imi',v:'imi'},{m:'-y',v:'y'}]],target:'küdawimi'},
+  {q:{es:'Arma «ellos dos fueron».',en:'Build "the two of them went".'},slots:[[{m:'amu-',v:'amu'},{m:'küdaw-',v:'küdaw'}],[{m:'-yu',v:'yu'},{m:'-iñ',v:'iñ'},{m:'-imu',v:'imu'},{m:'-ingu',v:'ingu'},{m:'-ingün',v:'ingün'}]],target:'amuingu'},
+  {q:{es:'Arma «no iré».',en:'Build "I will not go".'},slots:[[{m:'amu-',v:'amu'}],[{m:'—',g:'nada',v:''},{m:'-la-',g:'no',v:'la'}],[{m:'—',g:'nada',v:''},{m:'-a-',g:'futuro',v:'a'}],[{m:'-n',v:'n'},{m:'-imi',v:'imi'},{m:'-y',v:'y'}]],target:'amulayan'},
+  {q:{es:'Arma «tú sueles ir».',en:'Build "you usually go".'},slots:[[{m:'amu-',v:'amu'},{m:'i-',v:'i'}],[{m:'—',g:'nada',v:''},{m:'-ke-',g:'costumbre',v:'ke'}],[{m:'-n',v:'n'},{m:'-imi',v:'imi'},{m:'-y',v:'y'}]],target:'amukeimi'},
+  {q:{es:'Arma «no comimos (muchos)».',en:'Build "we (many) did not eat".'},slots:[[{m:'i-',v:'i'},{m:'amu-',v:'amu'}],[{m:'—',g:'nada',v:''},{m:'-la-',g:'no',v:'la'}],[{m:'-iñ',v:'iñ'},{m:'-yu',v:'yu'},{m:'-imün',v:'imün'}]],target:'ilaiñ'},
+  {q:{es:'Arma la pregunta «¿cuándo vas a ir?».',en:'Build the question "when will you go?".'},words:1,slots:[[{m:'Chumül',v:'Chumül'},{m:'Chew',v:'Chew'},{m:'Iney',v:'Iney'}],[{m:'amuaimi?',v:'amuaimi?'},{m:'amuan?',v:'amuan?'},{m:'müleimi?',v:'müleimi?'}]],target:'Chumül amuaimi?'}];
 function practice(back){
   const en=S.gloss==='en',ms=missList();const qs=[];
   for(const m of ms){if(qs.length>=7)break;if(!m.q.m||m.q.m[0]!=='⧉')qs.push({q:m.q,o:m.o,a:m.a,from:'miss'})}
@@ -342,11 +345,11 @@ function trafkintuTalk(){
     offer()})}
 
 /* builder steps added to the five trawün lessons */
-[['lof',0,'küdaw- termina en consonante: -ymi se vuelve -imi. Küdawimi, tú trabajaste.','küdaw- ends in a consonant: -ymi becomes -imi. Küdawimi, you worked.'],
- ['n_lof',1,'-yngu: ellos dos. Amuyngu, ellos dos fueron.','-yngu: the two of them. Amuyngu, the two of them went.'],
+[['lof',0,'-imi no cambia después de consonante: küdaw-imi. Küdawimi, tú trabajaste.','-imi does not change after a consonant: küdaw-imi. Küdawimi, you worked.'],
+ ['n_lof',1,'-ingu: ellos dos. Amuingu, ellos dos fueron.','-ingu: the two of them. Amuingu, the two of them went.'],
  ['p_lof',2,'Primero -la- (no), después -a- (futuro): amu-la-a-n. Entre las dos a aparece una y: amulayan.','First -la- (not), then -a- (future): amu-la-a-n. Between the two a\'s a y appears: amulayan.'],
- ['w_lof',5,'Chumül pregunta «cuándo», y amuaymi es «irás»: Chumül amuaymi?','Chumül asks "when", and amuaymi is "you will go": Chumül amuaymi?'],
- ['e_lof',3,'-ke- va justo antes de la persona: amu-ke-ymi, amukeymi.','-ke- goes right before the person: amu-ke-ymi, amukeymi.']].forEach(([id,k,es,en])=>{
+ ['w_lof',5,'Chumül pregunta «cuándo», y amuaimi es «irás»: Chumül amuaimi?','Chumül asks "when", and amuaimi is "you will go": Chumül amuaimi?'],
+ ['e_lof',3,'-ke- va justo antes de la persona: amu-ke-imi, amukeimi.','-ke- goes right before the person: amu-ke-imi, amukeimi.']].forEach(([id,k,es,en])=>{
   const T=TRAWUN[id];if(!T)return;T.steps.push({b:BUILDERS[k],why:N(es,en)})});
 
 /* ============================================================

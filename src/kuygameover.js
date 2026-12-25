@@ -55,7 +55,7 @@ function kyGoShow(args,missed,lost,isl){
     (lost?'<div class="ls">'+esc(goT('Modo weichafe: pierdes ','Weichafe mode: you lose ')+numP(lost)+' ngülliw.')+'</div>':'')+
     '<div class="bt"><button class="opt" data-k="r"><span class="om">'+esc(GR('Ka rupa weichayan'))+'</span><span class="og">'+esc(goT('Reintentar la pelea','Fight again'))+'</span></button>'+
     '<button class="opt" data-k="k"><span class="om">'+esc(GR('Inaltu kütral mew wiñotuan'))+'</span><span class="og">'+esc(goT('Volver al kütral','Back to the fire'))+'</span></button></div></div>';
-  {const t1=el.querySelector('.t1'),cv=wovenText(GR('Newe ta newentuwelaymi...'),true);cv.className='wov';cv.setAttribute('role','img');cv.setAttribute('aria-label',GR('Newe ta newentuwelaymi...'));
+  {const t1=el.querySelector('.t1'),cv=wovenText(GR('Newe ta newentuwelaimi...'),true);cv.className='wov';cv.setAttribute('role','img');cv.setAttribute('aria-label',GR('Newe ta newentuwelaimi...'));
     cv.style.width='min(88vw,'+Math.round(cv.width*2.4)+'px)';t1.appendChild(cv)}
   el.style.display='flex';requestAnimationFrame(()=>el.classList.add('on'));
   const bs=[...el.querySelectorAll('button')];let sel=0;const mark=()=>bs.forEach((b,i)=>b.classList.toggle('sel',i===sel));mark();

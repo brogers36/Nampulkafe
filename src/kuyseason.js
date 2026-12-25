@@ -68,10 +68,10 @@ Object.assign(ET,{
   fkilkil:{name:'Fütra kilkil',hp:260,atk:14,xp:300,gold:[140,140],boss:true,bs:92,secret:1,fly:1,spres:1,dream:1},
   ktrapial:{name:'Kurü trapial',hp:320,atk:16,xp:340,gold:[160,160],boss:true,bs:88,secret:1,spres:1}});
 Object.assign(KY_WP,{
-  lupumfe:{c:'Kom lüpümafiñ.',ce:['Lo voy a quemar todo.','I will burn it all.'],a:'Lüpümlayaymi.',w:['Lüpümlayan.','Lüpümaymi.'],g:{'Lüpümlayaymi.':['No lo vas a quemar.','You will not burn it.'],'Lüpümlayan.':['No lo voy a quemar.','I will not burn it.'],'Lüpümaymi.':['Lo vas a quemar.','You will burn it.']}},
-  fitrun:{c:'Ñamaymi, tami chaw reke.',ce:['Te vas a perder, como tu padre.','You will get lost, like your father.'],a:'Ñamlayan.',w:['Ñaman.','Ñamlayaymi.'],g:{'Ñamlayan.':['No me voy a perder.','I will not get lost.'],'Ñaman.':['Me perdí.','I got lost.'],'Ñamlayaymi.':['No te vas a perder.','You will not get lost.']}},
+  lupumfe:{c:'Kom lüpümafiñ.',ce:['Lo voy a quemar todo.','I will burn it all.'],a:'Lüpümlayaimi.',w:['Lüpümlayan.','Lüpümaimi.'],g:{'Lüpümlayaimi.':['No lo vas a quemar.','You will not burn it.'],'Lüpümlayan.':['No lo voy a quemar.','I will not burn it.'],'Lüpümaimi.':['Lo vas a quemar.','You will burn it.']}},
+  fitrun:{c:'Ñamaimi, tami chaw reke.',ce:['Te vas a perder, como tu padre.','You will get lost, like your father.'],a:'Ñamlayan.',w:['Ñaman.','Ñamlayaimi.'],g:{'Ñamlayan.':['No me voy a perder.','I will not get lost.'],'Ñaman.':['Me perdí.','I got lost.'],'Ñamlayaimi.':['No te vas a perder.','You will not get lost.']}},
   fllallin:{c:'Tripalayan.',ce:['No voy a salir.','I will not come out.'],a:'Tripapange.',w:['Tripange.','Tripapan.'],g:{'Tripapange.':['¡Sal para acá!','Come out here!'],'Tripange.':['¡Sal (para allá)!','Go out (away)!'],'Tripapan.':['Salí para acá.','I came out here.']}},
-  awkin:{c:'Wiñotulayaymi.',ce:['No vas a volver.','You will not go back.'],a:'Wiñotuan.',w:['Wiñotulayan.','Wiñotuaymi.'],g:{'Wiñotuan.':['Voy a volver.','I will go back.'],'Wiñotulayan.':['No voy a volver.','I will not go back.'],'Wiñotuaymi.':['Vas a volver.','You will go back.']}}});
+  awkin:{c:'Wiñotulayaimi.',ce:['No vas a volver.','You will not go back.'],a:'Wiñotuan.',w:['Wiñotulayan.','Wiñotuaimi.'],g:{'Wiñotuan.':['Voy a volver.','I will go back.'],'Wiñotulayan.':['No voy a volver.','I will not go back.'],'Wiñotuaimi.':['Vas a volver.','You will go back.']}}});
 {const _act=kyEnemyAct;kyEnemyAct=function(e,fx,fxe,hitsFx,hitP){const pt=B.pt;
   if(e.t==='lupumfe'){e.kt=(e.kt||0)+1;
     if(B.burnT>0){B.burnT--;const a=6;S.hp=Math.max(1,S.hp-a);if(pt&&pt.hp>0)pt.hp=Math.max(1,pt.hp-a);fx.push('El fuego sigue: −'+a+' a ti y a '+(pt?pt.name:'')+'.');fxe.push('The fire keeps burning: −'+a+' to you and to '+(pt?pt.name:'')+'.')}
@@ -126,7 +126,7 @@ function kwNukeTalk(){const F=S.flags;
     N('Una mujer de manos fuertes, atando gavillas. «-fu- es lo que fue antes: creció bien, pero este año no sé. Cada noche se quema un poco más.»','A woman with strong hands, binding sheaves. "-fu- is what was before: it grew well, but this year I do not know. Every night a little more burns."')])}
 const KYK11={q:L('Konew','Antü mew umawkey, pun trepekey; lig ngey, wenu mew müley. Chem am ta tatey?','Duerme de día, despierta de noche; es blanca, está en el cielo. ¿Qué será?','It sleeps by day, wakes at night; it is white, it is in the sky. What could it be?'),
   opts:[{m:'küyen',es:'luna',en:'moon',ok:1},{m:'antü',es:'sol',en:'sun'},{m:'pire',es:'nieve',en:'snow'},{m:'kürüf',es:'viento',en:'wind'}]};
-STONES.in={intro:[L('Kura','Kiñe wirintungechi kura pi: «Tunten ngeymün?»','Una piedra tallada pregunta: «¿Cuántos son ustedes?»','A carved stone asks: "How many are you?"'),
+STONES.in={intro:[L('Kura','Kiñe wirintungechi kura pi: «Tunten ngeimün?»','Una piedra tallada pregunta: «¿Cuántos son ustedes?»','A carved stone asks: "How many are you?"'),
     N('-ayu es «nosotros dos»; -aiñ, «nosotros, tres o más». Ülkantuayu: cantemos los dos. Ülkantuaiñ: cantemos todos.','-ayu is "we two"; -aiñ, "we, three or more". Ülkantuayu: let\'s sing, the two of us. Ülkantuaiñ: let\'s all sing.')],
   qs:[{q:N('Con Nawel y Liwen: «¡cantemos todos!»','With Nawel and Liwen: "let\'s all sing!"'),o:['ülkantuaiñ','ülkantuayu','ülkantun'],a:'ülkantuaiñ'},
       {q:N('Solo con Liwen: «juntémonos los dos»','With Liwen alone: "let\'s come together, the two of us"'),o:['trawüayu','trawüaiñ','trawüy'],a:'trawüayu'},
@@ -155,7 +155,7 @@ kyMap('kw1',KYDN({name:'Lüpümfe ñi lolo',g:{es:'El hueco caliente',en:'The ho
 kyMap('kw_den',KYDN({name:'Lüpümfe ñi ruka',g:{es:'Donde duerme el fuego',en:'Where the fire sleeps'},pal:'puelcave',stairs:{to:'kw1',x:19,y:9},
   ents:[{id:'lupumfe',kind:'enemy',x:8,y:4,party:['lupumfe'],fixed:1,boss:1,flag:'ky_lupum',
     pre:[N('La cueva está roja. En el medio, sentado sobre un montón de espigas negras, hay algo hecho de brasas, con una boca que sopla sin parar.','The cave is red. In the middle, sitting on a heap of black ears of wheat, is something made of embers, with a mouth that blows and blows.'),
-      L('Lüpümfe','Kom lüpümafiñ. Pukem mew, ngüñüaymün.','Lo voy a quemar todo. En invierno, ustedes van a pasar hambre.','I will burn it all. In winter, you will go hungry.'),
+      L('Lüpümfe','Kom lüpümafiñ. Pukem mew, ngüñüaimün.','Lo voy a quemar todo. En invierno, ustedes van a pasar hambre.','I will burn it all. In winter, you will go hungry.'),
       L('Nawel','Kewayaiñ!','¡Peleemos todos!','Let\'s all fight!')],post:()=>kyLupumWon()}]}));
 function kyLupumWon(){const F=S.flags;F.ky_lupum=1;persist();
   say([N('Lüpümfe se apaga como un fogón al amanecer: primero el rojo, después el gris. Queda un montón de ceniza tibia.','Lüpümfe goes out like a hearth at dawn: first the red, then the grey. A heap of warm ash is left.'),
@@ -204,7 +204,7 @@ function kwShepTalk(){const F=S.flags;
   F.kw_shep=1;persist();
   say([L('Kamañ','Mari mari. Nawel? Eymi am, Nawel?','Buenas. ¿Nawel? ¿Eres tú, Nawel?','Hello. Nawel? Is that you, Nawel?'),
     N('El pastor es un viejo flaco que mira a Nawel como si viera a otro.','The shepherd is a thin old man who looks at Nawel as if he were seeing someone else.'),
-    L('Kamañ','Tami chaw reke ngeymi.','Eres igual a tu padre.','You are just like your father.'),
+    L('Kamañ','Tami chaw reke ngeimi.','Eres igual a tu padre.','You are just like your father.'),
     N('«Este verano bajó un humo del cerro que no se va. Se metió entre los animales y tres se perdieron. Igual que aquella vez.» Nawel no dice nada.','"This summer a smoke came down the hill and will not leave. It got in among the animals and three went missing. Just like that other time." Nawel says nothing.')])}
 kyMap('kw2',KYDN({name:'Fitruñ ñi lolo',g:{es:'La chimenea de tierra',en:'The earth chimney'},pal:'pewcave',
   edges:{left:{to:'kw_pewen',x:15,y:7}},stairs:{to:'kw2_den',x:8,y:9},chests:{'20,1':'lawen1','2,2':'murke2'},stones:{'14,5':'nge'},konew:{},
@@ -228,7 +228,7 @@ const KR_EPEW=[
   {who:'Papay Ayelwe',look:'kuku',fem:1,line:['Kiñe ngürü kiñe pangi ñi ruka mew amurkey...','Dicen que un zorro fue a la casa de un puma...','They say a fox went to a puma\'s house...'],end:['Pangi umawkerkey; ngürü kom iyerkey ñi iyael.','Dicen que el puma estaba durmiendo, y el zorro se comió toda su comida.','They say the puma was sleeping, and the fox ate all his food.'],
    v:'amu',ok:'amurkey',opts:[['amurkey','fue (dicen)','went (they say)'],['amuy','fue (lo vi)','went (I saw it)'],['amukey','suele ir','usually goes']]},
   {who:'Chachay Kurüwal',look:'elder',line:['Kiñe chiñura kiñe lafken mew ülkanturkey...','Dicen que una muchacha cantaba junto al mar...','They say a girl sang by the sea...'],end:['Lafken ñi pu challwa allküfiyerkey; kom tripapayerkey.','Dicen que los peces del mar la oían, y salían todos a escuchar.','They say the fish of the sea heard her, and all came out to listen.'],
-   v:'ülkantu',ok:'ülkanturkey',opts:[['ülkanturkey','cantaba (dicen)','sang (they say)'],['ülkantuy','cantó (lo vi)','sang (I saw it)'],['ülkantuaymi','cantarás','you will sing']]},
+   v:'ülkantu',ok:'ülkanturkey',opts:[['ülkanturkey','cantaba (dicen)','sang (they say)'],['ülkantuy','cantó (lo vi)','sang (I saw it)'],['ülkantuaimi','cantarás','you will sing']]},
   {who:'Ñuke Millaneri',look:'gatherer',fem:1,line:['Kiñe choyke küyen mew trekarkey...','Dicen que un ñandú caminó hasta la luna...','They say a rhea walked to the moon...'],end:['Küyen ñi lig mew wiñotuyerkey, ka ñi kalül ligkülerkey.','Dicen que volvió con la luz de la luna, y que por eso sus plumas son claras.','They say it came back with the light of the moon, and that is why its feathers are pale.'],
    v:'treka',ok:'trekarkey',opts:[['trekarkey','caminó (dicen)','walked (they say)'],['trekay','caminó (lo vi)','walked (I saw it)'],['trekalay','no caminó','did not walk']]},
   {who:'Papay Amuyen',look:'weaver',fem:1,line:['Kiñe weñefe kiñe pewen mew pürarkey... pürarkey...','Dicen que un ladrón subió a un pewen... subió...','They say a thief climbed a pewen... climbed...'],end:['Pewen ñi ngülliw mew ñamrkey, ka fewla pewen ñi rayen ngey.','Dicen que se perdió entre los piñones, y que ahora es una flor del pewen.','They say he got lost among the piñones, and now he is a pewen flower.'],
@@ -285,7 +285,7 @@ function kyLlalinWon(){const F=S.flags;F.ky_llalin=1;persist();
 {const _w=kyLlalinWon;kyLlalinWon=function(){const self=this,a=arguments;kyGiveInst('wada',()=>_w.apply(self,a),{out:'ilu_llallin_out',end:'ilu_llallin_end',boss:'fllallin'})}}
 
 /* ============================================================ RIMÜ II · the storm front ============================================================ */
-const KR_ECHO=[{c:'Ngoymaymi tami kuku.',ce:['Olvidaste a tu kuku.','You forgot your kuku.'],ok:'Ngoymalan.',opts:[['Ngoymalan.','no olvidé','I did not forget'],['Ngoymalaymi.','no olvidaste','you did not forget'],['Ngoymalay.','no olvidó','she did not forget']],who:['tú: -n','you: -n']},
+const KR_ECHO=[{c:'Ngoymaimi tami kuku.',ce:['Olvidaste a tu kuku.','You forgot your kuku.'],ok:'Ngoymalan.',opts:[['Ngoymalan.','no olvidé','I did not forget'],['Ngoymalaimi.','no olvidaste','you did not forget'],['Ngoymalay.','no olvidó','she did not forget']],who:['tú: -n','you: -n']},
   {c:'Liwen ngoymay tami üy.',ce:['Liwen olvidó tu nombre.','Liwen forgot your name.'],ok:'Ngoymalay.',opts:[['Ngoymalay.','no olvidó','she did not forget'],['Ngoymalan.','no olvidé','I did not forget'],['Ngoymalaiñ.','no olvidamos','we did not forget']],who:['ella: -y','her: -y']},
   {c:'Kom ngoymaiñ.',ce:['Todos olvidamos.','We all forgot.'],ok:'Ngoymalaiñ.',opts:[['Ngoymalaiñ.','no olvidamos (todos)','we (all) did not forget'],['Ngoymalayu.','no olvidamos (los dos)','we two did not forget'],['Ngoymalan.','no olvidé','I did not forget']],who:['todos nosotros: -aiñ','all of us: -aiñ']}];
 function krEcho(i){return()=>{const F=S.flags,E=KR_ECHO[i],k='kr_echo'+(i+1);
@@ -297,9 +297,9 @@ function krEcho(i){return()=>{const F=S.flags,E=KR_ECHO[i],k='kr_echo'+(i+1);
 const KYK14={q:L('Konew','Wenu mew wirarükey; kiñe rume pengekelay, welu kom che allkükefi. Chem am ta tatey?','Grita en el cielo; nunca se ve, pero todos lo oyen. ¿Qué será?','It shouts in the sky; it is never seen, but everyone hears it. What could it be?'),
   opts:[{m:'tralkan',es:'trueno',en:'thunder',ok:1},{m:'llüfkeñ',es:'relámpago',en:'lightning'},{m:'kürüf',es:'viento',en:'wind'},{m:'mawün',es:'lluvia',en:'rain'}]};
 STONES.rke={intro:[L('Kura','Kiñe wirintungechi kura pi: «Chem dungu allküfimi?»','Una piedra tallada pregunta: «¿Qué palabra oíste?»','A carved stone asks: "What word did you hear?"'),
-    N('-rke- es lo que te contaron: küparkey, «dicen que vino». -la- es «no», en cualquier persona: küpalan, «no vine»; küpalaymi, «no viniste»; küpalaiñ, «no vinimos».','-rke- is what you were told: küparkey, "they say it came". -la- is "not", in any person: küpalan, "I did not come"; küpalaymi, "you did not come"; küpalaiñ, "we did not come".')],
+    N('-rke- es lo que te contaron: küparkey, «dicen que vino». -la- es «no», en cualquier persona: küpalan, «no vine»; küpalaimi, «no viniste»; küpalaiñ, «no vinimos».','-rke- is what you were told: küparkey, "they say it came". -la- is "not", in any person: küpalan, "I did not come"; küpalaimi, "you did not come"; küpalaiñ, "we did not come".')],
   qs:[{q:N('Lo que te contaron: «dicen que vino la tormenta»','What you were told: "they say the storm came"'),o:['küparkey','küpay','küpalay'],a:'küparkey'},
-      {q:N('A Liwen: «tú no viniste sola»','To Liwen: "you did not come alone"'),o:['küpalaymi','küpalan','küpalay'],a:'küpalaymi'},
+      {q:N('A Liwen: «tú no viniste sola»','To Liwen: "you did not come alone"'),o:['küpalaimi','küpalan','küpalay'],a:'küpalaimi'},
       {q:N('Los tres: «no vamos a olvidar»','The three of you: "we will not forget"'),o:['ngoymalayaiñ','ngoymalayan','ngoymaaiñ'],a:'ngoymalayaiñ'}]};
 kyMap('kr_kuru',Object.assign({},KYRM,{name:'Kurü mawida',g:{es:'Los cerros de la tormenta',en:'The storm hills'},bg:'mount',pal:'ash',wxk:'rimu2',
   edges:{left:{to:'kr_lof',x:16,y:1}},stairs:{to:'kr2',x:1,y:5,req:'kr_echo3',reqMsg:[N('Una grieta en la roca, cerrada por un viento que habla. Primero, hay que callar los ecos.','A crack in the rock, shut by a wind that speaks. First the echoes must be silenced.')]},
@@ -313,7 +313,7 @@ kyMap('kr2',KYDN({name:'Awkiñ ñi rüpü',g:{es:'El pasillo del eco',en:'The pa
 kyMap('kr2_den',KYDN({name:'Weda Awkiñ ñi ruka',g:{es:'Donde vuelve la voz',en:'Where the voice comes back'},pal:'ngoycave',stairs:{to:'kr2',x:19,y:9},
   ents:[{id:'awkin',kind:'enemy',x:8,y:4,party:['awkin'],fixed:1,boss:1,flag:'ky_awkin',
     pre:[N('La cueva no tiene eco. Hablas, y tu voz no vuelve. Después vuelve, desde el fondo, con otra cara: la tuya, pero gris, como hecha de niebla.','The cave has no echo. You speak, and your voice does not come back. Then it does come back, from the far end, with another face: yours, but grey, as if made of fog.'),
-      L('Weda Awkiñ','Wiñotulayaymi.','No vas a volver.','You will not go back.'),
+      L('Weda Awkiñ','Wiñotulayaimi.','No vas a volver.','You will not go back.'),
       N('Liwen te toma del brazo. Tiembla. «Ese no es un servidor. Esa es su cara. La cara del olvido.»','Liwen takes your arm. She is trembling. "That is not a servant. That is its face. The face of the forgetting."'),
       L('Nawel','Kewayaiñ!','¡Peleemos todos!','Let\'s all fight!')],post:()=>kyAwkinWon()}]}));
 function kyAwkinWon(){const F=S.flags;F.ky_awkin=1;persist();

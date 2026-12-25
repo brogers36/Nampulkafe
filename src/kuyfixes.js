@@ -14,7 +14,7 @@ function kyfWarpOpts(){const o=[];for(const r of KYF_WARP)if(WARPS[r]&&awake(r))
 {const _fs=fireSave;fireSave=function(){const r=_fs.apply(this,arguments);const m=MAPS[CUR];
   if(!m||m.region==='eddy'||m.era!=='past'||!kyfWarpOpts().length)return r;
   const w=()=>{if(active)return setTimeout(w,150);
-    choose(L('','Chew amuaymi?','¿Quieres ir a otro lugar que ya conoces? Desde cualquier kütral se puede.','Do you want to go to another place you already know? You can from any kütral.'),
+    choose(L('','Chew amuaimi?','¿Quieres ir a otro lugar que ya conoces? Desde cualquier kütral se puede.','Do you want to go to another place you already know? You can from any kütral.'),
       [{m:'Mülekayan faw',g:S.gloss==='en'?'Stay here':'Quedarme aquí',v:'x'}].concat(kyfWarpOpts()),v=>{   /* Dec 19: «stay» first, where a quick tap after resting lands */if(!v||v==='x')return;sfx('cast');if(v==='eddy')return loadMap('eddy');if(window.kyfWarpLand)return kyfWarpLand(v);loadMap(v[0],v[1],v[2])},true,true)};
   setTimeout(w,200);return r}}
 
@@ -89,17 +89,17 @@ ET.kp_am.atk=4;
    pattern as KY_WP: c = what it says to you, a = the answer, w = a different person and the claim agreed with. Forms for Brandon: docs/review.md */
 const WP=(c,ce,cn,a,ae,an,w1,w1e,w1n,w2,w2e,w2n)=>({c,ce:[ce,cn],a,w:[w1,w2],g:{[a]:[ae,an],[w1]:[w1e,w1n],[w2]:[w2e,w2n]}});
 Object.assign(KY_WP,{
-  fkuruf:WP('Amutuaymi.','Te vas a ir.','You will leave.','Amutulayan.','No me voy a ir.','I will not leave.','Amutuan.','Me voy a ir.','I will leave.','Amutulayaymi.','No te vas a ir.','You will not leave.'),
-  fllufken:WP('Pelayaymi.','No vas a ver.','You will not see.','Pean.','Voy a ver.','I will see.','Pelayan.','No voy a ver.','I will not see.','Peaymi.','Vas a ver.','You will see.'),
-  faliwen:WP('Kimlaymi.','No sabes.','You do not know.','Kimün.','Sé.','I know.','Kimlan.','No sé.','I do not know.','Kimi.','Sabe.','He/she knows.'),
-  fkilkil:WP('Umawtuleymi.','Estás dormido.','You are asleep.','Umawtulelan.','No estoy dormido.','I am not asleep.','Umawtulen.','Estoy dormido.','I am asleep.','Umawtulelaymi.','No estás dormido.','You are not asleep.'),
-  ktrapial:WP('Ñamngeaymi.','Te vas a perder.','You will be lost.','Ñamngelayan.','No me voy a perder.','I will not be lost.','Ñamngean.','Me voy a perder.','I will be lost.','Ñamngelayaymi.','No te vas a perder.','You will not be lost.'),
-  fkoypu:WP('Iñmaeyu kom tami nemül.','Te comí todas tus palabras.','I ate all your words.','Femlaymi tati.','No hiciste eso.','You did not do that.','Femlan tati.','No hice eso.','I did not do that.','Femimi tati.','Hiciste eso.','You did that.'),
-  fpinda:WP('Fütra lefngelaymi.','No eres muy rápido.','You are not very quick.','Fütra lefngen.','Soy muy rápido.','I am very quick.','Fütra lefngelan.','No soy muy rápido.','I am not very quick.','Fütra lefngey.','Es muy rápido.','He/she is very quick.'),
-  fdewu:WP('Iñmaaeyu kom tami kachilla.','Te voy a comer todo tu trigo.','I will eat all your wheat.','Femlayaymi tati.','No vas a hacer eso.','You will not do that.','Femlayan tati.','No voy a hacer eso.','I will not do that.','Femaymi tati.','Vas a hacer eso.','You will do that.'),
-  fmanke:WP('Puwlayaymi.','No vas a llegar.','You will not get there.','Puwan.','Voy a llegar.','I will get there.','Puwlayan.','No voy a llegar.','I will not get there.','Puwaymi.','Vas a llegar.','You will get there.'),
-  fnguru:WP('Koylatuymi.','Mentiste.','You lied.','Koylatulan.','No mentí.','I did not lie.','Koylatun.','Mentí.','I lied.','Koylatulaymi.','No mentiste.','You did not lie.'),
-  fpudu:WP('Kintulaymi.','No buscas.','You do not look.','Kintun.','Busco.','I look.','Kintulan.','No busco.','I do not look.','Kintuy.','Busca.','He/she looks.')});
+  fkuruf:WP('Amutuaimi.','Te vas a ir.','You will leave.','Amutulayan.','No me voy a ir.','I will not leave.','Amutuan.','Me voy a ir.','I will leave.','Amutulayaimi.','No te vas a ir.','You will not leave.'),
+  fllufken:WP('Pelayaimi.','No vas a ver.','You will not see.','Pean.','Voy a ver.','I will see.','Pelayan.','No voy a ver.','I will not see.','Peaimi.','Vas a ver.','You will see.'),
+  faliwen:WP('Kimlaimi.','No sabes.','You do not know.','Kimün.','Sé.','I know.','Kimlan.','No sé.','I do not know.','Kimi.','Sabe.','He/she knows.'),
+  fkilkil:WP('Umawtuleimi.','Estás dormido.','You are asleep.','Umawtulelan.','No estoy dormido.','I am not asleep.','Umawtulen.','Estoy dormido.','I am asleep.','Umawtulelaimi.','No estás dormido.','You are not asleep.'),
+  ktrapial:WP('Ñamngeaimi.','Te vas a perder.','You will be lost.','Ñamngelayan.','No me voy a perder.','I will not be lost.','Ñamngean.','Me voy a perder.','I will be lost.','Ñamngelayaimi.','No te vas a perder.','You will not be lost.'),
+  fkoypu:WP('Iñmaeyu kom tami nemül.','Te comí todas tus palabras.','I ate all your words.','Femlaimi tati.','No hiciste eso.','You did not do that.','Femlan tati.','No hice eso.','I did not do that.','Femimi tati.','Hiciste eso.','You did that.'),
+  fpinda:WP('Fütra lefngelaimi.','No eres muy rápido.','You are not very quick.','Fütra lefngen.','Soy muy rápido.','I am very quick.','Fütra lefngelan.','No soy muy rápido.','I am not very quick.','Fütra lefngey.','Es muy rápido.','He/she is very quick.'),
+  fdewu:WP('Iñmaaeyu kom tami kachilla.','Te voy a comer todo tu trigo.','I will eat all your wheat.','Femlayaimi tati.','No vas a hacer eso.','You will not do that.','Femlayan tati.','No voy a hacer eso.','I will not do that.','Femaimi tati.','Vas a hacer eso.','You will do that.'),
+  fmanke:WP('Puwlayaimi.','No vas a llegar.','You will not get there.','Puwan.','Voy a llegar.','I will get there.','Puwlayan.','No voy a llegar.','I will not get there.','Puwaimi.','Vas a llegar.','You will get there.'),
+  fnguru:WP('Koylatuimi.','Mentiste.','You lied.','Koylatulan.','No mentí.','I did not lie.','Koylatun.','Mentí.','I lied.','Koylatulaimi.','No mentiste.','You did not lie.'),
+  fpudu:WP('Kintulaimi.','No buscas.','You do not look.','Kintun.','Busco.','I look.','Kintulan.','No busco.','I do not look.','Kintuy.','Busca.','He/she looks.')});
 
 /* Dec 18 (Brandon): some Ellkachi Mapu wekufü were drawn looking left, away from the heroes. Their art is mirrored once,
    in every table it lives in, so they face the party in battle (and keep one facing on the map) */
@@ -269,8 +269,8 @@ function kyLossK(t){return Math.min(3,(S&&S.kyLoss&&S.kyLoss[t])||0)}
 {const _v=victory;victory=function(){try{if(B&&B.en&&S.kyLoss&&!(B.defA&&!B.defA.done))for(const e of B.en)delete S.kyLoss[e.t]}catch(err){}return _v.apply(this,arguments)}}
 
 /* ---------- Dec 18 (Brandon): Wewpin with Ngoymalchefe in Santiago (its three forms in the streets and the wounded one under the
-   tower) is its own line, not the generic «Dungulaymi.» ---------- */
-{const W=WP('Kim mapudungukelaymi.','No sabes hablar mapudungun.','You do not know how to speak Mapudungun.',
+   tower) is its own line, not the generic «Dungulaimi.» ---------- */
+{const W=WP('Kim mapudungukelaimi.','No sabes hablar mapudungun.','You do not know how to speak Mapudungun.',
   'Kim mapudunguken llemay.','Sí sé hablar mapudungun.','I do know how to speak Mapudungun.',
   'Kim mapudungukelan.','No sé hablar mapudungun.','I do not know how to speak Mapudungun.',
   'Kim mapudungukey.','Sabe hablar mapudungun.','He/she knows how to speak Mapudungun.');

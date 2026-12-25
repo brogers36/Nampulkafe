@@ -81,12 +81,12 @@ function kyPromEnd(r){const en=S.gloss==='en',h=!!S.hints;
 function kyKeepPromise(){const P0=B.promise;B.promise=null;B.ptUsed=1;B.turnOf='both';const en=S.gloss==='en',pt=B.pt,fx=[],fxe=[];let tg=P0.tg>=0?B.en[P0.tg]:null;
   if(tg&&(tg.dead||tg.hp<=0))tg=aliveE()[0]||null;
   if(P0.e!=='an'&&!KY_PARTY()){return say([N('La promesa queda en el aire: '+(pt?pt.name:'Liwen')+' no puede cumplirla ahora.','The promise hangs in the air: '+(pt?pt.name:'Liwen')+' cannot keep it now.')],battleMenu)}
-  if(P0.r==='kewa'){if(!tg)return battleMenu();const m={an:1.7,ayu:2.6,aymi:1.3}[P0.e];kyHit(tg,Math.round((atk()+rnd(4)+2)*m),fx,fxe);
-    const l=N((P0.e==='aymi'?pt.name+' cumple: golpea a '+tg.label+'.\n':P0.e==='ayu'?'Cumplen los dos: caen juntos sobre '+tg.label+'.\n':'Cumples: golpeas a '+tg.label+' con todo.\n')+fx.join('\n'),(P0.e==='aymi'?pt.name+' keeps it: she strikes '+tg.label+'.\n':P0.e==='ayu'?'You both keep it: you fall on '+tg.label+' together.\n':'You keep it: you strike '+tg.label+' with everything.\n')+fxe.join('\n'));
+  if(P0.r==='kewa'){if(!tg)return battleMenu();const m={an:1.7,ayu:2.6,aimi:1.3}[P0.e];kyHit(tg,Math.round((atk()+rnd(4)+2)*m),fx,fxe);
+    const l=N((P0.e==='aimi'?pt.name+' cumple: golpea a '+tg.label+'.\n':P0.e==='ayu'?'Cumplen los dos: caen juntos sobre '+tg.label+'.\n':'Cumples: golpeas a '+tg.label+' con todo.\n')+fx.join('\n'),(P0.e==='aimi'?pt.name+' keeps it: she strikes '+tg.label+'.\n':P0.e==='ayu'?'You both keep it: you fall on '+tg.label+' together.\n':'You keep it: you strike '+tg.label+' with everything.\n')+fxe.join('\n'));
     l.fx=()=>{kyHitFx();B.shake=6};return say([l],()=>{for(const e of B.en)if(e.hp<=0&&!e.dead&&!quizPend(e)){e.dead=true;e.fadeT=20}bossSweep();if(!aliveE().some(x=>x.hp>0))return victory();battleMenu()})}
   if(P0.r==='ülkantu'){let a=0,b=0;
     if(P0.e==='an'){a=Math.ceil(maxHP()*.45)}else if(P0.e==='ayu'){a=Math.ceil(maxHP()*.4);b=Math.ceil(pt.max*.4);for(const e of aliveE())e.fear=Math.max(e.fear||0,1)}
-    else if(P0.e==='aymi'){a=Math.ceil(maxHP()*.25);b=Math.ceil(pt.max*.25)}else if(P0.e==='aeyu'){b=Math.ceil(pt.max*.6)}else if(P0.e==='aen'){a=Math.ceil(maxHP()*.6)}
+    else if(P0.e==='aimi'){a=Math.ceil(maxHP()*.25);b=Math.ceil(pt.max*.25)}else if(P0.e==='aeyu'){b=Math.ceil(pt.max*.6)}else if(P0.e==='aen'){a=Math.ceil(maxHP()*.6)}
     S.hp=Math.min(maxHP(),S.hp+a);if(pt&&b)pt.hp=Math.min(pt.max,pt.hp+b);
     return say([Object.assign(N('Lo prometido: el ül.'+(a?' Tú +'+a+'.':'')+(b?' '+pt.name+' +'+b+'.':''),'As promised: the ül.'+(a?' You +'+a+'.':'')+(b?' '+pt.name+' +'+b+'.':'')),{fx:()=>sfx('heal')})],battleMenu)}
   if(P0.r==='amutu'){
@@ -110,14 +110,14 @@ function kyNowState(e){if(e.sl>0)return'umawtu';if(e.hidden)return'ellka';if(e.f
 const KY_NOW={umawtu:['está durmiendo','it is asleep'],ellka:['se está escondiendo','it is hiding'],llüka:['tiene miedo','it is afraid'],lef:['está corriendo','it is running'],küpa:['se está viniendo encima','it is coming at you']};
 function kyPickKnow(){const en=S.gloss==='en',al=aliveE(),le=!!(S.flags&&S.flags.ky_le);
   const go=e=>{const h=kyHabit(e.t),st=kyNowState(e),opts=[];
-    if(!e.hidden)opts.push({m:h.pre+h.r+'key',k:'key'},{m:h.pre+h.r+'keymi',k:'bad'});
+    if(!e.hidden)opts.push({m:h.pre+h.r+'key',k:'key'},{m:h.pre+h.r+'keimi',k:'bad'});
     const lf=x=>/le$/.test(x)?x+'y':x+'ley';   // Dec 18 playtest: the eddy's states are already -le- stems (witrale → witraley, not witraleley)
     if(le){opts.push({m:lf(st),k:'ley'});const o2=kyShuf(Object.keys(KY_NOW).filter(x=>x!==st&&x!==h.r))[0];opts.push({m:lf(o2),k:'badle'})}
     if(!opts.length){sfx('bad');return say([N('No lo ves: está escondido.','You cannot see it: it is hiding.')],battleMenu)}
-    const sh=kyShuf(opts).map(o=>({m:o.m,g:S.hints?(o.m.endsWith('key')||o.m.endsWith('keymi')?(en?'its habit (-ke-) → its blows at half':'su costumbre (-ke-) → sus golpes a la mitad'):(en?'right now (-le-) → the opening':'ahora mismo (-le-) → la abertura')):'',v:o.m}));
+    const sh=kyShuf(opts).map(o=>({m:o.m,g:S.hints?(o.m.endsWith('key')||o.m.endsWith('keimi')?(en?'its habit (-ke-) → its blows at half':'su costumbre (-ke-) → sus golpes a la mitad'):(en?'right now (-le-) → the opening':'ahora mismo (-le-) → la abertura')):'',v:o.m}));
     choose({m:'___',es:le?'¿Qué dices de '+e.label+'? Lo que suele hacer, o lo que hace ahora.':'¿Qué hace siempre '+e.label+'?',en:le?'What do you say about '+e.label+'? What it usually does, or what it is doing now.':'What does '+e.label+' always do?'},sh,v=>{B.cursor=null;if(v===null)return battleMenu();
       const o=opts.find(x=>x.m===v);
-      if(o.k==='bad'){sfx('bad');return say([L(S.name,v+'.','…','…'),N('-keymi le dice al wekufü lo que él suele hacer (-ymi, tú). Hablas de él: -y.','-keymi tells the wekufü what it usually does (-ymi, you). You are talking about it: -y.')],enemyPhase)}
+      if(o.k==='bad'){sfx('bad');return say([L(S.name,v+'.','…','…'),N('-keimi le dice al wekufü lo que él suele hacer (-imi, tú). Hablas de él: -y.','-keimi tells the wekufü what it usually does (-imi, you). You are talking about it: -y.')],enemyPhase)}
       if(o.k==='badle'){sfx('bad');return say([L(S.name,v+'.','…','…'),N('Míralo bien: no es eso lo que está haciendo. Se te pasa la oportunidad.','Look closely: that is not what it is doing. The chance slips by.')],enemyPhase)}
       S.sp=Math.min(SPMAX,(S.sp||0)+1);
       if(o.k==='key'){e.read=3;sfx('ok');return say([L(S.name,v+'.',h.es,h.en),N('Ya le conoces la costumbre: durante tres turnos ves venir sus golpes (pegan la mitad) y no puede esconderse.','You know its habit now: for three turns you see its blows coming (they land at half) and it cannot hide.')],enemyPhase)}

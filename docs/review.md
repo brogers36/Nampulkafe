@@ -652,3 +652,5 @@ Story decisions taken by Claude here:
 - Pictures at the end of a chapter: the table of six, the kitchen, the feast, the landing. The yellow house in the evening closes the scene with Carmen, and Candelaria stays in evening light until you leave.
 - The rings: on the road asleep, awake, half found, whole or stopped up, with the place seen through them; tied in the last place, and they let go one after another; each oath has its own in the battles and in Dunguaiñ; whoever comes to help steps out of one. The lof passes buckets.
 - The last thirteen (tools/nam_last24.py → src/namlastdata.js): Adkintufe walking, Kallfütrewa's sixteen battle poses, the neighbour, the lady with the binoculars, the fisherwoman and the boy with the ball in San Pedro, and the seven of the boardwalk. **Every picture on the list (001 to 177) is in the game.**
+
+- (Dec 24, Brandon) Second and third person endings with i instead of y (-imi, -imu, -imün, -ingu, -ingün), as in Kewün and Kuyfi Mapu (tools/endings_i.py). Unchanged: eymi, eymu, eymün, feymu, and third person -y. Lines above in this file may keep the old spelling. To check: the short verb i- «comer» (Iaimi, ikeimi).

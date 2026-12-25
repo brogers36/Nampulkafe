@@ -110,7 +110,7 @@ const KY_FLOOR2={
       opts:[{m:'ngürü küparkey',es:'dicen que vino el zorro',en:'they say the fox came',ok:1},{m:'ngürü küpay',es:'vino el zorro',en:'the fox came'},{m:'ngürü küpalay',es:'no vino el zorro',en:'the fox did not come'},{m:'ngürü küpakey',es:'el zorro suele venir',en:'the fox usually comes'}]}},
   kr2:{b:'kr2b',den:'kr2_den',en:[['tapul','kuruf'],['tapul','changle','kilkil'],['foki','tapul']],
     k:{q:L('Kura','Kom dungu wiñotukey.','La piedra del eco da vuelta todo lo que oye. Para que te crea, dile «yo no vine».','The stone of the echo turns around everything it hears. For it to believe you, tell it "I did not come".'),
-      opts:[{m:'küpalan',es:'no vine',en:'I did not come',ok:1},{m:'küpalay',es:'no vino',en:'he did not come'},{m:'küpalaymi',es:'no viniste',en:'you did not come'},{m:'küpan',es:'vine',en:'I came'}]}}};
+      opts:[{m:'küpalan',es:'no vine',en:'I did not come',ok:1},{m:'küpalay',es:'no vino',en:'he did not come'},{m:'küpalaimi',es:'no viniste',en:'you did not come'},{m:'küpan',es:'vine',en:'I came'}]}}};
 for(const a in KY_FLOOR2){const f=KY_FLOOR2[a],A=MAPS[a];if(!A||!KYROWS[f.b])continue;
   const base=A.name,gs=A.g||{es:base,en:base};
   kyMap(f.b,Object.assign({},A,{name:base+' · 2',g:{es:gs.es+' (piso 2)',en:gs.en+' (floor 2)'},edges:{left:{to:a,x:19,y:9}},stairs:{to:f.den,x:8,y:9},

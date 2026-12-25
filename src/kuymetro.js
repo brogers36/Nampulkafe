@@ -3,7 +3,7 @@
    Ngoymalchefe in the metro and have it be the form at the end credit scene of Kewün."
    Not Game 1's station recoloured: two maps of this game's own.
      kf_metro  the concourse: a hall of lit pillars, a line map whose stations have no names, blank boards, a row of
-               turnstiles that tells you «Konlayaymi» until you tell it «Konan», the escalator down
+               turnstiles that tells you «Konlayaimi» until you tell it «Konan», the escalator down
      kf_m1     the platform: two platforms either side of the track pit, a lit footbridge, the tunnel mouth; at the
                far end, where the tunnel starts, Fütra Ngoymalchefe itself
    The form is the one the player saw through the tear in the air at the end of Kewün (src/finale.js there, FIN.ngw):
@@ -14,7 +14,7 @@
    Then the emergency stairs lead up to the street between the glass towers, where the whole tower is seen for the first
    time (kmReveal), and the climb begins.
    Art: tools/kuyfi_extra.py -> src/kuyextra.js (the figure cut from Kewün's strip; the kuku at full size for battle).
-   New Mapudungun, unverified: Ngoymayaymi, Ngoymalayan, Konlayaymi, Konan, Konlayan, Koni, Fey ta Ngoymalchefe.
+   New Mapudungun, unverified: Ngoymayaimi, Ngoymalayan, Konlayaimi, Konan, Konlayan, Koni, Fey ta Ngoymalchefe.
    ============================================================ */
 const KXEI={};
 if(typeof KXE!=='undefined'){const ld=(u,f)=>{const i=new Image();i.onload=()=>{f(i);knWoundArt()};i.src=u;return i};
@@ -64,9 +64,9 @@ const kmBase={region:'future',era:'future',fog:0,cyber:1,indoor:1,kuku:1,song:'k
 kmAdd('kf_metro',Object.assign({},kmBase,{name:'Metro · ka antü',g:{es:'El metro, en otro tiempo: la estación',en:'The metro, in another time: the station'},rows:KM_C,
   screens:[[19,1],[22,7]],linemap:[2,8,9],
   edges:{down:{to:'kf_calle',x:31,y:7}},stairs:{to:'kf_m1',x:2,y:1},
-  konew:{'17,4':{gram:1,sign:1,q:L('Ngoymalchefe','Konlayaymi.','Los torniquetes tienen pantallas en blanco. Cuando te acercas se encienden todas, con una sola frase: «no entrarás». Contéstales: «yo entraré».','The turnstiles have blank screens. As you come near they all light up, with a single phrase: "you will not enter". Answer them: "I will enter".'),
+  konew:{'17,4':{gram:1,sign:1,q:L('Ngoymalchefe','Konlayaimi.','Los torniquetes tienen pantallas en blanco. Cuando te acercas se encienden todas, con una sola frase: «no entrarás». Contéstales: «yo entraré».','The turnstiles have blank screens. As you come near they all light up, with a single phrase: "you will not enter". Answer them: "I will enter".'),
     okMsg:N('Las pantallas se quedan en blanco otra vez, y el torniquete gira solo.','The screens go blank again, and the turnstile turns by itself.'),
-    opts:[{m:'Konan',es:'yo entraré',en:'I will enter',ok:1},{m:'Konlayaymi',es:'no entrarás',en:'you will not enter'},{m:'Konlayan',es:'no entraré',en:'I will not enter'},{m:'Koni',es:'entró',en:'it went in'}]}},
+    opts:[{m:'Konan',es:'yo entraré',en:'I will enter',ok:1},{m:'Konlayaimi',es:'no entrarás',en:'you will not enter'},{m:'Konlayan',es:'no entraré',en:'I will not enter'},{m:'Koni',es:'entró',en:'it went in'}]}},
   ents:[{id:'kn_m_w1',kind:'npc',look:'walker',x:8,y:4,path:[[3,4],[14,4]],pause:24,talk:()=>say([N('Mira el plano de las líneas. Todas las estaciones están encendidas, y ninguna tiene nombre.','He is looking at the map of the lines. Every station on it is lit, and not one has a name.')])},
     {id:'kn_m_w2',kind:'npc',look:'gatherer',fem:1,x:23,y:5,dir:'left',fixed:1,talk:()=>say([N('«Bajo aquí todos los días», dice en castellano, bajito, «y todos los días se me olvida cómo se llama mi estación.»','"I come down here every day," she says in Spanish, quietly, "and every day I forget what my station is called."')])},
     {id:'kn_busker',kind:'npc',look:'walker',x:5,y:6,dir:'down',fixed:1,bub:['...'],talk:()=>{const F=S.flags;
@@ -88,7 +88,7 @@ kmAdd('kf_m1',Object.assign({},kmBase,{name:'Metro · andén',g:{es:'El metro, e
         L('Kuku','Fey ta Ngoymalchefe ürke, fey ta chi tati.','Así que ese es Ngoymalchefe. Es ese mismo.','So that is Ngoymalchefe. That is the one.'),
         N('Es el mismo que derrotaste en Ngoyman mapu, el que allá llamaban Fütra Ngoymalchefe. No murió esa vez: retrocedió, herido, y los juramentos lo siguieron alimentando. La herida del pecho es la tuya.','It is the same one you defeated at Ngoyman mapu, the one they called Fütra Ngoymalchefe there. It did not die that time: it drew back, wounded, and the oaths kept feeding it. The wound in its chest is the one you gave it.'),
         {...N('Se da vuelta, despacio, como esa vez. Y abre los ojos.','It turns, slowly, as it did that time. And it opens its eyes.'),fx:()=>knEyes()},
-        L('Ngoymalchefe','Ngoymayaymi.','Vas a olvidar.','You will forget.'),
+        L('Ngoymalchefe','Ngoymayaimi.','Vas a olvidar.','You will forget.'),
         L(S&&S.name||'','Ngoymalayan!','¡No voy a olvidar!','I will not forget!')],
       post:()=>kmRaise()}]}));
 /* the ways in and out */

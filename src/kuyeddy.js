@@ -193,11 +193,11 @@ function rmMouth(){choose({m:'Ñamlu antü',es:(rmF().ed_done?'Una piedra tallad
 /* ---------- the -ke- district ---------- */
 function rmHabitAsk(k){const F=rmF(),dog=k==='dog',V=dog?'umawtu':'lef',who=dog?'ti trewa':'ti ofisa',es=dog?['duerme','dormir']:['sale corriendo','salir corriendo'],en=dog?['sleeps','sleep']:['runs off','run off'];
   const opts=[[ 'Pu liwen '+V+'key '+who,'De mañana suele '+es[1]+'.','It usually '+en[0]+' in the morning.'],['Rangiantü mew '+V+'key '+who,'Al mediodía suele '+es[1]+'.','It usually '+en[0]+' at noon.'],
-    ['Pu liwen '+V+'keymi '+who,'(-ymi: tú)','(-ymi: you)'],['Fewla '+V+'ley '+who,'Ahora '+(dog?'está durmiendo':'está corriendo')+'.','Right now it is '+(dog?'sleeping':'running')+'.']];
+    ['Pu liwen '+V+'keimi '+who,'(-imi: tú)','(-imi: you)'],['Fewla '+V+'ley '+who,'Ahora '+(dog?'está durmiendo':'está corriendo')+'.','Right now it is '+(dog?'sleeping':'running')+'.']];
   const h=!!S.hints;
   choose({m:'___',es:'¿Qué costumbre le das? (-ke-: lo que suele hacer)',en:'What habit do you give it? (-ke-: what it usually does)'},kyShuf(opts).map(o=>({m:o[0],v:o[0],g:h?o[S.gloss==='en'?2:1]:''})).concat([{m:S.gloss==='en'?'Not now':'Ahora no',v:'x'}]),v=>{
     if(!v||v==='x')return;
-    if(/keymi/.test(v)){sfx('bad');return say([N('-keymi le habla a él: «tú sueles...». Pero la costumbre la dices de él, para que el día la oiga: -key.','-keymi speaks to it: "you usually...". But you say the habit about it, so the day can hear it: -key.')],()=>rmHabitAsk(k))}
+    if(/keimi/.test(v)){sfx('bad');return say([N('-keimi le habla a él: «tú sueles...». Pero la costumbre la dices de él, para que el día la oiga: -key.','-keimi speaks to it: "you usually...". But you say the habit about it, so the day can hear it: -key.')],()=>rmHabitAsk(k))}
     if(/^Fewla/.test(v)){sfx('bad');return say([N('-le- dice lo que está pasando ahora, y '+(dog?'el perro está bien despierto':'las ovejas están bien quietas')+'. Una costumbre se dice con -ke-.','-le- says what is happening now, and '+(dog?'the dog is wide awake':'the sheep are standing quite still')+'. A habit is said with -ke-.')],()=>rmHabitAsk(k))}
     const ph=/^Puliwen/.test(v)?1:2;F['ed_'+k]=ph;F['ed_'+k+'_at']=rmLoop();persist();sfx('ok');
     const apart=!dog&&F.ed_dog&&F.ed_dog!==ph?[N('El perro duerme '+RM_PH[F.ed_dog-1][1]+' y las ovejas se irán '+RM_PH[ph-1][1]+': no a la misma hora. Cruza el cerco mientras el perro duerme y espera junto al kütral del potrero.','The dog sleeps '+RM_PH[F.ed_dog-1][2]+' and the sheep will run off '+RM_PH[ph-1][2]+': not at the same hour. Cross the fence while the dog sleeps and wait by the pasture\'s kütral.')]:[];
@@ -343,11 +343,11 @@ function rmOx(){const F=rmF(),st=F.edl_ox||RM_OX.st,lying=st==='kudule';
   const look=N(lying?'El buey está echado en la orilla, mascando, con las patas dobladas.':'El buey está parado en medio del vado, con el agua hasta las rodillas, mirando a ninguna parte.',lying?'The ox is lying on the bank, chewing, legs folded.':'The ox is standing in the middle of the ford, water up to its knees, looking at nothing.');
   if(F.edl_ox)return say([look,N('Se queda así, tal como lo dijiste. No se va a mover hasta que el día vuelva a empezar.','It stays like that, just as you said. It will not move until the day starts over.')]);
   if(!F.ed_met)return say([look]);
-  const h=!!S.hints,opts=[['Witraley ti waka','Está parado el buey.','The ox is standing.'],['Kuduley ti waka','Está echado el buey.','The ox is lying down.'],['Witrakey ti waka','Suele estar parado el buey.','The ox usually stands.'],['Kuduleymi ti waka','(-ymi: tú)','(-ymi: you)']];
+  const h=!!S.hints,opts=[['Witraley ti waka','Está parado el buey.','The ox is standing.'],['Kuduley ti waka','Está echado el buey.','The ox is lying down.'],['Witrakey ti waka','Suele estar parado el buey.','The ox usually stands.'],['Kuduleimi ti waka','(-imi: tú)','(-imi: you)']];
   say([look],()=>choose({m:'___',es:'¿Qué dices de lo que está haciendo ahora? (-le-)',en:'What do you say about what it is doing right now? (-le-)'},kyShuf(opts).map(o=>({m:o[0],v:o[0],g:h?o[S.gloss==='en'?2:1]:''})).concat([{m:S.gloss==='en'?'Not now':'Ahora no',v:'x'}]),v=>{
     if(!v||v==='x')return;const o=opts.find(x=>x[0]===v);
     if(/key /.test(v)){sfx('bad');return say([N('-ke- dice lo que suele hacer, su costumbre. Aquí se trata de lo que está haciendo ahora: -le-.','-ke- says what it usually does, its habit. Here it is about what it is doing right now: -le-.')],rmOx)}
-    if(/leymi/.test(v)){sfx('bad');return say([N('-leymi le habla a él: «tú estás...». Dilo de él, para que el día lo oiga: -ley.','-leymi speaks to it: "you are...". Say it about it, so the day can hear it: -ley.')],rmOx)}
+    if(/leimi/.test(v)){sfx('bad');return say([N('-leimi le habla a él: «tú estás...». Dilo de él, para que el día lo oiga: -ley.','-leimi speaks to it: "you are...". Say it about it, so the day can hear it: -ley.')],rmOx)}
     const said=/^Kudu/.test(v)?'kudule':'witrale',now=rmF().edl_ox||RM_OX.st;
     if(said!==now){sfx('bad');return say([L(S.name,v+'.',o[1],o[2]),N('Míralo otra vez: no es eso lo que está haciendo ahora.','Look again: that is not what it is doing right now.')])}
     rmF().edl_ox=said;if(said==='kudule')rmF().ed_le_ox=1;persist();sfx('ok');rmOxPlace();
@@ -413,11 +413,11 @@ function rmBoatman(){const F=rmF(),ph=rmPh();
   if(ph===2)return say(l.concat([N('«Ya es tarde para llevar a nadie. Si me dices temprano que vas a venir, te espero.»','"It is too late to take anyone now. If you tell me early that you will come, I will wait for you."')]));
   const h=!!S.hints,later=RM_PH.slice(ph+1),opts=[];
   for(const [i,q] of later.entries()){const name=q[0].replace(' ','')==='konünantü'?'Konün antü':q[0][0].toUpperCase()+q[0].slice(1);opts.push([name+' mew küpaan','Vendré '+q[1]+'.','I will come '+q[2]+'.',ph+1+i])}
-  const nm=opts[0][0].split(' mew')[0];opts.push([nm+' mew küpan','(-n: vine, vengo)','(-n: I came, I come)',-1],[nm+' mew küpaymi','(-ymi: tú)','(-ymi: you)',-2]);
+  const nm=opts[0][0].split(' mew')[0];opts.push([nm+' mew küpan','(-n: vine, vengo)','(-n: I came, I come)',-1],[nm+' mew küpaimi','(-imi: tú)','(-imi: you)',-2]);
   say(l.concat([N('«¿Tú? ¿Cuándo?»','"You? When?"')]),()=>choose({m:'___',es:'Dile cuándo vas a venir (-a-: lo que será).',en:'Tell him when you will come (-a-: what will be).'},kyShuf(opts).map(o=>({m:o[0],v:o[0],g:h?o[S.gloss==='en'?2:1]:''})).concat([{m:S.gloss==='en'?'Not now':'Ahora no',v:'x'}]),v=>{
     if(!v||v==='x')return;const o=opts.find(x=>x[0]===v);
     if(o[3]===-1){sfx('bad');return say([N('-n dice lo que hiciste o haces. Lo que todavía no pasa se dice con -a-: küpaan.','-n says what you did or do. What has not happened yet is said with -a-: küpaan.')],rmBoatman)}
-    if(o[3]===-2){sfx('bad');return say([N('-ymi dice que vendrá él. Vas a venir tú: küpa-a-n.','-ymi says he will come. You are the one who will come: küpa-a-n.')],rmBoatman)}
+    if(o[3]===-2){sfx('bad');return say([N('-imi dice que vendrá él. Vas a venir tú: küpa-a-n.','-imi says he will come. You are the one who will come: küpa-a-n.')],rmBoatman)}
     F.edl_boat=o[3]+1;persist();sfx('ok');
     say([L(S.name,v+'.',o[1],o[2]),L('Challwafe','May.','Sí.','Yes.'),N('El balsero te mira como si fuera la primera vez en mucho tiempo que alguien le dice algo que todavía no pasó. «Entonces te espero en el muelle '+RM_PH[o[3]][1]+'.»','The boatman looks at you as if it were the first time in a long while that someone told him something that has not happened yet. "Then I will wait for you at the jetty '+RM_PH[o[3]][2]+'."')])},true))}
 function rmCross(go){const F=rmF();
@@ -431,7 +431,7 @@ function rmPapay(){const F=rmF();
   if(F.ed_we)return say([L('Papay','Deuma afi tañi antü.','Mi día ya terminó.','My day is already over.'),N('«Lo que ya está hecho, ya está hecho: -we-. Ciérralo así, y la noche no te lo quita. Y en la pelea, lo que ya te pegaron ya pasó.»','"What is already done is done: -we-. Seal it like that, and the night will not take it from you. And in a fight, what has already struck you is already past."')]);
   F.ed_we=1;persist();sfx('lvl');
   say([N('En la isla vive una mujer muy vieja, sola, sentada frente al agua. No repite nada. Es la única persona de Ellkachi Mapu que no está atrapada en la mañana.','On the island lives a very old woman, alone, sitting facing the water. She repeats nothing. She is the only person in Ellkachi Mapu who is not caught in the morning.'),
-    L('Papay','Küpaymi. Kümey.','Viniste. Qué bueno.','You came. Good.'),
+    L('Papay','Küpaimi. Kümey.','Viniste. Qué bueno.','You came. Good.'),
     N('«Yo vine a esta isla antes de que robaran el día, y aquí me quedé. Por eso me acuerdo de cuando las cosas terminaban. Ellos dicen lo que es; yo todavía sé decir lo que ya fue: -we-. Deumawey: ya está hecho. Puwwey: ya llegó. Afwey: ya se acabó.»','"I came to this island before the day was stolen, and here I stayed. That is why I remember when things used to end. They say what is; I still know how to say what is already over: -we-. Deumawey: it is already done. Puwwey: it has already arrived. Afwey: it is already over."'),
     N('«Lo que digas con -we- se queda hecho, aunque el día vuelva a empezar. Y en las peleas, «Afwey ti antü», el día ya se acabó: lo que te pegaron ya pasó.»','"Whatever you say with -we- stays done, even when the day starts over. And in fights, «Afwey ti antü», the day is already over: what struck you is already past."'),
     N('Aprendiste -we-. En las peleas está en «Newen». Y la canoa, el sendero: lo que abras, ahora puedes dejarlo hecho.','You learned -we-. In fights it is under «Newen». And the canoe, the path: whatever you open, you can now leave done.')])}

@@ -147,10 +147,10 @@ function kyKom(r){const c=KY_KOM[r],fx=[],fxe=[],al=aliveE(),pt=B.pt;B.komUsed=1
 function kyPickRead(){
   const en=S.gloss==='en',al=aliveE().filter(e=>!e.hidden);
   if(!al.length){sfx('bad');return say([N('No ves a nadie a quien leer: están escondidos.','You see no one to read: they are hidden.')],battleMenu)}
-  const go=e=>{const h=kyHabit(e.t),ok=h.r+'key',opts=kyShuf([h.r+'key',h.r+'ken',h.r+'keymi']);
+  const go=e=>{const h=kyHabit(e.t),ok=h.r+'key',opts=kyShuf([h.r+'key',h.r+'ken',h.r+'keimi']);
     choose({m:h.pre+h.r+'___',es:'¿Qué hace siempre '+e.label+'? (raíz '+h.r+'-)',en:'What does '+e.label+' always do? (root '+h.r+'-)'},opts.map(o=>({m:h.pre+o,g:S.hints?(o.endsWith('key')?(en?'it usually...':'suele...'):o.endsWith('ken')?(en?'I usually...':'suelo...'):(en?'you usually...':'sueles...')):'',v:o})),v=>{
       B.cursor=null;if(v===null)return battleMenu();
-      if(v!==ok){sfx('bad');return say([L(S.name,v+'.','…','…'),N(v.endsWith('ken')?'Eso dice lo que tú sueles hacer (-n, yo), no el wekufü.':'Eso le dice al wekufü lo que él suele hacer (-ymi, tú). Hablas de él: -y.',v.endsWith('ken')?'That says what you usually do (-n, I), not the wekufü.':'That tells the wekufü what it usually does (-ymi, you). You are talking about it: -y.')],enemyPhase)}
+      if(v!==ok){sfx('bad');return say([L(S.name,v+'.','…','…'),N(v.endsWith('ken')?'Eso dice lo que tú sueles hacer (-n, yo), no el wekufü.':'Eso le dice al wekufü lo que él suele hacer (-imi, tú). Hablas de él: -y.',v.endsWith('ken')?'That says what you usually do (-n, I), not the wekufü.':'That tells the wekufü what it usually does (-imi, you). You are talking about it: -y.')],enemyPhase)}
       e.read=3;S.sp=Math.min(SPMAX,(S.sp||0)+1);sfx('ok');
       say([L(S.name,h.pre+ok+'.',h.es,h.en),N('Ya le conoces la costumbre: durante tres turnos ves venir sus golpes (pegan la mitad) y no puede esconderse.','You know its habit now: for three turns you see its blows coming (they land at half) and it cannot hide.')],enemyPhase)},true)};
   if(al.length===1)return go(al[0]);

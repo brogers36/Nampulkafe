@@ -206,7 +206,7 @@ nmRing=function(i){const O=NM_OATHS[i],F=S.flags;if(!F.nm_dog)return say([N('El 
       const go=()=>{loadMap(NWE[H.e].id,x,y);S.save={map:CUR,x,y};persist();};
       if(!F.nw_in&&!F.nm_c1_in&&typeof kyTimeTravel==='function')kyTimeTravel(go);else nwShift(go)},true)};
 function nwFirst(){if(active)return setTimeout(nwFirst,400);persist();say([N('No hay pasillos ni puertas: es el mapu entero, abierto. Mar al oeste, cordillera al este, y caminos en medio.','There are no corridors or doors: it is the whole land, open. The sea to the west, the mountains to the east, and paths between them.'),
-  KUKU('Fill püle amuaymi.','Vas a andar por todas partes.','You will go everywhere.'),
+  KUKU('Fill püle amuaimi.','Vas a andar por todas partes.','You will go everywhere.'),
   N('«Las mitades están regadas por esta tierra, en tres tiempos», canta tu kuku. «No hay una primera ni una última. Anda por donde quieras.»','"The halves are scattered over this land, in three times," your kuku sings. "There is no first and no last. Go wherever you like."'),
   L('','Mapu','Tu mapa: el botón Mapu, a la derecha (o la tecla V). Ahí eliges qué mitad busca Kallfütrewa; la flecha azul es él.','Your map: the Mapu button, on the right (or the V key). There you choose which half Kallfütrewa looks for; the blue arrow is him.'),
   L('','(la luz violeta en el suelo)','Es una grieta en el tiempo: písala para pasar a otro tiempo sin moverte de lugar.','That is a crack in time: step on it to go to another time without leaving the place.')])}

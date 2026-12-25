@@ -64,7 +64,7 @@ function slotPick(forNew,cb){
       cb(v)},true)}
 function contSlot(n){
   setSlot(n);const sv=loadSave(n);if(!sv)return;gcEvent('continuar','Continuar partida');
-  S=Object.assign(newState(sv.hero||'llanka'),sv);S.items.diwen=S.items.diwen||0;S.gear=S.gear||{};S.gloss=LANG;S.pw={speed:0,pewen:0,gold:0};S.roots=S.roots.map(r=>r==='amu'?'amutu':r==='wiñotu'?'wüñotreka':r==='nag'?'nagtu':r).filter(r=>ROOTS[r]);if(S.last)S.last=null;$('title').style.display='none';mode='map';AU.name=null;{const mm=MAPS[S.map]?[S.map,S.x,S.y]:S.save&&MAPS[S.save.map]?[S.save.map,S.save.x,S.save.y]:['kp_rupu',26,6];loadMap(mm[0],mm[1],mm[2])}   // Kuyfi (Dec 18): an unknown map falls back to the last kütral, never to Kewün's rupu
+  S=Object.assign(newState(sv.hero||'llanka'),sv);S.items.diwen=S.items.diwen||0;S.gear=S.gear||{};S.gloss=LANG;kyMissI();S.pw={speed:0,pewen:0,gold:0};S.roots=S.roots.map(r=>r==='amu'?'amutu':r==='wiñotu'?'wüñotreka':r==='nag'?'nagtu':r).filter(r=>ROOTS[r]);if(S.last)S.last=null;$('title').style.display='none';mode='map';AU.name=null;{const mm=MAPS[S.map]?[S.map,S.x,S.y]:S.save&&MAPS[S.save.map]?[S.save.map,S.save.x,S.save.y]:['kp_rupu',26,6];loadMap(mm[0],mm[1],mm[2])}   // Kuyfi (Dec 18): an unknown map falls back to the last kütral, never to Kewün's rupu
 }
 function newGo(src){slotPick(true,n=>{setSlot(n);S=src?heroState(src,HERO):newState(HERO);persist();gcEvent('nuevo-'+(S.hero||HERO),'Juego nuevo: '+((HEROES[S.hero]||{}).name||S.hero));$('title').style.display='none';startCut()})}
 $('bNew').onclick=()=>{auInit();const won=[1,2,3].filter(n=>{const v=loadSave(n);return v&&v.flags&&v.flags.won});

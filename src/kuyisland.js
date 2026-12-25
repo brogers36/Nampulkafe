@@ -20,8 +20,8 @@ const kyA=k=>{const T=typeof GEMI!=='undefined'&&GEMI.idl&&GEMI.idl[k];return T&
 const kyIslOpen=F=>!!F&&KY_ISL_SB.every(f=>F[f]);
 ET.ngoyisl={name:'Kuyfi Mongelechi Wapi',hp:520,atk:22,xp:900,gold:[400,400],boss:true,bs:300,secret:1,armor:1,spres:1};
 if(typeof KY_HABIT!=='undefined')KY_HABIT.ngoyisl={r:'umawtu',pre:'Lafken mew ',es:'Suele dormir en el mar.',en:'It usually sleeps in the sea.'};
-if(typeof KY_WP!=='undefined'&&typeof WP==='function')KY_WP.ngoyisl=WP('Kom ngoymaaymi.','Lo olvidarás todo.','You will forget everything.',
-  'Ngoymalayan.','No voy a olvidar.','I will not forget.','Ngoymaan.','Voy a olvidar.','I will forget.','Ngoymalaymi.','No vas a olvidar.','You will not forget.');
+if(typeof KY_WP!=='undefined'&&typeof WP==='function')KY_WP.ngoyisl=WP('Kom ngoymaaimi.','Lo olvidarás todo.','You will forget everything.',
+  'Ngoymalayan.','No voy a olvidar.','I will not forget.','Ngoymaan.','Voy a olvidar.','I will forget.','Ngoymalaimi.','No vas a olvidar.','You will not forget.');
 
 /* ---------- the music: the crossing (driving, D phrygian) and the fight (slow, heavy, D minor) ---------- */
 {const j=a=>a.join(' | '),rep=(s,n)=>Array(n).fill(s).join(' ');

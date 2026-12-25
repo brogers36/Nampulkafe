@@ -1,0 +1,78 @@
+# Builds the Android test app (beta) with Capacitor and puts it on the rolling "android" release, so the link never changes:
+#   https://github.com/brogers36/Nampulkafe/releases/download/android/Nampulkafe.apk
+# The whole game is inside the app: it plays with no connection. A new build is installed over the old one and the saves stay.
+# The beta has its own id (….beta) and a public test key (android-test/). The real app will need a private key in the secrets.
+name: Android beta
+on:
+  push:
+    branches: [main]
+    paths: ['www/index.html', 'assets/**', 'android-test/**', 'tools/artifact.py', '.github/workflows/android.yml']
+  workflow_dispatch:
+concurrency:
+  group: android
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Put the game in the app, in small files
+        run: |
+          python3 tools/artifact.py www/index.html app
+          echo '{"appId":"io.github.brogers36.nampulkafe.beta","appName":"Ñampulkafe Beta","webDir":"app","android":{"backgroundColor":"#0d0b10"}}' > capacitor.config.json
+      - name: Create the Android project
+        run: |
+          npm install
+          npx cap add android
+          npx capacitor-assets generate --android
+      - name: Version, sideways, whole screen
+        run: |
+          sed -i "s/versionCode 1/versionCode ${{ github.run_number }}/; s/versionName \"1.0\"/versionName \"0.9.${{ github.run_number }}\"/" android/app/build.gradle
+          sed -i '0,/<activity/s//<activity android:screenOrientation="sensorLandscape"/; s/<application/<application android:largeHeap="true"/' android/app/src/main/AndroidManifest.xml
+          F=$(find android/app/src/main/java -name MainActivity.java)
+          cat > "$F" <<'J'
+          package io.github.brogers36.nampulkafe.beta;
+          import androidx.core.view.WindowCompat;
+          import androidx.core.view.WindowInsetsCompat;
+          import androidx.core.view.WindowInsetsControllerCompat;
+          import com.getcapacitor.BridgeActivity;
+          public class MainActivity extends BridgeActivity {
+            @Override public void onWindowFocusChanged(boolean f) {
+              super.onWindowFocusChanged(f);
+              if (!f) return;
+              WindowInsetsControllerCompat c = WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView());
+              c.setSystemBarsBehavior(WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+              c.hide(WindowInsetsCompat.Type.systemBars());
+            }
+          }
+          J
+      - name: Build
+        run: |
+          npx cap sync android
+          cd android && chmod +x gradlew && ./gradlew assembleRelease --no-daemon
+      - name: Sign with the test key
+        run: |
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          "$BT/zipalign" -f 4 android/app/build/outputs/apk/release/app-release-unsigned.apk aligned.apk
+          "$BT/apksigner" sign --ks android-test/test.jks --ks-key-alias test --ks-pass pass:nampulkafe-test --out Nampulkafe.apk aligned.apk
+          "$BT/apksigner" verify --print-certs Nampulkafe.apk
+          "$BT/aapt" dump badging Nampulkafe.apk | grep -E "^package|sdkVersion|targetSdk|application-label:"
+          ls -la Nampulkafe.apk
+      - name: Put it on the rolling release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s\n\n%s\n' "Ñampulkafe, versión de prueba (beta) para Android. Descarga \`Nampulkafe.apk\`, ábrelo y acepta instalar. Para actualizar, descarga e instala otra vez encima: las partidas se conservan." \
+            "Test version (beta). Download \`Nampulkafe.apk\`, open it and allow the install. To update, install the new one over it: your saves stay." > notes.md
+          gh release view android >/dev/null 2>&1 || gh release create android --prerelease --title "Ñampulkafe · Android (beta)" --notes-file notes.md
+          gh release edit android --prerelease --title "Ñampulkafe · Android (beta)" --notes-file notes.md
+          gh release upload android Nampulkafe.apk --clobber

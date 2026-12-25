@@ -35,7 +35,7 @@ const KYLOF={
  ky_story:{who:'Epewtufe',intro:1,
   pewun:['Pewün mew epewkelan.','En primavera no cuento epew.','In spring I do not tell epew.','«Los epew son de las noches largas. Pero a ti te cuento uno igual.»','"Epew belong to the long nights. But I will tell you one anyway."'],
   walung:['Walüng mew epewkelan.','En verano no cuento epew.','In summer I do not tell epew.','«De día se trabaja. Pero siéntate, que uno cortito sí.»','"By day there is work. But sit down: a short one, yes."'],
-  rimu:['Rimü küpay. Epewaiñ!','Llegó el otoño. ¡Contemos epew!','Autumn has come. Let us tell epew!','«Las noches se alargan: ahora sí es tiempo de epew.»','"The nights grow long: now it is the time for epew."']},
+  rimu:['Rimü küpay. Epewtuaiñ!','Llegó el otoño. ¡Contemos epew!','Autumn has come. Let us tell epew!','«Las noches se alargan: ahora sí es tiempo de epew.»','"The nights grow long: now it is the time for epew."']},
  ky_herb:{who:'Lawentuchefe',open:F=>!F.ky_q_foye,
   pewun:['Fentren lawen!','¡Cuántas hierbas!','So many herbs!','«Con la primavera vuelve todo: el foye, el natre, el palqui. Mi canasto no da abasto.»','"With spring everything comes back: foye, natre, palqui. My basket cannot keep up."'],
   walung:['Mari mari.','Hola.','Hello.','Cuelga atados de hierbas a secar a la sombra. «Lo que se junta en verano cura en invierno.»','She hangs bundles of herbs to dry in the shade. "What is gathered in summer heals in winter."'],

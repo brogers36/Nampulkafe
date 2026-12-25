@@ -174,14 +174,14 @@ function kyTeachLe(){const F=S.flags;if(F.ky_le)return[];F.ky_le=1;persist();sfx
     N('En las peleas, mira a cada wekufü: zZ duerme (umawtuley), >>> corre (lefley), ~ ~ tiembla (llükaley), si se desvanece se esconde (ellkaley); si no, se te viene encima (küpaley).','In battle, watch each wekufü: zZ it sleeps (umawtuley), >>> it runs (lefley), ~ ~ it trembles (llükaley), if it fades it hides (ellkaley); otherwise it is coming at you (küpaley).'),
     Object.assign(L('','Kimün · -le-','En «Kimün» ahora puedes decir también lo que hace ahora (-ley): aprovechas la abertura. Lo que suele hacer (-key) sigue bajando sus golpes.','In «Kimün» you can now also say what it is doing now (-ley): you take the opening. What it usually does (-key) still softens its blows.'),{fx:()=>sfx('lvl')})]}
 function kyTeachA(){const F=S.flags;if(F.ky_a)return[];F.ky_a=1;persist();sfx('lvl');
-  return [N('-a- es lo que se va a hacer: küpalaeyu «te lo traeré», amuayu «iremos los dos». Lo dicho con -a- es una promesa.','-a- is what is going to be done: küpalaeyu "I will bring it to you", amuayu "the two of us will go". What is said with -a- is a promise.'),
+  return [N('-a- es lo que se va a hacer: küpalelaeyu «te lo traeré», amuayu «iremos los dos». Lo dicho con -a- es una promesa.','-a- is what is going to be done: küpalelaeyu "I will bring it to you", amuayu "the two of us will go". What is said with -a- is a promise.'),
     Object.assign(L('','-a- · Femayu','En las peleas aparecen las promesas, con -a-: «kewayayu», «ülkantuayu», «kelluaeyu» y «kelluaen», en «Newen», «-a- · Femayu». Prometen lo que harán los dos, o quién ayuda a quién. Se cumplen al comienzo de la próxima ronda. Cuestan 2 newen.','In battle the promises appear, with -a-: «kewayayu», «ülkantuayu», «kelluaeyu» and «kelluaen», in «Newen», «-a- · Femayu». They promise what the two of you will do, or who helps whom. They are kept at the start of the next round. They cost 2 newen.'),{fx:()=>sfx('lvl')})]}
 {const _ht=kqHuntTalk;kqHuntTalk=function(){const F=S.flags;if(F.liwen&&!F.ky_le){
     return say([L('Kona','Pünon kimkey... welu fewla ngürü lefley!','Las huellas dicen lo que suele hacer... ¡pero ahora el zorro está corriendo!','The tracks tell what it usually does... but right now the fox is running!'),...kyTeachLe()],kqHuntTalk)}
   return _ht.apply(this,arguments)}}
 {const _iw=kyIfunWon;kyIfunWon=function(){_iw.apply(this,arguments);if(!S.flags.ky_le){S.flags.ky_le=1;persist()}}}
 {const _wl=kqWlonkoTalk;kqWlonkoTalk=function(){const F=S.flags,first=!F.kq_makun_ask;_wl.apply(this,arguments);
-  if(first&&F.kq_makun_ask&&!F.ky_a){const w=()=>{if(active)return setTimeout(w,200);say([L('Liwen','Makuñ küpalaeyu, lonko!','¡Le traeré un makuñ, lonko!','I will bring you a makuñ, lonko!'),...kyTeachA()])};setTimeout(w,300)}}}
+  if(first&&F.kq_makun_ask&&!F.ky_a){const w=()=>{if(active)return setTimeout(w,200);say([L('Liwen','Makuñ küpalelaeyu, lonko!','¡Le traeré un makuñ, lonko!','I will bring you a makuñ, lonko!'),...kyTeachA()])};setTimeout(w,300)}}}
 
 /* ---------- where the party splits: the frozen lake (Liwen will not go on the ice) and the dark forest (she stays with the trader's brother) ---------- */
 MAPS.k_lafken.solo=1;MAPS.k_kmawida.solo=1;

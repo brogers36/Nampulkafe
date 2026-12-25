@@ -54,7 +54,7 @@ function kvSign(i){return()=>{const F=S.flags,G0=KV_SIGN[i];
     ()=>kyAsk3({m:G0.es,es:G0.a[0],en:G0.a[1]},G0.o,G0.ok,{_:['Eso es una vez, o lo que no pasó. Lo que pasa cada primavera: -ke-.','That is once, or what did not happen. What happens every spring: -ke-.']},
       ()=>{F[G0.k]=1;F.kv_signs=(F.kv_signs||0)+1;persist();say([L(S.name,G0.es.replace('___',G0.ok)+'.','',''),praise(),N('Lo guardas para contárselo a Ñamku. ('+F.kv_signs+'/3)','You keep it to tell Ñamku. ('+F.kv_signs+'/3)')])}))}}
 function kvApprTalk(){const F=S.flags;
-  if(F.kv_appr_done)return say([L('Ñamku','Antünao mew, pewün ñi dungu kimeltuan.','A Antünao le voy a enseñar lo que dice la primavera.','I am going to teach Antünao what spring says.'),N('Se ríe solo de lo que acaba de decir.','He laughs at what he has just said.')]);
+  if(F.kv_appr_done)return say([L('Ñamku','Antünao kimeltuafiñ pewün ñi dungu.','A Antünao le voy a enseñar lo que dice la primavera.','I am going to teach Antünao what spring says.'),N('Se ríe solo de lo que acaba de decir.','He laughs at what he has just said.')]);
   if(!F.kv_appr){F.kv_appr=1;persist();
     return say([L('Ñamku','Mari mari! Iñche Antünao reke ngenean.','¡Hola! Yo voy a ser como Antünao.','Hello! I am going to be like Antünao.'),
       N('Un niño flaco con una varilla de colihue que mueve como si mandara a las nubes. «Antünao dice que primero hay que saber qué dice la primavera. Lo que pasa siempre. Yo no sé escucharla.»','A thin boy with a colihue stick that he waves as if he were giving orders to the clouds. "Antünao says first you have to know what spring says. What always happens. I do not know how to listen to it."'),
@@ -72,7 +72,7 @@ function kvOldCord(){const F=S.flags;
   if(!F.ky_oath_done)return say([N('Un cordón viejo, amarrado a los juncos, desteñido por el agua. Rojo y negro. Alguien lo ató con un nudo apretado, hace mucho.','An old cord tied to the reeds, faded by the water. Red and black. Someone tied it with a tight knot, long ago.')]);
   if(!F.mys1){F.mys1=1;persist();sfx('pick')}
   say([N('Un cordón viejo, amarrado a los juncos. Rojo y negro, desteñido. El tejido es el mismo que el del cordón que le diste a Ayün: el mismo dibujo, el mismo nudo.','An old cord tied to the reeds. Red and black, faded. The weave is the same as the cord you gave Ayün: the same pattern, the same knot.'),
-    L('Liwen','Fey trarin... tañi chuchu ka feyti trarin ngülamkefi.','Ese nudo... mi chuchu también hace ese nudo.','That knot... my chuchu ties that knot too.'),
+    L('Liwen','Fey trarin... tañi chuchu ka feyti trarin dewmakefi.','Ese nudo... mi chuchu también hace ese nudo.','That knot... my chuchu ties that knot too.'),
     N('Liwen lo mira un momento más. «Se fue del lof cuando yo era muy chica», dice bajito. «No me acuerdo de su cara. Solo del nudo.» Y sigue caminando.','Liwen looks at it a moment longer. "She left the lof when I was very small," she says softly. "I do not remember her face. Only the knot." And she walks on.')],()=>{S.flags.ky_liwchu=1;persist()})}
 const KVM={floor:'.',bg:'lagoon',pal:'nagforest',wxk:'pewun',trees:'koyam',era:'past',region:'pewun',song:'pew'};
 kyMap('kv_menoko',Object.assign({},KVM,{name:'Menoko',g:{es:'El menoko, el humedal de la vertiente',en:'The menoko, the spring wetland'},
@@ -111,7 +111,7 @@ function kfWenuTalk(){const F=S.flags;
     say([L(S.name,'Ayllapan kiñe rayen eluaeymew.','Ayllapan te dará una flor.','Ayllapan will give you a flower.'),N('Wenumañ se queda callado mucho rato. «Doce años sin hablarnos por una red rota», dice al fin. «Iré yo.» Antes de irse te da sesenta ngülliw.','Wenumañ is silent for a long time. "Twelve years without speaking because of a torn net," he says at last. "I will go myself." Before he goes he gives you sixty ngülliw.')])});
   if(F.kf_msg1)return say([L('Wenumañ','Ayllapan mew amuaimi?','¿Vas a ir donde Ayllapan?','Will you go to Ayllapan?'),N('«En el prado de las flores, al norte.»','"In the meadow of flowers, to the north."')]);
   F.kf_msg1=1;persist();
-  say([L('Wenumañ','Mari mari. Ayllapan mew, kiñe challwa eluafiñ.','Buenas. A Ayllapan le daré un pescado.','Hello. To Ayllapan I will give a fish.'),
+  say([L('Wenumañ','Mari mari. Ayllapan kiñe challwa eluafiñ.','Buenas. A Ayllapan le daré un pescado.','Hello. To Ayllapan I will give a fish.'),
     N('Un pescador de la costa, con la red al hombro. «Pero yo no le hablo. Ni él a mí. Díselo tú. Está en el prado de las flores, al norte de aquí.»','A fisherman from the coast, his net on his shoulder. "But I do not speak to him. Nor he to me. You tell him. He is in the meadow of flowers, north of here."')])}
 function kfAyllaTalk(){const F=S.flags;
   if(F.kf_msg_done)return say([L('Ayllapan','Wenumañ küpay. Kiñe challwa iyiñ.','Vino Wenumañ. Comimos un pescado.','Wenumañ came. We ate a fish.')]);

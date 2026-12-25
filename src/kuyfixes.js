@@ -99,7 +99,7 @@ Object.assign(KY_WP,{
   fdewu:WP('Iñmaaeyu kom tami kachilla.','Te voy a comer todo tu trigo.','I will eat all your wheat.','Femlayaimi tati.','No vas a hacer eso.','You will not do that.','Femlayan tati.','No voy a hacer eso.','I will not do that.','Femaimi tati.','Vas a hacer eso.','You will do that.'),
   fmanke:WP('Puwlayaimi.','No vas a llegar.','You will not get there.','Puwan.','Voy a llegar.','I will get there.','Puwlayan.','No voy a llegar.','I will not get there.','Puwaimi.','Vas a llegar.','You will get there.'),
   fnguru:WP('Koylatuimi.','Mentiste.','You lied.','Koylatulan.','No mentí.','I did not lie.','Koylatun.','Mentí.','I lied.','Koylatulaimi.','No mentiste.','You did not lie.'),
-  fpudu:WP('Kintulaimi.','No buscas.','You do not look.','Kintun.','Busco.','I look.','Kintulan.','No busco.','I do not look.','Kintuy.','Busca.','He/she looks.')});
+  fpudu:WP('Kintulaimi.','No buscaste.','You did not look.','Kintun.','Busqué.','I looked.','Kintulan.','No busqué.','I did not look.','Kintuy.','Buscó.','He/she looked.')});
 
 /* Dec 18 (Brandon): some Ellkachi Mapu wekufü were drawn looking left, away from the heroes. Their art is mirrored once,
    in every table it lives in, so they face the party in battle (and keep one facing on the map) */

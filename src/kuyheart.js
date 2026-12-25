@@ -80,7 +80,7 @@ function rmHeartStage(n){const e=mkEnemy('ed_heart'+n);if(n===1)e.seals=['witral
 function rmAfuQ(h){h.dead=false;h.fadeT=0;h.hit=0;h.hp=1;const en=S.gloss==='en',hn=!!S.hints;
   const opts=[['Trawüafuiñ','Nos habríamos reunido.','We would have gathered.',''],
     ['Trawüaiñ','Nos reuniremos.','We will gather.','-a- dice lo que será. Ella pregunta por lo que habría sido y no fue: -afu-.','-a- says what will be. She is asking about what would have been and was not: -afu-.'],
-    ['Trawüiñ','Nos reunimos.','We gather.','Eso dice lo que pasa. Ella pregunta por lo que habría sido y no fue: -afu-.','That says what happens. She is asking about what would have been and was not: -afu-.'],
+    ['Trawüiñ','Nos reunimos.','We gathered.','Eso dice lo que pasó. Ella pregunta por lo que habría sido y no fue: -afu-.','That says what happened. She is asking about what would have been and was not: -afu-.'],
     ['Trawürkeiñ','Dicen que nos reunimos.','They say we gathered.','-rke- es lo que te contaron. Ella pregunta por lo que habría sido y no fue: -afu-.','-rke- is what you were told. She is asking about what would have been and was not: -afu-.']];
   const ask=()=>choose({m:'___',es:'¿Qué habría pasado si el día hubiera llegado a la tarde? (-afu-: lo que habría sido)',en:'What would have happened if the day had reached the evening? (-afu-: what would have been)'},
     kyShuf(opts).map(o=>({m:o[0],v:o[0],g:hn?o[en?2:1]:''})),v=>{const o=opts.find(x=>x[0]===v)||opts[1];const ok=o===opts[0];
@@ -108,7 +108,7 @@ function rmAsk(k,intro,prompt,opts,ok,back){const F=rmF(),en=S.gloss==='en',h=!!
     const all=rmGathered();
     say([L(S.name,v+'.',o[1],o[2])].concat(ok).concat(all?[N('Ya están los cuatro: el lonko, la tejedora, el cocinero y Antüray. '+(rmPh()===2?'Se juntan alrededor del kütral.':'Esperan la tarde, para juntarse alrededor del kütral.'),'All four are ready now: the lonko, the weaver, the cook and Antüray. '+(rmPh()===2?'They gather round the kütral.':'They wait for the evening, to gather round the kütral.'))]:[]),
       ()=>{if(all&&rmPh()===2)loadMap(CUR,P.x,P.y,true)})},true))}
-function rmGLonko(){rmAsk('lonko',[L('Antükura','Fachantü trawüiñ.','Hoy nos reunimos.','Today we gather.'),
+function rmGLonko(){rmAsk('lonko',[L('Antükura','Fachantü trawüiñ.','Hoy nos reunimos.','Today we gathered.'),
     N('«Lo digo y lo digo, y la reunión no llega», dice el lonko. «Lo que digo es lo que ya está pasando, y no pasa. Alguien tendría que decir lo que todavía no es.»','"I say it and say it, and the gathering does not come," says the lonko. "What I say is what is already happening, and it does not happen. Someone would have to say what is not yet."')],
   ['Dile lo que va a pasar hoy (-a-: lo que será). Ya lo viste tallado en una piedra.','Tell him what will happen today (-a-: what will be). You have already seen it carved on a stone.'],
   [['Fachantü trawüaiñ','Hoy nos vamos a reunir.','Today we will gather.'],

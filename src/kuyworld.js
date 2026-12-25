@@ -240,7 +240,7 @@ function kyAfterMeet(){const n=nm();S.flags.ky_meet=1;persist();
     N('Liwen. Nunca habías oído el nombre de tu kuku: para ti siempre fue solo «kuku».','Liwen. You had never heard your kuku\'s name: to you she was always just "kuku".'),
     Object.assign(N('Y mientras la escuchas, algo se destraba en tu pecho: las palabras robadas vuelven, una por una, como si nunca se hubieran ido. Aquí todavía están todas.','And as you listen, something comes loose in your chest: the stolen words come back, one by one, as if they had never left. Here they are all still alive.'),{fx:()=>{kyKit();sfx('lvl')}}),
     N('Amu-yu: «vamos, los dos». En Kewün Newen aprendiste a darles órdenes a los wekufü (-nge, -mu, -mün). Aquí aprenderás a hablar CON otros: -ayu es «tú y yo».','Amu-yu: "let\'s go, the two of us". In Kewün Newen you learned to give orders to the wekufü (-nge, -mu, -mün). Here you will learn to speak WITH others: -ayu is "you and I".'),
-    Object.assign(L('','Liwen kellueyu!','Liwen se une a ti.','Liwen joins you.'),{fx:()=>sfx('lvl')}),
+    Object.assign(L('','Liwen kellueymew!','Liwen se une a ti.','Liwen joins you.'),{fx:()=>sfx('lvl')}),
     L('Liwen','Amuayu, tañi lof mew!','¡Vamos, tú y yo, a mi lof!','Let\'s go, you and I, to my lof!')],
     ()=>{loadMap('k_lof',16,2,true);P.dir='down';setTimeout(kyElders,500)})}
 function kyElders(){

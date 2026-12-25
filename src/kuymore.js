@@ -236,7 +236,7 @@ function kqGathTalk(){const F=S.flags;
   say([L('Domo','Tañi epu ñawe... chew müleingu?','Mis dos hijas... ¿dónde están?','My two daughters... where are they?'),
     N('«Se fueron a buscar maki monte adentro y las llamo y las llamo, pero no me sale la palabra para dos. Búscalas, por favor: andan al este.»','"They went into the forest for maki and I call and call, but the word for two will not come. Find them, please: they are off to the east."')])}
 function kqDauTalk(){const F=S.flags;
-  if(F.kq_dau_done)return say([L('Pichi domo','Wüñomu!','¡Volvamos!','Let\'s go back!')]);
+  if(F.kq_dau_done)return say([L('Pichi domo','Wüñoayu!','¡Volvamos!','Let\'s go back!')]);
   const opts=kyShuf(['wüñomu','wüñonge','wüñomün']).map(o=>({m:o,v:o}));
   say([N('Dos niñas con las manos moradas de maki te miran desde detrás de un árbol. ¿Cómo les dices que vuelvan? A las dos.','Two girls with maki-purple hands look at you from behind a tree. How do you tell them to go back? Both of them.')],()=>
     choose({m:'wüño___',es:'¡Vuelvan! (a dos):',en:'Go back! (to two):'},opts,v=>{

@@ -216,7 +216,7 @@ The game teaches kim-/kimel-, küpa-/küpal-, aku-/akul-, and only mentions -üm
 | Tañi ñuke kofke küpali. | my mother brought bread | door 1 (-li, -lay, -y) |
 | Wekufü nemül ñamümi. / ñamlay / ñamkey | the wekufü made the words get lost | door 2. ⚑ nemül 'word' |
 | Kimlan. / Kimelan. / Kimlay. | I do not know / I will teach / he does not know | the teacher |
-| Kimlan, welu kimuan. | I do not know, but I will come to know | ⚑ kimu- |
+| Kimlan, welu kiman. | I do not know, but I will come to know | was kimuan (Dec 25, parser) |
 | Kimlaymi. / Kimün. / Kimlan. / Kimi. | battle | |
 | Kimün! Petu kimün! | I know! I still know! | ⚑ petu |
 | Faw pu pichikeche ñüküfküley. | here the children are silent | ⚑ ñüküf- + -küle- |
@@ -384,7 +384,7 @@ Grammar taught: -rke- as discovery ("it turns out"), against the plain form for 
 | Mawida / Üñüm / Ko / Epew / Pichikeche ngelay. | there is no ... | |
 | Ko mülerkey. | they say there is water | ⚑ müle- here, nge- above: is the difference right? |
 | Kiñe ngürü mülerkey... | once there was a fox... | how an epew begins |
-| Iñche kimlarken. | it turns out I did not know | ⚑ kim-la-rke-n |
+| Iñche kimürkelan. | it turns out I did not know | kim-ürke-la-n (was kimlarken, Dec 25, parser) |
 | kimürken · kimlan · mülelay | wrong choices | |
 | Kom kimün. | I know everything | ⚑ |
 | Pefimi? | did you see it? | |
@@ -537,7 +537,7 @@ All lines are Claude's drafts, except the oaths and their answers. ⚑ least sur
 | Eymi kay? | and you? | |
 | Amutuayu. · Akutuiyu. · Akutuymi. | let's go home (two) · we have got home (two) · you have come home | |
 | Chem küdaw nieymi wüle? | what do you have to do tomorrow? | |
-| Petu mongeleiñ. · Dunguan. · Kimlan, welu kimuan. | suggestions for the player's own page | |
+| Petu mongeleiñ. · Dunguan. · Kimlan, welu kiman. | suggestions for the player's own page | |
 | Pichi malen · Fücha wentru · Kom pu che | little girl · old man · everybody | |
 
 Story decisions that were open in the bible (section 10), taken by Claude so that the ending could be built. Any of them can change:
@@ -654,3 +654,73 @@ Story decisions taken by Claude here:
 - The last thirteen (tools/nam_last24.py → src/namlastdata.js): Adkintufe walking, Kallfütrewa's sixteen battle poses, the neighbour, the lady with the binoculars, the fisherwoman and the boy with the ball in San Pedro, and the seven of the boardwalk. **Every picture on the list (001 to 177) is in the game.**
 
 - (Dec 24, Brandon) Second and third person endings with i instead of y (-imi, -imu, -imün, -ingu, -ingün), as in Kewün and Kuyfi Mapu (tools/endings_i.py). Unchanged: eymi, eymu, eymün, feymu, and third person -y. Lines above in this file may keep the old spelling. To check: the short verb i- «comer» (Iaimi, ikeimi).
+
+## Dec 25: all the text checked with the parser (build 181)
+
+Two agents read every line (3,828 entries, the inherited ones too) against the parser and AVENUE. Applied unless the last column says otherwise. Not yet confirmed by Brandon.
+
+| Was | Now | Why | Status |
+|---|---|---|---|
+| kimlarken | kimürkelan | The two suffixes are in the wrong order: -rke- (slot 12) comes before -la- (slot 10), so "it turns out I did not know" is kim-ürke-la-n. AVENUE puts -rke- first hundreds of times and never has -la-rke- as negation plus -rke-. This settles the question in data.py ("kimlarken or kimlan ürke"); kimlan ürke, as a separate word, is also possible (kimlanürke, 1 token). | changed |
+| kimuan | kiman | kim-u-a-n carries the reflexive -w- ("I will know myself"); "voy a saber" is kim-a-n. The same game already uses kiman and kimaimi in scripts.js:277 and 925. | changed |
+| Küpalaeyu | Küpalelaeyu | Bringing something FOR someone needs the benefactive -el-; without it küpal-a-eyu is at best "I will bring you (yourself)". The same quest already says küpalelen "bring me". küpal-el-a-eyu keeps the game's -aeyu (eluaeyu, kelluaeyu); the form recorded in AVENUE is the contracted Küpalelayu, equally good if preferred. | changed |
+| Ka ke kewün | Kake kewün | kake "otros" is one word, the plural of ka. | changed |
+| Epewaiñ | Epewtuaiñ | "To tell epew" is epewtu-; epew alone is the noun, and epewaiñ reads as epe-w- "almost". | changed |
+| Ngefün | Ngefüñ | Hazelnut is written with -ñ in every AVENUE token; ngefün reads as "I was" (nge-fu-n). | changed |
+| Mi mamá trabajó. | Mi mamá trabaja. | -ke- is habitual; the English is already right. | meaning only |
+| «“¿Vienes?”, te dijo tu hermana.» ¿Qué falta? | «“¿Viniste?”, te dijo tu hermana.» ¿Qué falta? | Ruling: unmarked action verbs are past. The game itself glosses küpaimi as "viniste" (kuyeddy.js:434). If "are you coming?" is wanted, the Mapudungun would be Küpayaimi? or Küpaleimi? | meaning only |
+| pieyu: yo te digo | pieyu: yo te dije | Ruling: unmarked action verbs are past. Its two neighbours in the same list are already past (te dijo, me dijo). The scene lines «Iñche pieyu: ...» at namtem.js:225 raise the same question, already sent in data.py; if this changes they should follow. | waits for the question on elueyu |
+| Siembro trigo. | Sembré trigo. | Ruling: unmarked action verbs are past. Same ruling as kintuwakan / kintuwakaken. Whether the compound is said remains his question in data.py. | meaning only |
+| No hablas. / Hablo. / No hablo. | No hablaste. / Hablé. / No hablé. | Ruling: unmarked action verbs are past. The fourth form of the same set, Dunguy, is already "Habló", and the finale glosses Dungun as "hablé". | meaning only |
+| No ves. / Veo. / No veo. | No viste. / Vi. / No vi. | The game's own reference pages teach pen "yo vi" and pelan, pelaimi "no vi, no viste" (pause.js:172, 222), and the fourth form here, Pey, is already "Vio". | meaning only |
+| No buscas. / Busco. / No busco. / Busca. | No buscaste. / Busqué. / No busqué. / Buscó. | Ruling: unmarked action verbs are past. kintufiñ is already "busqué" in Puel mapu. | meaning only |
+| ¡Tiro! | ¡Tiré! | Ruling: unmarked action verbs are past. The matching song line is already "Canté". | meaning only |
+| Hoy nos reunimos. / Nos reunimos. (explained: «Eso dice lo que pasa.») | Hoy nos reunimos. / Nos reunimos. («Eso dice lo que pasó.») | Ruling: unmarked action verbs are past. The Spanish line can stay because nos reunimos is also past; the English and the explanation cannot. kuyeddy.js:187 says he repeats it "como si ya estuviera pasando": "como si ya hubiera pasado" would fit. | meaning only |
+| (-n: vine, vengo) | (-n: vine) | Ruling: unmarked action verbs are past. | meaning only |
+| Te doy una piedra. | Te daré una piedra. | -a- is future; every other eluaeyu in the game is "te daré". | meaning only |
+| Buenas. Yo hago sal. | Buenas. Yo hacía sal. | -ke-fu- is "used to". He is standing at the salt pans, so if "I make salt" is meant, drop -fu- instead: Iñche chadi dewmaken. | meaning only |
+| Küpamu! Tami ñuke kintuenew. | Küpamu! Tamu ñuke kintueymu mew. | The gloss is "su mamá los busca", but kintuenew is "she looked for ME", and tami is "your" to one person while two children are being called. That it does not say its gloss is certain; the 3rd-to-you-two form is what needs him. A way round it: Tamu ñuke kintuley. | question |
+| Konpaimi | Konpange | Glossed "Entra", an invitation, but konpaimi is "you came in". He approved Konpamün, and the later chapters say Konpange. Left as a question because AVENUE sometimes translates küpaymi as an invitation ("venga pues", nmlch-lfjmcA1). | question |
+| trawatrawngekey | trawawtrawawngekey | The parser's dictionary has trawawtrawaw-, with -w in both halves; trawatrawa there is a bird, the tagua. And trawawtrawawngen is "to make blow after blow heard", so the gloss "les pegan" may need another verb, for example trüpungekeingün (trüpun «pegar con varilla o palo»). | question |
+| Pengekelafiyiñ, nükengelafiyiñ | Pengekelay, nüngekelay | Passive -nge- cannot take the 'we to him/it' ending -fiyiñ, and in nükengela- the passive stands after -ke-, an impossible order. The gloss 'no se ve, no se agarra' is the plain passive. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | NOT changed: his ruling of Nov 28 keeps this form |
+| Kimeyu | Kimiyu | kimeyu is 'I know/knew you'. 'We two know' is kimiyu, as in the game's own küdawiyu. | changed |
+| akunkonpayami | akunkonpayaimi | Second person needs -imi (your ruling; compare amuaimi, küpayaimi). This form lost its -i-. The missing mew after fachi trawün is left as it is. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| Mawüayay | Mawünay | The future is marked twice (-a-ya-). Elsewhere the game says Mawünay for 'va a llover'. | changed |
+| ñamayay | ñamay | The future is marked twice after a consonant root. The game itself teaches ñamay 'se va a perder'. | changed |
+| ñamrkey | ñamürkey | After a consonant the reportative is -ürke-. The shumpall already say ñamürkey, and kimürkeimi is taught in the stone lesson. | changed |
+| Inchiñ | Iñchiñ | Spelling slip: every other place in the game writes iñchiñ. (The AVENUE search folds n and ñ separately, and AVENUE itself often writes inchiñ, so the reason here is the game's own spelling.) | changed |
+| rungkümi / rungkümfiñ | rüngali / rüngalfiñ | rungküm- is 'make jump'. 'Bury' is rüngal-, the root the game already uses for Rüngalfe. | changed |
+| tralkatun | arau | tralkatun is 'to shoot, fire a gun', not a plough. AVENUE speakers say arau, once with the possessive: 'ñi arau'. Same string as the rüngalfiñ fix: apply both. | changed |
+| ngülamkefi | dewmakefi | ngülam- is 'to advise', so the line says that chuchu advises the knot. 'Hace ese nudo' is dewmakefi. | changed |
+| trülkey | trillakey | trülkey can only come from trülke 'hide, leather', and it has no habitual -ke- for 'suele'. AVENUE speakers use the borrowed trilla- for threshing. | changed |
+| Küpaen küla diweñ! | Kintulen küla diweñ! | küpa- is 'come' and takes no object: küpaen has no reading 'bring me' or 'find me'. Kintulen is how the machi already says '¡Búscame...!' in the same file. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| küpayaen / küpayafen | kintulaen / kintulafen | Same mistake with 'come'. Kintulaen is already used twice in the game for '¡Búscamela, porfa!'; kintulafen keeps the polite -afen of Eluafen?. The parser prefers the reading with -la- 'no', but it is kintu-l-a-e-n. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| ngoymafi | ngoymalkefi | ngoymafi says that he forgot the words himself. 'Hace olvidar' is ngoymal-, as in the approved name Ngoymalchefe; the parser's dictionary (Augusta) has ngoymalün 'hacer olvidar'. AVENUE's ngoymal- forms are few and mostly mean 'forget'. | changed |
+| ngünenmay | ngünenkaenew | 'El trigo me engañó' needs the ending 'he/it to me' (-enew); ngünenmay has no 'me'. The verb 'deceive' attested in AVENUE and in the dictionary is ngünenka-. | changed |
+| Liwen kellueyu! | Liwen kellueymew! | With Liwen as the one who helps, 'she to you' is -eymew. kellueyu is 'I helped you'. The floating word kellueyu in kuytime.js is fine and stays. | changed |
+| Wüñomu! | Wüñoayu! | Only the line at kuymore.js:239, where a girl says '¡Volvamos!': wüñomu is an order to two others, and Kuyfi teaches -ayu for 'let us two'. The same string at kuymore.js:245 ('¡Vuelvan, las dos!') is right and must not change. | changed |
+| Amulepe taiñ kellu. | Amulepe taiñ küdaw. | kellu is 'help'; the gloss is 'nuestro trabajo', and Rayen's version of the same saying, which the player completes, has küdaw. | changed |
+| Ayllapan mew, kiñe challwa eluafiñ. | Ayllapan kiñe challwa eluafiñ. | The person who receives is already in -fi-; mew would make it 'from' or 'at' Ayllapan. The game's own Ayllapan kiñe rayen eluaeymew has no mew. | changed |
+| Antünao mew, pewün ñi dungu kimeltuan. | Antünao kimeltuafiñ pewün ñi dungu. | Teaching a definite person needs -fi- (compare your ruling on ngillayafiñ); Antünao mew would be 'from Antünao'. | changed |
+| umawkerkey | umawkülerkey | The gloss is 'estaba durmiendo', ongoing, so -küle-, not habitual -ke-. | changed |
+| Challwatuken | Challwaken | challwatu- is 'eat fish' in AVENUE and in the dictionary, and this game's San Pedro chapter teaches exactly that contrast. The other fisherman already says Wampo mew challwaken. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| Challwatulen | Challwalen | As above: 'estoy pescando' is challwalen, already used on the lagoon shore (maps.js:58). The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| Yewelkülelu | Yewelelu | With -l- it reads 'who is making (someone) ashamed'. 'Que tiene vergüenza' is yewele-, well attested. The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| yall | chuchu | The speaker is the chuchu, a mother's mother, and means her grandchildren. yall is 'child'. A mother's mother and her daughter's children call each other chuchu: AVENUE has 'tañi pichi chuchu' for a granddaughter (nmlch-nfdqqB1) and 'tañi pu kuku, pu chuchu' for 'mis nietos, mis nietas' (nmlch-nfmhc1). | question |
+| Chew lof mew amuaimi? | Chem lof mew amuaimi? | '¿A qué lof?' asks which one: chem before the noun. Chew is 'where' and does not go before a noun. AVENUE has 'chem lofmu ta mülepan' (nmlch-nfjms1); 'chem lof' in 4 turns, 'chew lof' in 0. | changed |
+| faw amufuy | faw küpafuy | 'Vino aquí' is küpa-, not amu- 'go'. AVENUE has 'Faw küpay' (nmlch-lfch1); 'faw küpa-' in 2 turns. | changed |
+| Ayiwkülen | Ayüwkülen | Only this lesson has ayiw-; the rest of the game says Ayüwkülen, and AVENUE has only ayüw-. The player is tested on it (question, wrong option and card). The word breakdown in desglose.js (generated) has an entry for the old form; it needs one for the new form. | changed |
+| miyawmiyawpai | miyawmiyawpay | Spelling only: the game writes this ending -y after a vowel everywhere else (amuy, müley). | changed |
+| Chadi ngillakan | Chadi trapümken | The gloss is 'junto sal'. ngillaka- is 'to buy, do shopping', and without -ke- it is past. 'Juntar' is trapüm-. The lesson pairs ngillakan → ngillakafe are right and stay. | changed |
+| Trabajo para el olvido. Y tú... serás olvidado. | Trabajo para el olvido. Y tú... olvidarás. | ngoyaimi is active, 'you will forget' (ngoy-a-imi). 'Serás olvidado' would be ngoymangeaimi. The threat works as it is. | meaning only |
+| ¿Vas a comer? | ¿No vas a comer? | Ilayaimi has -la-: it is a negative question. The game teaches -la-, so the gloss should show it. | meaning only |
+| Es negra, es gris, es liviana. | Es negra, es blanca, es liviana. | lig is 'white' everywhere else in the game, and it is a colour the player is taught. | meaning only |
+| Se come todo el trigo. | Se comió todo el trigo. | Unmarked action verb, so past by your rule. | meaning only |
+| Miente. | Mintió. | Unmarked action verb, so past by your rule. In kuyrimu2.js:45 and kuyseason.js:216. | meaning only |
+| elueyu / kimeltueyu glossed "te doy / te enseño" |  | By your rule these are past ('te di, te enseñé'), but they are said while handing something over, and Carmen's lesson (kompa.js:91) teaches 'elueyu, te doy'. Is the present right when the saying is the doing? The same answer settles pieyu in the list you already have. | question |
+| ko kellu mapu mew müley | Willi püle, leufü tripay: ko ketrawe mew müley. | Meant as 'the river came up over the fields'. kellu is 'help', and I can't get 'fields' from it. The same kellu mapu is in kuytraf.js ('. Fün ka mansun mew, kellu mapu küme amuley.'). Is kellu mapu something you say for shared fields, or should both be ketrawe? | question |
+| Küla kolü / Kelü, chod, kolü | Küla ad duamün. / Kelü, chod, koñolwe! | kolü is used both for 'colour' and for 'purple'. The dictionary gives kolü as brown (café, castaño), AVENUE uses it for reddish things, and the dictionary's purple is koñolwe. What do you say for 'three colours', and for maki purple? | question |
+| Kom rüpü kachüyey | Kom inaltu leufü ikey. | The gloss is 'se come todas las orillas'. In the dictionary kachü- is to toast a friend and kachu- is to be covered in grass, and rüpü is a road, not a bank. My wording is only a proposal. | question |
+| welu turpu witralay | welu turpu ürkütukelay | Riddle of the river: 'nunca se detiene'. In AVENUE witralay is 'can't stand up, doesn't get up', and here it also lacks -ke-. Does witra- work for 'stop moving', or is ürkütukelay 'never rests' better? | question |
+| afkeñ | Epew ñi afpun wiñotuy. | Meant as 'the endings' of the stories. I find no afkeñ; AVENUE has afken, used as 'until the end'. What do you call the end of an epew? | question |
+| waranka / warangka | waranka | The market writes waranka and the number stones and lessons warangka, and the player is tested on both. AVENUE strongly prefers waranka. One spelling, or keep both as dialects? | question |

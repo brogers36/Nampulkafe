@@ -53,7 +53,7 @@ function kylTrawun(lof){const D=KYL_TRW[lof],F=S.flags,fl='kyl_trw_'+lof,done=!!
       if(v===Q.a){sfx('ok');return say([L(who,'Kümey!','¡Muy bien!','Very good!')],()=>run(i+1))}
       sfx('bad');say([L(who,'Kangelu...','Casi...','Almost...'),N('Inténtalo de nuevo.','Try again.')],()=>run(i))},false,true)};
   say([done?L(who,'Mari mari! Kimeltuaiñ.','¡Volviste! ¿Repasamos?','You came back! Shall we go over it again?')
-      :L(who,'Küme akunkonpayami fachi trawün.','Bienvenid'+fp+' a este trawün. Siéntate junto al kütral: hoy aprendemos juntos.','Welcome to this trawün. Sit by the kütral: today we learn together.')],()=>
+      :L(who,'Küme akunkonpayaimi fachi trawün.','Bienvenid'+fp+' a este trawün. Siéntate junto al kütral: hoy aprendemos juntos.','Welcome to this trawün. Sit by the kütral: today we learn together.')],()=>
     choose({m:'Trawüaiñ?',es:D.t[0],en:D.t[1]},[{m:'May',g:en?'Take the lesson'+(done?' again':''):'Tomar la lección'+(done?' otra vez':''),v:1},{m:'Fey wüla müten',g:en?'Later':'Después',v:0}],v=>{if(v)run(0)},true,true))}
 /* ---------- Nemülwe (from Kewün's src/nemulwe.js) ---------- */
 function nemLearned(lof){const n=(S&&S.nem)||{};return (NEMW[lof]||[]).filter(w=>n[w[0]]>0).length}

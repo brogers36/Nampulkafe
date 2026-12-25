@@ -180,7 +180,7 @@ function kmDo(v){const back=()=>kmCatMenu(B.kmCat);
 /* Liwen's stone, Nawel's voice, Liwen's song: one word each, said in the round */
 function kmThrow(both){const pt=B.pt;kyPickTarget(tg=>{const fx=[],fxe=[],air=ET[tg.t].fly&&!(tg.gr>0),dbl=kyKind(tg.t)==='fly';let d=both?Math.round((atk()+rnd(4)+2)*1.6):atk()+rnd(4)+1;if(dbl)d*=2;
   if(both)kmCost(1);
-  const head=both?L(S.name+' · '+pt.name,'Ütrüftuayu!','¡Tiremos piedras, tú y yo!','Let\'s throw stones, you and I!'):L(pt.name,'Ütrüftun!','¡Tiro!','I throw!');head.fx=()=>{sfx('cast');pt.hit=0;if(both){B.flash=8;B.heroA=12}};
+  const head=both?L(S.name+' · '+pt.name,'Ütrüftuayu!','¡Tiremos piedras, tú y yo!','Let\'s throw stones, you and I!'):L(pt.name,'Ütrüftun!','¡Tiré!','I threw!');head.fx=()=>{sfx('cast');pt.hit=0;if(both){B.flash=8;B.heroA=12}};
   if(air){tg.gr=both?3:2;fx.push((both?'Las piedras alcanzan':'La piedra alcanza')+' a '+tg.label+' en el aire: baja al suelo.');fxe.push('The '+(both?'stones catch ':'stone catches ')+tg.label+' in the air: it comes down to the ground.')}
   if(dbl){fx.push('¡Le pegan justo! Contra los que vuelan, las piedras valen el doble.');fxe.push('A clean hit! Against those that fly, the stones count double.')}
   kyHit(tg,d,fx,fxe);const eff=N(fx.join('\n'),fxe.join('\n'));eff.fx=kyHitFx;kyAfterHits([head,eff])})}

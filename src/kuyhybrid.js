@@ -87,12 +87,12 @@ function kyLiwenSing(){const en=S.gloss==='en',pt=B.pt;
 /* ---------- Wewpin: with a boss, the wekufü says something in Mapudungun; answer it, for yourself ----------
    a: the right answer; w: two wrong ones (a different person, or the claim agreed with). es/en: what each one means. */
 const KY_WP={
-  _:{c:'Dungulaimi.',ce:['No hablas.','You do not speak.'],a:'Dungun.',w:['Dungulan.','Dunguy.'],g:{'Dungun.':['Hablo.','I speak.'],'Dungulan.':['No hablo.','I do not speak.'],'Dunguy.':['Habló.','He/she spoke.']}},
+  _:{c:'Dungulaimi.',ce:['No hablaste.','You did not speak.'],a:'Dungun.',w:['Dungulan.','Dunguy.'],g:{'Dungun.':['Hablé.','I spoke.'],'Dungulan.':['No hablé.','I did not speak.'],'Dunguy.':['Habló.','He/she spoke.']}},
   kolokolo_b:{c:'Umawtuaimi.',ce:['Te vas a dormir.','You will fall asleep.'],a:'Umawtulayan.',w:['Umawtuan.','Umawtulayaimi.'],g:{'Umawtulayan.':['No me voy a dormir.','I will not fall asleep.'],'Umawtuan.':['Me voy a dormir.','I will fall asleep.'],'Umawtulayaimi.':['No te vas a dormir.','You will not fall asleep.']}},
   ifunche:{c:'Ngoymaimi tami dungun.',ce:['Olvidaste tus palabras.','You forgot your words.'],a:'Ngoymalan.',w:['Ngoyman.','Ngoymalaimi.'],g:{'Ngoymalan.':['No las olvidé.','I did not forget.'],'Ngoyman.':['Olvidé.','I forgot.'],'Ngoymalaimi.':['No olvidaste.','You did not forget.']}},
   ftrangli:{c:'Kisu müleimi.',ce:['Estás solo.','You are alone.'],a:'Kisu mülelan.',w:['Kisu mülen.','Kisu mülelaimi.'],g:{'Kisu mülelan.':['No estoy solo.','I am not alone.'],'Kisu mülen.':['Estoy solo.','I am alone.'],'Kisu mülelaimi.':['No estás solo.','You are not alone.']}},
   trufken:{c:'Chongi tami kütral.',ce:['Se apagó tu fuego.','Your fire went out.'],a:'Chonglay.',w:['Chongi.','Chonglan.'],g:{'Chonglay.':['No se apagó.','It did not go out.'],'Chongi.':['Se apagó.','It went out.'],'Chonglan.':['No me apagué.','I did not go out.']}},
-  ftromu:{c:'Pelaimi.',ce:['No ves.','You do not see.'],a:'Pen.',w:['Pelan.','Pey.'],g:{'Pen.':['Veo.','I see.'],'Pelan.':['No veo.','I do not see.'],'Pey.':['Vio.','He/she saw.']}},
+  ftromu:{c:'Pelaimi.',ce:['No viste.','You did not see.'],a:'Pen.',w:['Pelan.','Pey.'],g:{'Pen.':['Vi.','I saw.'],'Pelan.':['No vi.','I did not see.'],'Pey.':['Vio.','He/she saw.']}},
   mangin:{c:'Kom yeafiñ.',ce:['Me lo voy a llevar todo.','I will carry it all off.'],a:'Yelayaimi.',w:['Yelayan.','Yeaimi.'],g:{'Yelayaimi.':['No te lo vas a llevar.','You will not carry it off.'],'Yelayan.':['No me lo voy a llevar.','I will not carry it off.'],'Yeaimi.':['Te lo vas a llevar.','You will carry it off.']}},
   fkuchifilu:{c:'Llükaimi.',ce:['Tienes miedo.','You are afraid.'],a:'Llükalan.',w:['Llükan.','Llükalaimi.'],g:{'Llükalan.':['No tengo miedo.','I am not afraid.'],'Llükan.':['Tengo miedo.','I am afraid.'],'Llükalaimi.':['No tienes miedo.','You are not afraid.']}}};
 const kyWpBoss=()=>!!(B&&S.flags&&S.flags.ky_open&&aliveE().find(e=>ET[e.t].boss&&e.hp>0));

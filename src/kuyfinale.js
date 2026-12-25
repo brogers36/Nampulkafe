@@ -22,7 +22,7 @@ function kfBarrier(){const F=S.flags;
     N('«Mi papá no volvió de la veranada. Si yo también me voy, mi ñuke y mi laku se quedan solos con el invierno. Ustedes vayan. Yo canto desde este lado.»','"My father did not come back from the summer pasture. If I go too, my ñuke and my laku are left alone with the winter. You two go. I will sing from this side."'),
     L('Liwen','Nawel...','Nawel...','Nawel...'),
     N('Busca en su bolsita y te pone en la mano una piedra de honda, lisa, del río de los trigales.','He searches in his little pouch and puts a sling stone in your hand, smooth, from the river of the wheat fields.'),
-    L('Nawel','Kiñe kura eluaeyu.','Te doy una piedra.','I give you a stone.')],()=>
+    L('Nawel','Kiñe kura eluaeyu.','Te daré una piedra.','I will give you a stone.')],()=>
     kyAsk({m:'___',es:'Despídete de Nawel',en:'Say goodbye to Nawel'},[['pewkallal','hasta pronto, nos vemos','see you, goodbye'],['amuaiñ','vamos todos','let\'s all go'],['mülekayan','yo me quedaré','I will stay']],'pewkallal',
       {amuaiñ:['-aiñ es «todos nosotros», y Nawel se queda. Despídete de él.','-aiñ is "all of us", and Nawel is staying. Say goodbye to him.'],_:['-n es «yo». El que se queda es él, no tú.','-n is "I". The one who stays is him, not you.']},
       ()=>{F.ky_nawel_stay=1;persist();

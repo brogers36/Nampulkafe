@@ -72,7 +72,7 @@ kyMap('sp_lag',Object.assign({},SPM,{name:'Laguna Grande',g:{es:'Las lagunas, Id
   ents:[...spO('scull',13,14,1,['Alguien rema ocho veces, descansa una, y no levanta la vista.','Someone rows eight strokes, rests for one, and does not look up.'],'sp_o3'),...spO('scull',41,11,1,['Dos remos amarillos, quietos.','Two yellow oars, still.'],'sp_o4'),
     spP('sp_p2','walker',10,8,['«Yo troto alrededor de la laguna. Hoy di tres vueltas, y no era porque quisiera: no encontraba la salida.»','"I jog around the lagoon. Today I did three laps, and not because I wanted to: I could not find the way out."'],{path:[[8,8],[18,8]],pause:10}),
     spP('sp_p3','ofisa',30,16,['Unas taguas discuten entre los juncos. Kallfütrewa hace como que no las ve.','Some coots are arguing among the reeds. Kallfütrewa pretends not to see them.'],{fixed:1,obj:'nm:ka_duck'}),
-    {kind:'enemy',x:41,y:21,party:['n2nie','n2tim'],bg:'forest'},{kind:'enemy',x:29,y:26,party:['n2nie'],bg:'forest'},...spSigns('sp_lag')]}));
+    {kind:'enemy',x:41,y:21,party:['n2nie','n2tim'],bg:'forest'},{kind:'enemy',x:30,y:24,party:['n2nie'],bg:'forest'},...spSigns('sp_lag')]}));
 kyMap('sp_boca',Object.assign({},SPM,{name:'Boca Sur',g:{es:'Donde el río llega al mar',en:'Where the river meets the sea'},seed:43,
   edges:{right:{to:'sp_hist',x:1,y:12},down:{to:'sp_lomas',x:16,y:1}},bld:{'9,5':{mural:'h3'},'20,5':{mural:'s1'},'9,12':{mural:'h0'},'9,16':{mural:'h5'},'20,12':{mural:'h2'}},
   ents:[...spO('boat',6,21,3,['Un bote de la caleta, con la red doblada adentro. En la proa se lee «Rosa del Mar»; las letras de los botes nadie las borró.','A boat of the cove, with its net folded inside. On the bow it says "Rosa del Mar"; nobody has erased the letters on the boats.'],'sp_o5'),

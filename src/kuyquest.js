@@ -37,7 +37,7 @@ questLines=function(){const F=S.flags,ls=[];
     else Q('Pewün',0,'Pukem terminó. Habla con la papay sabia, en el lof de abajo (Pukem lof): ella sabe cuándo llega la primavera.','Pukem is over. Talk to the wise papay in the lower lof (Pukem lof): she knows when spring is coming.');
     if(F.liwen){Q('Ngürü',F.kq_hunt_done,'El cazador de la llanura del sur sigue a un zorro ladrón: lee sus huellas.','The hunter on the southern plain is after a thieving fox: read its tracks.');
       if(F.kq_carm_ask)Q('Chillka',F.kq_carm_done,F.kq_carm_left?'El lago respondió. Vuelve con Carmen Lienkura, en el lof.':'Lleva la carta de Carmen Lienkura a la piedra de la marca roja, en la orilla del lago helado.',F.kq_carm_left?'The lake answered. Go back to Carmen Lienkura, in the lof.':'Take Carmen Lienkura\'s letter to the stone with the red mark, on the shore of the frozen lake.');
-      if(F.kq_dye_ask)Q('Küla kolü',F.kq_dye_done,'La hija de la tejedora necesita relfün, michay y külon.','The weaver\'s daughter needs relfün, michay and külon.');
+      if(F.kq_dye_ask)Q('Küla ad',F.kq_dye_done,'La hija de la tejedora necesita relfün, michay y külon.','The weaver\'s daughter needs relfün, michay and külon.');
       if(F.kq_wood_ask)Q('Mamüll',F.kq_wood_done,'Tres atados de leña para el kona: monte, loma y llanura.','Three bundles of firewood for the kona: forest, hill and plain.');
       if(F.kq_hid_ask)Q('Epu peñi',F.kq_hid_done,'Los dos hermanos de la niña se esconden detrás de las rukas de arriba.','The girl\'s two brothers are hiding behind the upper rukas.');
       if(F.kq_lonko_ask)Q('Lonko ñi dungu',F.kq_lonko_done,'Lleva la palabra del lonko a los palife: ¡jueguen!','Carry the lonko\'s word to the palin players: play!');

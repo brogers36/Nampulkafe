@@ -733,11 +733,12 @@ Two agents read every line (3,828 entries, the inherited ones too) against the p
 | Küpamu! Tami ñuke kintuleeymew. | was kintuenew |
 | Pun akuy. Konpange. | was Konpaimi |
 | ketran mapu | sown fields; was kellu mapu |
-| kuñoll | purple; was kolü. "Küla kolü" (three colours) still waits for an answer |
+| kuñoll | purple; was kolü |
+| Küla ad duamün. | **B**: I need three colours (ad = colour, pu ad = the colours); was Küla kolü |
 | Rumel amulekey. | the river that never stops; was "Rumel amukey, welu turpu witralay" |
 | afi | the ending of an epew: Epew ñi afi wiñotuy |
 | warangka | was waranka in the market |
 | chuchuwen | what a chuchu calls her grandchildren. yall is what a man calls his children |
 | kimnieyu | I know you |
 | trawatrawngekey | "les pegan": fine for now, ⚑ review |
-| Kom rüpü kachüyey | ⚑ waiting: the giant coypu eats all the plants on the river banks |
+| Inaltulelu lewfü itrofill ikey. | **B**: the giant coypu eats everything along the river; was Kom rüpü kachüyey |

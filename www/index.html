@@ -26,7 +26,7 @@ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostnam
     const kick=()=>{if(kicked||!had||!reg.waiting||document.readyState!=='loading')return;if(!once())return;kicked=true;try{window.stop()}catch(e){}setTimeout(()=>location.reload(),4000)};
     kick();reg.addEventListener('updatefound',()=>{const w=reg.installing;if(w)w.addEventListener('statechange',()=>{if(w.state==='installed')kick()})});
     reg.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(!document.hidden)reg.update().catch(()=>{})})}).catch(()=>{})}
-window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='b7d1b32-202612251736';
+window.KY_FILM_V='KY_FILM_V_ID';window.KEWUN_BUILD='af0f60f-202612251757';
 (function(){
   let shown=0;
   /* Dec 16: one try per new build (kept across launches); if the page still does not match after that try, stay quiet: never a reload or banner loop */
@@ -12891,8 +12891,8 @@ function kqWdauTalk(){const F=S.flags;
   if(F.kq_dye_done)return say([L('Pichi domo','Kelü, chod, kuñoll!','¡Rojo, amarillo, morado!','Red, yellow, purple!'),N('La hija de la tejedora tiñe lana en tres ollas y canta los colores.','The weaver\'s daughter dyes wool in three pots and sings the colours.')]);
   if(!F.liwen)return say([L('Pichi domo','Mari mari.','Hola.','Hello.')]);
   if(kqDyeCount()<3){const opts=kyShuf(['kintuayu','kintunge','kintumu']).map(o=>({m:o,v:o}));
-    if(F.kq_dye_ask)return say([L('Pichi domo','Küla kolü duamün.','Necesito tres colores.','I need three colours.'),N('Relfün (rojo) en el humedal; michay (amarillo) en la llanura; külon (morado) en el monte nevado. Llevas '+kqDyeCount()+' de 3.','Relfün (red) in the wetland; michay (yellow) on the plain; külon (purple) in the snow forest. You have '+kqDyeCount()+' of 3.')]);
-    return say([L('Pichi domo','Ngürekafe ñi ñawe iñche. Küla kolü duamün.','Soy la hija de la tejedora. Necesito tres colores.','I am the weaver\'s daughter. I need three colours.'),
+    if(F.kq_dye_ask)return say([L('Pichi domo','Küla ad duamün.','Necesito tres colores.','I need three colours.'),N('Relfün (rojo) en el humedal; michay (amarillo) en la llanura; külon (morado) en el monte nevado. Llevas '+kqDyeCount()+' de 3.','Relfün (red) in the wetland; michay (yellow) on the plain; külon (purple) in the snow forest. You have '+kqDyeCount()+' of 3.')]);
+    return say([L('Pichi domo','Ngürekafe ñi ñawe iñche. Küla ad duamün.','Soy la hija de la tejedora. Necesito tres colores.','I am the weaver\'s daughter. I need three colours.'),
       N('«Mi madre teje y yo tiño. Pero en pukem las plantas de teñir se esconden: la raíz de relfün (rojo) en el humedal, la corteza de michay (amarillo) en la llanura del sur, los frutos de külon (morado) en el monte nevado. ¿Las buscamos, tú y yo?»','"My mother weaves and I dye. But in pukem the dye plants hide: relfün root (red) in the wetland, michay bark (yellow) on the southern plain, külon berries (purple) in the snow forest. Shall we look for them, you and I?"')],()=>
       choose({m:'kintu___',es:'Busquémoslas, tú y yo:',en:'Let\'s look for them, you and I:'},opts,v=>{
         if(v!=='kintuayu'){sfx('bad');return say([N(v==='kintunge'?'-nge es una orden: «búscalas tú». Ella quería ir contigo.':'-mu les habla a otros dos.',v==='kintunge'?'-nge is an order: "you look for them". She wanted to go with you.':'-mu speaks to two others.')],kqWdauTalk)}
@@ -13031,7 +13031,7 @@ questLines=function(){const F=S.flags,ls=[];
     else Q('Pewün',0,'Pukem terminó. Habla con la papay sabia, en el lof de abajo (Pukem lof): ella sabe cuándo llega la primavera.','Pukem is over. Talk to the wise papay in the lower lof (Pukem lof): she knows when spring is coming.');
     if(F.liwen){Q('Ngürü',F.kq_hunt_done,'El cazador de la llanura del sur sigue a un zorro ladrón: lee sus huellas.','The hunter on the southern plain is after a thieving fox: read its tracks.');
       if(F.kq_carm_ask)Q('Chillka',F.kq_carm_done,F.kq_carm_left?'El lago respondió. Vuelve con Carmen Lienkura, en el lof.':'Lleva la carta de Carmen Lienkura a la piedra de la marca roja, en la orilla del lago helado.',F.kq_carm_left?'The lake answered. Go back to Carmen Lienkura, in the lof.':'Take Carmen Lienkura\'s letter to the stone with the red mark, on the shore of the frozen lake.');
-      if(F.kq_dye_ask)Q('Küla kolü',F.kq_dye_done,'La hija de la tejedora necesita relfün, michay y külon.','The weaver\'s daughter needs relfün, michay and külon.');
+      if(F.kq_dye_ask)Q('Küla ad',F.kq_dye_done,'La hija de la tejedora necesita relfün, michay y külon.','The weaver\'s daughter needs relfün, michay and külon.');
       if(F.kq_wood_ask)Q('Mamüll',F.kq_wood_done,'Tres atados de leña para el kona: monte, loma y llanura.','Three bundles of firewood for the kona: forest, hill and plain.');
       if(F.kq_hid_ask)Q('Epu peñi',F.kq_hid_done,'Los dos hermanos de la niña se esconden detrás de las rukas de arriba.','The girl\'s two brothers are hiding behind the upper rukas.');
       if(F.kq_lonko_ask)Q('Lonko ñi dungu',F.kq_lonko_done,'Lleva la palabra del lonko a los palife: ¡jueguen!','Carry the lonko\'s word to the palin players: play!');
@@ -15344,7 +15344,7 @@ Object.assign(KY_HABIT,{fkoypu:{r:'umawtu',pre:'Lolo mew ',es:'En su madriguera 
   if(e.t==='fpinda'){hitP(e,.65,{es:' pica, rapidísimo',en:' stabs, very fast'});hitP(e,.65,{es:' vuelve a picar antes de que lo veas',en:' stabs again before you see it'});hitsFx.push(()=>sfx('bad'));return true}
   return _act.apply(this,arguments)}}
 {const _sbw=sbossWake;sbossWake=function(sb){
-  const pre={fkoypu:[N('Detrás de la reja roída, sobre un colchón de juncos, duerme un koypu del tamaño de un buey. Los dientes, naranjas como brasas, le salen por encima del labio.','Behind the gnawed gate, on a bed of reeds, sleeps a coypu the size of an ox. Its teeth, orange as embers, stick out over its lip.'),L('Liwen','Fütra koypu! Kom rüpü kachüyey. Kewayayu!','¡El gran koypu! Se come todas las orillas. ¡Pelearemos los dos!','The great coypu! It eats all the banks. The two of us will fight!')],
+  const pre={fkoypu:[N('Detrás de la reja roída, sobre un colchón de juncos, duerme un koypu del tamaño de un buey. Los dientes, naranjas como brasas, le salen por encima del labio.','Behind the gnawed gate, on a bed of reeds, sleeps a coypu the size of an ox. Its teeth, orange as embers, stick out over its lip.'),L('Liwen','Fütra koypu! Inaltulelu lewfü itrofill ikey. Kewayayu!','¡El gran koypu! Se come todo lo que crece a la orilla del río. ¡Pelearemos los dos!','The great coypu! It eats everything along the river. The two of us will fight!')],
     fpinda:[N('Las tres flores abiertas zumban. Algo baja tan rápido que solo se ve un brillo verde: un pinda grande como un cóndor, con el pico como una lanza.','The three open flowers hum. Something comes down so fast that all you see is a green flash: a hummingbird as big as a condor, its beak like a spear.'),L('Liwen','Fütra pinda! Kewayayu!','¡El gran picaflor! ¡Pelearemos los dos!','The great hummingbird! The two of us will fight!')]}[sb.boss];
   if(!pre)return _sbw.apply(this,arguments);say(pre,()=>startBattle([sb.boss],{boss:1,sflag:sb.flag}))}}
 {const _eb=endBattle;endBattle=function(how){const sf=B&&B.o&&B.o.sflag;if(how==='win'&&(sf==='ky_sb9'||sf==='ky_sb10')){S.gold+=70;S.items.lawen=(S.items.lawen||0)+2}return _eb.apply(this,arguments)}}

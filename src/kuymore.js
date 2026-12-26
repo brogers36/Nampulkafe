@@ -251,7 +251,7 @@ function kqDauTalk(){const F=S.flags;
 MAPS.k_lof.edges.down={to:'k_lelfun',x:17,y:1,req:'kimke',reqMsg:KY_TALK1};
 MAPS.k_lof.ents.push(
   {id:'ky_hid2',kind:'npc',look:'child',x:26,y:4,dir:'down',fixed:1,req:'kq_hid_ask',talk:()=>kqHid2Talk(),bub:['...']},
-  {id:'ky_wdau',kind:'npc',look:'childf',fem:1,x:7,y:2,dir:'down',fixed:1,talk:()=>kqWdauTalk(),bub:['Kolü...','Kelü, chod, ...']});
+  {id:'ky_wdau',kind:'npc',look:'childf',fem:1,x:7,y:2,dir:'down',fixed:1,talk:()=>kqWdauTalk(),bub:['Kuñoll...','Kelü, chod, ...']});
 MAPS.k_lof.rows=MAPS.k_lof.rows.map((r,y)=>y===4?r.slice(0,26)+'.'+r.slice(27):r);
 {const g=MAPS.k_lof.ents.find(e=>e.id==='ky_child2');if(g)g.talk=()=>kqGirlTalk()}
 {const k=MAPS.k_lof.ents.find(e=>e.id==='ky_kona');if(k)k.talk=()=>kqKonaTalk()}
@@ -288,7 +288,7 @@ function kqHuntTalk(){const F=S.flags;
   say([L('Kona','Kiñe ngürü weñekey ufisa.','Un zorro anda robando ovejas.','A fox is stealing sheep.'),
     N('«Viene de noche y se lleva corderos. Dejó huellas en la llanura: pünon. Síguelas hacia el este, hasta donde se acaban, y mira bien ahí.» Llevas '+(F.kq_track||0)+' de 3 huellas.','"It comes at night and takes lambs. It left tracks on the plain: pünon. Follow them east, to where they end, and look hard there." You have '+(F.kq_track||0)+' of 3 tracks.')])}
 function kqWdauTalk(){const F=S.flags;
-  if(F.kq_dye_done)return say([L('Pichi domo','Kelü, chod, kolü!','¡Rojo, amarillo, morado!','Red, yellow, purple!'),N('La hija de la tejedora tiñe lana en tres ollas y canta los colores.','The weaver\'s daughter dyes wool in three pots and sings the colours.')]);
+  if(F.kq_dye_done)return say([L('Pichi domo','Kelü, chod, kuñoll!','¡Rojo, amarillo, morado!','Red, yellow, purple!'),N('La hija de la tejedora tiñe lana en tres ollas y canta los colores.','The weaver\'s daughter dyes wool in three pots and sings the colours.')]);
   if(!F.liwen)return say([L('Pichi domo','Mari mari.','Hola.','Hello.')]);
   if(kqDyeCount()<3){const opts=kyShuf(['kintuayu','kintunge','kintumu']).map(o=>({m:o,v:o}));
     if(F.kq_dye_ask)return say([L('Pichi domo','Küla kolü duamün.','Necesito tres colores.','I need three colours.'),N('Relfün (rojo) en el humedal; michay (amarillo) en la llanura; külon (morado) en el monte nevado. Llevas '+kqDyeCount()+' de 3.','Relfün (red) in the wetland; michay (yellow) on the plain; külon (purple) in the snow forest. You have '+kqDyeCount()+' of 3.')]);
@@ -298,7 +298,7 @@ function kqWdauTalk(){const F=S.flags;
         if(v!=='kintuayu'){sfx('bad');return say([N(v==='kintunge'?'-nge es una orden: «búscalas tú». Ella quería ir contigo.':'-mu les habla a otros dos.',v==='kintunge'?'-nge is an order: "you look for them". She wanted to go with you.':'-mu speaks to two others.')],kqWdauTalk)}
         F.kq_dye_ask=1;persist();sfx('ok');say([L(nm(),'Kintuayu!','¡Busquémoslas, tú y yo!','Let\'s look for them, you and I!'),N('«Yo busco por el lof. Tú por fuera. Relfün, michay, külon.»','"I will look around the lof. You outside. Relfün, michay, külon."')])},true))}
   F.kq_dye_done=1;S.gold+=20;persist();
-  gainPiwke([L('Pichi domo','Kelü, chod, kolü! Chaltu may.','¡Rojo, amarillo, morado! Gracias.','Red, yellow, purple! Thank you.'),N('Pone las tres ollas al fuego. Esa noche te da epu mari (20) ngülliw y una lana roja atada en un nudo: dentro hay algo que brilla.','She sets the three pots on the fire. That night she gives you epu mari (20) ngülliw and a red wool tied in a knot: inside is something that shines.')])}
+  gainPiwke([L('Pichi domo','Kelü, chod, kuñoll! Chaltu may.','¡Rojo, amarillo, morado! Gracias.','Red, yellow, purple! Thank you.'),N('Pone las tres ollas al fuego. Esa noche te da epu mari (20) ngülliw y una lana roja atada en un nudo: dentro hay algo que brilla.','She sets the three pots on the fire. That night she gives you epu mari (20) ngülliw and a red wool tied in a knot: inside is something that shines.')])}
 function kqKonaTalk(){const F=S.flags;
   if(F.kq_wood_done)return say([L('Weche','Chaltu may! Rume wütreley.','¡Gracias! Hace mucho frío.','Thank you! It is very cold.'),N('El kona apila la leña junto a cada ruka.','The kona stacks firewood beside each ruka.')]);
   if(!F.liwen)return kyKonaTalk();

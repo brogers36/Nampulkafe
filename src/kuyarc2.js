@@ -7,7 +7,7 @@
    - two new regulars (trufken wekufü, ayliñ wekufü) mixed with Game 1's old wekufü (pire, kura, mewlen, ko, ngürüfilu, kurü trewa,
      chonchon, laftrache, kolokolo, kütral, dewü), the boss (Trufken) and the secret wekufü of the arc (Fütra tromü)
    - three chains that cross the maps: the salt (the trader's brother, snowed in at the pass), the makuñ (wool from
-     the shepherd, kolü from the dark forest, woven for the lonko of Wente lof, who then opens the burnt ruka), the
+     the shepherd, kuñoll from the dark forest, woven for the lonko of Wente lof, who then opens the burnt ruka), the
      three cold hearths (firewood from the road, the pass and the forest)
    - secrets: a riddle nook on the road, a second ice crossing, a frozen pool on the pass, the hidden grove of the dark
      forest, a chest in the trees of Wente lof, and the three fog stones that wake the Fütra tromü on the pass
@@ -74,9 +74,9 @@ const KY_ARC2=['k_rupu2','k_wechun','k_kmawida','k_wlof'];
     const left=(S.flags.kq_wood2||0)-(S.flags.kq_lit||0);
     return say([L('','Mamüll','Un atado de leña seca. '+(S.flags.kq_hearth_ask?'Para los fogones de Wente lof: llevas '+left+'.':'Pesa poco y arde bien.'),'A bundle of dry firewood. '+(S.flags.kq_hearth_ask?'For the hearths of Wente lof: you carry '+left+'.':'It weighs little and burns well.'))])}
   return _os.apply(this,arguments)}}
-/* the külon of the dark forest gives the kolü for the makuñ */
+/* the külon of the dark forest gives the kuñoll for the makuñ */
 {const _kb=kulonBush;kulonBush=function(x,y){if(CUR==='k_kmawida'){const F=S.flags;
-    if(F.kq_makun_ask&&!F.kq_dye2){F.kq_dye2=1;persist();sfx('pick');return say([L('','Külon','Juntas frutos de külon, negros de tan maduros: kolü para la tejedora de Wente lof.','You gather maki from the külon, black with ripeness: kolü for the weaver of Wente lof.')])}
+    if(F.kq_makun_ask&&!F.kq_dye2){F.kq_dye2=1;persist();sfx('pick');return say([L('','Külon','Juntas frutos de külon, negros de tan maduros: kuñoll para la tejedora de Wente lof.','You gather maki from the külon, black with ripeness: kuñoll for the weaver of Wente lof.')])}
     return say([N('Un külon viejo, cargado de frutos oscuros. En este monte no llega la escarcha.','An old külon, heavy with dark berries. The frost does not reach into this forest.')])}
   return _kb.apply(this,arguments)}}
 /* chests of these maps */
@@ -94,7 +94,7 @@ function kqFogStone(i,tx){return ()=>{const F=S.flags;const first=!F['kq_fog'+i]
 const KY_NOPASS=[N('El camino del paso está cerrado por un derrumbe de piedras y nieve. Dos losas en el suelo, arriba y abajo del camino, parecen hechas para algo pesado.','The road through the pass is closed by a slide of stones and snow. Two slabs in the ground, above and below the road, look made for something heavy.')];
 MAPS.k_menoko.edges.right={to:'k_rupu2',x:1,y:6,req:'ky_pukem_done',reqMsg:[N('Río arriba, hacia el este, el camino sigue entre la niebla. Pero el Ifünche está más cerca: la papay sabia te espera.','Upriver, to the east, the road goes on into the fog. But the Ifünche is closer: the wise papay is waiting for you.')]};
 MAPS.k_menoko.rows=MAPS.k_menoko.rows.map((r,y)=>y===6?r.slice(0,28)+'====':r);
-const KYK5={q:L('Konew','Rumel amukey, welu turpu witralay. Pukem mew trangliñkey. Chem am ta tatey?','Siempre va, pero nunca se detiene. En invierno se escarcha. ¿Qué será?','It always goes, but it never stops. In winter it frosts over. What could it be?'),
+const KYK5={q:L('Konew','Rumel amulekey. Pukem mew trangliñkey. Chem am ta tatey?','Siempre sigue su camino. En invierno se escarcha. ¿Qué será?','It always keeps going. In winter it frosts over. What could it be?'),
   opts:[{m:'leufü',es:'río',en:'river',ok:1},{m:'kura',es:'piedra',en:'stone'},{m:'ruka',es:'casa',en:'house'},{m:'mamüll',es:'leña',en:'firewood'}],reward:'piwke'};
 const KYK6={q:L('Konew','Pun pekey, antü mew umawtukey. Mawida mew wirarkey: «kil-kil». Chem am ta tatey?','De noche ve, de día duerme. En el monte grita: «kil-kil». ¿Qué será?','It sees at night, it sleeps by day. In the forest it cries: "kil-kil". What could it be?'),
   opts:[{m:'kilkil',es:'lechuza',en:'owl',ok:1},{m:'ngürü',es:'zorro',en:'fox'},{m:'ufisa',es:'oveja',en:'sheep'},{m:'trewa',es:'perro',en:'dog'}],reward:'piwke'};
@@ -223,12 +223,12 @@ function kqWeaver2Talk(){const F=S.flags;
   if(F.kq_makun)return say([L('Ngürekafe','Ngürekalen.','Estoy tejiendo.','I am weaving.'),N('La tejedora ya empezó otro makuñ, para la niña.','The weaver has already started another makuñ, for the girl.')]);
   if(!F.kq_makun_ask)return say([L('Ngürekafe','Ngürekalen... welu kal ngelay.','Estoy tejiendo... pero no hay lana.','I am weaving... but there is no wool.')]);
   if(F.kq_wool2&&F.kq_dye2){const opts=kyShuf(['ngürekakey','ngürekaken','ngürekakeimi']).map(o=>({m:o,v:o}));
-    return say([L('Ngürekafe','Kal ka kolü! Fewla ngürekayan.','¡Lana y kolü! Ahora tejeré.','Wool and kolü! Now I will weave.'),N('«Mientras tejo, dime una cosa: ¿qué hago yo todos los días? Dilo de mí: ella suele tejer.»','"While I weave, tell me one thing: what do I do every day? Say it about me: she usually weaves."')],()=>
+    return say([L('Ngürekafe','Kal ka kuñoll! Fewla ngürekayan.','¡Lana y kuñoll! Ahora tejeré.','Wool and kuñoll! Now I will weave.'),N('«Mientras tejo, dime una cosa: ¿qué hago yo todos los días? Dilo de mí: ella suele tejer.»','"While I weave, tell me one thing: what do I do every day? Say it about me: she usually weaves."')],()=>
       choose({m:'Ngürekafe ngüreka___',es:'La tejedora suele tejer:',en:'The weaver usually weaves:'},opts,v=>{
         if(v!=='ngürekakey'){sfx('bad');return say([N(v==='ngürekaken'?'-ken es «yo suelo». Hablas de ella.':'-keimi es «tú sueles». Está bien si le hablas a ella, pero te pidió que lo dijeras de ella: -y.',v==='ngürekaken'?'-ken is "I usually". You are talking about her.':'-keimi is "you usually". Fine if you speak to her, but she asked you to say it about her: -y.')],kqWeaver2Talk)}
         F.kq_makun=1;persist();sfx('lvl');
-        say([L(nm(),'Ngürekafe ngürekakey.','La tejedora suele tejer.','The weaver usually weaves.'),N('Teje dos días con sus noches. Al tercero te pone en los brazos un makuñ gris con una franja de kolü: para el lonko.','She weaves two days and their nights. On the third she puts in your arms a grey makuñ with a stripe of kolü: for the lonko.')])},true))}
-  say([L('Ngürekafe','Kal duamün, ka kolü.','Necesito lana, y kolü.','I need wool, and kolü.'),N('«Lana: el pastor del lof de abajo tiene. Kolü: el külon del monte oscuro, al norte del paso, da frutos hasta en pukem.» Llevas: '+(F.kq_wool2?'lana':'sin lana')+', '+(F.kq_dye2?'kolü':'sin kolü')+'.','"Wool: the shepherd of the lower lof has some. Kolü: the külon of the dark forest, north of the pass, bears fruit even in pukem." You have: '+(F.kq_wool2?'wool':'no wool')+', '+(F.kq_dye2?'kolü':'no kolü')+'.')])}
+        say([L(nm(),'Ngürekafe ngürekakey.','La tejedora suele tejer.','The weaver usually weaves.'),N('Teje dos días con sus noches. Al tercero te pone en los brazos un makuñ gris con una franja de kuñoll: para el lonko.','She weaves two days and their nights. On the third she puts in your arms a grey makuñ with a stripe of kuñoll: for the lonko.')])},true))}
+  say([L('Ngürekafe','Kal duamün, ka kuñoll.','Necesito lana, y kuñoll.','I need wool, and kuñoll.'),N('«Lana: el pastor del lof de abajo tiene. Kuñoll: el külon del monte oscuro, al norte del paso, da frutos hasta en pukem.» Llevas: '+(F.kq_wool2?'lana':'sin lana')+', '+(F.kq_dye2?'kuñoll':'sin kuñoll')+'.','"Wool: the shepherd of the lower lof has some. Kuñoll: the külon of the dark forest, north of the pass, bears fruit even in pukem." You have: '+(F.kq_wool2?'wool':'no wool')+', '+(F.kq_dye2?'kuñoll':'no kuñoll')+'.')])}
 function kqPapay2Talk(){const F=S.flags;
   if(F.kq_papay2_done)return say([L('Papay','Witrakey, kintukey, wüñokey.','Se levanta, busca, vuelve.','He gets up, he looks, he comes back.'),N('La papay repite las costumbres de su marido como una canción, para no perderlas otra vez.','The papay repeats her husband\'s habits like a song, so as not to lose them again.')]);
   if(!F.kq_makun_ask)return say([L('Papay','Tañi füta... chem femkey?','Mi marido... ¿qué es lo que hace?','My husband... what is it he does?'),N('Una anciana mira el fogón apagado con la cara de quien busca una palabra.','An old woman looks at the dead hearth with the face of someone searching for a word.')]);

@@ -724,3 +724,20 @@ Two agents read every line (3,828 entries, the inherited ones too) against the p
 | welu turpu witralay | welu turpu ürkütukelay | Riddle of the river: 'nunca se detiene'. In AVENUE witralay is 'can't stand up, doesn't get up', and here it also lacks -ke-. Does witra- work for 'stop moving', or is ürkütukelay 'never rests' better? | question |
 | afkeñ | Epew ñi afpun wiñotuy. | Meant as 'the endings' of the stories. I find no afkeñ; AVENUE has afken, used as 'until the end'. What do you call the end of an epew? | question |
 | waranka / warangka | waranka | The market writes waranka and the number stones and lessons warangka, and the player is tested on both. AVENUE strongly prefers waranka. One spelling, or keep both as dialects? | question |
+
+## Dec 25: Brandon's answers after the parser check (**B**)
+
+| Form | Ruling |
+|---|---|
+| elueyu / eluaeyu | I gave you or I give you / I will give you, so "te doy" stays |
+| Küpamu! Tami ñuke kintuleeymew. | was kintuenew |
+| Pun akuy. Konpange. | was Konpaimi |
+| ketran mapu | sown fields; was kellu mapu |
+| kuñoll | purple; was kolü. "Küla kolü" (three colours) still waits for an answer |
+| Rumel amulekey. | the river that never stops; was "Rumel amukey, welu turpu witralay" |
+| afi | the ending of an epew: Epew ñi afi wiñotuy |
+| warangka | was waranka in the market |
+| chuchuwen | what a chuchu calls her grandchildren. yall is what a man calls his children |
+| kimnieyu | I know you |
+| trawatrawngekey | "les pegan": fine for now, ⚑ review |
+| Kom rüpü kachüyey | ⚑ waiting: the giant coypu eats all the plants on the river banks |

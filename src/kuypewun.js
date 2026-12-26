@@ -93,7 +93,7 @@ function kyWxEnd(k){const W=KY_WX[k],en=S.gloss==='en',h=!!S.hints;
   if(F.ky_truf&&!F.ky_pewun){F.ky_pewun=1;persist();sfx('lvl');
     return say([L('Kimche papay','Pukem amuy. Pewün küpay.','El invierno se fue. Llegó la primavera.','Winter has gone. Spring has come.'),
       N('Mientras habla, gotea de los techos de las rukas. La nieve se vuelve barro, y el barro, pasto. Pero la lluvia que trae la primavera no para: lleva días cayendo.','As she speaks, the rukas\' roofs drip. The snow turns to mud, and the mud to grass. But the rain that spring brings does not stop: it has been falling for days.'),
-      L('Kimche papay','Willi püle, leufü wenu mew ko kellu mapu mew müley.','Al sur, el río se salió sobre los campos.','To the south, the river has come up over the fields.'),
+      L('Kimche papay','Willi püle, leufü wenu mew ko ketran mapu mew müley.','Al sur, el río se salió sobre los campos.','To the south, the river has come up over the fields.'),
       N('«La gente de los campos no puede sembrar. El agua no se va, y dicen que en la crecida corre un caballo de barro. Por la llanura, hacia el sur: ahora que se fue la nieve, se puede pasar.»','"The people of the fields cannot plant. The water will not go, and they say a horse of mud runs in the flood. Across the plain, to the south: now that the snow is gone, the way is open."')],()=>loadMap(CUR,P.x,P.y,true))}
   return _kt.apply(this,arguments)}}
 

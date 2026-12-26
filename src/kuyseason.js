@@ -279,7 +279,7 @@ kyMap('kr_den',KYDN({name:'Fütra llalliñ ñi ruka',g:{es:'Donde se tejen los f
       L('Nawel','Pengenge!','¡Déjate ver!','Let yourself be seen!')],post:()=>kyLlalinWon()}]}));
 function kyLlalinWon(){const F=S.flags;F.ky_llalin=1;persist();
   say([N('La tela se afloja. Uno por uno, los finales se sueltan de los nudos y salen volando por el hoyo, hacia las rukas.','The web goes slack. One by one, the endings slip from the knots and fly out through the hole, toward the rukas.'),
-    L('Liwen','Epew ñi afi wiñotuy.','Los finales de los epew volvieron.','The endings of the epew have come back.')],()=>{F.ky_rimu1_done=1;persist();loadMap('kr_lof',16,9);
+    L('Liwen','Feymew fewla pepi afkeafi pu che fillke epew.','Así que ahora la gente podrá terminar todos los epew.','So now people will be able to finish every epew.')],()=>{F.ky_rimu1_done=1;persist();loadMap('kr_lof',16,9);
     setTimeout(()=>say([N('Esa noche la papay Amuyen termina su epew por primera vez en todo el otoño, y los niños aplauden. Les dan cien ngülliw y un lawen.','That night papay Amuyen finishes her epew for the first time all autumn, and the children clap. They give you a hundred ngülliw and a lawen.'),
       N('Al norte, sobre los cerros, el cielo sigue negro. Algo allá imita el trueno, con una voz que no es de trueno.','To the north, over the hills, the sky is still black. Something up there imitates the thunder, in a voice that is not thunder.')],()=>{S.gold+=100;S.items.lawen=(S.items.lawen||0)+1;persist()}),600)})}
 {const _w=kyLlalinWon;kyLlalinWon=function(){const self=this,a=arguments;kyGiveInst('wada',()=>_w.apply(self,a),{out:'ilu_llallin_out',end:'ilu_llallin_end',boss:'fllallin'})}}

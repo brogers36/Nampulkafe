@@ -7,3 +7,12 @@
   const F=c._fit||(c._fit={});if(F[av])return F[av];const hd=c._hd2?c._hd2():null,s=av/c.height;
   if(hd){const W2=Math.round(hd.width*s/2)*2,H2=Math.round(hd.height*s/2)*2;return F[av]=nmwCv(null,W2,H2,x=>{x.imageSmoothingEnabled=true;x.drawImage(hd,0,0,W2,H2)})}
   const [cv,x]=mk(Math.round(c.width*s),av);x.imageSmoothingEnabled=true;x.drawImage(c,0,0,cv.width,cv.height);return F[av]=cv}}
+
+/* Dec 26 (plot): the second half of an oath opens once its first half has been answered. The stories of the second halves are written for someone who has
+   been through the first ("Last time it was made of ice"), and the kuku says in the prologue that she cannot hear the endings yet. */
+{const GATE={pu_patio:'ulk',tm_plaza:'nut',fu_patio:'kim',vi_muelle:'tuk',co_waria:'win'},_os=onStep;
+ onStep=function(){const E=M&&M.world&&M.enter&&M.enter[P.x+','+P.y],k=E&&GATE[E.to];
+  if(k&&!nmHas(k,1)&&!nmHas(k,2)){const H=NW_HALF.find(h=>h.k===k&&h.h===1),pl=NWNAME[H.p],er=NWE[H.e];sfx('bad');
+   return say([DOGN('Kallfütrewa se planta delante de ti y no te deja pasar. Huele media frase, y a esa media frase le falta el principio.','Kallfütrewa plants himself in front of you and will not let you pass. He smells half a sentence, and that half has no beginning.'),
+    N('«Esa todavía no la oigo», canta tu kuku. «Empieza en otro tiempo: en '+pl[1]+', '+er.es+'. Contesta primero el principio, y el final se va a dejar oír.»','"I cannot hear that one yet," your kuku sings. "It begins in another time: in '+pl[2]+', '+er.en+'. Answer the beginning first, and the ending will let itself be heard."')])}
+  return _os.apply(this,arguments)}}

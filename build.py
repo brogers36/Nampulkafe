@@ -64,3 +64,4 @@ else:
     sys.path.insert(0,os.path.join(ROOT,'tools'));import artifact
     www=os.path.join(ROOT,'www');artifact.write(www,*artifact.pieces(page,www,'g','g-'))
     open(os.path.join(www,'version.txt'),'w',encoding='utf-8').write(BUILD+'\n');print('built www/index.html + www/g/',BUILD)
+if not MASTER:subprocess.run([sys.executable,os.path.join(ROOT,'tools','csp.py')],check=True)   # Dec 28: the browser runs only this page's own scripts

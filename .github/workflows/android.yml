@@ -17,11 +17,11 @@ jobs:
   apk:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4.9.1
         with:
           distribution: temurin
           java-version: 21
@@ -35,10 +35,11 @@ jobs:
           s = s[:i] + '<script>window.KEWUN_BUILD="' + bid + '"</script>' + s[j + len('<!--/PWA-->'):]
           open('app/index.html', 'w', encoding='utf-8').write(s)
           P
+          python3 tools/csp.py app/index.html   # the page's own scripts changed: name them again
           echo '{"appId":"io.github.brogers36.nampulkafe.beta","appName":"Ñampulkafe Beta","webDir":"app","android":{"backgroundColor":"#0d0b10"}}' > capacitor.config.json
       - name: Create the Android project
         run: |
-          npm install
+          npm ci
           npx cap add android
           npx capacitor-assets generate --android
       - name: Version, sideways, whole screen

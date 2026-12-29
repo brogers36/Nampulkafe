@@ -13,12 +13,13 @@
    ============================================================ */
 const KY_CVCACHES=['CCACHE','ECACHE','PCACHE','DCACHE','UCACHE','WALKC','ANIMC','BG2C','ARMC','LANC','BG','FG','PORT','KYHB2C','_TS'];
 let kyHidAt=0,kyRfT=0,kyRfQ=0;
-const kyGlob=n=>{try{return new Function('return typeof '+n+"!=='undefined'?"+n+':null')()}catch(e){return null}};
+const KY_CVGET={CCACHE:()=>CCACHE,ECACHE:()=>ECACHE,PCACHE:()=>PCACHE,DCACHE:()=>DCACHE,UCACHE:()=>UCACHE,WALKC:()=>WALKC,ANIMC:()=>ANIMC,BG2C:()=>BG2C,ARMC:()=>ARMC,LANC:()=>LANC,BG:()=>BG,FG:()=>FG,PORT:()=>PORT,KYHB2C:()=>KYHB2C,_TS:()=>_TS};   // each asked for only when needed: one that is not there gives null
+const kyGlob=n=>{try{return KY_CVGET[n]()||null}catch(e){return null}};
 function kyGfxRefresh(){
   if(performance.now()-kyRfT<400)return;kyRfT=performance.now();
   for(const n of KY_CVCACHES){const o=kyGlob(n);if(o&&typeof o==='object')for(const k in o)delete o[k]}
   try{if(typeof gemFlush==='function')gemFlush()}catch(e){}
-  try{new Function("if(typeof VIGNC!=='undefined')VIGNC=null;if(typeof DARKC!=='undefined')DARKC=null;if(typeof HDG!=='undefined')HDG=null")()}catch(e){}
+  if(typeof VIGNC!=='undefined')VIGNC=null;if(typeof DARKC!=='undefined')DARKC=null;if(typeof HDG!=='undefined')HDG=null;
   try{if(typeof mode!=='undefined'&&typeof M!=='undefined'&&M&&typeof buildLayers==='function')buildLayers()}catch(e){}
 }
 function kyGfxSoon(){if(kyRfQ)return;kyRfQ=setTimeout(()=>{kyRfQ=0;kyGfxRefresh()},60)}
